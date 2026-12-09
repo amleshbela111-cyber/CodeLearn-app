@@ -1,0 +1,60 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Unit 1: Basics",
+      "lessons": [
+        {
+          "id": "js-1",
+          "title": "console.log aur let",
+          "concept": "console.log() output dikhata hai. let se variable banate hain. Har statement ke end mein ; lagana achha practice hai.",
+          "example": "let name = \"Asha\";\nconsole.log(name);",
+          "exercises": [
+            {"type": "choice", "prompt": "Browser console mein 'Hi' dikhane ka sahi code?", "options": ["print(\"Hi\")", "console.log(\"Hi\")", "echo(\"Hi\")", "write \"Hi\""], "answer": 1, "explain": "JavaScript mein output console.log() se hota hai."},
+            {"type": "fill", "prompt": "count naam ka variable 0 par banao.", "template": "___ count = 0;", "answers": ["let"], "distractors": ["print", "var2"], "explain": "let se naya variable banta hai."},
+            {"type": "order", "prompt": "Sahi order mein lagao: variable banao, phir log karo.", "lines": ["console.log(x);", "let x = 5;"], "explain": "Pehle declare, phir use."},
+            {"type": "type", "prompt": "Bina dekhe likho: \"Hello\" ko console.log karo.", "expected": "console.log(\"Hello\");", "accepted": ["console.log(\"Hello\");", "console.log(\"Hello\")", "console.log('Hello');"], "explain": "console.log ke andar text quotes mein."}
+          ]
+        },
+        {
+          "id": "js-2",
+          "title": "Functions",
+          "concept": "Function ek reusable block hai. function naam(input) { ... return output; } likhte hain. return value wapas deta hai.",
+          "example": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(2, 3));",
+          "exercises": [
+            {"type": "choice", "prompt": "Function kya wapas karta hai?", "options": ["return keyword se value", "sirf console", "kuch nahi kabhi", "variable ka naam"], "answer": 0, "explain": "return se value function ke bahar aati hai."},
+            {"type": "fill", "prompt": "square naam ka function banao jo n ka square de.", "template": "function square(n) {\n  ___ n * n;\n}", "answers": ["return"], "distractors": ["print", "console"], "explain": "Value dene ke liye return."},
+            {"type": "type", "prompt": "Bina dekhe likho: function double jo n ko 2 se multiply kare aur return kare.", "expected": "function double(n) {\n  return n * 2;\n}", "accepted": ["function double(n){return n*2;}", "function double(n) { return n * 2; }", "function double(n){return n*2}"], "explain": "function keyword, parameter, aur return."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Conditions aur Loops",
+      "lessons": [
+        {
+          "id": "js-3",
+          "title": "if aur ===",
+          "concept": "=== check karta hai value aur type dono barabar hain ya nahi. Condition ko () mein aur code ko {} mein likhte hain.",
+          "example": "let n = 0;\nif (n === 0) {\n  console.log(\"Zero\");\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "'Barabar hai' check karne ka sahi operator?", "options": ["=", "==", "===", "=>"], "answer": 2, "explain": "=== strict comparison karta hai (value + type)."},
+            {"type": "fill", "prompt": "Agar age 18 ya usse bada ho to print.", "template": "if (age ___ 18) {\n  console.log(\"Adult\");\n}", "answers": [">="], "distractors": ["=>", "<"], "explain": "18 ya usse zyada ke liye >= use hota hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: agar x 5 ke barabar ho to \"Yes\" log karo.", "expected": "if (x === 5) {\n  console.log(\"Yes\");\n}", "accepted": ["if(x===5){console.log(\"Yes\");}", "if (x === 5) { console.log(\"Yes\"); }", "if(x===5){console.log('Yes');}"], "explain": "=== aur () {} zaroori hain."}
+          ]
+        },
+        {
+          "id": "js-4",
+          "title": "for loop",
+          "concept": "for (let i = 0; i < 3; i++) mein teen parts hain: shuru, condition, aur har round ke baad badhna.",
+          "example": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "i++ ka matlab?", "options": ["i ko 2 karo", "i ko 1 se badhao", "i ko delete karo", "i ko string banao"], "answer": 1, "explain": "++ value ko 1 se badhata hai."},
+            {"type": "fill", "prompt": "1 se 5 tak print karne ka loop.", "template": "for (let i = 1; i ___ 5; i++) {\n  console.log(i);\n}", "answers": ["<="], "distractors": ["=>", "++"], "explain": "5 bhi shamil karne ke liye <= chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: 0 se 2 tak i ko console.log karo.", "expected": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}", "accepted": ["for(let i=0;i<3;i++){console.log(i);}", "for (let i = 0; i < 3; i++) { console.log(i); }"], "explain": "Shuru 0, condition i < 3, i++."}
+          ]
+        }
+      ]
+    }
+  ]
+}

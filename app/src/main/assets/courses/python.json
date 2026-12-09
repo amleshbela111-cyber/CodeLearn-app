@@ -1,0 +1,61 @@
+{
+  "id": "python",
+  "units": [
+    {
+      "title": "Unit 1: Print aur Variables",
+      "lessons": [
+        {
+          "id": "py-1",
+          "title": "print() se shuruaat",
+          "concept": "print() screen par text dikhata hai. Text ko quotes ' ' ya \" \" mein likhte hain.",
+          "example": "print(\"Hello, World!\")",
+          "exercises": [
+            {"type": "choice", "prompt": "Screen par 'Hi' print karne ka sahi code kaunsa hai?", "options": ["print(Hi)", "print(\"Hi\")", "echo \"Hi\"", "console.log(Hi)"], "answer": 1, "explain": "Text ko quotes mein likhna zaroori hai, aur Python mein print() use hota hai."},
+            {"type": "fill", "prompt": "Blank bharo taaki 42 print ho.", "template": "print(___)", "answers": ["42"], "distractors": ["\"42\"", "x"], "explain": "42 ek number hai, isliye quotes nahi lagte."},
+            {"type": "order", "prompt": "Lines ko sahi order mein lagao: variable banao, phir print karo.", "lines": ["print(naam)", "naam = \"Ravi\""], "explain": "Pehle variable banta hai, phir use print hota hai."},
+            {"type": "type", "prompt": "Bina example dekhe likho: text \"Namaste\" print karo.", "expected": "print(\"Namaste\")", "accepted": ["print(\"Namaste\")", "print('Namaste')"], "explain": "print() ke andar text quotes mein."}
+          ]
+        },
+        {
+          "id": "py-2",
+          "title": "Variables",
+          "concept": "Variable ek naam hai jisme value store hoti hai. Likhte hain: naam = value. = ka matlab 'store karo' hai.",
+          "example": "age = 20\nprint(age)",
+          "exercises": [
+            {"type": "choice", "prompt": "x mein 5 store karne ka sahi tareeka?", "options": ["x == 5", "x = 5", "5 = x", "x := 5 ;"], "answer": 1, "explain": "Assignment ke liye single = use hota hai. == comparison hai."},
+            {"type": "fill", "prompt": "score ko 10 set karo, phir print karo.", "template": "___ = 10\nprint(score)", "answers": ["score"], "distractors": ["10", "print"], "explain": "Pehle variable ka naam likhte hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: city naam ka variable \"Delhi\" par set karo.", "expected": "city = \"Delhi\"", "accepted": ["city=\"Delhi\"", "city = \"Delhi\"", "city = 'Delhi'"], "explain": "naam = value, spaces optional hain."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Condition aur Loop",
+      "lessons": [
+        {
+          "id": "py-3",
+          "title": "if aur else",
+          "concept": "if ke baad condition likhte hain, aur line ke end mein colon (:). Jo code indent (4 spaces) mein hai, wo tab chalta hai jab condition true ho.",
+          "example": "age = 18\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
+          "exercises": [
+            {"type": "choice", "prompt": "if statement ke end mein kya lagta hai?", "options": [";", ":", ".", "{}"], "answer": 1, "explain": "Python mein if ke baad colon lagta hai."},
+            {"type": "fill", "prompt": "Agar x 0 se bada ho to print karo.", "template": "if x ___ 0:\n    print(\"Positive\")", "answers": [">"], "distractors": ["<", "="], "explain": "'Bada hai' ke liye > use hota hai."},
+            {"type": "order", "prompt": "if-else ko sahi order mein lagao.", "lines": ["else:", "    print(\"No\")", "if ok:", "    print(\"Yes\")"], "explain": "if pehle aata hai, phir else."},
+            {"type": "type", "prompt": "Bina dekhe likho: agar n 0 ke barabar ho, to print \"Zero\".", "expected": "if n == 0:\n    print(\"Zero\")", "accepted": ["if n==0:print(\"Zero\")", "if n == 0:print(\"Zero\")", "if n==0:print('Zero')"], "explain": "Barabar ke liye == aur colon ke baad indent."}
+          ]
+        },
+        {
+          "id": "py-4",
+          "title": "for loop",
+          "concept": "for loop kisi list ya range par ghoomta hai. range(3) ka matlab 0, 1, 2.",
+          "example": "for i in range(3):\n    print(i)",
+          "exercises": [
+            {"type": "choice", "prompt": "range(3) kin numbers deta hai?", "options": ["1, 2, 3", "0, 1, 2", "0, 1, 2, 3", "3, 3, 3"], "answer": 1, "explain": "range 0 se shuru hota hai aur end se pehle ruk jata hai."},
+            {"type": "fill", "prompt": "fruits list ke har item ko print karo.", "template": "for f ___ fruits:\n    print(f)", "answers": ["in"], "distractors": ["of", "to"], "explain": "Python mein 'for x in list' likhte hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: 1 se 3 tak (1,2,3) print karne ka loop.", "expected": "for i in range(1, 4):\n    print(i)", "accepted": ["for i in range(1,4):print(i)", "for i in range(1, 4):print(i)"], "explain": "range(1, 4) 1,2,3 deta hai, 4 shamil nahi hota."}
+          ]
+        }
+      ]
+    }
+  ]
+}
