@@ -1,0 +1,89 @@
+{
+  "id": "python",
+  "units": [
+    {
+      "title": "Output, Variables aur Comments",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "py-b1",
+          "title": "print() ki poori jaankari",
+          "concept": "print() screen par value dikhata hai. Kai values ko comma se alag likho, to Python unhe space se jodta hai. sep= se separator badal sakte ho, end= se line ka aakhri character (default newline hota hai). Text quotes ' ' ya \" \" mein likhte hain. \\n ka matlab nayi line, \\t ka matlab tab space.",
+          "example": "print(\"Ravi\", 20)\nprint(\"A\", \"B\", \"C\", sep=\"-\")\nprint(\"Line 1\\nLine 2\")\nprint(\"Ek\", end=\" \")\nprint(\"Do\")",
+          "exercises": [
+            {"type": "choice", "prompt": "print(\"A\", \"B\") ka output kya hoga?", "options": ["AB", "A B", "A,B", "A\\nB"], "answer": 1, "explain": "Default sep ek space hota hai, isliye A aur B ke beech space aata hai."},
+            {"type": "fill", "prompt": "Output 'A-B-C' chahiye. Separator bharo.", "template": "print(\"A\", \"B\", \"C\", sep=___)", "answers": ["\"-\""], "distractors": ["\"+\"", "\"\""], "explain": "sep=\"-\" har values ke beech dash lagata hai."},
+            {"type": "order", "prompt": "Do lines print karo: pehle 'Hi', phir 'Bye'. Sahi order lagao.", "lines": ["print(\"Hi\")", "print(\"Bye\")"], "explain": "Python code upar se neeche chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: \"Name\" aur \"Asha\" ko space se print karo.", "expected": "print(\"Name\", \"Asha\")", "accepted": ["print('Name', 'Asha')", "print(\"Name\",\"Asha\")"], "explain": "Comma se alag values, default space se jude."}
+          ]
+        },
+        {
+          "id": "py-b2",
+          "title": "Variables aur naam ke rules",
+          "concept": "Variable ek naam hai jo value ko yaad rakhta hai. = assignment hai (store karo), == comparison hai. Naam mein letters, numbers aur underscore chalte hain, par number se shuru nahi ho sakta. Naam case-sensitive hai, yani Name aur name alag hain. Naye assignment se purani value chali jaati hai.",
+          "example": "age = 20\nage = 21\nprint(age)\nuser_name = \"Ravi\"\nprint(user_name)",
+          "exercises": [
+            {"type": "choice", "prompt": "Inme se kaun sa variable naam galat hai?", "options": ["user_name", "_temp", "2nd_place", "score1"], "answer": 2, "explain": "Naam number se shuru nahi ho sakta."},
+            {"type": "fill", "prompt": "score ko 50 set karo, phir print karo.", "template": "___ = 50\nprint(score)", "answers": ["score"], "distractors": ["50", "print"], "explain": "Pehle naam likhte hain, phir = aur value."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle x ko 5 set karo, phir 10 kar do, phir print karo.", "lines": ["x = 5", "x = 10", "print(x)"], "explain": "Assignment upar se neeche chalta hai, aakhri value 10 print hogi."},
+            {"type": "type", "prompt": "Bina dekhe likho: city naam ka variable jisme \"Pune\" ho.", "expected": "city = \"Pune\"", "accepted": ["city = 'Pune'"], "explain": "naam = value"}
+          ]
+        },
+        {
+          "id": "py-b3",
+          "title": "Comments aur f-strings",
+          "concept": "# se line ka baaki hissa comment hota hai, Python use run nahi karta. f-string mein f lagakar {variable} likhte hain, aur variable ki value text mein aa jaati hai. Ye sabse aasaan aur saaf tareeka hai text aur values jodne ka.",
+          "example": "# ye ek comment hai\nname = \"Ravi\"\nage = 20\nprint(f\"Mera naam {name} hai, umar {age}\")",
+          "exercises": [
+            {"type": "choice", "prompt": "Python mein comment kis symbol se shuru hota hai?", "options": ["//", "#", "--", "/*"], "answer": 1, "explain": "# comment ka symbol hai."},
+            {"type": "fill", "prompt": "name ki value print karne ke liye f-string bharo.", "template": "print(f\"Hi {___}\")", "answers": ["name"], "distractors": ["\"name\"", "Name"], "explain": "{name} variable ki value dikhata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle name set karo, phir f-string se print karo.", "lines": ["name = \"Asha\"", "print(f\"Hi {name}\")"], "explain": "Variable pehle banega, tabhi use hoga."},
+            {"type": "type", "prompt": "Bina dekhe likho: f-string jo \"Hi\" aur variable age ki value print kare.", "expected": "print(f\"Hi {age}\")", "accepted": ["print(f'Hi {age}')"], "explain": "f\"text {variable}\""}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Types aur Operators",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "py-b4",
+          "title": "Data types: int, float, str, bool",
+          "concept": "int whole numbers (5, -3), float decimal (3.14), str text (\"Hi\"), bool sirf True ya False. type() batata hai value ka type kya hai. Bool ke True/False pehle capital letter se likhte hain.",
+          "example": "a = 5\nb = 3.14\nc = \"Hi\"\nd = True\nprint(type(a), type(b), type(c), type(d))",
+          "exercises": [
+            {"type": "choice", "prompt": "type(3.5) ka result kya hoga?", "options": ["int", "float", "str", "bool"], "answer": 1, "explain": "Decimal number float hota hai."},
+            {"type": "fill", "prompt": "Ye value True boolean hai, usko bharo.", "template": "is_ready = ___", "answers": ["True"], "distractors": ["true", "\"True\""], "explain": "Python mein boolean capital T se hota hai."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle price float banao (9.5), phir print karo.", "lines": ["price = 9.5", "print(type(price))"], "explain": "Variable pehle banega, phir type print hoga."},
+            {"type": "type", "prompt": "Bina dekhe likho: variable online ko True set karo.", "expected": "online = True", "accepted": ["online = True"], "explain": "naam = True"}
+          ]
+        },
+        {
+          "id": "py-b5",
+          "title": "Arithmetic operators",
+          "concept": "+ jodna, - ghatana, * guna, / division (hamesha float dega), // integer division (neeche ka round), % baaki (remainder), ** power. Operator ki precedence hoti hai: * aur / pehle, + aur - baad mein, () sabse pehle.",
+          "example": "print(7 + 2)\nprint(7 / 2)\nprint(7 // 2)\nprint(7 % 2)\nprint(2 ** 3)\nprint((2 + 3) * 2)",
+          "exercises": [
+            {"type": "choice", "prompt": "7 // 2 ka result?", "options": ["3.5", "3", "4", "2"], "answer": 1, "explain": "// neeche ka integer deta hai, 3."},
+            {"type": "fill", "prompt": "Remainder nikalne ka operator bharo. (17 ka 5 se baaki)", "template": "print(17 ___ 5)", "answers": ["%"], "distractors": ["//", "/"], "explain": "% se baaki milta hai: 17 % 5 = 2."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle a = 4, phir a ka square print karo.", "lines": ["a = 4", "print(a ** 2)"], "explain": "** power hai, 4 ** 2 = 16."},
+            {"type": "type", "prompt": "Bina dekhe likho: 10 aur 3 ka division (integer), print karo.", "expected": "print(10 // 3)", "accepted": ["print(10//3)"], "explain": "// integer division hai."}
+          ]
+        },
+        {
+          "id": "py-b6",
+          "title": "Type conversion",
+          "concept": "int(\"5\") text ko number banata hai, str(5) number ko text. float(\"3.5\") text ko decimal. input() hamesha text deta hai, isliye number chahiye to int() lagana zaroori hai. Galat text (jaise int(\"abc\")) par error aata hai.",
+          "example": "num = int(\"5\")\nprint(num + 2)\nprint(str(10) + \"!\")\nprint(float(\"3.5\") * 2)",
+          "exercises": [
+            {"type": "choice", "prompt": "\"5\" ko number banane ke liye?", "options": ["str(\"5\")", "int(\"5\")", "bool(\"5\")", "text(\"5\")"], "answer": 1, "explain": "int() text ko integer banata hai."},
+            {"type": "fill", "prompt": "Number 10 ko text banao.", "template": "s = ___(10)", "answers": ["str"], "distractors": ["int", "float"], "explain": "str() kisi bhi value ko text bana deta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle text '4' ko int banao, phir 1 jodo, phir print karo.", "lines": ["n = int(\"4\")", "print(n + 1)"], "explain": "Pehle conversion, phir math."},
+            {"type": "type", "prompt": "Bina dekhe likho: text \"7\" ko int karke x mein rakho.", "expected": "x = int(\"7\")", "accepted": ["x = int('7')"], "explain": "x = int(\"7\")"}
+          ]
+        }
+      ]
+    }
+  ]
+}

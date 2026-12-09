@@ -1,0 +1,89 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Selectors, Specificity aur Pseudo-classes",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-i1",
+          "title": "Specificity aur cascade",
+          "concept": "Ek element par kai rules lag sakte hain. Pehle specificity dekhte hain: inline style sabse upar, phir id (#), phir class (.), class-jaise attribute aur pseudo-class, phir tag (p). Agar specificity barabar ho to jo rule baad mein likha hai wo jeetta hai. !important sab ko override karta hai, par isse bachna chahiye kyunki debug mushkil hota hai.",
+          "example": "p {\n  color: black;\n}\n.note {\n  color: blue;\n}\n#intro {\n  color: red;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Sabse zyada specific selector kaun sa hai?", "options": ["p", ".note", "#intro", "*"], "answer": 2, "explain": "id sabse zyada specific hai."},
+            {"type": "fill", "prompt": "Sabse zyada priority dene wala keyword.", "template": "color: red ___;", "answers": ["!important"], "distractors": ["!now", "!big"], "explain": "!important baaki rules ko override karta hai."},
+            {"type": "order", "prompt": "Sahi order lagao, specificity badhti jaye: tag, class, id.", "lines": ["p { color: black; }", ".a { color: blue; }", "#b { color: red; }"], "explain": "Tag sabse kam, id sabse zyada."},
+            {"type": "type", "prompt": "Bina dekhe likho: id \"top\" wala element ka rang green.", "expected": "#top {\n  color: green;\n}", "accepted": ["#top { color: green; }", "#top{color:green;}"], "explain": "#id { color: value; }"}
+          ]
+        },
+        {
+          "id": "css-i2",
+          "title": "Combinators: space, >, +, ~",
+          "concept": "Combinators ek element ke relation se select karte hain. div p (space) matlab div ke andar ke saare p. div > p sirf seedhe bachche. h1 + p sirf wo p jo h1 ke turant baad hai. h1 ~ p h1 ke baad ke saare p. Ye selectors bina class lagaye element pakadne mein madad karte hain.",
+          "example": "nav a {\n  color: gray;\n}\nul > li {\n  list-style: square;\n}\nh2 + p {\n  font-weight: bold;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Sirf seedhe bachche (child) select karne ke liye?", "options": ["div p", "div > p", "div + p", "div ~ p"], "answer": 1, "explain": "> sirf direct child select karta hai."},
+            {"type": "fill", "prompt": "h1 ke turant baad wala p select karo.", "template": "h1 ___ p { color: red; }", "answers": ["+"], "distractors": ["~>", "&&"], "explain": "+ adjacent sibling select karta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: parent selector, child combinator, rule.", "lines": ["ul", "> li", "{ color: red; }"], "explain": "Selector ek line mein, phir braces."},
+            {"type": "type", "prompt": "Bina dekhe likho: .list ke andar ke saare li ka color blue.", "expected": ".list li {\n  color: blue;\n}", "accepted": [".list li { color: blue; }", ".list li{color:blue;}"], "explain": "Space se descendant select hota hai."}
+          ]
+        },
+        {
+          "id": "css-i3",
+          "title": "Pseudo-classes: hover, focus, nth-child",
+          "concept": ":hover mouse aane par chalta hai. :focus input par cursor aane par. :first-child aur :last-child pehle aur aakhri element ke liye. :nth-child(2n) har doosre element ke liye, :nth-child(odd) odd positions ke liye. ::before aur ::after pseudo-element hain jo element ke andar pehle ya baad mein content jodte hain.",
+          "example": ".btn:hover {\n  background: orange;\n}\ninput:focus {\n  outline: 2px solid blue;\n}\nli:nth-child(2n) {\n  background: #f3f4f6;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Mouse aane par chalne wala pseudo-class?", "options": [":click", ":hover", ":focus2", ":on"], "answer": 1, "explain": ":hover mouse aane par chalta hai."},
+            {"type": "fill", "prompt": "Har doosre item ko select karo.", "template": "li:nth-child(___) { color: red; }", "answers": ["2n"], "distractors": ["two", "x2"], "explain": ":nth-child(2n) har doosra element hai."},
+            {"type": "order", "prompt": "Sahi order lagao: element, pseudo-class, rule.", "lines": ["button", ":hover", "{ opacity: 0.8; }"], "explain": "Selector ke saath pseudo-class judta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: pehle p ka font-weight bold.", "expected": "p:first-child {\n  font-weight: bold;\n}", "accepted": ["p:first-child { font-weight: bold; }", "p:first-child{font-weight:bold;}"], "explain": ":first-child pehle bachche par lagta hai."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Positioning, Overflow aur Effects",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-i4",
+          "title": "Position: relative, absolute, fixed, sticky",
+          "concept": "position: static default hai (normal flow). relative element ko apni jagah se thoda hilata hai, par jagah wahi rehti hai. absolute parent ke relative ke hisaab se jagah leta hai, aur normal flow se bahar ho jata hai. fixed screen par hamesha ek jagah rehta hai. sticky scroll par ek limit tak wahin chipak jata hai. top, left, right, bottom se position set hoti hai.",
+          "example": ".parent {\n  position: relative;\n}\n.badge {\n  position: absolute;\n  top: 8px;\n  right: 8px;\n}\n.header {\n  position: sticky;\n  top: 0;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Scroll karne par bhi screen par hamesha ek jagah rehne wala position?", "options": ["relative", "absolute", "fixed", "static"], "answer": 2, "explain": "fixed screen par ek jagah rehta hai."},
+            {"type": "fill", "prompt": "Parent ke relative jagah lene wala position.", "template": "position: ___;", "answers": ["absolute"], "distractors": ["floating", "anchor"], "explain": "absolute parent ke relative se position leta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: parent relative, child absolute, position set.", "lines": [".parent {", "  position: relative;", "}", ".child {", "  position: absolute;", "  top: 0;", "}"], "explain": "Parent relative hoga to child uske hisaab se jagah lega."},
+            {"type": "type", "prompt": "Bina dekhe likho: .nav sticky aur top 0.", "expected": ".nav {\n  position: sticky;\n  top: 0;\n}", "accepted": [".nav { position: sticky; top: 0; }", ".nav{position:sticky;top:0;}"], "explain": "position: sticky; top: 0;"}
+          ]
+        },
+        {
+          "id": "css-i5",
+          "title": "z-index aur overflow",
+          "concept": "z-index se layers ka order set hota hai: bada number upar dikhta hai. Sirf positioned element (relative, absolute, fixed, sticky) par z-index kaam karta hai. overflow: hidden box ke bahar ki cheez kaat deta hai. overflow: scroll ya auto scrollbar deta hai, auto sirf zaroorat hone par.",
+          "example": ".popup {\n  position: absolute;\n  z-index: 10;\n}\n.box {\n  height: 100px;\n  overflow: auto;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Bade number wala element kaisa dikhta hai?", "options": ["neeche", "upar", "gayab", "bahar"], "answer": 1, "explain": "z-index bada hoga to element layers mein upar hoga."},
+            {"type": "fill", "prompt": "Zaroorat padne par scrollbar dene wali value.", "template": "overflow: ___;", "answers": ["auto"], "distractors": ["scrollable", "more"], "explain": "auto sirf jab content bada ho tab scroll dikhata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: position set, phir z-index.", "lines": [".popup {", "  position: absolute;", "  z-index: 5;", "}"], "explain": "z-index sirf positioned element par chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .image ka overflow hidden.", "expected": ".image {\n  overflow: hidden;\n}", "accepted": [".image { overflow: hidden; }", ".image{overflow:hidden;}"], "explain": "overflow: hidden; bahar ka hissa kaat deta hai."}
+          ]
+        },
+        {
+          "id": "css-i6",
+          "title": "Shadow, opacity aur transform",
+          "concept": "box-shadow: x y blur color card ko uthaa hua dikhata hai. opacity 0 se 1 tak, 0 matlab poori tarah gayab. transform: translate(x, y) element ko hilata hai, rotate(45deg) ghumata hai, scale(1.1) bada karta hai. transform layout ko nahi todta, isliye ye animation ke liye best hai.",
+          "example": ".card {\n  box-shadow: 0 4px 12px rgba(0,0,0,0.15);\n  opacity: 0.9;\n}\n.card:hover {\n  transform: translateY(-4px) scale(1.02);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Element ko 45 degree ghumane ke liye?", "options": ["turn(45)", "rotate(45deg)", "spin: 45", "angle: 45"], "answer": 1, "explain": "rotate() transform function hai."},
+            {"type": "fill", "prompt": "Poori tarah gayab karne ke liye opacity.", "template": "opacity: ___;", "answers": ["0"], "distractors": ["none", "hide"], "explain": "opacity 0 matlab invisible."},
+            {"type": "order", "prompt": "Sahi order lagao: shadow, phir hover par transform.", "lines": [".card {", "  box-shadow: 0 2px 6px #0003;", "}", ".card:hover {", "  transform: scale(1.05);", "}"], "explain": "Base style pehle, hover baad mein."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box ko 20px right translate karo.", "expected": ".box {\n  transform: translateX(20px);\n}", "accepted": [".box { transform: translateX(20px); }", ".box{transform:translateX(20px);}"], "explain": "translateX(20px) right ki taraf hilata hai."}
+          ]
+        }
+      ]
+    }
+  ]
+}

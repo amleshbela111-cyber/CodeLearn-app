@@ -1,0 +1,89 @@
+{
+  "id": "html",
+  "units": [
+    {
+      "title": "Accessibility aur SEO",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "html-a1",
+          "title": "ARIA aur accessibility",
+          "concept": "Accessibility ka matlab hai har user (screen reader wale bhi) page use kar sake. Pehle semantic tags use karo. ARIA attributes extra jaankari dete hain: aria-label naam deta hai jab text na ho, aria-hidden=\"true\" screen reader se chhupata hai, role element ka kaam batata hai. Button ko div mein banane se bachna, button hi use karo.",
+          "example": "<button aria-label=\"Band karo\">X</button>\n<span aria-hidden=\"true\">★</span>\n<nav role=\"navigation\">Menu</nav>",
+          "exercises": [
+            {"type": "choice", "prompt": "Icon-only button ka naam screen reader ko dene ke liye?", "options": ["title2", "aria-label", "alt", "name2"], "answer": 1, "explain": "aria-label screen reader ko naam batata hai."},
+            {"type": "fill", "prompt": "Screen reader se element chhupane ke liye.", "template": "<span aria-___=\"true\">★</span>", "answers": ["hidden"], "distractors": ["off", "silent"], "explain": "aria-hidden=\"true\" screen reader se chhupata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: icon button ke saath label.", "lines": ["<button", "  aria-label=\"Search\">", "  <svg></svg>", "</button>"], "explain": "Attribute button tag ke andar."},
+            {"type": "type", "prompt": "Bina dekhe likho: button jiska aria-label \"Menu\" ho.", "expected": "<button aria-label=\"Menu\"></button>", "accepted": ["<button aria-label=\"Menu\"></button>"], "explain": "<button aria-label=\"Menu\"></button>"}
+          ]
+        },
+        {
+          "id": "html-a2",
+          "title": "Heading hierarchy aur alt text",
+          "concept": "Headings ek order mein hone chahiye: ek h1, phir h2, phir h3. Heading ko sirf size ke liye skip nahi karte, size CSS se badlo. Image ka alt text us ka matlab batata hai. Decorative image ke liye alt=\"\" khaali rakhte hain, taaki screen reader use chhod de.",
+          "example": "<h1>Blog</h1>\n<h2>Post</h2>\n<h3>Section</h3>\n<img src=\"chart.png\" alt=\"Sales 2026 ka graph\">\n<img src=\"line.png\" alt=\"\">",
+          "exercises": [
+            {"type": "choice", "prompt": "Page par kitne h1 hone chahiye (aam taur par)?", "options": ["Kai", "Ek", "Zero", "Har section mein"], "answer": 1, "explain": "Ek page ka main heading h1 hota hai."},
+            {"type": "fill", "prompt": "Decorative image ke liye alt value.", "template": "<img src=\"line.png\" alt=\"___\">", "answers": [""], "distractors": ["none", "deco"], "explain": "alt khaali rakhne se screen reader image chhod deta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: h1, phir h2, phir h3.", "lines": ["<h1>Main</h1>", "<h2>Sub</h2>", "<h3>Detail</h3>"], "explain": "Heading ka order logical hona chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: image \"logo.png\" jiska alt \"Company Logo\" ho.", "expected": "<img src=\"logo.png\" alt=\"Company Logo\">", "accepted": ["<img src=\"logo.png\" alt=\"Company Logo\">", "<img src=\"logo.png\" alt=\"Company Logo\" />"], "explain": "<img src=\"file\" alt=\"text\">"}
+          ]
+        },
+        {
+          "id": "html-a3",
+          "title": "SEO meta aur Open Graph",
+          "concept": "meta description search result mein page ka chhota saar batata hai. title tag search result ka main heading hai. Open Graph (og:title, og:image) tags se link share karne par preview card banta hai. canonical link duplicate pages mein asli URL batata hai.",
+          "example": "<title>Mera Blog</title>\n<meta name=\"description\" content=\"Coding seekhne ka blog\">\n<meta property=\"og:title\" content=\"Mera Blog\">\n<link rel=\"canonical\" href=\"https://example.com/blog\">",
+          "exercises": [
+            {"type": "choice", "prompt": "Search result mein page ka chhota saar dikhane wala meta?", "options": ["keywords", "description", "summary", "about"], "answer": 1, "explain": "meta description search result mein dikhta hai."},
+            {"type": "fill", "prompt": "Share preview ke liye Open Graph title ka property.", "template": "<meta property=\"og:___\" content=\"Blog\">", "answers": ["title"], "distractors": ["name", "head"], "explain": "og:title share card mein title dikhata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: head ke andar title aur meta description.", "lines": ["<head>", "  <title>Blog</title>", "  <meta name=\"description\" content=\"...\">", "</head>"], "explain": "Ye sab head ke andar jaate hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: meta description \"Hello\" ke saath.", "expected": "<meta name=\"description\" content=\"Hello\">", "accepted": ["<meta name=\"description\" content=\"Hello\">"], "explain": "<meta name=\"description\" content=\"text\">"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Modern HTML: Details, Dialog, SVG, Template",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "html-a4",
+          "title": "Details, summary aur dialog",
+          "concept": "<details> ek collapsible box hai, aur <summary> uska title. Bina JavaScript ke accordion ban jaata hai. <dialog> ek popup hai, jise JavaScript se dialog.showModal() se khola jata hai. open attribute se dialog pehle se khula dikhta hai.",
+          "example": "<details>\n  <summary>Aur dekho</summary>\n  <p>Ye hidden content hai.</p>\n</details>\n<dialog id=\"box\">\n  <p>Hello!</p>\n  <button>Band karo</button>\n</dialog>",
+          "exercises": [
+            {"type": "choice", "prompt": "Collapsible box ke title ka tag?", "options": ["<title>", "<summary>", "<header>", "<caption>"], "answer": 1, "explain": "summary details ka title hai."},
+            {"type": "fill", "prompt": "Popup dialog ka tag.", "template": "<___ id=\"box\"></dialog>", "answers": ["dialog"], "distractors": ["popup", "modal"], "explain": "<dialog> native popup hai."},
+            {"type": "order", "prompt": "Sahi order lagao: details, summary, content.", "lines": ["<details>", "  <summary>Title</summary>", "  <p>Content</p>", "</details>"], "explain": "Summary pehle, phir content."},
+            {"type": "type", "prompt": "Bina dekhe likho: details jiske andar summary \"FAQ\" ho.", "expected": "<details><summary>FAQ</summary></details>", "accepted": ["<details><summary>FAQ</summary></details>"], "explain": "<details><summary>text</summary></details>"}
+          ]
+        },
+        {
+          "id": "html-a5",
+          "title": "Inline SVG aur canvas",
+          "concept": "SVG vector shapes hain jo kisi bhi size par sharp rehte hain. <svg viewBox=\"0 0 100 100\"> ke andar <circle>, <rect>, <path>. canvas ek blank box hai jispar JavaScript se drawing hoti hai. Icons ke liye SVG better hai, aur games/charts ke liye canvas.",
+          "example": "<svg viewBox=\"0 0 100 100\" width=\"100\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"orange\"/>\n</svg>\n<canvas id=\"c\" width=\"200\" height=\"100\"></canvas>",
+          "exercises": [
+            {"type": "choice", "prompt": "Vector shape ke liye sabse achha option?", "options": ["<img>", "<svg>", "<video>", "<frame>"], "answer": 1, "explain": "SVG vector shapes banata hai."},
+            {"type": "fill", "prompt": "SVG mein gol shape ka tag.", "template": "<___ cx=\"50\" cy=\"50\" r=\"40\"/>", "answers": ["circle"], "distractors": ["round", "ring"], "explain": "<circle> gol shape hai."},
+            {"type": "order", "prompt": "Sahi order lagao: svg khole, shape, svg band.", "lines": ["<svg viewBox=\"0 0 10 10\">", "  <rect width=\"10\" height=\"10\"/>", "</svg>"], "explain": "Shapes svg ke andar."},
+            {"type": "type", "prompt": "Bina dekhe likho: canvas jiska id \"game\" ho.", "expected": "<canvas id=\"game\"></canvas>", "accepted": ["<canvas id=\"game\"></canvas>"], "explain": "<canvas id=\"name\"></canvas>"}
+          ]
+        },
+        {
+          "id": "html-a6",
+          "title": "Template aur reusable content",
+          "concept": "<template> ke andar ka content page par nahi dikhta, JavaScript se baad mein clone karke use karte hain. Ye ek reusable block ki tarah hai, jaise list item ka design. Browser ise render nahi karta jab tak JavaScript use na kare.",
+          "example": "<template id=\"item\">\n  <li class=\"row\">Naam</li>\n</template>",
+          "exercises": [
+            {"type": "choice", "prompt": "Content jo page par na dikhe, par baad mein use ho?", "options": ["<hidden>", "<template>", "<ghost>", "<clone>"], "answer": 1, "explain": "<template> reusable content hai jo baad mein clone hota hai."},
+            {"type": "fill", "prompt": "Template ke andar content ka id dene wala attribute.", "template": "<template ___=\"item\">", "answers": ["id"], "distractors": ["name2", "key"], "explain": "id se JavaScript template ko dhundhta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: template khole, content, template band.", "lines": ["<template id=\"t\">", "  <p>Hi</p>", "</template>"], "explain": "Content template ke andar."},
+            {"type": "type", "prompt": "Bina dekhe likho: template jiska id \"card\" ho.", "expected": "<template id=\"card\"></template>", "accepted": ["<template id=\"card\"></template>"], "explain": "<template id=\"name\"></template>"}
+          ]
+        }
+      ]
+    }
+  ]
+}

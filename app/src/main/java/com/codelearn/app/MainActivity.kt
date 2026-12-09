@@ -22,6 +22,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -29,6 +30,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -90,7 +93,11 @@ private fun App() {
     val store = remember { Store(ctx) }
     val langs = remember { Content.languages(ctx) }
     var langId by remember { mutableStateOf(langs.firstOrNull { it.available }?.id ?: "python") }
-    val course = remember(langId) { Content.course(ctx, langId) }
+    // Course JSON background thread par load hota hai, taaki UI hang na ho.
+    val loaded by produceState<Course?>(initialValue = null, langId) {
+        value = withContext(Dispatchers.IO) { Content.course(ctx, langId) }
+    }
+    val course: Course = loaded ?: Course(langId, emptyList())
 
     var tick by remember { mutableStateOf(0) }
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }

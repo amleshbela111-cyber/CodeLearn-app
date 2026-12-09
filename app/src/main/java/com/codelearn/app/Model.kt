@@ -72,19 +72,48 @@ object Content {
         }
     }
 
+    /**
+     * Course ko kai files se jodta hai:
+     *  - courses/<id>_01.json, <id>_02.json ... = naye chunk (poora depth)
+     *  - courses/<id>.json = purana base content
+     * Agar chunk mein koi level (Beginner/Intermediate/Advanced) aata hai to base file ke
+     * usi level ke units hata diye jaate hain, taaki content duplicate na ho.
+     */
     fun course(ctx: Context, langId: String): Course? {
         return try {
-            val root = JSONObject(read(ctx, "courses/$langId.json"))
-            val units = root.getJSONArray("units")
-            Course(langId, (0 until units.length()).map { ui ->
-                val u = units.getJSONObject(ui)
-                val ls = u.getJSONArray("lessons")
-                CourseUnit(u.getString("title"), u.optString("level", "Beginner"), (0 until ls.length()).map { li ->
-                    parseLesson(ls.getJSONObject(li))
-                })
-            })
+            val names: Array<String> = ctx.assets.list("courses") ?: emptyArray<String>()
+            val chunkFiles = names
+                .filter { it.startsWith("${langId}_") && it.endsWith(".json") }
+                .sorted()
+            val chunkUnits = chunkFiles.flatMap { parseUnits(read(ctx, "courses/$it")) }
+            val covered = chunkUnits.map { it.level }.toSet()
+            val base: List<CourseUnit> = try {
+                parseUnits(read(ctx, "courses/$langId.json"))
+            } catch (e: Exception) {
+                emptyList()
+            }
+            val baseUnits = base.filter { it.level !in covered }
+            val all = (chunkUnits + baseUnits).sortedBy { levelRank(it.level) }
+            if (all.isEmpty()) null else Course(langId, all)
         } catch (e: Exception) {
             null
+        }
+    }
+
+    private fun levelRank(level: String): Int = when (level) {
+        "Intermediate" -> 1
+        "Advanced" -> 2
+        else -> 0
+    }
+
+    private fun parseUnits(text: String): List<CourseUnit> {
+        val units = JSONObject(text).getJSONArray("units")
+        return (0 until units.length()).map { ui ->
+            val u = units.getJSONObject(ui)
+            val ls = u.getJSONArray("lessons")
+            CourseUnit(u.getString("title"), u.optString("level", "Beginner"), (0 until ls.length()).map { li ->
+                parseLesson(ls.getJSONObject(li))
+            })
         }
     }
 

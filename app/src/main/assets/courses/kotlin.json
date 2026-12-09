@@ -1,0 +1,100 @@
+{
+  "id": "kotlin",
+  "units": [
+    {
+      "title": "Basics: println, val/var, if, loops",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "kt-1",
+          "title": "println, val aur var",
+          "concept": "Kotlin mein println() print karta hai. val ek baar set hone wali value hai (constant), var badal sakti hai.",
+          "example": "fun main() {\n    val name = \"Ravi\"\n    var age = 20\n    age = 21\n    println(\"$name $age\")\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Value jo badli nahi jaa sakti, uske liye keyword?", "options": ["var", "val", "let", "const"], "answer": 1, "explain": "val read-only (immutable) hota hai."},
+            {"type": "fill", "prompt": "Badal sakne wala variable banao.", "template": "___ score = 10", "answers": ["var"], "distractors": ["val", "let"], "explain": "var ke value badal sakti hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: val city \"Pune\" ke saath.", "expected": "val city = \"Pune\"", "accepted": ["val city = \"Pune\""], "explain": "val naam = value"}
+          ]
+        },
+        {
+          "id": "kt-2",
+          "title": "if as expression",
+          "concept": "Kotlin mein if ek value bhi return karta hai, isliye usko seedha variable mein rakh sakte hain.",
+          "example": "val age = 18\nval status = if (age >= 18) \"Adult\" else \"Minor\"\nprintln(status)",
+          "exercises": [
+            {"type": "choice", "prompt": "if ka result variable mein rakhne par kya milta hai?", "options": ["error", "value", "null hamesha", "block"], "answer": 1, "explain": "Kotlin mein if expression hai, value deta hai."},
+            {"type": "fill", "prompt": "Agar x 0 se bada ho to 'Yes'.", "template": "val r = if (x ___ 0) \"Yes\" else \"No\"", "answers": [">"], "distractors": ["=>", "<>"], "explain": "Bada hai ke liye >."},
+            {"type": "type", "prompt": "Bina dekhe likho: val label jo n ke 0 hone par \"Zero\" ho, nahi to \"Non-zero\".", "expected": "val label = if (n == 0) \"Zero\" else \"Non-zero\"", "accepted": ["val label = if (n == 0) \"Zero\" else \"Non-zero\""], "explain": "if (...) x else y"}
+          ]
+        },
+        {
+          "id": "kt-3",
+          "title": "for aur range",
+          "concept": "1..5 ek range hai jisme 1 se 5 dono shamil hain. for (i in range) loop chalata hai.",
+          "example": "for (i in 1..3) {\n    println(i)\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "1..3 mein kaun se numbers aate hain?", "options": ["1, 2", "1, 2, 3", "0, 1, 2", "1, 3"], "answer": 1, "explain": ".. ke dono sire shamil hote hain."},
+            {"type": "fill", "prompt": "Items ke upar loop.", "template": "for (item ___ list) { println(item) }", "answers": ["in"], "distractors": ["of", "to"], "explain": "for (x in collection)."},
+            {"type": "type", "prompt": "Bina dekhe likho: 1 se 5 tak i print karne ka loop.", "expected": "for (i in 1..5) {\n    println(i)\n}", "accepted": ["for (i in 1..5) { println(i) }"], "explain": "for (i in 1..5)"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Functions aur Collections",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "kt-4",
+          "title": "Functions",
+          "concept": "fun se function banate hain. Chhote function ko = se likh sakte hain, jisme return ki zaroorat nahi.",
+          "example": "fun add(a: Int, b: Int): Int = a + b\n\nfun greet(name: String) {\n    println(\"Hi $name\")\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Function banane ka keyword?", "options": ["func", "fun", "def", "function"], "answer": 1, "explain": "Kotlin mein fun keyword hai."},
+            {"type": "fill", "prompt": "Int ka function type.", "template": "fun square(n: ___): Int = n * n", "answers": ["Int"], "distractors": ["int", "Integer"], "explain": "Kotlin mein Int capital I se likhte hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: fun double jo Int n le aur n*2 return kare (expression body mein).", "expected": "fun double(n: Int): Int = n * 2", "accepted": ["fun double(n: Int): Int = n * 2"], "explain": "fun naam(x: Type): Type = expression"}
+          ]
+        },
+        {
+          "id": "kt-5",
+          "title": "List aur map/filter",
+          "concept": "listOf() ek read-only list banata hai. map() badalta hai, filter() chhaantta hai.",
+          "example": "val nums = listOf(1, 2, 3, 4)\nval doubled = nums.map { it * 2 }\nval evens = nums.filter { it % 2 == 0 }",
+          "exercises": [
+            {"type": "choice", "prompt": "Read-only list banane ka function?", "options": ["makeList", "listOf", "arrayOf()", "newList"], "answer": 1, "explain": "listOf() read-only list deta hai."},
+            {"type": "fill", "prompt": "Har item ko badalne wala function.", "template": "val sq = nums.___ { it * it }", "answers": ["map"], "distractors": ["filter", "push"], "explain": "map har item ko transform karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: nums se 5 se bade numbers wali list big.", "expected": "val big = nums.filter { it > 5 }", "accepted": ["val big = nums.filter { it > 5 }"], "explain": "filter { condition }"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "OOP aur Null Safety",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "kt-6",
+          "title": "Data class",
+          "concept": "data class ke saath Kotlin automatically toString, equals aur copy bana deta hai. Sirf data rakhne ke liye best hai.",
+          "example": "data class User(val name: String, val age: Int)\n\nval u = User(\"Ravi\", 20)\nprintln(u)",
+          "exercises": [
+            {"type": "choice", "prompt": "Automatic toString/equals wali class ka keyword?", "options": ["class", "data class", "struct", "object only"], "answer": 1, "explain": "data class ye sab auto banati hai."},
+            {"type": "fill", "prompt": "Data class ka keyword bharo.", "template": "___ class Point(val x: Int, val y: Int)", "answers": ["data"], "distractors": ["struct", "record"], "explain": "data keyword se class data-holder banti hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: data class Book jisme title (String) aur pages (Int) ho.", "expected": "data class Book(val title: String, val pages: Int)", "accepted": ["data class Book(val title: String, val pages: Int)"], "explain": "data class Naam(val a: Type, val b: Type)"}
+          ]
+        },
+        {
+          "id": "kt-7",
+          "title": "Null safety",
+          "concept": "Kotlin mein null type mein ? lagta hai (String?). ?. safe call hai, ?: null ho to default value deta hai.",
+          "example": "val name: String? = null\nprintln(name?.length)\nprintln(name ?: \"Guest\")",
+          "exercises": [
+            {"type": "choice", "prompt": "Nullable type kaise likhte hain?", "options": ["String!", "String?", "?String", "String null"], "answer": 1, "explain": "Type ke baad ? lagane se nullable banta hai."},
+            {"type": "fill", "prompt": "Null ho to 'Guest' default do.", "template": "val n = name ___ \"Guest\"", "answers": ["?:"], "distractors": ["?.", "!!"], "explain": "?: Elvis operator hai, null par default deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: name ka length safe call se, val len mein.", "expected": "val len = name?.length", "accepted": ["val len = name?.length"], "explain": "name?.length null safe hai."}
+          ]
+        }
+      ]
+    }
+  ]
+}

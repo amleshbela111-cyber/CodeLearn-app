@@ -1,0 +1,89 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Functions Deep Dive: Closures aur Scope",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-a1",
+          "title": "Scope aur closures",
+  "concept": "Function ke andar banaye variable bahar se nahi dikhte (function scope). let aur const block { } ke andar hi rehte hain. Closure tab banta hai jab ek function, bahar wale function ke variable ko yaad rakhta hai, bhale bahar wala function khatam ho chuka ho.",
+          "example": "function makeCounter() {\n  let count = 0;\n  return () => {\n    count++;\n    return count;\n  };\n}\nconst c = makeCounter();\nconsole.log(c(), c());",
+          "exercises": [
+            {"type": "choice", "prompt": "Closure kya yaad rakhta hai?", "options": ["Sirf function ka naam", "Bahar wale function ke variables", "Browser ka URL", "Sirf return value"], "answer": 1, "explain": "Closure apne bahar ke scope ke variables ko yaad rakhta hai."},
+            {"type": "fill", "prompt": "Block ke andar hi rehne wala variable keyword.", "template": "{ ___ x = 5; }", "answers": ["let"], "distractors": ["global", "public"], "explain": "let aur const block scope mein rehte hain."},
+            {"type": "order", "prompt": "Sahi order lagao: outer function, andar variable, inner function return, call.", "lines": ["function outer() {", "  let n = 1;", "  return () => n++;", "}", "const f = outer();", "console.log(f());"], "explain": "Closure tab banta hai jab inner function return hota hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: function adder jo x return kare, jo andar se y ko x mein jodta hai.", "expected": "function adder(x) {\n  return y => x + y;\n}", "accepted": ["function adder(x) { return y => x + y; }", "const adder = x => y => x + y;"], "explain": "Function ke andar function, x ko yaad rakhta hai."}
+          ]
+        },
+        {
+          "id": "js-a2",
+          "title": "Promises aur then/catch",
+          "concept": "Promise ek future value hai jo ya to resolve hoti hai (safal) ya reject (fail). .then() success par chalta hai, .catch() error par. Ye async kaam (network, timer) ke liye hai. Promise.all() kai promises ek saath chalata hai aur sabke result ek array mein deta hai.",
+          "example": "const p = new Promise((resolve) => {\n  setTimeout(() => resolve(\"Done\"), 1000);\n});\np.then(msg => console.log(msg)).catch(err => console.log(err));",
+          "exercises": [
+            {"type": "choice", "prompt": "Promise safal hone par kaun sa method chalta hai?", "options": [".catch()", ".then()", ".finally2()", ".error()"], "answer": 1, "explain": ".then() success ke liye hai."},
+            {"type": "fill", "prompt": "Promise ke error ko pakadne ka method.", "template": "p.___(err => console.log(err));", "answers": ["catch"], "distractors": ["error", "fail"], "explain": ".catch() reject hone par chalta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: promise banao, then se result lo, print.", "lines": ["const p = Promise.resolve(5);", "p.then(v => console.log(v));"], "explain": "Promise pehle, phir then."},
+            {"type": "type", "prompt": "Bina dekhe likho: Promise.resolve(\"ok\") ka result .then se print karo.", "expected": "Promise.resolve(\"ok\").then(v => console.log(v));", "accepted": ["Promise.resolve(\"ok\").then(v => console.log(v));", "Promise.resolve('ok').then(v => console.log(v));"], "explain": "Promise.resolve(value).then(fn);"}
+          ]
+        },
+        {
+          "id": "js-a3",
+          "title": "async/await aur try/catch",
+          "concept": "async function hamesha promise deta hai. await promise ke poora hone ka intezaar karta hai, bina program ko block kiye. Error ke liye await ko try/catch mein likhte hain, jaise sync code mein.",
+          "example": "async function load() {\n  try {\n    const res = await fetch(\"/data\");\n    const data = await res.json();\n    console.log(data);\n  } catch (e) {\n    console.log(\"Error:\", e);\n  }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "async function kya return karta hai?", "options": ["Hamesha ek Promise", "Sirf number", "undefined hamesha", "Ek string"], "answer": 0, "explain": "async function ka result hamesha Promise hota hai."},
+            {"type": "fill", "prompt": "Promise ka result wait karo.", "template": "const d = ___ fetchData();", "answers": ["await"], "distractors": ["wait", "pause"], "explain": "await async function ke andar promise ko rokta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: async function, await se data lo, print karo.", "lines": ["async function run() {", "  const x = await getNum();", "  console.log(x);", "}"], "explain": "await ke baad hi value milti hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: async function go jo await se wait() chalaye.", "expected": "async function go() {\n  await wait();\n}", "accepted": ["async function go() { await wait(); }"], "explain": "async function naam() { await ... }"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Classes aur Modules",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-a4",
+          "title": "Class, constructor aur methods",
+          "concept": "class object ka blueprint hai. constructor object banate waqt chalta hai. Methods class ke andar bina function keyword ke likhte hain. extends se inheritance hoti hai, super() parent ka constructor call karta hai. static method object ke bina class par call hota hai.",
+          "example": "class Animal {\n  constructor(name) {\n    this.name = name;\n  }\n  speak() {\n    return `${this.name} bolta hai`;\n  }\n}\nclass Dog extends Animal {}\nconsole.log(new Dog(\"Tommy\").speak());",
+          "exercises": [
+            {"type": "choice", "prompt": "Parent class ko extend karne ka keyword?", "options": ["inherits", "extends", "super", "child"], "answer": 1, "explain": "class Child extends Parent."},
+            {"type": "fill", "prompt": "Object banane ka keyword.", "template": "const d = ___ Dog(\"Max\");", "answers": ["new"], "distractors": ["create", "make"], "explain": "new se class ka object banta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: class banao, object banao, method call.", "lines": ["class Box {", "  show() { return \"box\"; }", "}", "const b = new Box();", "console.log(b.show());"], "explain": "Class pehle, object, phir method."},
+            {"type": "type", "prompt": "Bina dekhe likho: class Car jiska constructor model le aur this.model mein rakhe.", "expected": "class Car {\n  constructor(model) {\n    this.model = model;\n  }\n}", "accepted": ["class Car { constructor(model) { this.model = model; } }"], "explain": "class Naam { constructor(x) { this.x = x; } }"}
+          ]
+        },
+        {
+          "id": "js-a5",
+          "title": "Modules: export aur import",
+          "concept": "Module mein code ko alag file mein rakhte hain. export se cheez bahar bhejte hain, import se lete hain. default export ek hi main cheez ke liye hai. Browser mein script type=\"module\" zaroori hai.",
+          "example": "// math.js\nexport function add(a, b) {\n  return a + b;\n}\n\n// main.js\nimport { add } from \"./math.js\";\nconsole.log(add(2, 3));",
+          "exercises": [
+            {"type": "choice", "prompt": "Cheez doosri file ko dene ke liye keyword?", "options": ["send", "export", "give", "module"], "answer": 1, "explain": "export se function ya variable bahar dikhta hai."},
+            {"type": "fill", "prompt": "Doosri file se function lene ka keyword.", "template": "___ { add } from \"./math.js\";", "answers": ["import"], "distractors": ["require2", "use"], "explain": "import se module ki cheez aati hai."},
+            {"type": "order", "prompt": "Sahi order lagao: file mein export, phir doosri file mein import, phir use.", "lines": ["export const PI = 3.14;", "import { PI } from \"./c.js\";", "console.log(PI);"], "explain": "Export pehle, import uske baad."},
+            {"type": "type", "prompt": "Bina dekhe likho: default export wala function greet ek file se.", "expected": "export default function greet() {}", "accepted": ["export default function greet() {}", "export default function greet(){}"], "explain": "export default function naam() {}"}
+          ]
+        },
+        {
+          "id": "js-a6",
+          "title": "Error handling aur destructuring advanced",
+          "concept": "try { } catch (err) { } se error sambhalte hain. finally hamesha chalta hai. throw new Error(\"msg\") se apni error bhejte hain. Function parameter mein bhi destructuring ho sakti hai: function show({ name, age }). Default values: const { city = \"NA\" } = user.",
+          "example": "function show({ name, age = 18 }) {\n  console.log(name, age);\n}\ntry {\n  throw new Error(\"galat\");\n} catch (err) {\n  console.log(err.message);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Apni error banane ka sahi tareeka?", "options": ["error(\"x\")", "throw new Error(\"x\")", "new Error(\"x\")", "raise Error(\"x\")"], "answer": 1, "explain": "throw new Error(msg) error ko phenkta hai."},
+            {"type": "fill", "prompt": "Error ka message nikalne ke liye property.", "template": "catch (err) { console.log(err.___); }", "answers": ["message"], "distractors": ["text", "msg2"], "explain": "err.message error ka text deta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: try, error throw, catch, message print.", "lines": ["try {", "  throw new Error(\"oops\");", "} catch (e) {", "  console.log(e.message);", "}"], "explain": "Throw try ke andar, catch uske baad."},
+            {"type": "type", "prompt": "Bina dekhe likho: function jo { city = \"NA\" } destructure kare aur city print kare.", "expected": "function show({ city = \"NA\" }) {\n  console.log(city);\n}", "accepted": ["function show({ city = \"NA\" }) { console.log(city); }"], "explain": "Parameter mein destructuring + default value."}
+          ]
+        }
+      ]
+    }
+  ]
+}

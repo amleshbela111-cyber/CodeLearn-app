@@ -1,0 +1,211 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Buttons, Icons aur Button Groups",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "css-l1",
+          "title": "Button styling",
+          "concept": "Button ko style karne ke liye background, color, padding, border: none, border-radius aur cursor: pointer lagate hain. :hover par rang badalta hai, aur :active par thoda chhota (transform: scale(0.98)) dikhta hai.",
+          "example": ".btn {\n  background: #7b2ff7;\n  color: white;\n  padding: 10px 20px;\n  border: none;\n  border-radius: 8px;\n  cursor: pointer;\n}\n.btn:hover {\n  background: #5a1fd1;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Button par default border hatane ke liye?", "options": ["border: 0 none", "border: none", "border-off", "no-border: true"], "answer": 1, "explain": "border: none; border hata deta hai."},
+            {"type": "fill", "prompt": "Mouse aane par button ka rang badalne ke liye.", "template": ".btn:___ { background: red; }", "answers": ["hover"], "distractors": ["over", "mouse"], "explain": ":hover mouse aane par chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .btn ka cursor pointer.", "expected": ".btn {\n  cursor: pointer;\n}", "accepted": [".btn { cursor: pointer; }", ".btn{cursor:pointer;}"], "explain": "cursor: pointer;"}
+          ]
+        },
+        {
+          "id": "css-l2",
+          "title": "Icons ko ::before se lagana",
+          "concept": "Icon font (Font Awesome, Bootstrap Icons, Google Icons) ki class ko ::before ke content mein Unicode code se lagate hain. Icon font ki CSS file link karni padti hai. Ek simple icon bina font ke emoji ya Unicode character se bhi bana sakte ho, content: \"★\".",
+          "example": ".star::before {\n  content: \"★\";\n  color: gold;\n  margin-right: 4px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Icon ko ::before se dikhane ke liye kya zaroori hai?", "options": ["content", "icon", "image2", "show"], "answer": 0, "explain": "content property ke bina pseudo-element nahi dikhta."},
+            {"type": "fill", "prompt": "Icon font ko link karne ke liye head mein file ka tag.", "template": "<___ rel=\"stylesheet\" href=\"icons.css\">", "answers": ["link"], "distractors": ["style2", "font"], "explain": "link rel=\"stylesheet\" external CSS jodta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .heart ka ::before content \"♥\".", "expected": ".heart::before {\n  content: \"♥\";\n}", "accepted": [".heart::before { content: \"♥\"; }", ".heart::before{content:\"♥\";}"], "explain": ".class::before { content: \"icon\"; }"}
+          ]
+        },
+        {
+          "id": "css-l3",
+          "title": "Button groups",
+          "concept": "Buttons ko ek line mein laane ke liye display: inline-flex ya flex wrapper lagate hain. Pehle button ka left radius aur aakhri ka right radius rakhte hain, beech wale ka radius 0. :first-child aur :last-child se ye select hota hai.",
+          "example": ".group {\n  display: inline-flex;\n}\n.group button:first-child {\n  border-radius: 6px 0 0 6px;\n}\n.group button:last-child {\n  border-radius: 0 6px 6px 0;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Pehle button ko select karne ka pseudo-class?", "options": [":first", ":first-child", ":start", ":head"], "answer": 1, "explain": ":first-child pehle bachche ko select karta hai."},
+            {"type": "fill", "prompt": "Button group ke liye display.", "template": "display: inline-___;", "answers": ["flex"], "distractors": ["grid2", "group"], "explain": "inline-flex line mein flex layout deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .group ke aakhri button ka selector.", "expected": ".group button:last-child", "accepted": [".group button:last-child"], "explain": ".group button:last-child"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dropdown aur Form Elements",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-l4",
+          "title": "Dropdown menu hover se",
+          "concept": "Dropdown ke content ko display: none se chhupate hain. Parent par :hover aane par .dropdown-content display: block. Content position: absolute aur top: 100% se neeche aata hai, aur z-index se upar rehta hai.",
+          "example": ".dropdown:hover .menu {\n  display: block;\n}\n.menu {\n  display: none;\n  position: absolute;\n  top: 100%;\n  z-index: 10;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Dropdown content shuru mein chhupane ke liye?", "options": ["display: none", "visibility: off", "hide: all", "opacity: none"], "answer": 0, "explain": "display: none content chhupa deta hai."},
+            {"type": "fill", "prompt": "Parent par hover hone par child dikhane ke liye selector.", "template": ".dropdown:___ .menu { display: block; }", "answers": ["hover"], "distractors": ["mouse", "over"], "explain": ":hover ke saath child dikhta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .menu ka top 100%.", "expected": ".menu {\n  top: 100%;\n}", "accepted": [".menu { top: 100%; }", ".menu{top:100%;}"], "explain": "top: 100%;"}
+          ]
+        },
+        {
+          "id": "css-l5",
+          "title": "Checkbox aur radio ka rang: accent-color",
+          "concept": "accent-color checkbox aur radio ka rang badalta hai bina poore custom banaye. appearance: none default look hatata hai. Custom checkbox ke liye label ke andar input chhupate hain aur label ko style karte hain.",
+          "example": "input[type=\"checkbox\"] {\n  accent-color: teal;\n}\n.custom input {\n  appearance: none;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Checkbox ka rang badalne ke liye sabse aasan property?", "options": ["accent-color", "check-color", "box-fill", "input-bg"], "answer": 0, "explain": "accent-color browser ke default input ka rang badalta hai."},
+            {"type": "fill", "prompt": "Default look hatane ke liye property.", "template": "appearance: ___;", "answers": ["none"], "distractors": ["hidden", "off"], "explain": "appearance: none default style hata deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: radio input ka accent-color red.", "expected": "input[type=\"radio\"] {\n  accent-color: red;\n}", "accepted": ["input[type=\"radio\"] { accent-color: red; }", "input[type='radio'] { accent-color: red; }"], "explain": "accent-color: value;"}
+          ]
+        },
+        {
+          "id": "css-l6",
+          "title": "Select, textarea aur resize",
+          "concept": "select ko padding, border aur background se style karte hain. textarea ka resize: vertical ya none se user size badal sakta hai ya nahi. min-height aur max-height se textarea ki seema tay hoti hai.",
+          "example": "select {\n  padding: 8px;\n  border-radius: 6px;\n}\ntextarea {\n  resize: vertical;\n  min-height: 120px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Textarea ko sirf neeche-upar resize karne dene ke liye?", "options": ["resize: vertical", "resize: both2", "drag: y", "resize-y: on"], "answer": 0, "explain": "resize: vertical sirf height badalne deta hai."},
+            {"type": "fill", "prompt": "Textarea ki minimum height.", "template": "textarea { min-___: 120px; }", "answers": ["height"], "distractors": ["size", "tall"], "explain": "min-height neeche ki seema deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: textarea jo resize none ho.", "expected": "textarea {\n  resize: none;\n}", "accepted": ["textarea { resize: none; }", "textarea{resize:none;}"], "explain": "resize: none;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sprites, Centering aur Shapes",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-l7",
+          "title": "Image sprites",
+          "concept": "Sprite ek badi image hai jisme kai icons hote hain. Har icon ko ek div mein dikhane ke liye background-image set karte hain, aur background-position se wo hissa kheenchte hain. Isse server par kam files jaati hain.",
+          "example": ".icon {\n  width: 32px;\n  height: 32px;\n  background-image: url(\"sprite.png\");\n  background-position: -64px 0;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Sprite mein kaunsa icon dikhega, ye kis property se tay hota hai?", "options": ["background-position", "background-size", "background-color", "border-image"], "answer": 0, "explain": "background-position image ka hissa chunta hai."},
+            {"type": "fill", "prompt": "Sprite image lagane ke liye property.", "template": "___-image: url(\"sprite.png\");", "answers": ["background"], "distractors": ["foreground", "sprite"], "explain": "background-image image lagata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .icon ka background-position -32px 0.", "expected": ".icon {\n  background-position: -32px 0;\n}", "accepted": [".icon { background-position: -32px 0; }", ".icon{background-position:-32px 0;}"], "explain": "background-position: x y;"}
+          ]
+        },
+        {
+          "id": "css-l8",
+          "title": "Image centering",
+          "concept": "Image ko horizontal center karne ke liye display: block aur margin: 0 auto. Flexbox ke saath justify-content: center aur align-items: center se dono taraf center hoti hai. Image ko box ke andar center karne ke liye object-position: center bhi chalta hai.",
+          "example": "img {\n  display: block;\n  margin: 0 auto;\n}\n.frame {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Image ko horizontal center karne ke liye margin?", "options": ["margin: auto", "margin: 0 auto", "margin: center", "margin: 0 center"], "answer": 1, "explain": "display: block ke saath margin: 0 auto center karta hai."},
+            {"type": "fill", "prompt": "Image ko block banane ke liye display value.", "template": "img { display: ___; }", "answers": ["block"], "distractors": ["center2", "box"], "explain": "block lene se margin auto kaam karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: img ka display block aur margin 0 auto.", "expected": "img {\n  display: block;\n  margin: 0 auto;\n}", "accepted": ["img { display: block; margin: 0 auto; }", "img{display:block;margin:0 auto;}"], "explain": "display: block; margin: 0 auto;"}
+          ]
+        },
+        {
+          "id": "css-l9",
+          "title": "Image shapes: border-radius aur clip-path",
+          "concept": "border-radius: 50% image ko circle banata hai. clip-path: polygon(...) ya circle() image ko koi bhi shape de sakta hai. clip-path ke andar shape ke bahar ka hissa chhup jaata hai.",
+          "example": "img.round {\n  border-radius: 50%;\n}\nimg.star {\n  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Image ko circle banane ke liye?", "options": ["border-radius: 50%", "shape: circle", "round: true", "clip: circle-x"], "answer": 0, "explain": "border-radius: 50% circle banata hai."},
+            {"type": "fill", "prompt": "Shape ke bahar ka hissa kaatne ki property.", "template": "___-path: circle(50%);", "answers": ["clip"], "distractors": ["cut", "mask2"], "explain": "clip-path shape ke bahar chhupata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: img ka border-radius 12px.", "expected": "img {\n  border-radius: 12px;\n}", "accepted": ["img { border-radius: 12px; }", "img{border-radius:12px;}"], "explain": "border-radius: value;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI, Property, Layout aur Modal",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-l10",
+          "title": "CSS user interface: resize, caret, pointer-events",
+          "concept": "caret-color text cursor ka rang badalta hai. user-select: none text ko select hone se rokta hai. pointer-events: none element ko mouse events se bahar karta hai, click neeche wale element tak jaata hai. resize user ko size badalne deta hai.",
+          "example": "input {\n  caret-color: red;\n}\n.label {\n  user-select: none;\n}\n.overlay {\n  pointer-events: none;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Text select hone se rokne ke liye?", "options": ["user-select: none", "select: off", "text-lock: true", "copy: none"], "answer": 0, "explain": "user-select: none selection band karta hai."},
+            {"type": "fill", "prompt": "Element ko click events se bahar karne ke liye.", "template": "pointer-___: none;", "answers": ["events"], "distractors": ["click", "touch"], "explain": "pointer-events: none neeche wale element ko click deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: input ka caret-color blue.", "expected": "input {\n  caret-color: blue;\n}", "accepted": ["input { caret-color: blue; }", "input{caret-color:blue;}"], "explain": "caret-color: value;"}
+          ]
+        },
+        {
+          "id": "css-l11",
+          "title": "@property: typed custom properties",
+          "concept": "@property custom property ka type aur default batata hai, jaise <color> ya <length>. Isse animation mein custom property smooth badalti hai, jo normal variable mein nahi hoti. syntax, inherits aur initial-value zaroori hote hain.",
+          "example": "@property --hue {\n  syntax: \"<number>\";\n  inherits: false;\n  initial-value: 0;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Custom property ka type define karne wala rule?", "options": ["@type", "@property", "@define", "@var"], "answer": 1, "explain": "@property typed custom property define karta hai."},
+            {"type": "fill", "prompt": "Custom property ka default value property.", "template": "___-value: 0;", "answers": ["initial"], "distractors": ["default", "start"], "explain": "initial-value default deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: @property --size jiska syntax \"<length>\" ho.", "expected": "@property --size {\n  syntax: \"<length>\";\n}", "accepted": ["@property --size { syntax: \"<length>\"; }", "@property --size {syntax:\"<length>\";}"], "explain": "@property --name { syntax: \"<type>\"; }"}
+          ]
+        },
+        {
+          "id": "css-l12",
+          "title": "Website layout: header, main, footer",
+          "concept": "Puri website ka layout grid se banta hai: header, main, footer. Sticky footer ke liye body ko min-height: 100vh aur display: flex; flex-direction: column, aur main ko flex: 1. Isse content kam ho to bhi footer neeche rehta hai.",
+          "example": "body {\n  min-height: 100vh;\n  display: flex;\n  flex-direction: column;\n}\nmain {\n  flex: 1;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Sticky footer ke liye main ko kya dete hain?", "options": ["flex: 1", "height: 0", "float: left", "position: fixed"], "answer": 0, "explain": "flex: 1 main ko bachi hui jagah deta hai."},
+            {"type": "fill", "prompt": "Body ki minimum height poori screen ke barabar.", "template": "min-height: ___vh;", "answers": ["100"], "distractors": ["0", "50"], "explain": "100vh poori screen height hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: body ka flex-direction column.", "expected": "body {\n  flex-direction: column;\n}", "accepted": ["body { flex-direction: column; }", "body{flex-direction:column;}"], "explain": "flex-direction: column;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Responsive Media, Modal aur Advanced Patterns",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-l13",
+          "title": "Responsive images aur videos",
+          "concept": "max-width: 100% image ya video ko container se bada hone se rokta hai. height: auto aspect ratio bachata hai. Video ke liye aspect-ratio: 16 / 9 se shape fix rehta hai. Ye responsive design ka basic rule hai.",
+          "example": "img, video {\n  max-width: 100%;\n  height: auto;\n}\n.video-box {\n  aspect-ratio: 16 / 9;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Image ko container se bada hone se rokne ke liye?", "options": ["max-width: 100%", "width: 1000px", "overflow: 1", "min-size: 100"], "answer": 0, "explain": "max-width: 100% container se bada hone se rokta hai."},
+            {"type": "fill", "prompt": "Image ki height width ke saath automatic adjust ho.", "template": "height: ___;", "answers": ["auto"], "distractors": ["fit", "natural2"], "explain": "height: auto aspect ratio rakhta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: video ka max-width 100%.", "expected": "video {\n  max-width: 100%;\n}", "accepted": ["video { max-width: 100%; }", "video{max-width:100%;}"], "explain": "max-width: 100%;"}
+          ]
+        },
+        {
+          "id": "css-l14",
+          "title": "Image modal (lightbox)",
+          "concept": "Modal ek fixed overlay hai jo puri screen cover karta hai. Overlay par position: fixed, top/left 0, width/height 100%, display: flex center ke saath, aur z-index badi. :target ya JavaScript se display toggle karte hain.",
+          "example": ".modal {\n  position: fixed;\n  inset: 0;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  background: rgba(0,0,0,0.8);\n  z-index: 100;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Modal screen ko poora cover kare, iske liye?", "options": ["position: fixed", "position: static", "float: full", "display: wide"], "answer": 0, "explain": "fixed screen par ek jagah rehta hai aur cover karta hai."},
+            {"type": "fill", "prompt": "Modal ko sabse upar rakhne ke liye.", "template": "___-index: 100;", "answers": ["z"], "distractors": ["layer", "top2"], "explain": "z-index layers ka order deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .modal ka background rgba(0,0,0,0.5).", "expected": ".modal {\n  background: rgba(0,0,0,0.5);\n}", "accepted": [".modal { background: rgba(0,0,0,0.5); }", ".modal{background:rgba(0,0,0,0.5);}"], "explain": "background: rgba(r,g,b,a);"}
+          ]
+        },
+        {
+          "id": "css-l15",
+          "title": "Conic gradient se pie chart",
+          "concept": "conic-gradient rang ko ek center ke around ghumata hai, jaise pie chart. Har hisse ke liye color aur angle (degree) batate hain: conic-gradient(red 0deg 120deg, blue 120deg 360deg). Ye bina JavaScript ke chart banata hai.",
+          "example": ".pie {\n  width: 200px;\n  height: 200px;\n  border-radius: 50%;\n  background: conic-gradient(red 0deg 120deg, blue 120deg 360deg);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Pie chart jaisa gradient banane ke liye?", "options": ["linear-gradient", "radial-gradient", "conic-gradient", "pie-gradient"], "answer": 2, "explain": "conic-gradient angle ke hisaab se rang deta hai."},
+            {"type": "fill", "prompt": "Pie ko circle banane ke liye border-radius.", "template": "border-radius: ___;", "answers": ["50%"], "distractors": ["circle", "100px2"], "explain": "50% circle banata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: conic-gradient jisme red 0deg 90deg aur blue 90deg 360deg ho.", "expected": "conic-gradient(red 0deg 90deg, blue 90deg 360deg)", "accepted": ["conic-gradient(red 0deg 90deg, blue 90deg 360deg)"], "explain": "conic-gradient(color angle, color angle)"}
+          ]
+        },
+        {
+          "id": "css-l16",
+          "title": "Nested counters",
+          "concept": "Nested counters (jaise 1, 1.1, 1.2) ke liye har level ka counter alag hota hai. Child counter parent ke saath counter-reset karta hai. counters(name, \".\") sab levels ko dot se jodkar dikhata hai.",
+          "example": "ol {\n  counter-reset: item;\n}\nli::before {\n  counter-increment: item;\n  content: counters(item, \".\") \" \";\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Nested counters ko dot se jodkar dikhane wala function?", "options": ["counter()", "counters()", "nested()", "join()"], "answer": 1, "explain": "counters(name, \".\") sab levels dikhata hai."},
+            {"type": "fill", "prompt": "Counter ko shuru karne ki property.", "template": "counter-___: item;", "answers": ["reset"], "distractors": ["start", "init"], "explain": "counter-reset counter ko shuru karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: li::before ka content counter(item) ke saath.", "expected": "li::before {\n  content: counter(item);\n}", "accepted": ["li::before { content: counter(item); }", "li::before{content:counter(item);}"], "explain": "content: counter(name);"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "python",
+  "units": [
+    {
+      "title": "Conditions aur Loops",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "py-i1",
+          "title": "if, elif, else aur logical operators",
+          "concept": "if pehli condition check karta hai. Agar wo galat ho to elif agli condition dekhta hai, aur sabse aakhir mein else chalta hai. Conditions ko and, or, not se jod sakte hain. and dono sach hone par True, or mein koi ek sach ho to True, not ulta karta hai. Indentation (4 spaces) se pata chalta hai ki code kis block mein hai.",
+          "example": "marks = 72\nif marks >= 90:\n    print(\"A\")\nelif marks >= 60 and marks < 90:\n    print(\"B\")\nelse:\n    print(\"C\")",
+          "exercises": [
+            {"type": "choice", "prompt": "Dono conditions sach honi chahiye, kaun sa operator?", "options": ["or", "and", "not", "is"], "answer": 1, "explain": "and mein dono True hone chahiye."},
+            {"type": "fill", "prompt": "Agar age 18 se bada ya barabar ho, 'Adult' print karo.", "template": "if age ___ 18:\n    print(\"Adult\")", "answers": [">="], "distractors": ["=>", "=<"], "explain": "18 bhi shamil hai, isliye >=."},
+            {"type": "order", "prompt": "Sahi order lagao: if, elif, else.", "lines": ["if x > 10:", "    print(\"Bada\")", "elif x > 5:", "    print(\"Medium\")", "else:", "    print(\"Chhota\")"], "explain": "if pehle, elif beech mein, else aakhir mein."},
+            {"type": "type", "prompt": "Bina dekhe likho: agar n 0 se bada hai aur 10 se chhota hai, to \"Ok\" print karo.", "expected": "if n > 0 and n < 10:\n    print(\"Ok\")", "accepted": ["if n > 0 and n < 10:\n    print(\"Ok\")", "if 0 < n < 10:\n    print(\"Ok\")"], "explain": "and se dono conditions, ya chain: 0 < n < 10."}
+          ]
+        },
+        {
+          "id": "py-i2",
+          "title": "while loop, break aur continue",
+          "concept": "while tab tak chalta hai jab tak condition True hai. Galti se infinite loop na bane, isliye loop ke andar condition ko badalna zaroori hai. break loop ko turant rokta hai. continue us round ko chhod kar agle round par jaata hai.",
+          "example": "i = 0\nwhile i < 5:\n    i += 1\n    if i == 2:\n        continue\n    if i == 4:\n        break\n    print(i)",
+          "exercises": [
+            {"type": "choice", "prompt": "break kya karta hai?", "options": ["Sirf is round ko chhodta hai", "Poora loop turant rokta hai", "Program band karta hai", "Error deta hai"], "answer": 1, "explain": "break loop se bahar nikal deta hai."},
+            {"type": "fill", "prompt": "Counter ko 1 se badhane ka shorthand.", "template": "count ___ 1", "answers": ["+="], "distractors": ["=+", "++"], "explain": "count += 1 count ko 1 se badhata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: counter 0 se shuru, while loop, print aur badhana.", "lines": ["n = 0", "while n < 3:", "    print(n)", "    n += 1"], "explain": "Pehle variable, phir loop, andar print aur badhana."},
+            {"type": "type", "prompt": "Bina dekhe likho: while loop jo x ko 3 tak chalaye aur har round x badhaye, body mein print x.", "expected": "while x < 3:\n    print(x)\n    x += 1", "accepted": ["while x < 3:\n    print(x)\n    x += 1", "while x<3:\n    print(x)\n    x+=1"], "explain": "while condition: body mein badhana."}
+          ]
+        },
+        {
+          "id": "py-i3",
+          "title": "for loop aur range()",
+          "concept": "for item in sequence mein har item par ek baar code chalta hai. range(start, stop, step): stop shamil nahi hota. range(5) = 0,1,2,3,4. range(1, 10, 2) = 1,3,5,7,9. enumerate() index aur value dono deta hai.",
+          "example": "for i in range(1, 10, 3):\n    print(i)\n\nfor idx, fruit in enumerate([\"a\", \"b\"]):\n    print(idx, fruit)",
+          "exercises": [
+            {"type": "choice", "prompt": "range(2, 6) kaun se numbers deta hai?", "options": ["2,3,4,5", "2,3,4,5,6", "3,4,5,6", "2,4,6"], "answer": 0, "explain": "Start shamil, stop (6) shamil nahi."},
+            {"type": "fill", "prompt": "Har step par 2 kood ke saath 0 se 8 tak (8 shamil nahi).", "template": "for i in range(0, 8, ___):", "answers": ["2"], "distractors": ["3", "0"], "explain": "Teesra argument step hai."},
+            {"type": "order", "prompt": "Sahi order lagao: list banao, phir for loop, phir print.", "lines": ["nums = [1, 2]", "for n in nums:", "    print(n)"], "explain": "List pehle, loop uske baad."},
+            {"type": "type", "prompt": "Bina dekhe likho: enumerate se items ka index aur value print karne ka loop, list ka naam items.", "expected": "for i, item in enumerate(items):\n    print(i, item)", "accepted": ["for i, item in enumerate(items):\n    print(i, item)"], "explain": "for index, value in enumerate(list):"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lists, Dictionary, Tuple, Set aur Functions",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "py-i4",
+          "title": "Lists: index, slicing aur methods",
+          "concept": "List ordered aur badalne layak hai: [1, 2, 3]. Index 0 se shuru hota hai, aur negative index (-1) aakhri item deta hai. Slicing list[1:3] index 1 se 2 tak deta hai (3 nahi). append() end mein jodta hai, insert() kisi index par, remove() value hataata hai, sort() list ko sort karta hai.",
+          "example": "nums = [10, 20, 30, 40]\nprint(nums[-1])\nprint(nums[1:3])\nnums.append(50)\nnums.remove(20)\nprint(nums)",
+          "exercises": [
+            {"type": "choice", "prompt": "[10, 20, 30][-1] ka result?", "options": ["10", "20", "30", "error"], "answer": 2, "explain": "-1 aakhri item hai."},
+            {"type": "fill", "prompt": "List ke end mein 7 jodo.", "template": "nums.___(7)", "answers": ["append"], "distractors": ["push", "add"], "explain": "append() list ke end mein jodta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: list banao, phir naya item jodo, phir print karo.", "lines": ["items = [\"a\"]", "items.append(\"b\")", "print(items)"], "explain": "Pehle list, phir change, phir print."},
+            {"type": "type", "prompt": "Bina dekhe likho: list nums ka pehla aur doosra item (index 0 aur 1) print karo, slicing se.", "expected": "print(nums[0:2])", "accepted": ["print(nums[0:2])", "print(nums[:2])"], "explain": "nums[0:2] index 0 aur 1 deta hai."}
+          ]
+        },
+        {
+          "id": "py-i5",
+          "title": "Dictionary, tuple aur set",
+          "concept": "Dictionary key-value store karti hai: {\"naam\": \"Ravi\"}. Value get() se bhi le sakte hain, jisse key na hone par error nahi aata. Tuple (1, 2) badal nahi sakta. Set {1, 2, 2} duplicate hata deta hai, isliye result {1, 2} hota hai.",
+          "example": "user = {\"name\": \"Ravi\", \"age\": 20}\nprint(user[\"name\"])\nprint(user.get(\"city\", \"NA\"))\nt = (1, 2)\ns = {1, 2, 2}\nprint(s)",
+          "exercises": [
+            {"type": "choice", "prompt": "Duplicate values kis mein apne aap hat jaati hain?", "options": ["list", "tuple", "set", "dictionary ki value"], "answer": 2, "explain": "Set mein har value ek hi baar hoti hai."},
+            {"type": "fill", "prompt": "Dictionary se 'city' ki value safely lo, na mile to 'NA'.", "template": "d.___(\"city\", \"NA\")", "answers": ["get"], "distractors": ["fetch", "find"], "explain": "get() key na hone par error nahi deta."},
+            {"type": "order", "prompt": "Sahi order lagao: dictionary banao, phir ek value badlo, phir print karo.", "lines": ["d = {\"a\": 1}", "d[\"a\"] = 5", "print(d)"], "explain": "Pehle banao, phir badlo, phir print."},
+            {"type": "type", "prompt": "Bina dekhe likho: set s jisme 1, 2, 3 ho.", "expected": "s = {1, 2, 3}", "accepted": ["s = {1, 2, 3}", "s={1,2,3}"], "explain": "set curly braces mein, comma se."}
+          ]
+        },
+        {
+          "id": "py-i6",
+          "title": "Functions: def, parameters aur return",
+          "concept": "def se function banate hain. Parameter ke default value bhi de sakte hain: def greet(name=\"Dost\"). return value wapas bhejta hai, aur bina return ke function None deta hai. Function ko call karne ke liye naam() likhte hain.",
+          "example": "def add(a, b=10):\n    return a + b\n\nprint(add(5))\nprint(add(5, 3))",
+          "exercises": [
+            {"type": "choice", "prompt": "Bina return wale function ka result kya hota hai?", "options": ["0", "\"\"", "None", "error"], "answer": 2, "explain": "Bina return ke function None deta hai."},
+            {"type": "fill", "prompt": "Function se value wapas karo.", "template": "def square(n):\n    ___ n * n", "answers": ["return"], "distractors": ["print", "give"], "explain": "return value bhejta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle function banao, phir use call karke print karo.", "lines": ["def hi():", "    return \"Hi\"", "print(hi())"], "explain": "Function pehle define hona chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: function double jo n le aur n*2 return kare.", "expected": "def double(n):\n    return n * 2", "accepted": ["def double(n):\n    return n * 2", "def double(n):\n    return n*2"], "explain": "def naam(param):\n    return ..."}
+          ]
+        }
+      ]
+    }
+  ]
+}

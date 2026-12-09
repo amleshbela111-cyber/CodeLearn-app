@@ -1,0 +1,89 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Text Styling aur Units Extras",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "css-g1",
+          "title": "Text: transform, spacing, cursor",
+          "concept": "text-transform: uppercase capital karta hai, lowercase chhota, capitalize har word ka pehla letter. letter-spacing letters ke beech space. cursor: pointer mouse par haath wala cursor dikhata hai. white-space: nowrap text ko ek line mein rakhta hai.",
+          "example": ".title {\n  text-transform: uppercase;\n  letter-spacing: 2px;\n}\n.btn {\n  cursor: pointer;\n  white-space: nowrap;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Text ko sab capital letters mein dikhane ke liye?", "options": ["font-case", "text-transform: uppercase", "capital: true", "text-style: big"], "answer": 1, "explain": "text-transform: uppercase capital karta hai."},
+            {"type": "fill", "prompt": "Mouse par haath wala cursor.", "template": "cursor: ___;", "answers": ["pointer"], "distractors": ["hand", "click"], "explain": "pointer haath wala cursor deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .title ka letter-spacing 3px.", "expected": ".title {\n  letter-spacing: 3px;\n}", "accepted": [".title { letter-spacing: 3px; }", ".title{letter-spacing:3px;}"], "explain": ".class { letter-spacing: value; }"}
+          ]
+        },
+        {
+          "id": "css-g2",
+          "title": "calc() aur aspect-ratio",
+          "concept": "calc() CSS mein math karta hai: width: calc(100% - 20px). aspect-ratio box ka width:height ratio set karta hai, jaise 16 / 9. object-fit image ko box mein kaise bhare, cover ya contain, batata hai.",
+          "example": ".box {\n  width: calc(100% - 20px);\n  aspect-ratio: 16 / 9;\n}\nimg {\n  object-fit: cover;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "CSS mein calculation ke liye function?", "options": ["math()", "calc()", "sum()", "eval()"], "answer": 1, "explain": "calc() CSS values ko calculate karta hai."},
+            {"type": "fill", "prompt": "Image ko box mein poora bharne ke liye, aspect ko kaat kar.", "template": "object-fit: ___;", "answers": ["cover"], "distractors": ["fill", "stretch2"], "explain": "cover box ko poora bharta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .video ka aspect-ratio 4 / 3.", "expected": ".video {\n  aspect-ratio: 4 / 3;\n}", "accepted": [".video { aspect-ratio: 4 / 3; }", ".video{aspect-ratio:4/3;}"], "explain": "aspect-ratio: width / height;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Selector Extras aur Filters",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-g3",
+          "title": ":not(), :is() aur :root",
+          "concept": ":not(.active) wo element jo us class ka na ho. :is(h1, h2) list ke kisi bhi selector se match karta hai, chhota likhne ke liye. :root <html> element hai, jahan CSS variables define karte hain. ::placeholder input ke placeholder text ko style karta hai.",
+          "example": "li:not(.active) {\n  opacity: 0.6;\n}\n:is(h1, h2) {\n  color: navy;\n}\n:root {\n  --brand: #7b2ff7;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Wo element jo 'active' class ka na ho?", "options": [":active", ":not(.active)", ".!active", ":except(.active)"], "answer": 1, "explain": ":not() negation ke liye hai."},
+            {"type": "fill", "prompt": "Input ke placeholder ko style karne ke liye.", "template": "input::___ { color: gray; }", "answers": ["placeholder"], "distractors": ["hint", "label2"], "explain": "::placeholder placeholder text ko style karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: :root ke andar --accent variable jo red ho.", "expected": ":root {\n  --accent: red;\n}", "accepted": [":root { --accent: red; }", ":root{--accent:red;}"], "explain": ":root { --name: value; }"}
+          ]
+        },
+        {
+          "id": "css-g4",
+          "title": "Filters aur blend",
+          "concept": "filter: blur(4px) dhundhla karta hai, grayscale(100%) black and white. brightness(1.2) roshni badhata hai. backdrop-filter element ke peeche ki cheez par filter lagata hai, jaise glass effect. mix-blend-mode do layers ko mix karta hai.",
+          "example": ".photo {\n  filter: grayscale(100%) brightness(1.1);\n}\n.glass {\n  backdrop-filter: blur(10px);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Element ko dhundhla (blur) karne ke liye?", "options": ["blur: 4px", "filter: blur(4px)", "fade(4px)", "soft: 4px"], "answer": 1, "explain": "filter: blur() ka use hota hai."},
+            {"type": "fill", "prompt": "Image ko black and white karne ke liye.", "template": "filter: ___(100%);", "answers": ["grayscale"], "distractors": ["bw", "mono"], "explain": "grayscale(100%) rang hata deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .glass par backdrop-filter blur 8px.", "expected": ".glass {\n  backdrop-filter: blur(8px);\n}", "accepted": [".glass { backdrop-filter: blur(8px); }", ".glass{backdrop-filter:blur(8px);}"], "explain": "backdrop-filter: blur(value);"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Imports, Fonts aur Conditions",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-g5",
+          "title": "@import, @font-face aur @supports",
+          "concept": "@import file ko CSS mein jodta hai, par <link> tag zyada tez hai. @font-face apna font file se load karta hai, src: url(). @supports check karta hai browser koi feature support karta hai ya nahi, aur us hisaab se rule chalata hai.",
+          "example": "@font-face {\n  font-family: \"MyFont\";\n  src: url(\"font.woff2\");\n}\n@supports (display: grid) {\n  .box {\n    display: grid;\n  }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Apna font file se load karne ka rule?", "options": ["@font", "@font-face", "@load", "@typeface"], "answer": 1, "explain": "@font-face custom font define karta hai."},
+            {"type": "fill", "prompt": "Browser feature check karne ka rule.", "template": "___ (display: grid) { }", "answers": ["@supports"], "distractors": ["@feature", "@check"], "explain": "@supports feature check karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: font-family MyFont ke liye @font-face ka font-family line.", "expected": "@font-face {\n  font-family: \"MyFont\";\n}", "accepted": ["@font-face { font-family: \"MyFont\"; }", "@font-face { font-family: 'MyFont'; }"], "explain": "@font-face { font-family: \"Name\"; src: url(\"file\"); }"}
+          ]
+        },
+        {
+          "id": "css-g6",
+          "title": "Container queries aur @layer",
+          "concept": "Container query parent ke size ke hisaab se style badalti hai: @container (min-width: 400px). Parent par container-type: inline-size lagta hai. @layer CSS ko groups mein rakhta hai, jisse order se override control hota hai, bina !important ke.",
+          "example": ".card {\n  container-type: inline-size;\n}\n@container (min-width: 400px) {\n  .card h2 {\n    font-size: 2rem;\n  }\n}\n@layer base, theme;",
+          "exercises": [
+            {"type": "choice", "prompt": "Parent ke size par based style ke liye?", "options": ["@media", "@container", "@parent", "@size"], "answer": 1, "explain": "@container parent container ke size par chalta hai."},
+            {"type": "fill", "prompt": "CSS ko layer mein group karne ka rule.", "template": "___ base, theme;", "answers": ["@layer"], "distractors": ["@group", "@order"], "explain": "@layer order se override control karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .wrap par container-type inline-size.", "expected": ".wrap {\n  container-type: inline-size;\n}", "accepted": [".wrap { container-type: inline-size; }", ".wrap{container-type:inline-size;}"], "explain": "container-type: inline-size; container banata hai."}
+          ]
+        }
+      ]
+    }
+  ]
+}

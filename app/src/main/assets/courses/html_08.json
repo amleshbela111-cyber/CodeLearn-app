@@ -1,0 +1,122 @@
+{
+  "id": "html",
+  "units": [
+    {
+      "title": "Text Formatting, Quotes aur Code",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "html-m1",
+          "title": "Quotations aur comments",
+          "concept": "<q> chhota quote hai (browser quotes lagata hai). <blockquote cite=\"url\"> lamba quote hai. <cite> kisi kaam ka naam batata hai. Comment <!-- --> browser nahi dikhata, sirf developer dekhta hai.",
+          "example": "<p>Gandhi ne kaha, <q>Badlav khud se shuru karo</q>.</p>\n<blockquote cite=\"https://example.com\">Lamba quote</blockquote>\n<!-- ye comment hai -->",
+          "exercises": [
+            {"type": "choice", "prompt": "Chhota inline quote ke liye tag?", "options": ["<quote>", "<q>", "<qt>", "<cite>"], "answer": 1, "explain": "<q> inline quote hai, browser quotes lagata hai."},
+            {"type": "fill", "prompt": "Lamba quote block ka tag.", "template": "<___>Quote</blockquote>", "answers": ["blockquote"], "distractors": ["quote2", "bigq"], "explain": "blockquote lamba quote deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: ek comment jisme 'TODO' likha ho.", "expected": "<!-- TODO -->", "accepted": ["<!-- TODO -->", "<!--TODO-->"], "explain": "<!-- text -->"}
+          ]
+        },
+        {
+          "id": "html-m2",
+          "title": "Computer code, keyboard aur sample output",
+          "concept": "<code> inline code, <pre> preformatted code (spaces waise rehte hain), <kbd> keyboard key, <samp> program ka output, <var> variable ka naam. In sab ko milakar code dikhane ka standard tareeka <pre><code> hai.",
+          "example": "<p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd></p>\n<pre><code>print(\"hi\")</code></pre>\n<samp>hi</samp>",
+          "exercises": [
+            {"type": "choice", "prompt": "Keyboard key dikhane ka tag?", "options": ["<key>", "<kbd>", "<press>", "<btn>"], "answer": 1, "explain": "<kbd> keyboard input dikhata hai."},
+            {"type": "fill", "prompt": "Program ka output dikhane ka tag.", "template": "<___>Hello</samp>", "answers": ["samp"], "distractors": ["out", "print2"], "explain": "<samp> sample output hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: code block jiske andar code tag ho.", "expected": "<pre><code></code></pre>", "accepted": ["<pre><code></code></pre>"], "explain": "<pre><code></code></pre>"}
+          ]
+        },
+        {
+          "id": "html-m3",
+          "title": "Block aur inline elements, classes aur ids",
+          "concept": "Block elements (div, p, h1) poori line lete hain. Inline (span, a, strong) sirf text jitni jagah. div ek container hai jo kuch khaas nahi karta. span text ka chhota hissa group karta hai. class ek se zyada element par, id ek hi par.",
+          "example": "<div class=\"card\">\n  <p>Text <span class=\"hl\">highlight</span></p>\n</div>\n<p id=\"intro\">Ye unique hai</p>",
+          "exercises": [
+            {"type": "choice", "prompt": "Inline text group karne ka tag?", "options": ["<div>", "<span>", "<section>", "<block>"], "answer": 1, "explain": "span inline container hai."},
+            {"type": "fill", "prompt": "Block container ka tag.", "template": "<___ class=\"box\"></div>", "answers": ["div"], "distractors": ["box2", "block"], "explain": "div block container hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: span jiska class 'hl' ho.", "expected": "<span class=\"hl\"></span>", "accepted": ["<span class=\"hl\"></span>"], "explain": "<span class=\"name\"></span>"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tables, Lists aur Images",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "html-m4",
+          "title": "Table: colspan, rowspan aur caption",
+          "concept": "colspan=\"2\" cell ko do columns mein failata hai, rowspan=\"2\" do rows mein. <caption> table ka title hai. <thead>, <tbody>, <tfoot> table ke hisse group karte hain. <colgroup> columns ko style karne ke liye.",
+          "example": "<table>\n  <caption>Marks</caption>\n  <thead><tr><th>Naam</th><th colspan=\"2\">Subject</th></tr></thead>\n  <tbody><tr><td rowspan=\"2\">Ravi</td><td>Math</td><td>Sci</td></tr></tbody>\n</table>",
+          "exercises": [
+            {"type": "choice", "prompt": "Cell ko do columns mein failane ke liye?", "options": ["rowspan", "colspan", "span2", "wide"], "answer": 1, "explain": "colspan columns ko phailata hai."},
+            {"type": "fill", "prompt": "Table ka title tag.", "template": "<___>Marks</caption>", "answers": ["caption"], "distractors": ["title2", "head"], "explain": "caption table ka title hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: td jo 3 rows mein phaile.", "expected": "<td rowspan=\"3\"></td>", "accepted": ["<td rowspan=\"3\"></td>"], "explain": "<td rowspan=\"n\"></td>"}
+          ]
+        },
+        {
+          "id": "html-m5",
+          "title": "Description list aur nested lists",
+          "concept": "<dl> description list hai: <dt> term aur <dd> uski definition. Ye glossary ya FAQ ke liye hai. Lists ke andar list (nested) bhi rakh sakte hain, jo ul ke andar li ke andar ul hoti hai.",
+          "example": "<dl>\n  <dt>HTML</dt>\n  <dd>Web ki markup language</dd>\n</dl>",
+          "exercises": [
+            {"type": "choice", "prompt": "Term aur definition wali list ka tag?", "options": ["<ul>", "<dl>", "<ol>", "<dt>"], "answer": 1, "explain": "dl description list hai."},
+            {"type": "fill", "prompt": "Definition ka tag.", "template": "<dl><dt>Term</dt><___>Meaning</dd></dl>", "answers": ["dd"], "distractors": ["dt2", "def"], "explain": "dd definition hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: dl ke andar term 'X' aur definition 'Y'.", "expected": "<dl><dt>X</dt><dd>Y</dd></dl>", "accepted": ["<dl><dt>X</dt><dd>Y</dd></dl>"], "explain": "<dl><dt>term</dt><dd>def</dd></dl>"}
+          ]
+        },
+        {
+          "id": "html-m6",
+          "title": "Image map aur background images",
+          "concept": "Image map ek image ke hisson par clickable areas banata hai: <map name=\"m\"> aur <area shape=\"rect\" coords=\"x1,y1,x2,y2\" href=\"...\">. Background image CSS se lagti hai, HTML mein nahi. figure aur figcaption image ke saath caption deta hai.",
+          "example": "<img src=\"map.png\" usemap=\"#m\" alt=\"Map\">\n<map name=\"m\">\n  <area shape=\"rect\" coords=\"0,0,50,50\" href=\"a.html\" alt=\"A\">\n</map>",
+          "exercises": [
+            {"type": "choice", "prompt": "Image ke hisse par clickable area ke liye?", "options": ["<area>", "<click>", "<hot>", "<region2>"], "answer": 0, "explain": "area clickable region hai."},
+            {"type": "fill", "prompt": "Image ko map se jodne ka attribute.", "template": "<img src=\"m.png\" ___=\"#m\">", "answers": ["usemap"], "distractors": ["map2", "imap"], "explain": "usemap map ka naam leta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: map jiska name 'nav' ho.", "expected": "<map name=\"nav\"></map>", "accepted": ["<map name=\"nav\"></map>"], "explain": "<map name=\"name\"></map>"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Layout, URLs aur Encoding",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "html-m7",
+          "title": "Layout ke HTML tags: header, footer aur article ka mel",
+          "concept": "Ek page ka layout semantic tags se banta hai: header, nav, main (article aur section ke saath), aside aur footer. CSS (flex ya grid) se inhe line mein lagate hain. HTML sirf structure deta hai, layout CSS karta hai.",
+          "example": "<body>\n  <header>Top</header>\n  <main>\n    <article>Post</article>\n    <aside>Side</aside>\n  </main>\n  <footer>Bottom</footer>\n</body>",
+          "exercises": [
+            {"type": "choice", "prompt": "Layout ka structure kaun deta hai, HTML ya CSS?", "options": ["HTML sirf structure, CSS layout", "sirf HTML", "sirf CSS", "dono nahi"], "answer": 0, "explain": "HTML structure deta hai, CSS layout banata hai."},
+            {"type": "fill", "prompt": "Post ke liye semantic tag.", "template": "<___>Post</article>", "answers": ["article"], "distractors": ["post2", "item"], "explain": "article apna content hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: footer jisme 'Bye' ho.", "expected": "<footer>Bye</footer>", "accepted": ["<footer>Bye</footer>"], "explain": "<footer>text</footer>"}
+          ]
+        },
+        {
+          "id": "html-m8",
+          "title": "URLs aur URL encoding",
+          "concept": "URL mein space aur special characters encode hote hain: space ko %20 se. Query string ?name=Ravi&age=20 mein key=value pairs hote hain, & se jude. Absolute URL poora https://... hota hai, relative sirf path jaise /about. Mailto aur tel links bhi hote hain.",
+          "example": "<a href=\"https://site.com/search?q=hello%20world\">Search</a>\n<a href=\"mailto:me@mail.com\">Mail</a>\n<a href=\"tel:+911234567890\">Call</a>",
+          "exercises": [
+            {"type": "choice", "prompt": "URL mein space ka encoding?", "options": ["%20", "+1", "&nbsp;", "_space"], "answer": 0, "explain": "space ko %20 se encode karte hain."},
+            {"type": "fill", "prompt": "Email link ka scheme.", "template": "<a href=\"___:me@mail.com\">", "answers": ["mailto"], "distractors": ["email", "mail2"], "explain": "mailto: email link ke liye hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: phone call link jo tel:+911234567890 par ho.", "expected": "<a href=\"tel:+911234567890\"></a>", "accepted": ["<a href=\"tel:+911234567890\"></a>"], "explain": "<a href=\"tel:number\"></a>"}
+          ]
+        },
+        {
+          "id": "html-m9",
+          "title": "Language codes aur hreflang",
+          "concept": "lang attribute page ki bhasha batata hai (hi, en). Kisi element ki alag bhasha ho to usi par lang lagate hain. hreflang link alternate language ke version batata hai, SEO ke liye. Language codes ISO standard hain.",
+          "example": "<html lang=\"hi\">\n<p lang=\"en\">Hello</p>\n<link rel=\"alternate\" hreflang=\"en\" href=\"/en/\">",
+          "exercises": [
+            {"type": "choice", "prompt": "Ek element ki alag bhasha batane ke liye?", "options": ["lang", "language2", "locale", "tr"], "answer": 0, "explain": "lang element par bhi lagta hai."},
+            {"type": "fill", "prompt": "Alternate language version ke liye link attribute.", "template": "<link rel=\"alternate\" ___=\"en\">", "answers": ["hreflang"], "distractors": ["lang2", "alt2"], "explain": "hreflang alternate language batata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: p jiska lang 'hi' ho.", "expected": "<p lang=\"hi\"></p>", "accepted": ["<p lang=\"hi\"></p>"], "explain": "<p lang=\"code\"></p>"}
+          ]
+        }
+      ]
+    }
+  ]
+}

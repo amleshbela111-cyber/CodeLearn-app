@@ -1,0 +1,89 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Flexbox aur Grid",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-a1",
+          "title": "Flexbox: row, column, justify aur align",
+          "concept": "display: flex parent par lagate hain. Children ek line mein (row) arrange hote hain. flex-direction: column unhe neeche-upar kar deta hai. justify-content main axis (row mein horizontal) par alignment deta hai. align-items cross axis (upar-neeche) par. gap items ke beech space deta hai.",
+          "example": ".nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 12px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Flex layout chalu karne ke liye?", "options": ["display: block", "display: flex", "float: left", "position: flex"], "answer": 1, "explain": "display: flex flexbox deta hai."},
+            {"type": "fill", "prompt": "Items ko horizontal center mein.", "template": ".row {\n  display: flex;\n  justify-content: ___;\n}", "answers": ["center"], "distractors": ["middle", "mid"], "explain": "justify-content center main axis par center karta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: flex on, phir alignment.", "lines": [".box {", "  display: flex;", "  align-items: center;", "}"], "explain": "Pehle flex on, phir alignment."},
+            {"type": "type", "prompt": "Bina dekhe likho: .wrap display flex aur gap 8px.", "expected": ".wrap {\n  display: flex;\n  gap: 8px;\n}", "accepted": [".wrap { display: flex; gap: 8px; }", ".wrap{display:flex;gap:8px;}"], "explain": "display: flex; gap: value;"}
+          ]
+        },
+        {
+          "id": "css-a2",
+          "title": "Flex-wrap, flex-grow aur align-self",
+          "concept": "flex-wrap: wrap items ko agli line par bhej deta hai jab jagah kam ho. flex-grow: 1 bachi hui jagah item mein baant deta hai. flex: 1 flex-grow ka chhota rasta hai. align-self ek single item ko align-items se alag karta hai.",
+          "example": ".gallery {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 10px;\n}\n.item {\n  flex: 1;\n}\n.special {\n  align-self: flex-end;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Items ko agli line par bhejne ke liye?", "options": ["flex-wrap: wrap", "flex-line: next", "overflow: wrap", "wrap: true"], "answer": 0, "explain": "flex-wrap: wrap line todta hai."},
+            {"type": "fill", "prompt": "Item bachi jagah ko le.", "template": "flex-___: 1;", "answers": ["grow"], "distractors": ["stretch", "expand"], "explain": "flex-grow bachi jagah baantta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: container flex, wrap, item grow.", "lines": [".box {", "  display: flex;", "  flex-wrap: wrap;", "}", ".box > div {", "  flex-grow: 1;", "}"], "explain": "Container pehle, phir child."},
+            {"type": "type", "prompt": "Bina dekhe likho: .one ka align-self center.", "expected": ".one {\n  align-self: center;\n}", "accepted": [".one { align-self: center; }", ".one{align-self:center;}"], "explain": "align-self: center; ek item ko alag karta hai."}
+          ]
+        },
+        {
+          "id": "css-a3",
+          "title": "Grid layout",
+          "concept": "display: grid rows aur columns ka grid banata hai. grid-template-columns: 1fr 1fr 1fr teen equal columns deta hai (fr ek hissa hai). repeat(3, 1fr) ka chhota tareeka hai. gap rows aur columns ke beech space deta hai.",
+          "example": ".gallery {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 10px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Grid banane ke liye display value?", "options": ["table", "grid", "matrix", "box"], "answer": 1, "explain": "display: grid CSS grid layout deta hai."},
+            {"type": "fill", "prompt": "Teen equal columns ke liye.", "template": "grid-template-columns: ___(3, 1fr);", "answers": ["repeat"], "distractors": ["times", "copy"], "explain": "repeat(3, 1fr) teen columns banata hai."},
+            {"type": "order", "prompt": "Sahi order lagao: grid on, columns, gap.", "lines": [".g {", "  display: grid;", "  grid-template-columns: 1fr 1fr;", "  gap: 8px;", "}"], "explain": "Pehle grid, phir columns, phir gap."},
+            {"type": "type", "prompt": "Bina dekhe likho: .grid ke 2 equal columns (1fr 1fr).", "expected": ".grid {\n  grid-template-columns: 1fr 1fr;\n}", "accepted": [".grid { grid-template-columns: 1fr 1fr; }", ".grid{grid-template-columns:1fr 1fr;}"], "explain": "grid-template-columns: 1fr 1fr;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Responsive, Animations aur Variables",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-a4",
+          "title": "Media queries aur responsive design",
+          "concept": "@media screen size ke hisaab se rules badalta hai. max-width: 600px matlab 600px tak ki screen. mobile-first mein base style chhoti screen ke liye likhte hain, aur min-width se bade screen ke liye badhate hain. width: 100% element ko container ke poore size ka karta hai.",
+          "example": ".box {\n  width: 50%;\n}\n@media (max-width: 600px) {\n  .box {\n    width: 100%;\n  }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Chhoti screen (600px tak) ke liye condition?", "options": ["min-width: 600px", "max-width: 600px", "size: 600px", "device: mobile"], "answer": 1, "explain": "max-width 600px tak wali screen par apply hota hai."},
+            {"type": "fill", "prompt": "Media query ka keyword.", "template": "___ (max-width: 600px) { }", "answers": ["@media"], "distractors": ["@screen", "@query"], "explain": "CSS media query @media se shuru hoti hai."},
+            {"type": "order", "prompt": "Sahi order lagao: base style, phir media query.", "lines": [".box { width: 50%; }", "@media (max-width: 600px) {", "  .box { width: 100%; }", "}"], "explain": "Base pehle, override media query mein."},
+            {"type": "type", "prompt": "Bina dekhe likho: 768px tak screen par .menu display none.", "expected": "@media (max-width: 768px) {\n  .menu {\n    display: none;\n  }\n}", "accepted": ["@media (max-width: 768px) { .menu { display: none; } }"], "explain": "@media (condition) { selector { style } }"}
+          ]
+        },
+        {
+          "id": "css-a5",
+          "title": "Transitions aur keyframe animations",
+          "concept": "transition se property badalne par smooth change hota hai: transition: background 0.3s ease. @keyframes se steps define karte hain (from, to ya %), phir animation: name 2s infinite; se chalate hain. Animation mein transform aur opacity sabse smooth chalte hain.",
+          "example": ".btn {\n  transition: background 0.3s ease;\n}\n@keyframes fade {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n.box {\n  animation: fade 1s ease-in;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Animation ke steps define karne ke liye rule?", "options": ["@steps", "@keyframes", "@animate", "@frames"], "answer": 1, "explain": "@keyframes steps batata hai."},
+            {"type": "fill", "prompt": "Animation ko infinite loop mein chalana.", "template": "animation: spin 1s ___;", "answers": ["infinite"], "distractors": ["forever2", "loop2"], "explain": "infinite animation ko repeat karta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: keyframes define, phir animation lagao.", "lines": ["@keyframes spin {", "  to { transform: rotate(360deg); }", "}", ".icon {", "  animation: spin 1s infinite;", "}"], "explain": "Pehle steps, phir use."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box par 0.5s ka opacity transition.", "expected": ".box {\n  transition: opacity 0.5s;\n}", "accepted": [".box { transition: opacity 0.5s; }", ".box{transition:opacity 0.5s;}"], "explain": "transition: property duration;"}
+          ]
+        },
+        {
+          "id": "css-a6",
+          "title": "CSS variables aur clamp",
+          "concept": "CSS variable --primary: blue; define karte hain, aur var(--primary) se use. Ek jagah badalne par poori site ka rang badal jata hai. clamp(min, preferred, max) font ya size ko screen ke hisaab se seemit rakhta hai, jaise clamp(16px, 2vw, 24px).",
+          "example": ":root {\n  --primary: #7b2ff7;\n}\n.btn {\n  background: var(--primary);\n  font-size: clamp(16px, 2vw, 24px);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "CSS variable define karne ka prefix?", "options": ["$", "--", "@", "#"], "answer": 1, "explain": "CSS custom properties -- se shuru hote hain."},
+            {"type": "fill", "prompt": "Variable ki value use karo.", "template": "color: ___(--primary);", "answers": ["var"], "distractors": ["get", "use"], "explain": "var() se variable ki value milti hai."},
+            {"type": "order", "prompt": "Sahi order lagao: variable define, phir use.", "lines": [":root {", "  --gap: 8px;", "}", ".box {", "  padding: var(--gap);", "}"], "explain": "Variable pehle define hona chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: :root mein --bg variable jo #fff ho.", "expected": ":root {\n  --bg: #fff;\n}", "accepted": [":root { --bg: #fff; }", ":root{--bg:#fff;}"], "explain": ":root { --name: value; }"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Set Operations aur Custom Iterables",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "js-p1",
+          "title": "Set ka union aur intersection",
+          "concept": "Set mein union ke liye dono sets ko spread karke naya Set banate hain: new Set([...a, ...b]). Intersection ke liye a ke items jo b mein bhi hon, filter se. Difference ke liye a ke items jo b mein na hon.",
+          "example": "const a = new Set([1, 2, 3]);\nconst b = new Set([3, 4]);\nconst union = new Set([...a, ...b]);\nconst inter = [...a].filter(x => b.has(x));",
+          "exercises": [
+            {"type": "choice", "prompt": "Dono sets ka union banane ke liye?", "options": ["new Set([...a, ...b])", "a + b", "a.merge(b)", "a.concat(b)"], "answer": 0, "explain": "Spread se dono ko ek Set mein daalte hain."},
+            {"type": "fill", "prompt": "Set mein item hai ya nahi, check karne ka method.", "template": "b.___(3)", "answers": ["has"], "distractors": ["contains", "includes2"], "explain": "Set mein has() check karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: a ka size batane wala code.", "expected": "a.size", "accepted": ["a.size"], "explain": "Set ka size property."}
+          ]
+        },
+        {
+          "id": "js-p2",
+          "title": "Custom iterable: Symbol.iterator",
+          "concept": "Koi bhi object for...of mein chal sake, iske liye [Symbol.iterator]() method dena hota hai, jo next() wala object return kare. next() {value, done} deta hai. Jab done true ho, loop ruk jaata hai.",
+          "example": "const range = {\n  from: 1, to: 3,\n  [Symbol.iterator]() {\n    let c = this.from, end = this.to;\n    return { next: () => c <= end ? { value: c++, done: false } : { done: true } };\n  }\n};\nfor (const n of range) console.log(n);",
+          "exercises": [
+            {"type": "choice", "prompt": "Custom iterable ka key kya hai?", "options": ["Symbol.iterator", "Symbol.loop", "iterate()", "@@each"], "answer": 0, "explain": "Symbol.iterator method for...of ke liye zaroori hai."},
+            {"type": "fill", "prompt": "Iterator ka result jab khatam ho.", "template": "return { ___: true };", "answers": ["done"], "distractors": ["end", "stop"], "explain": "done: true loop rokta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: object obj ka iterator method ka naam likhna.", "expected": "[Symbol.iterator]()", "accepted": ["[Symbol.iterator]()"], "explain": "[Symbol.iterator]() { ... }"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Classes Advanced",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-p3",
+          "title": "Static members",
+          "concept": "static keyword se method ya property class par hoti hai, object par nahi. Static method ko class ke naam se call karte hain: MathUtil.square(3). Object se call karoge to error aayega.",
+          "example": "class MathUtil {\n  static square(n) {\n    return n * n;\n  }\n}\nconsole.log(MathUtil.square(4));",
+          "exercises": [
+            {"type": "choice", "prompt": "Method class par ho, object par nahi, iske liye?", "options": ["static", "public", "global", "shared"], "answer": 0, "explain": "static class level ka member hai."},
+            {"type": "fill", "prompt": "Static method ko class ke naam se call karna.", "template": "MathUtil.___(3)", "answers": ["square"], "distractors": ["Square2", "sq"], "explain": "static method class se call hota hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: class A mein static method hi jo 'hi' return kare.", "expected": "class A {\n  static hi() { return 'hi'; }\n}", "accepted": ["class A { static hi() { return 'hi'; } }", "class A {static hi(){return 'hi';}}"], "explain": "static methodName() { }"}
+          ]
+        },
+        {
+          "id": "js-p4",
+          "title": "Inheritance aur super",
+          "concept": "extends se child class parent se features leti hai. Child ke constructor mein pehle super() call karna zaroori hai. super.method() parent ka method chalata hai. Method override karne ke liye child mein same naam ka method likhte hain.",
+          "example": "class Animal {\n  speak() { return 'sound'; }\n}\nclass Dog extends Animal {\n  speak() { return 'Bhau ' + super.speak(); }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Child class parent se kaise judti hai?", "options": ["extends", "inherits", "from", "subclass"], "answer": 0, "explain": "extends inheritance deta hai."},
+            {"type": "fill", "prompt": "Child constructor mein parent constructor call karna.", "template": "constructor() { ___(); }", "answers": ["super"], "distractors": ["parent", "base2"], "explain": "super() parent constructor chalata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: class Cat jo Animal ko extend kare.", "expected": "class Cat extends Animal {}", "accepted": ["class Cat extends Animal {}", "class Cat extends Animal { }"], "explain": "class Child extends Parent {}"}
+          ]
+        },
+        {
+          "id": "js-p5",
+          "title": "Private fields aur instanceof",
+          "concept": "# se private field banta hai: #balance. Ye class ke bahar access nahi hota. obj instanceof Class check karta hai ki object us class ka hai ya nahi.",
+          "example": "class Account {\n  #balance = 0;\n  deposit(x) { this.#balance += x; }\n  get balance() { return this.#balance; }\n}\nconst a = new Account();\nconsole.log(a instanceof Account);",
+          "exercises": [
+            {"type": "choice", "prompt": "Private field ka prefix?", "options": ["_", "#", "$", "private "], "answer": 1, "explain": "# private field banata hai."},
+            {"type": "fill", "prompt": "Object kis class ka hai, check karne ka operator.", "template": "obj ___ Account", "answers": ["instanceof"], "distractors": ["isof", "typeof2"], "explain": "instanceof class check karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: class mein private field #count jiska default 0 ho.", "expected": "#count = 0;", "accepted": ["#count = 0;"], "explain": "#name = value;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Async Errors aur Async Iterators",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-p6",
+          "title": "Async error handling: catch aur finally",
+          "concept": "Promise mein error .catch() se pakda jaata hai. .finally() har haal mein chalta hai, success ya fail. async function mein try/catch/finally bhi use hota hai. Bina catch ke unhandled rejection ek warning deta hai.",
+          "example": "fetch('/api')\n  .then(r => r.json())\n  .catch(err => console.log('Error', err))\n  .finally(() => console.log('Done'));",
+          "exercises": [
+            {"type": "choice", "prompt": "Promise ka error pakadne ka method?", "options": [".catch()", ".error()", ".fail()", ".onerror()"], "answer": 0, "explain": ".catch() error pakadta hai."},
+            {"type": "fill", "prompt": "Har haal mein chalne wala block.", "template": "promise.___(() => console.log('end'));", "answers": ["finally"], "distractors": ["always", "end2"], "explain": ".finally() har haal mein chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: promise p ka error catch karke console mein 'fail' print.", "expected": "p.catch(() => console.log('fail'));", "accepted": ["p.catch(() => console.log('fail'));", "p.catch(()=>console.log('fail'));"], "explain": "p.catch(() => ...);"}
+          ]
+        },
+        {
+          "id": "js-p7",
+          "title": "for await...of aur async iterators",
+          "concept": "for await...of async values par loop karta hai, jaise paginated data ya stream. async function* async generator banata hai, jisme yield se value deta hai. Har value ko await kiya jaata hai.",
+          "example": "async function* nums() {\n  yield 1;\n  yield 2;\n}\n(async () => {\n  for await (const n of nums()) console.log(n);\n})();",
+          "exercises": [
+            {"type": "choice", "prompt": "Async values par loop ke liye?", "options": ["for await...of", "for...async", "while await", "foreach async"], "answer": 0, "explain": "for await...of async iterable par chalta hai."},
+            {"type": "fill", "prompt": "Async generator banane ke liye keyword.", "template": "___ function* gen() {}", "answers": ["async"], "distractors": ["await", "promise"], "explain": "async function* async generator hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: yield se value 5 dene wala generator line.", "expected": "yield 5;", "accepted": ["yield 5;"], "explain": "yield value;"}
+          ]
+        },
+        {
+          "id": "js-p8",
+          "title": "Canvas gradients aur text",
+          "concept": "ctx.createLinearGradient(x0, y0, x1, y1) se gradient banta hai, addColorStop(pos, color) se rang. ctx.fillText(text, x, y) text likhta hai. ctx.font 'size family' set karta hai. ctx.strokeRect rectangle ka border banata hai.",
+          "example": "const g = ctx.createLinearGradient(0, 0, 200, 0);\ng.addColorStop(0, 'red');\ng.addColorStop(1, 'blue');\nctx.fillStyle = g;\nctx.font = '24px Arial';\nctx.fillText('Hi', 10, 40);",
+          "exercises": [
+            {"type": "choice", "prompt": "Canvas par text likhne ka method?", "options": ["fillText", "writeText", "drawText2", "text()"], "answer": 0, "explain": "fillText(text, x, y)."},
+            {"type": "fill", "prompt": "Gradient mein rang ka point jodne ka method.", "template": "g.___(0, 'red');", "answers": ["addColorStop"], "distractors": ["addColor", "setStop2"], "explain": "addColorStop(position, color)."},
+            {"type": "type", "prompt": "Bina dekhe likho: ctx ka font 16px sans-serif.", "expected": "ctx.font = '16px sans-serif';", "accepted": ["ctx.font = '16px sans-serif';", "ctx.font = \"16px sans-serif\";"], "explain": "ctx.font = 'size family';"}
+          ]
+        },
+        {
+          "id": "js-p9",
+          "title": "Performance: debounce, throttle aur requestAnimationFrame",
+          "concept": "Debounce: function tabhi chale jab user ruk jaaye (search box). Throttle: function ek fixed gap mein ek baar chale (scroll). requestAnimationFrame(fn) animation frame se pehle chalta hai, smooth animation ke liye. cancelAnimationFrame se roka jaata hai.",
+          "example": "function debounce(fn, ms) {\n  let t;\n  return (...a) => {\n    clearTimeout(t);\n    t = setTimeout(() => fn(...a), ms);\n  };\n}\nfunction loop() {\n  requestAnimationFrame(loop);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "User ruk jaane ke baad hi function chalana, kaun sa technique?", "options": ["debounce", "throttle", "memo", "curry"], "answer": 0, "explain": "debounce ruk jaane par chalata hai."},
+            {"type": "fill", "prompt": "Smooth animation frame ke liye function.", "template": "___(loop);", "answers": ["requestAnimationFrame"], "distractors": ["animateFrame", "nextFrame2"], "explain": "requestAnimationFrame browser ke frame ke saath chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: debounce mein timer clear karne ka code.", "expected": "clearTimeout(t);", "accepted": ["clearTimeout(t);"], "explain": "clearTimeout(timerId);"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Arrays aur Array Methods",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-i1",
+          "title": "Array basics: push, pop, index, length",
+          "concept": "Array ek ordered list hai: [1, 2, 3]. Index 0 se shuru. arr.length items ki ginti. push() end mein jodta hai, pop() end se nikalta hai, shift() shuru se nikalta hai, unshift() shuru mein jodta hai. Ye sab original array ko badal dete hain.",
+          "example": "const fruits = [\"apple\", \"mango\"];\nfruits.push(\"banana\");\nfruits.pop();\nconsole.log(fruits[0], fruits.length);",
+          "exercises": [
+            {"type": "choice", "prompt": "Array ke end se item nikalne wala method?", "options": ["shift()", "pop()", "push()", "slice()"], "answer": 1, "explain": "pop() end se remove karta hai."},
+            {"type": "fill", "prompt": "Array ka shuru mein naya item jodo.", "template": "nums.___(0);", "answers": ["unshift"], "distractors": ["push", "shift"], "explain": "unshift() shuru mein jodta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: array banao, end mein item jodo, phir length print karo.", "lines": ["const a = [1, 2];", "a.push(3);", "console.log(a.length);"], "explain": "Array pehle, change phir print."},
+            {"type": "type", "prompt": "Bina dekhe likho: array colors jisme \"red\" ho.", "expected": "const colors = [\"red\"];", "accepted": ["const colors = [\"red\"];", "const colors = ['red'];"], "explain": "const naam = [items];"}
+          ]
+        },
+        {
+          "id": "js-i2",
+          "title": "map, filter aur reduce",
+          "concept": "map() har item ko badal kar nayi array deta hai. filter() sirf condition sach wale items rakhta hai. reduce() sabko ek value mein jodta hai (sum, count). Ye teeno original array ko nahi badalte, naya result dete hain.",
+          "example": "const nums = [1, 2, 3, 4];\nconst doubled = nums.map(n => n * 2);\nconst evens = nums.filter(n => n % 2 === 0);\nconst sum = nums.reduce((acc, n) => acc + n, 0);\nconsole.log(doubled, evens, sum);",
+          "exercises": [
+            {"type": "choice", "prompt": "Sabka total (sum) nikalne ke liye best method?", "options": ["map", "filter", "reduce", "forEach"], "answer": 2, "explain": "reduce() ek final value deta hai."},
+            {"type": "fill", "prompt": "Sirf 5 se bade numbers rakho.", "template": "const big = nums.___(n => n > 5);", "answers": ["filter"], "distractors": ["map", "find2"], "explain": "filter() condition ke hisaab se rakhta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: array, map se double, phir print.", "lines": ["const a = [1, 2];", "const b = a.map(x => x * 2);", "console.log(b);"], "explain": "Pehle array, phir transform, phir print."},
+            {"type": "type", "prompt": "Bina dekhe likho: nums ke har number ka square ek naye array sq mein.", "expected": "const sq = nums.map(n => n * n);", "accepted": ["const sq = nums.map(n => n * n);", "const sq = nums.map((n) => n * n);"], "explain": "const naya = arr.map(x => ...);"}
+          ]
+        },
+        {
+          "id": "js-i3",
+          "title": "find, includes, sort aur spread",
+          "concept": "find() pehla match item deta hai. includes() check karta hai value hai ya nahi. sort() array ko badalta hai, aur numbers ke liye (a, b) => a - b dena zaroori hai, warna string ki tarah sort hota hai. Spread ... array ko kholta hai: [...a, 4].",
+          "example": "const n = [10, 2, 5];\nn.sort((a, b) => a - b);\nconsole.log(n);\nconsole.log(n.includes(5));\nconst more = [...n, 99];",
+          "exercises": [
+            {"type": "choice", "prompt": "Numbers ko chhote se bade sort karne ke liye?", "options": ["sort()", "sort((a,b) => a - b)", "reverse()", "sort((a,b) => b)"], "answer": 1, "explain": "a - b numbers ko sahi order mein lagata hai."},
+            {"type": "fill", "prompt": "Array mein value hai ya nahi, true/false.", "template": "arr.___(5)", "answers": ["includes"], "distractors": ["has", "contain"], "explain": "includes() true ya false deta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: array banao, spread se nayi array banao, print.", "lines": ["const a = [1, 2];", "const b = [...a, 3];", "console.log(b);"], "explain": "Spread naya array banata hai, purana change nahi hota."},
+            {"type": "type", "prompt": "Bina dekhe likho: array arr ko spread karke usme 7 jodne wali nayi array c.", "expected": "const c = [...arr, 7];", "accepted": ["const c = [...arr, 7];"], "explain": "const naya = [...arr, value];"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Objects, Destructuring aur DOM",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-i4",
+          "title": "Objects aur destructuring",
+          "concept": "Object ki values ko seedha variables mein nikalne ko destructuring kehte hain: const { name, age } = user; key ka naam wahi hona chahiye. Object ka shorthand: { name } matlab { name: name }. delete obj.key se key hatati hai.",
+          "example": "const user = { name: \"Ravi\", age: 20 };\nconst { name, age } = user;\nconsole.log(name, age);\nconst city = \"Pune\";\nconst place = { city };",
+          "exercises": [
+            {"type": "choice", "prompt": "const { name } = user; mein name kya hai?", "options": ["user ka poora object", "user.name ki value", "ek naya object", "error"], "answer": 1, "explain": "Destructuring se key ki value nikalti hai."},
+            {"type": "fill", "prompt": "Object se 'age' nikalo.", "template": "const { ___ } = user;", "answers": ["age"], "distractors": ["user", "\"age\""], "explain": "Key ka naam curly braces mein."},
+            {"type": "order", "prompt": "Sahi order lagao: object banao, destructure karo, print karo.", "lines": ["const p = { x: 1, y: 2 };", "const { x } = p;", "console.log(x);"], "explain": "Object pehle, phir destructuring, phir print."},
+            {"type": "type", "prompt": "Bina dekhe likho: user object se 'name' destructure karo.", "expected": "const { name } = user;", "accepted": ["const { name } = user;", "const {name}=user;"], "explain": "const { key } = obj;"}
+          ]
+        },
+        {
+          "id": "js-i5",
+          "title": "DOM: element pakadna aur badalna",
+          "concept": "DOM (Document Object Model) HTML ko JavaScript se badalne ka tareeka hai. document.getElementById(\"id\") element deta hai. element.textContent se text badalte hain, element.style.color se rang. querySelector(\".class\") CSS jaisa selector deta hai.",
+          "example": "const title = document.getElementById(\"title\");\ntitle.textContent = \"Naya Title\";\ntitle.style.color = \"red\";",
+          "exercises": [
+            {"type": "choice", "prompt": "id se element pakadne ka method?", "options": ["getElement()", "getElementById()", "findId()", "selectId()"], "answer": 1, "explain": "getElementById(\"id\") element deta hai."},
+            {"type": "fill", "prompt": "Element ka text badlo.", "template": "el.___ = \"Hi\";", "answers": ["textContent"], "distractors": ["text", "innerName"], "explain": "textContent se text badalte hain."},
+            {"type": "order", "prompt": "Sahi order lagao: element pakdo, phir text badlo.", "lines": ["const b = document.querySelector(\".btn\");", "b.textContent = \"Click\";"], "explain": "Pehle element milega, tabhi badal sakte ho."},
+            {"type": "type", "prompt": "Bina dekhe likho: element jiska id \"box\" hai, use const box mein lo.", "expected": "const box = document.getElementById(\"box\");", "accepted": ["const box = document.getElementById(\"box\");", "const box = document.getElementById('box');"], "explain": "const naam = document.getElementById(\"id\");"}
+          ]
+        },
+        {
+          "id": "js-i6",
+          "title": "Events: click aur addEventListener",
+          "concept": "Event tab hota hai jab user kuch karta hai (click, input, submit). addEventListener(\"click\", function) se action jodte hain. Function ke andar event object milta hai, jisse event.target se element pata chalta hai. Event ka naam string mein hota hai.",
+          "example": "const btn = document.getElementById(\"btn\");\nbtn.addEventListener(\"click\", () => {\n  console.log(\"Clicked!\");\n});",
+          "exercises": [
+            {"type": "choice", "prompt": "Click par function chalane ka sahi method?", "options": ["onClick()", "addEventListener(\"click\", fn)", "click(fn)", "listen(fn)"], "answer": 1, "explain": "addEventListener event ke naam aur function ke saath."},
+            {"type": "fill", "prompt": "Event ka naam string mein bharo.", "template": "btn.addEventListener(___, () => {});", "answers": ["\"click\""], "distractors": ["click", "onclick"], "explain": "Event ka naam quotes mein string hota hai."},
+            {"type": "order", "prompt": "Sahi order lagao: button pakdo, event jodo, click par message.", "lines": ["const b = document.getElementById(\"b\");", "b.addEventListener(\"click\", () => {", "  console.log(\"hi\");", "});"], "explain": "Element pehle, event listener uske baad."},
+            {"type": "type", "prompt": "Bina dekhe likho: button btn par click hone par \"Ok\" print karo.", "expected": "btn.addEventListener(\"click\", () => {\n  console.log(\"Ok\");\n});", "accepted": ["btn.addEventListener(\"click\", () => { console.log(\"Ok\"); });"], "explain": "element.addEventListener(\"click\", () => { ... });"}
+          ]
+        }
+      ]
+    }
+  ]
+}

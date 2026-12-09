@@ -1,0 +1,89 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Output, Variables aur Data Types",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "js-b1",
+          "title": "console.log aur variables (let, const, var)",
+          "concept": "console.log() browser ke console (ya Node) mein value dikhata hai. Variable banane ke teen tareeke hain: let (badal sakte hain), const (ek baar set, badal nahi sakte), var (purana tareeka, aaj kal kam use hota hai). Har statement ke end mein ; lagana achha practice hai. Naam mein letters, numbers, $ aur _ chalte hain, number se shuru nahi.",
+          "example": "let score = 10;\nscore = 20;\nconst PI = 3.14;\nconsole.log(score, PI);",
+          "exercises": [
+            {"type": "choice", "prompt": "Value jo badli nahi jaani chahiye, uske liye keyword?", "options": ["let", "var", "const", "static"], "answer": 2, "explain": "const se banaya variable reassign nahi ho sakta."},
+            {"type": "fill", "prompt": "count ko 0 se shuru karo, aur badalne do.", "template": "___ count = 0;", "answers": ["let"], "distractors": ["const", "int"], "explain": "let badalne wale variable ke liye hai."},
+            {"type": "order", "prompt": "Sahi order lagao: pehle variable banao, phir console.log karo.", "lines": ["let name = \"Asha\";", "console.log(name);"], "explain": "Variable pehle declare hona chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: const naam ka variable \"Ravi\" ke saath.", "expected": "const naam = \"Ravi\";", "accepted": ["const naam = \"Ravi\";", "const naam = 'Ravi';", "const naam = \"Ravi\""], "explain": "const naam = value;"}
+          ]
+        },
+        {
+          "id": "js-b2",
+          "title": "Data types aur typeof",
+          "concept": "JavaScript mein main types: number (5, 3.14), string (\"hi\"), boolean (true/false), undefined (value set nahi), null (jaan-bujh kar khaali), aur object. typeof se type pata chalta hai. typeof null ka result 'object' aata hai, ye ek purana bug hai jo aaj bhi hai.",
+          "example": "console.log(typeof 42);\nconsole.log(typeof \"hi\");\nconsole.log(typeof true);\nlet x;\nconsole.log(typeof x);",
+          "exercises": [
+            {"type": "choice", "prompt": "typeof 3.14 ka result?", "options": ["int", "float", "number", "decimal"], "answer": 2, "explain": "JavaScript mein sab numbers 'number' type ke hote hain."},
+            {"type": "fill", "prompt": "Text ka type check karo.", "template": "console.log(typeof ___);", "answers": ["\"hi\""], "distractors": ["hi", "text"], "explain": "String quotes mein likhte hain."},
+            {"type": "order", "prompt": "Sahi order lagao: variable banao, phir uska type print karo.", "lines": ["let ok = true;", "console.log(typeof ok);"], "explain": "Pehle value, phir typeof."},
+            {"type": "type", "prompt": "Bina dekhe likho: typeof ka use karke null ka type print karo.", "expected": "console.log(typeof null);", "accepted": ["console.log(typeof null);", "console.log(typeof null)"], "explain": "console.log(typeof value);"}
+          ]
+        },
+        {
+          "id": "js-b3",
+          "title": "Operators aur template strings",
+          "concept": "Arithmetic: + - * / % **. Assignment += -= etc. String jodne ke liye + ya template literal `Hi ${name}` (backticks). % baaki deta hai. Division hamesha decimal de sakta hai (7 / 2 = 3.5).",
+          "example": "let a = 7;\nlet b = 2;\nconsole.log(a / b, a % b, a ** b);\nlet name = \"Ravi\";\nconsole.log(`Hi ${name}`);",
+          "exercises": [
+            {"type": "choice", "prompt": "7 % 2 ka result?", "options": ["3.5", "3", "1", "2"], "answer": 2, "explain": "% baaki (remainder) deta hai, 7 - 6 = 1."},
+            {"type": "fill", "prompt": "Template literal se 'Hi Asha' banao.", "template": "`Hi ${___}`", "answers": ["name"], "distractors": ["\"name\"", "Name"], "explain": "${variable} value daalta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: x banao, phir x ko 5 se badhao, phir print.", "lines": ["let x = 1;", "x += 5;", "console.log(x);"], "explain": "+= value badhata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: 2 ka 3 ghaat (power) print karo.", "expected": "console.log(2 ** 3);", "accepted": ["console.log(2 ** 3);", "console.log(2**3);"], "explain": "** power hai."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conditions, Loops aur Functions",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "js-b4",
+          "title": "if, else if aur === vs ==",
+          "concept": "if condition check karta hai, else if aur else se aur options. === value aur type dono check karta hai (5 === \"5\" false hai). == type convert karke check karta hai (5 == \"5\" true hai), isliye === behtar hai. Logical: && (aur), || (ya), ! (ulta).",
+          "example": "let age = 18;\nif (age >= 18 && age < 60) {\n  console.log(\"Adult\");\n} else if (age >= 60) {\n  console.log(\"Senior\");\n} else {\n  console.log(\"Minor\");\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "5 === \"5\" ka result?", "options": ["true", "false", "error", "5"], "answer": 1, "explain": "=== type bhi check karta hai, number aur string alag hain."},
+            {"type": "fill", "prompt": "Dono conditions sach hon to, ke liye operator.", "template": "if (a > 0 ___ b > 0) { }", "answers": ["&&"], "distractors": ["||", "=="], "explain": "&& dono sach hone par true deta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: if, else if, else.", "lines": ["if (n > 10) {", "  console.log(\"big\");", "} else if (n > 5) {", "  console.log(\"mid\");", "} else {", "  console.log(\"small\");", "}"], "explain": "if pehle, else if beech mein, else aakhir mein."},
+            {"type": "type", "prompt": "Bina dekhe likho: agar x 0 ke barabar ho (strict), \"Zero\" print karo.", "expected": "if (x === 0) {\n  console.log(\"Zero\");\n}", "accepted": ["if (x === 0) { console.log(\"Zero\"); }", "if(x===0){console.log(\"Zero\");}"], "explain": "if (x === 0) { ... }"}
+          ]
+        },
+        {
+          "id": "js-b5",
+          "title": "for, while aur break/continue",
+          "concept": "for (let i = 0; i < n; i++) mein teen parts hain: shuru, condition, aur har round ke baad badhna. while condition sach hone tak chalta hai. break loop rokta hai, continue us round ko chhod deta hai. i++ ka matlab i ko 1 se badhana.",
+          "example": "for (let i = 1; i <= 5; i++) {\n  if (i === 3) continue;\n  if (i === 5) break;\n  console.log(i);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "for loop mein i < 3 hone par i kin values par chalega?", "options": ["1, 2, 3", "0, 1, 2", "0, 1, 2, 3", "3, 2, 1"], "answer": 1, "explain": "i 0 se shuru, 3 par ruk jaata hai."},
+            {"type": "fill", "prompt": "Loop ko 1 se 10 tak chalao.", "template": "for (let i = 1; i ___ 10; i++) { }", "answers": ["<="], "distractors": ["=>", "=="], "explain": "10 bhi shamil karne ke liye <=."},
+            {"type": "order", "prompt": "Sahi order lagao: counter, while loop, print aur badhana.", "lines": ["let n = 0;", "while (n < 3) {", "  console.log(n);", "  n++;", "}"], "explain": "Variable pehle, loop, andar print aur badhana."},
+            {"type": "type", "prompt": "Bina dekhe likho: 0 se 4 tak i ka for loop, body khaali.", "expected": "for (let i = 0; i < 5; i++) { }", "accepted": ["for (let i = 0; i < 5; i++) {}", "for(let i=0;i<5;i++){}"], "explain": "for (let i = 0; i < 5; i++)"}
+          ]
+        },
+        {
+          "id": "js-b6",
+          "title": "Functions aur arrow functions",
+          "concept": "function naam(a, b) { return a + b; } ek function hai. return value wapas deta hai, bina return ke undefined. Arrow function chhota tareeka hai: const add = (a, b) => a + b; (ek line mein return). Parameters mein default value bhi de sakte hain: function hi(name = \"Dost\").",
+          "example": "function greet(name = \"Dost\") {\n  return \"Hi \" + name;\n}\nconst square = n => n * n;\nconsole.log(greet(), square(4));",
+          "exercises": [
+            {"type": "choice", "prompt": "Bina return wale function ka value kya hoti hai?", "options": ["null", "0", "undefined", "error"], "answer": 2, "explain": "Bina return ke undefined milta hai."},
+            {"type": "fill", "prompt": "Function se value wapas karo.", "template": "function double(n) {\n  ___ n * 2;\n}", "answers": ["return"], "distractors": ["print", "give"], "explain": "return value bhejta hai."},
+            {"type": "order", "prompt": "Sahi order lagao: function define, call karke print.", "lines": ["function hi() {", "  return \"Hi\";", "}", "console.log(hi());"], "explain": "Function pehle define hona chahiye."},
+            {"type": "type", "prompt": "Bina dekhe likho: arrow function triple jo n ka teen guna return kare.", "expected": "const triple = n => n * 3;", "accepted": ["const triple = n => n * 3;", "const triple = (n) => n * 3;"], "explain": "const naam = n => expression;"}
+          ]
+        }
+      ]
+    }
+  ]
+}

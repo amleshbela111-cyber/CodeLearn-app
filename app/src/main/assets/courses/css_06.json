@@ -1,0 +1,122 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Borders, Outline aur Margin",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "css-j1",
+          "title": "Border style, width aur sides",
+          "concept": "border-style solid, dashed, dotted, double batata hai. border-width px mein size deta hai. border-color rang. Shorthand border: 1px solid red. Alag side ke liye border-top, border-bottom, border-left, border-right. Style zaroori hai, bina style ke border dikhta nahi.",
+          "example": ".box {\n  border-style: dashed;\n  border-width: 2px;\n  border-color: teal;\n}\n.line {\n  border-bottom: 1px solid #ccc;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Bina style ke border dikhta hai?", "options": ["haan, hamesha", "nahi, style zaroori hai", "sirf color se", "sirf width se"], "answer": 1, "explain": "border-style 'none' default hai, isliye style likhna zaroori hai."},
+            {"type": "fill", "prompt": "Sirf neeche ka border lagane ke liye property.", "template": "___-bottom: 1px solid #000;", "answers": ["border"], "distractors": ["line", "under"], "explain": "border-bottom sirf neeche ki side par border deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .card par 2px dotted red ka border shorthand.", "expected": ".card {\n  border: 2px dotted red;\n}", "accepted": [".card { border: 2px dotted red; }", ".card{border:2px dotted red;}"], "explain": "border: width style color;"}
+          ]
+        },
+        {
+          "id": "css-j2",
+          "title": "Outline aur outline-offset",
+          "concept": "outline box ke bahar ek line banata hai, ye layout mein jagah nahi leta. outline-offset outline aur element ke beech gap deta hai. Focus ke liye outline hatana accessibility ke liye bura hai, isliye hatao nahi, badlo.",
+          "example": "button:focus {\n  outline: 2px solid blue;\n  outline-offset: 3px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Outline layout mein jagah leta hai?", "options": ["haan", "nahi, bahar hota hai", "sirf inline mein", "sirf block mein"], "answer": 1, "explain": "outline box se bahar hota hai aur jagah nahi leta."},
+            {"type": "fill", "prompt": "Outline aur element ke beech gap dene wali property.", "template": "outline-___: 4px;", "answers": ["offset"], "distractors": ["gap", "space"], "explain": "outline-offset gap deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: input:focus par outline 2px solid orange.", "expected": "input:focus {\n  outline: 2px solid orange;\n}", "accepted": ["input:focus { outline: 2px solid orange; }", "input:focus{outline:2px solid orange;}"], "explain": "outline: width style color;"}
+          ]
+        },
+        {
+          "id": "css-j3",
+          "title": "Margin collapse aur margin shorthand",
+          "concept": "margin shorthand: margin: 10px (chaaron), margin: 10px 20px (upar-neeche, left-right), margin: 1px 2px 3px 4px (upar, right, neeche, left). Do block elements ke vertical margin aapas mein mil kar bade wale ke barabar ho jaate hain, ise margin collapse kehte hain.",
+          "example": "p {\n  margin: 10px 20px;\n}\n/* do p ke beech 10px aur 20px ho to 20px hi milega */",
+          "exercises": [
+            {"type": "choice", "prompt": "margin: 10px 20px; mein 20px kis side par hai?", "options": ["upar-neeche", "left-right", "sirf upar", "sirf neeche"], "answer": 1, "explain": "do values mein: upar-neeche, phir left-right."},
+            {"type": "fill", "prompt": "Vertical margins ke mil kar bade ek ban jaane ko kya kehte hain?", "template": "___ collapse", "answers": ["Margin"], "distractors": ["Padding", "Border"], "explain": "Margin collapse vertical margins ko merge karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box ke chaaron taraf 5px margin.", "expected": ".box {\n  margin: 5px;\n}", "accepted": [".box { margin: 5px; }", ".box{margin:5px;}"], "explain": "margin: value;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Float, Inline-block aur Alignment",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-j4",
+          "title": "Float aur clearfix",
+          "concept": "float: left ya right element ko ek taraf le jaata hai, aur text uske chaaron taraf lipat jaata hai. clear: both float ke neeche ka content ko aage le jaata hai. Purane layouts mein float use hota tha, aaj flexbox ya grid behtar hai.",
+          "example": ".photo {\n  float: left;\n  margin-right: 10px;\n}\n.container::after {\n  content: \"\";\n  display: table;\n  clear: both;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Element ko left mein le jaane ke liye?", "options": ["align: left", "float: left", "position: left", "side: left"], "answer": 1, "explain": "float: left element ko left mein karta hai."},
+            {"type": "fill", "prompt": "Float ke neeche ka content aage laane ke liye.", "template": "clear: ___;", "answers": ["both"], "distractors": ["all", "float"], "explain": "clear: both float ko clear karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .img float right wala.", "expected": ".img {\n  float: right;\n}", "accepted": [".img { float: right; }", ".img{float:right;}"], "explain": "float: right;"}
+          ]
+        },
+        {
+          "id": "css-j5",
+          "title": "Vertical align aur center alignment",
+          "concept": "Block element ko horizontal center karne ke liye margin: 0 auto (width ke saath). Inline element ke liye text-align: center parent par. Vertical center ke liye flexbox ka align-items: center sabse aasan hai. vertical-align inline-block aur table cells mein kaam karta hai.",
+          "example": ".box {\n  width: 300px;\n  margin: 0 auto;\n}\n.wrap {\n  display: flex;\n  align-items: center;\n  height: 200px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Block element ko horizontal center karne ke liye margin?", "options": ["margin: 0 auto", "margin: center", "margin: 0 center", "margin: auto 0"], "answer": 0, "explain": "margin: 0 auto width ke saath center karta hai."},
+            {"type": "fill", "prompt": "Flex container mein vertical center.", "template": "align-items: ___;", "answers": ["center"], "distractors": ["middle", "mid"], "explain": "align-items: center cross axis par center karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box ko 200px width aur auto margin se center karo.", "expected": ".box {\n  width: 200px;\n  margin: 0 auto;\n}", "accepted": [".box { width: 200px; margin: 0 auto; }", ".box{width:200px;margin:0 auto;}"], "explain": "width ke saath margin: 0 auto;"}
+          ]
+        },
+        {
+          "id": "css-j6",
+          "title": "Display: inline-block, visibility aur opacity",
+          "concept": "visibility: hidden element ko chhupata hai par jagah rakhta hai. display: none chhupata bhi hai aur jagah bhi hataata hai. opacity: 0 bhi chhupata hai, aur click events chalte rehte hain. inline-block ek line mein rehta hai par width/height bhi lagti hai.",
+          "example": ".a {\n  visibility: hidden;\n}\n.b {\n  display: inline-block;\n  width: 100px;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Chhupata hai par jagah rakhta hai?", "options": ["display: none", "visibility: hidden", "remove", "hide: all"], "answer": 1, "explain": "visibility: hidden jagah rakhta hai."},
+            {"type": "fill", "prompt": "Element ko line mein rakhte hue width/height dene ke liye.", "template": "display: inline-___;", "answers": ["block"], "distractors": ["flex2", "row"], "explain": "inline-block dono deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .ghost ka visibility hidden.", "expected": ".ghost {\n  visibility: hidden;\n}", "accepted": [".ghost { visibility: hidden; }", ".ghost{visibility:hidden;}"], "explain": "visibility: hidden;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gradients, Pseudo-elements aur Transform",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-j7",
+          "title": "Linear aur radial gradients",
+          "concept": "linear-gradient(direction, color1, color2) rang ka halka badlaav deta hai. direction: to right, 90deg. radial-gradient(circle, red, blue) center se bahar ki taraf. conic-gradient rang ko pie ki tarah ghumata hai. Gradient background-image mein lagta hai.",
+          "example": ".hero {\n  background: linear-gradient(to right, #7b2ff7, #00d4ff);\n}\n.dot {\n  background: radial-gradient(circle, white, black);\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Center se bahar wala gradient?", "options": ["linear-gradient", "radial-gradient", "conic-gradient2", "box-gradient"], "answer": 1, "explain": "radial-gradient center se bahar jaata hai."},
+            {"type": "fill", "prompt": "Left se right gradient ke liye direction.", "template": "linear-gradient(to ___, red, blue)", "answers": ["right"], "distractors": ["side", "east2"], "explain": "to right left se right ki taraf."},
+            {"type": "type", "prompt": "Bina dekhe likho: .bg par background linear-gradient red se blue (90deg).", "expected": ".bg {\n  background: linear-gradient(90deg, red, blue);\n}", "accepted": [".bg { background: linear-gradient(90deg, red, blue); }", ".bg{background:linear-gradient(90deg,red,blue);}"], "explain": "linear-gradient(angle, color, color);"}
+          ]
+        },
+        {
+          "id": "css-j8",
+          "title": "::before aur ::after pseudo-elements",
+          "concept": "::before element ke andar pehle aur ::after aakhri mein virtual content jodta hai. content property ke bina ye dikhte nahi. content: \"\" khaali box banata hai, jise decoration ke liye use karte hain. Ye HTML mein kuch nahi jodta.",
+          "example": ".badge::before {\n  content: \"★ \";\n  color: gold;\n}\n.box::after {\n  content: \"\";\n  display: block;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Pseudo-element ke bina kya zaroori hai?", "options": ["color", "content", "width", "float"], "answer": 1, "explain": "content ke bina ::before/::after nahi dikhte."},
+            {"type": "fill", "prompt": "Element ke baad content jodne wala pseudo-element.", "template": ".box::___ { content: \"!\"; }", "answers": ["after"], "distractors": ["later", "end"], "explain": "::after aakhir mein jodta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .tag ke pehle content \"#\" wala ::before.", "expected": ".tag::before {\n  content: \"#\";\n}", "accepted": [".tag::before { content: \"#\"; }", ".tag::before{content:\"#\";}"], "explain": ".class::before { content: \"#\"; }"}
+          ]
+        },
+        {
+          "id": "css-j9",
+          "title": "2D transform aur transform-origin",
+          "concept": "transform: rotate(45deg) ghumata hai, scale(1.2) bada karta hai, translate(10px, 20px) hilata hai, skew(10deg) tirchha karta hai. transform-origin wo point hai jiske around transform hota hai, default center. Ek se zyada transform space se likhte hain.",
+          "example": ".icon {\n  transform: rotate(45deg) scale(1.2);\n  transform-origin: top left;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Element ko tirchha (skew) karne wala function?", "options": ["slant()", "skew()", "tilt()", "bend()"], "answer": 1, "explain": "skew() tirchha karta hai."},
+            {"type": "fill", "prompt": "Transform ka center point badalne ke liye property.", "template": "transform-___: left top;", "answers": ["origin"], "distractors": ["center", "pivot2"], "explain": "transform-origin pivot point deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box ko 30 degree rotate karo.", "expected": ".box {\n  transform: rotate(30deg);\n}", "accepted": [".box { transform: rotate(30deg); }", ".box{transform:rotate(30deg);}"], "explain": "transform: rotate(angle);"}
+          ]
+        }
+      ]
+    }
+  ]
+}

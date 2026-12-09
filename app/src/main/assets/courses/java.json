@@ -1,0 +1,100 @@
+{
+  "id": "java",
+  "units": [
+    {
+      "title": "Basics: Print, Variables, Loops",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "java-1",
+          "title": "Hello World",
+          "concept": "Java ka program ek class mein likha jaata hai. main method se program shuru hota hai. System.out.println() line print karta hai.",
+          "example": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, Java!\");\n    }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Java mein program kahan se shuru hota hai?", "options": ["start()", "main()", "run()", "begin()"], "answer": 1, "explain": "JVM sabse pehle public static void main method ko chalata hai."},
+            {"type": "fill", "prompt": "'Hi' print karne ke liye blank bharo.", "template": "System.out.___(\"Hi\");", "answers": ["println"], "distractors": ["print2", "echo"], "explain": "println line print karke next line par jaata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: \"Java seekh rahe ho\" print karo.", "expected": "System.out.println(\"Java seekh rahe ho\");", "accepted": ["System.out.println(\"Java seekh rahe ho\")"], "explain": "System.out.println(text); ka format."}
+          ]
+        },
+        {
+          "id": "java-2",
+          "title": "Variables aur data types",
+          "concept": "Java mein variable ka type pehle likhte hain: int, double, boolean, String. Type galat hua to compiler error deta hai.",
+          "example": "int age = 20;\ndouble price = 99.5;\nboolean ok = true;\nString name = \"Ravi\";",
+          "exercises": [
+            {"type": "choice", "prompt": "Whole number (jaise 5) rakhne ke liye sabse sahi type?", "options": ["String", "boolean", "int", "double"], "answer": 2, "explain": "int whole numbers ke liye hai."},
+            {"type": "fill", "prompt": "Text store karne ke liye blank bharo.", "template": "___ city = \"Pune\";", "answers": ["String"], "distractors": ["string", "text"], "explain": "Java mein String capital S se likhte hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: int naam ka variable jo 10 store kare.", "expected": "int naam = 10;", "accepted": ["int naam = 10;"], "explain": "type naam = value; ka format."}
+          ]
+        },
+        {
+          "id": "java-3",
+          "title": "if aur for loop",
+          "concept": "if condition check karta hai. for loop ek counter ke saath kai baar code chalata hai: for (shuru; condition; badhao).",
+          "example": "for (int i = 1; i <= 3; i++) {\n    if (i % 2 == 0) {\n        System.out.println(i);\n    }\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Barabar check karne ka operator?", "options": ["=", "==", "=>", "!="], "answer": 1, "explain": "== comparison karta hai, = value assign karta hai."},
+            {"type": "fill", "prompt": "i ko 0 se 4 tak chalane wala loop.", "template": "for (int i = 0; i ___ 4; i++) { }", "answers": ["<"], "distractors": ["=>", "<>"], "explain": "i < 4 ka matlab 0 se 3 tak."},
+            {"type": "type", "prompt": "Bina dekhe likho: 1 se 5 tak i ka loop, body khaali ho.", "expected": "for (int i = 1; i <= 5; i++) { }", "accepted": ["for (int i = 1; i <= 5; i++) {}"], "explain": "Shuru 1, condition i <= 5, i++."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Methods aur Arrays",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "java-4",
+          "title": "Methods",
+          "concept": "Method ek reusable block hai. Return type, naam, parameters likhte hain. static method class ke bina seedha call hota hai (main ke andar se).",
+          "example": "static int add(int a, int b) {\n    return a + b;\n}\n\nSystem.out.println(add(2, 3));",
+          "exercises": [
+            {"type": "choice", "prompt": "Method ka return type 'kuch wapas nahi karta' ke liye kya likhte hain?", "options": ["null", "none", "void", "empty"], "answer": 2, "explain": "void matlab kuch return nahi hota."},
+            {"type": "fill", "prompt": "int return karne wala method ka return keyword bharo.", "template": "static int square(int n) {\n    ___ n * n;\n}", "answers": ["return"], "distractors": ["print", "give"], "explain": "Value wapas dene ke liye return."},
+            {"type": "type", "prompt": "Bina dekhe likho: static int triple(int n) jo n*3 return kare.", "expected": "static int triple(int n) {\n    return n * 3;\n}", "accepted": ["static int triple(int n) { return n * 3; }"], "explain": "static, return type, parameter, return."}
+          ]
+        },
+        {
+          "id": "java-5",
+          "title": "Arrays aur ArrayList",
+          "concept": "Array ki length fix hoti hai: int[] nums = {1,2,3}. ArrayList size badha sakti hai aur add() se items jodte hain.",
+          "example": "int[] nums = {1, 2, 3};\nSystem.out.println(nums[0]);\n\nArrayList<String> list = new ArrayList<>();\nlist.add(\"Apple\");",
+          "exercises": [
+            {"type": "choice", "prompt": "Array ka pehla index kya hai?", "options": ["1", "0", "-1", "first"], "answer": 1, "explain": "Java mein index 0 se shuru hota hai."},
+            {"type": "fill", "prompt": "ArrayList mein item jodne ka method.", "template": "list.___(\"Mango\");", "answers": ["add"], "distractors": ["push", "put"], "explain": "add() item ko list mein jodta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: int array nums jisme 5, 6 hon.", "expected": "int[] nums = {5, 6};", "accepted": ["int[] nums = {5, 6};", "int nums[] = {5, 6};"], "explain": "int[] naam = {values};"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "OOP aur Exceptions",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "java-6",
+          "title": "Class aur constructor",
+          "concept": "Class blueprint hai, object new se banta hai. Constructor class ke naam ka method hota hai jo object banate waqt chalta hai. this.name se current object ki field ko refer karte hain.",
+          "example": "class Dog {\n    String name;\n    Dog(String name) {\n        this.name = name;\n    }\n}\n\nDog d = new Dog(\"Tommy\");",
+          "exercises": [
+            {"type": "choice", "prompt": "Object banane ka keyword?", "options": ["make", "create", "new", "class"], "answer": 2, "explain": "new keyword se memory mein object banta hai."},
+            {"type": "fill", "prompt": "Constructor mein field ko current object se set karo.", "template": "___.name = name;", "answers": ["this"], "distractors": ["self", "me"], "explain": "this current object ko refer karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: Car naam ki class jiska String model field ho.", "expected": "class Car {\n    String model;\n}", "accepted": ["class Car { String model; }"], "explain": "class naam { field; }"}
+          ]
+        },
+        {
+          "id": "java-7",
+          "title": "Exception handling",
+          "concept": "Galat cheezon se program crash na ho, isliye try mein risky code aur catch mein error sambhalte hain.",
+          "example": "try {\n    int x = 10 / 0;\n} catch (ArithmeticException e) {\n    System.out.println(\"Zero se divide nahi kar sakte\");\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Risky code kis block mein likhte hain?", "options": ["catch", "try", "finally", "throw"], "answer": 1, "explain": "try ke andar risky code, error aane par catch chalta hai."},
+            {"type": "fill", "prompt": "Error pakadne ke liye block.", "template": "___ (Exception e) {\n    System.out.println(\"Error\");\n}", "answers": ["catch"], "distractors": ["except", "error"], "explain": "catch exception ko pakadta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: try block jo ek line mein \"ok\" print kare, phir catch jo \"fail\" print kare.", "expected": "try {\n    System.out.println(\"ok\");\n} catch (Exception e) {\n    System.out.println(\"fail\");\n}", "accepted": ["try { System.out.println(\"ok\"); } catch (Exception e) { System.out.println(\"fail\"); }"], "explain": "try { } catch (Exception e) { }"}
+          ]
+        }
+      ]
+    }
+  ]
+}

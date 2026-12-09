@@ -1,0 +1,111 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "Random aur Object Methods",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "js-n1",
+          "title": "Math.random ka use",
+          "concept": "Math.random() 0 se 1 ke beech (1 nahi) random decimal deta hai. 1 se 6 ke integer ke liye Math.floor(Math.random() * 6) + 1. Range ka formula: Math.floor(Math.random() * (max - min + 1)) + min.",
+          "example": "const dice = Math.floor(Math.random() * 6) + 1;\nconsole.log(dice);",
+          "exercises": [
+            {"type": "choice", "prompt": "Random 1 se 6 ke liye formula mein +1 kyun?", "options": ["Math.random 1 deta hai", "floor 0 se shuru hota hai", "random 0 deta hai", "koi karan nahi"], "answer": 1, "explain": "floor 0 se 5 deta hai, +1 se 1 se 6."},
+            {"type": "fill", "prompt": "Neeche round karne wala function.", "template": "Math.___(Math.random() * 10)", "answers": ["floor"], "distractors": ["round2", "trunc2"], "explain": "Math.floor."},
+            {"type": "type", "prompt": "Bina dekhe likho: 0 se 9 ka random integer.", "expected": "Math.floor(Math.random() * 10)", "accepted": ["Math.floor(Math.random() * 10)"], "explain": "Math.floor(Math.random() * 10)"}
+          ]
+        },
+        {
+          "id": "js-n2",
+          "title": "Object.keys, values, entries aur freeze",
+          "concept": "Object.keys(obj) keys ki array, Object.values values ki, Object.entries [key, value] pairs ki. Object.freeze(obj) object ko badalne se rokta hai (sirf upar ki level par).",
+          "example": "const u = { name: 'Ravi', age: 20 };\nconsole.log(Object.keys(u));\nconsole.log(Object.entries(u));\nObject.freeze(u);",
+          "exercises": [
+            {"type": "choice", "prompt": "Object ki [key, value] pairs ke liye?", "options": ["Object.keys", "Object.entries", "Object.pairs", "Object.list"], "answer": 1, "explain": "Object.entries pairs deta hai."},
+            {"type": "fill", "prompt": "Object ko badalne se rokne ke liye.", "template": "Object.___(obj);", "answers": ["freeze"], "distractors": ["lock2", "seal2"], "explain": "Object.freeze."},
+            {"type": "type", "prompt": "Bina dekhe likho: obj ki keys ki array.", "expected": "Object.keys(obj)", "accepted": ["Object.keys(obj)"], "explain": "Object.keys(obj)"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Functions aur Classes",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-n3",
+          "title": "Default aur rest parameters",
+          "concept": "Default parameter function hi(name = 'Guest') mein hai, agar value na aaye to. Rest parameter ...nums saare extra arguments ko array mein leta hai. Rest hamesha aakhri parameter hota hai.",
+          "example": "function sum(...nums) {\n  return nums.reduce((a, b) => a + b, 0);\n}\nfunction hi(name = 'Guest') {\n  return name;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Saare extra arguments ek array mein lene ke liye?", "options": ["rest ...", "spread2 ~", "args()", "many[]"], "answer": 0, "explain": "...rest parameter array banata hai."},
+            {"type": "fill", "prompt": "Default value dene ka sign.", "template": "function f(x ___ 5) {}", "answers": ["="], "distractors": ["=>", "=="], "explain": "x = 5 default value hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: function f jiska rest parameter ...items ho.", "expected": "function f(...items) {}", "accepted": ["function f(...items) {}", "function f(...items) { }"], "explain": "function f(...items)"}
+          ]
+        },
+        {
+          "id": "js-n4",
+          "title": "Getters aur setters",
+          "concept": "get property() value deta hai, set property(v) value set karta hai, bina function call kiye (obj.prop). Ye class ya object dono mein hota hai. Setter mein validation kar sakte hain.",
+          "example": "const p = {\n  _age: 0,\n  get age() { return this._age; },\n  set age(v) { if (v >= 0) this._age = v; }\n};\np.age = 25;\nconsole.log(p.age);",
+          "exercises": [
+            {"type": "choice", "prompt": "Value lene wala special method?", "options": ["get", "fetch", "read", "value"], "answer": 0, "explain": "get value deta hai."},
+            {"type": "fill", "prompt": "Value set karne wala keyword.", "template": "___ age(v) { this._age = v; }", "answers": ["set"], "distractors": ["put", "assign"], "explain": "set setter hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: class mein getter name jo this._name return kare.", "expected": "get name() { return this._name; }", "accepted": ["get name() { return this._name; }"], "explain": "get name() { return this._name; }"}
+          ]
+        },
+        {
+          "id": "js-n5",
+          "title": "Object.assign aur spread se copy",
+          "concept": "Object.assign(target, source) properties ko copy karta hai. Spread {...obj} bhi shallow copy karta hai. Nested objects ki copy reference hi rehti hai. structuredClone deep copy ke liye hai.",
+          "example": "const a = { x: 1 };\nconst b = { ...a, y: 2 };\nconst c = Object.assign({}, a);",
+          "exercises": [
+            {"type": "choice", "prompt": "Object ki shallow copy ke liye?", "options": ["{...obj}", "obj.copy()", "clone(obj)", "=obj"], "answer": 0, "explain": "Spread shallow copy karta hai."},
+            {"type": "fill", "prompt": "Object ko merge karne ka method.", "template": "Object.___({}, a, b);", "answers": ["assign"], "distractors": ["merge", "join2"], "explain": "Object.assign."},
+            {"type": "type", "prompt": "Bina dekhe likho: obj ki deep copy ka function.", "expected": "structuredClone(obj)", "accepted": ["structuredClone(obj)"], "explain": "structuredClone(obj)"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Promise.all, Canvas aur Browser Objects",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-n6",
+          "title": "Promise.all aur Promise.race",
+          "concept": "Promise.all([p1, p2]) sab promises poore hone par array deta hai, ek bhi fail ho to error. Promise.race pehla jo khatam ho uska result. Promise.allSettled har result (success ya fail) deta hai.",
+          "example": "const [a, b] = await Promise.all([\n  fetch('/a'),\n  fetch('/b')\n]);",
+          "exercises": [
+            {"type": "choice", "prompt": "Sab promises ka result array mein ek saath?", "options": ["Promise.all", "Promise.one", "Promise.first", "Promise.each"], "answer": 0, "explain": "Promise.all."},
+            {"type": "fill", "prompt": "Pehla jo khatam ho, uska result.", "template": "Promise.___([p1, p2])", "answers": ["race"], "distractors": ["fast", "first2"], "explain": "Promise.race."},
+            {"type": "type", "prompt": "Bina dekhe likho: Promise.all jisme p1 aur p2 ho.", "expected": "Promise.all([p1, p2])", "accepted": ["Promise.all([p1, p2])"], "explain": "Promise.all([p1, p2])"}
+          ]
+        },
+        {
+          "id": "js-n7",
+          "title": "Canvas se drawing JavaScript se",
+          "concept": "canvas.getContext('2d') se context milta hai. fillRect(x, y, w, h) rectangle bharta hai, arc() circle banata hai. fillStyle rang set karta hai. Arc se pehle beginPath() zaroori hai.",
+          "example": "const ctx = canvas.getContext('2d');\nctx.fillStyle = 'teal';\nctx.fillRect(10, 10, 50, 50);\nctx.beginPath();\nctx.arc(100, 50, 25, 0, Math.PI * 2);\nctx.fill();",
+          "exercises": [
+            {"type": "choice", "prompt": "2D drawing context lene ke liye?", "options": ["getContext('2d')", "context()", "draw2d", "canvasCtx"], "answer": 0, "explain": "getContext('2d')."},
+            {"type": "fill", "prompt": "Rectangle bharne ka method.", "template": "ctx.___(0, 0, 50, 50);", "answers": ["fillRect"], "distractors": ["rect2", "boxFill"], "explain": "fillRect(x, y, w, h)."},
+            {"type": "type", "prompt": "Bina dekhe likho: ctx ka fillStyle red.", "expected": "ctx.fillStyle = 'red';", "accepted": ["ctx.fillStyle = 'red';", "ctx.fillStyle = \"red\";"], "explain": "ctx.fillStyle = 'color';"}
+          ]
+        },
+        {
+          "id": "js-n8",
+          "title": "window, screen aur location",
+          "concept": "window.innerWidth browser ki width deta hai. screen.width monitor ki width. window.location.href current URL, location.reload() page ko dobara load karta hai. history.back() ek page pichhe jaata hai.",
+          "example": "console.log(window.innerWidth);\nconsole.log(screen.width);\nconsole.log(location.href);",
+          "exercises": [
+            {"type": "choice", "prompt": "Browser window ki width?", "options": ["window.innerWidth", "screen.browser", "window.size", "page.width"], "answer": 0, "explain": "window.innerWidth."},
+            {"type": "fill", "prompt": "Current URL lene ke liye property.", "template": "window.location.___", "answers": ["href"], "distractors": ["url2", "link"], "explain": "location.href."},
+            {"type": "type", "prompt": "Bina dekhe likho: page reload karne ka code.", "expected": "location.reload();", "accepted": ["location.reload();", "window.location.reload();"], "explain": "location.reload();"}
+          ]
+        }
+      ]
+    }
+  ]
+}

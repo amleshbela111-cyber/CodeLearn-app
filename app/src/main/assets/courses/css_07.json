@@ -1,0 +1,94 @@
+{
+  "id": "css",
+  "units": [
+    {
+      "title": "Text, Fonts aur Units",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "css-k1",
+          "title": "Text decoration styles",
+          "concept": "text-decoration: underline, overline, line-through, none. Style ke saath: text-decoration-style: wavy, dashed, double. Rang text-decoration-color se. Link ka default underline hatane ke liye none.",
+          "example": "a {\n  text-decoration: none;\n}\n.err {\n  text-decoration: underline wavy red;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Text par line-through ke liye?", "options": ["strike", "text-decoration: line-through", "cut: true", "text-line: through"], "answer": 1, "explain": "line-through text ke beech line deta hai."},
+            {"type": "fill", "prompt": "Underline ko wavy karne ke liye property.", "template": "text-decoration-___: wavy;", "answers": ["style"], "distractors": ["shape", "wave"], "explain": "text-decoration-style style deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: a link ka underline hatao.", "expected": "a {\n  text-decoration: none;\n}", "accepted": ["a { text-decoration: none; }", "a{text-decoration:none;}"], "explain": "text-decoration: none;"}
+          ]
+        },
+        {
+          "id": "css-k2",
+          "title": "Font family, fallbacks aur web safe fonts",
+          "concept": "font-family mein list dete hain: pehla font na mile to agla. Web safe fonts wo hain jo sabhi devices par hote hain: Arial, Verdana, Georgia, \"Times New Roman\". Generic family (sans-serif, serif, monospace) last mein zaroor rakho. Font ka naam space ho to quotes mein.",
+          "example": "body {\n  font-family: \"Segoe UI\", Arial, sans-serif;\n}\ncode {\n  font-family: monospace;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Last mein fallback ke liye generic family?", "options": ["sans-serif", "normal", "text", "default2"], "answer": 0, "explain": "sans-serif generic fallback hai."},
+            {"type": "fill", "prompt": "Font list ka sabse aakhri fallback jo sab devices par hota hai.", "template": "font-family: Arial, ___;", "answers": ["sans-serif"], "distractors": ["sans", "plain"], "explain": "generic family last mein rakhte hain."},
+            {"type": "type", "prompt": "Bina dekhe likho: body ka font-family Georgia, serif.", "expected": "body {\n  font-family: Georgia, serif;\n}", "accepted": ["body { font-family: Georgia, serif; }", "body{font-family:Georgia,serif;}"], "explain": "font-family: name, generic;"}
+          ]
+        },
+        {
+          "id": "css-k3",
+          "title": "Google Fonts aur font shorthand",
+          "concept": "Google Fonts ka link head mein lagate hain: <link href=\"https://fonts.googleapis.com/css2?family=Poppins\" rel=\"stylesheet\">. Phir font-family: 'Poppins'. font shorthand ek line mein style, weight, size, family deta hai: font: italic bold 16px Arial. Size aur family zaroori hain.",
+          "example": "p {\n  font: italic bold 16px Arial, sans-serif;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Google Font use karne ke liye head mein kya lagate hain?", "options": ["<font>", "<link> stylesheet", "<script font>", "<import2>"], "answer": 1, "explain": "Google Fonts ek stylesheet link hai."},
+            {"type": "fill", "prompt": "Ek line mein font shorthand: bold 16px Arial.", "template": "font: ___ 16px Arial;", "answers": ["bold"], "distractors": ["strong", "heavy2"], "explain": "font shorthand mein weight pehle aata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: h1 ka font italic 24px serif.", "expected": "h1 {\n  font: italic 24px serif;\n}", "accepted": ["h1 { font: italic 24px serif; }", "h1{font:italic 24px serif;}"], "explain": "font: style size family;"}
+          ]
+        },
+        {
+          "id": "css-k4",
+          "title": "Absolute aur relative units, inheritance",
+          "concept": "Absolute units: px, pt, cm. Relative: em (parent ke font se), rem (root se), % (parent ki width se), vw/vh (screen se). Inheritance: kuch properties (color, font-family) child ko apne aap milti hain, kuch (border, margin) nahi. inherit keyword zabardasti inherit karata hai.",
+          "example": "body {\n  font-size: 16px;\n  color: #333;\n}\n.child {\n  color: inherit;\n  width: 50%;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Parent ka font-size par based unit?", "options": ["px", "em", "pt", "cm"], "answer": 1, "explain": "em parent ke font-size se milta hai."},
+            {"type": "fill", "prompt": "Parent ki value zabardasti lene ke liye keyword.", "template": "color: ___;", "answers": ["inherit"], "distractors": ["copy", "parent2"], "explain": "inherit parent ki value leta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .box ki width parent ki 80%.", "expected": ".box {\n  width: 80%;\n}", "accepted": [".box { width: 80%; }", ".box{width:80%;}"], "explain": "width: 80%;"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Links, Lists aur Tables",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "css-k5",
+          "title": "Link buttons aur link states",
+          "concept": "Link ke states: a:link, a:visited, a:hover, a:active. Ye order maanna zaroori hai (LVHA). Link ko button ki tarah dikhane ke liye display: inline-block, padding, background aur text-decoration: none lagate hain.",
+          "example": "a:hover {\n  color: red;\n}\n.btn {\n  display: inline-block;\n  padding: 8px 16px;\n  background: teal;\n  color: white;\n  text-decoration: none;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Link ke states ka sahi order (LVHA) mein pehla?", "options": ["hover", "link", "active", "visited"], "answer": 1, "explain": "LVHA mein pehla link hai."},
+            {"type": "fill", "prompt": "Mouse aane par link ka state.", "template": "a:___ { color: red; }", "answers": ["hover"], "distractors": ["over", "mouse"], "explain": ":hover mouse aane par chalta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: .btn ka display inline-block.", "expected": ".btn {\n  display: inline-block;\n}", "accepted": [".btn { display: inline-block; }", ".btn{display:inline-block;}"], "explain": "display: inline-block;"}
+          ]
+        },
+        {
+          "id": "css-k6",
+          "title": "List styling",
+          "concept": "list-style-type: disc, circle, square, decimal, none. list-style-image image bullet ke liye. list-style-position: inside ya outside. Bina bullet ke list ke liye list-style: none, aur padding hatana bhi achha hai.",
+          "example": "ul {\n  list-style-type: square;\n  padding-left: 20px;\n}\nnav ul {\n  list-style: none;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Numbered list ka type?", "options": ["disc", "decimal", "square", "circle"], "answer": 1, "explain": "decimal 1, 2, 3 deta hai."},
+            {"type": "fill", "prompt": "Bullet hatane ke liye list-style value.", "template": "list-style: ___;", "answers": ["none"], "distractors": ["off", "empty"], "explain": "none bullet hata deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: ul ke bullets hatane ka code.", "expected": "ul {\n  list-style: none;\n}", "accepted": ["ul { list-style: none; }", "ul{list-style:none;}"], "explain": "list-style: none;"}
+          ]
+        },
+        {
+          "id": "css-k7",
+          "title": "Table styling aur responsive table",
+          "concept": "border-collapse: collapse table ke borders ko ek mein mila deta hai. th aur td par padding aur border lagate hain. nth-child se alternate rows ka rang. Chhoti screen par table ke liye overflow-x: auto wrapper.",
+          "example": "table {\n  border-collapse: collapse;\n  width: 100%;\n}\nth, td {\n  border: 1px solid #ccc;\n  padding: 8px;\n}\ntr:nth-child(even) {\n  background: #f5f5f5;\n}",
+          "exercises": [
+            {"type": "choice", "prompt": "Table ke double borders ko ek karne ke liye?", "options": ["border-merge", "border-collapse: collapse", "table-join", "merge: true"], "answer": 1, "explain": "border-collapse: collapse borders ko milata hai."},
+            {"type": "fill", "prompt": "Har doosri row ke liye selector.", "template": "tr:nth-child(___) { background: #eee; }", "answers": ["even"], "distractors": ["odd2", "alt"], "explain": ":nth-child(even) doosri, chauthi rows lega."},
+            {"type": "type", "prompt": "Bina dekhe likho: table ka border-collapse collapse.", "expected": "table {\n  border-collapse: collapse;\n}", "accepted": ["table { border-collapse: collapse; }", "table{border-collapse:collapse;}"], "explain": "border-collapse: collapse;"}
+          ]
+        }
+      ]
+    }
+  ]
+}

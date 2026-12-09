@@ -1,0 +1,189 @@
+{
+  "id": "javascript",
+  "units": [
+    {
+      "title": "BigInt, Number aur Bitwise",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "js-m1",
+          "title": "BigInt: bahut bade integers",
+          "concept": "Number ki limit Number.MAX_SAFE_INTEGER tak hai. Isse bade integer ke liye BigInt hai, number ke aage n lagate hain: 123n. BigInt aur Number ko seedha mix nahi kar sakte, aur typeof 10n ka result bigint hai.",
+          "example": "const big = 9007199254740993n;\nconsole.log(typeof big);\nconsole.log(big * 2n);",
+          "exercises": [
+            {"type": "choice", "prompt": "BigInt literal banane ke liye number ke baad kya lagate hain?", "options": ["b", "n", "big", "x"], "answer": 1, "explain": "n suffix BigInt banata hai."},
+            {"type": "fill", "prompt": "typeof 10n ka output.", "template": "typeof 10n === '___'", "answers": ["bigint"], "distractors": ["number", "big"], "explain": "BigInt ka type bigint hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: 5 ka BigInt literal.", "expected": "5n", "accepted": ["5n"], "explain": "number ke baad n."}
+          ]
+        },
+        {
+          "id": "js-m2",
+          "title": "Number methods aur properties",
+          "concept": "num.toString(2) binary string deta hai. toFixed(n) decimal ke liye. Number.parseFloat aur Number.parseInt string se number banate hain. Number.MAX_SAFE_INTEGER sabse bada safe integer hai. Number.isInteger check karta hai.",
+          "example": "console.log((255).toString(2));\nconsole.log(Number.parseFloat('3.14abc'));\nconsole.log(Number.MAX_SAFE_INTEGER);",
+          "exercises": [
+            {"type": "choice", "prompt": "Number ko binary string mein badalne ke liye?", "options": ["toBinary()", "toString(2)", "bin(n)", "parse(2)"], "answer": 1, "explain": "toString(2) base 2 deta hai."},
+            {"type": "fill", "prompt": "Safe integer ki maximum value ka property.", "template": "Number.MAX_SAFE___", "answers": ["_INTEGER"], "distractors": ["_NUMBER", "_INT"], "explain": "Number.MAX_SAFE_INTEGER."},
+            {"type": "type", "prompt": "Bina dekhe likho: string s ko float mein badalna.", "expected": "Number.parseFloat(s)", "accepted": ["Number.parseFloat(s)", "parseFloat(s)"], "explain": "parseFloat(string)."}
+          ]
+        },
+        {
+          "id": "js-m3",
+          "title": "Bitwise operators",
+          "concept": "Bitwise operators numbers ke binary bits par kaam karte hain: & (AND), | (OR), ^ (XOR), ~ (NOT), << (left shift), >> (right shift). 5 & 3 ka result 1 hai, kyunki 101 & 011 = 001.",
+          "example": "console.log(5 & 3);\nconsole.log(5 | 3);\nconsole.log(1 << 3);",
+          "exercises": [
+            {"type": "choice", "prompt": "Bits ka AND karne wala operator?", "options": ["&&", "&", "|", "^^"], "answer": 1, "explain": "& bitwise AND hai."},
+            {"type": "fill", "prompt": "Bits ko left shift karne ka operator.", "template": "1 ___ 3", "answers": ["<<"], "distractors": [">>>", "<-"], "explain": "1 << 3 ka matlab 8."},
+            {"type": "type", "prompt": "Bina dekhe likho: a aur b ka XOR.", "expected": "a ^ b", "accepted": ["a ^ b"], "explain": "XOR operator ^."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Array Search, Sort aur Iteration",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-m4",
+          "title": "find, findIndex aur lastIndexOf",
+          "concept": "find(fn) pehla item deta hai jo condition match kare. findIndex uska index deta hai, na mile to -1. lastIndexOf aakhri position deta hai, indexOf pehli position.",
+          "example": "const a = [5, 12, 8];\nconsole.log(a.find(x => x > 10));\nconsole.log(a.findIndex(x => x > 10));",
+          "exercises": [
+            {"type": "choice", "prompt": "Condition wala pehla item lene ke liye?", "options": ["find()", "filter()", "get()", "first()"], "answer": 0, "explain": "find pehla match deta hai."},
+            {"type": "fill", "prompt": "Match ka index lene ke liye.", "template": "arr.___(x => x > 3)", "answers": ["findIndex"], "distractors": ["indexFind", "where"], "explain": "findIndex index deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: arr mein aakhri 7 ka index.", "expected": "arr.lastIndexOf(7)", "accepted": ["arr.lastIndexOf(7)"], "explain": "lastIndexOf(value)."}
+          ]
+        },
+        {
+          "id": "js-m5",
+          "title": "sort aur compare function",
+          "concept": "sort() default mein string ki tarah sort karta hai, isliye numbers ke liye compare function dena zaroori hai: (a, b) => a - b. Ye original array ko badalta hai. reverse() ulta karta hai.",
+          "example": "const n = [10, 2, 33];\nn.sort((a, b) => a - b);\nconsole.log(n);",
+          "exercises": [
+            {"type": "choice", "prompt": "Numbers ko chhote se bade sort karne ka compare?", "options": ["(a, b) => b - a", "(a, b) => a - b", "(a) => a", "(a, b) => a + b"], "answer": 1, "explain": "a - b chhote se bada karta hai."},
+            {"type": "fill", "prompt": "Array ko ulta karne ka method.", "template": "arr.___()", "answers": ["reverse"], "distractors": ["flip", "invert"], "explain": "reverse() ulta karta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: arr ko bade se chhota sort karna.", "expected": "arr.sort((a, b) => b - a);", "accepted": ["arr.sort((a, b) => b - a);", "arr.sort((a,b)=>b-a);"], "explain": "b - a bade se chhota."}
+          ]
+        },
+        {
+          "id": "js-m6",
+          "title": "for...of aur iterables",
+          "concept": "for...of array, string, Set, Map ke values par chalta hai. Ye iterable hone chahiye. for...in object ki keys par chalta hai. Spread ... bhi iterable se values nikalta hai.",
+          "example": "for (const ch of 'hi') {\n  console.log(ch);\n}\nconsole.log([...new Set([1, 1, 2])]);",
+          "exercises": [
+            {"type": "choice", "prompt": "Array ke values par loop karne ke liye?", "options": ["for...in", "for...of", "for...to", "foreach2"], "answer": 1, "explain": "for...of values deta hai."},
+            {"type": "fill", "prompt": "Object ki keys par loop karne ke liye.", "template": "for (const k ___ obj)", "answers": ["in"], "distractors": ["of", "from"], "explain": "for...in keys deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: arr ke har item ko x mein lene wala for...of.", "expected": "for (const x of arr) {}", "accepted": ["for (const x of arr) {}", "for (const x of arr) { }"], "explain": "for (const x of arr)"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Map, Date aur Set Methods",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-m7",
+          "title": "Map methods: size, delete, forEach",
+          "concept": "map.size kitne entries hain. map.delete(key) hataata hai. map.forEach((value, key) => ...) sab entries par chalta hai. map.has(key) check karta hai.",
+          "example": "const m = new Map([['a', 1]]);\nm.delete('a');\nconsole.log(m.size);",
+          "exercises": [
+            {"type": "choice", "prompt": "Map mein kitne entries hain, ye batane wala property?", "options": ["length", "count", "size", "total"], "answer": 2, "explain": "size entries ki ginti deta hai."},
+            {"type": "fill", "prompt": "Map se key hatane ka method.", "template": "m.___('a')", "answers": ["delete"], "distractors": ["remove", "clear2"], "explain": "delete(key) hataata hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: m ka forEach jo value aur key print kare.", "expected": "m.forEach((v, k) => console.log(k, v));", "accepted": ["m.forEach((v, k) => console.log(k, v));", "m.forEach((v,k)=>console.log(k,v));"], "explain": "forEach((value, key) => ...)"}
+          ]
+        },
+        {
+          "id": "js-m8",
+          "title": "Date formats aur methods",
+          "concept": "new Date(2026, 0, 15) mein month 0 se shuru hota hai. Date.now() milliseconds deta hai. toDateString() readable date deta hai. getTime() milliseconds. toLocaleDateString() user ki bhasha mein.",
+          "example": "const d = new Date(2026, 0, 15);\nconsole.log(d.toDateString());\nconsole.log(Date.now());",
+          "exercises": [
+            {"type": "choice", "prompt": "Current time milliseconds mein lene ke liye?", "options": ["Date.now()", "new Time()", "Date.ms()", "now.get()"], "answer": 0, "explain": "Date.now() milliseconds deta hai."},
+            {"type": "fill", "prompt": "Readable date string ke liye method.", "template": "d.___()", "answers": ["toDateString"], "distractors": ["readDate", "format2"], "explain": "toDateString readable date deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: 1 January 2026 ka Date object.", "expected": "new Date(2026, 0, 1)", "accepted": ["new Date(2026, 0, 1)"], "explain": "month 0 se shuru."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hoisting, Strict Mode aur Modules",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-m9",
+          "title": "Hoisting aur temporal dead zone",
+          "concept": "var declaration upar uth jaata hai (hoisting) aur undefined hota hai. let aur const bhi upar uthte hain, par pehle access par error aata hai (temporal dead zone). Function declaration poori tarah upar uth jaata hai.",
+          "example": "console.log(a);\nvar a = 5;\n// console.log(b);\nlet b = 3;",
+          "exercises": [
+            {"type": "choice", "prompt": "var pehle access karne par kya milta hai?", "options": ["error", "undefined", "0", "null"], "answer": 1, "explain": "var hoist hota hai, value undefined."},
+            {"type": "fill", "prompt": "Access se pehle error dene wala declaration.", "template": "___ x = 1;", "answers": ["let"], "distractors": ["hoist", "temp"], "explain": "let temporal dead zone mein error deta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: const ka naam PI, value 3.14.", "expected": "const PI = 3.14;", "accepted": ["const PI = 3.14;"], "explain": "const NAME = value;"}
+          ]
+        },
+        {
+          "id": "js-m10",
+          "title": "Strict mode",
+          "concept": "'use strict' file ya function ke upar likhte hain. Ye galtiyon par error deta hai, jaise bina declaration ke variable, aur silent failures ko rokta hai. Classes aur modules mein strict mode by default hota hai.",
+          "example": "'use strict';\n// x = 5; // error: x defined nahi\nlet y = 5;",
+          "exercises": [
+            {"type": "choice", "prompt": "Strict mode kaise on karte hain?", "options": ["'use strict';", "strict = true", "@strict", "mode strict"], "answer": 0, "explain": "File ke upar string directive."},
+            {"type": "fill", "prompt": "Strict mode ka string.", "template": "___ strict';", "answers": ["'use"], "distractors": ["'set", "'mode"], "explain": "'use strict' directive hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: file ke upar strict mode.", "expected": "'use strict';", "accepted": ["'use strict';", "\"use strict\";"], "explain": "'use strict';"}
+          ]
+        },
+        {
+          "id": "js-m11",
+          "title": "ES modules: import aur export",
+          "concept": "export function add() {} ya export default. Doosri file mein import { add } from './math.js'. Modules mein naya scope hota hai, aur script type=module se load karte hain.",
+          "example": "// math.js\nexport function add(a, b) { return a + b; }\n// main.js\nimport { add } from './math.js';\nconsole.log(add(2, 3));",
+          "exercises": [
+            {"type": "choice", "prompt": "Function ko doosri file ke liye dene ke liye?", "options": ["export", "share", "public", "module.out"], "answer": 0, "explain": "export function."},
+            {"type": "fill", "prompt": "Doosri file se import karne ka keyword.", "template": "___ { add } from './math.js';", "answers": ["import"], "distractors": ["require2", "use"], "explain": "import keyword."},
+            {"type": "type", "prompt": "Bina dekhe likho: script tag jo module load kare, src main.js.", "expected": "<script type=\"module\" src=\"main.js\"></script>", "accepted": ["<script type=\"module\" src=\"main.js\"></script>"], "explain": "type=module"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RegExp, AJAX aur Debugging",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-m12",
+          "title": "RegExp groups aur flags",
+          "concept": "Flags: g (saare matches), i (case insensitive), m (multi-line). Groups () se hisse pakadte hain. Named group (?<year>\\d{4}) se naam se milta hai. str.replace(regex, replacement) badalta hai.",
+          "example": "const r = /(\\d{4})-(\\d{2})/;\nconst m = '2026-12'.match(r);\nconsole.log(m[1]);",
+          "exercises": [
+            {"type": "choice", "prompt": "Case-insensitive match ke liye flag?", "options": ["g", "i", "m", "s2"], "answer": 1, "explain": "i case ignore karta hai."},
+            {"type": "fill", "prompt": "Saare matches ke liye flag.", "template": "/abc/___", "answers": ["g"], "distractors": ["a", "all"], "explain": "g global hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: regex jo digits ka group pakde.", "expected": "/(\\d+)/", "accepted": ["/(\\d+)/"], "explain": "(\\d+) group."}
+          ]
+        },
+        {
+          "id": "js-m13",
+          "title": "AJAX aur XMLHttpRequest",
+          "concept": "XMLHttpRequest purana tareeka hai page reload ke bina data mangne ka. xhr.open(method, url), xhr.onload, xhr.send(). Aaj fetch zyada use hota hai, par XHR purane code ke liye zaroori hai.",
+          "example": "const xhr = new XMLHttpRequest();\nxhr.open('GET', '/data.json');\nxhr.onload = () => console.log(xhr.responseText);\nxhr.send();",
+          "exercises": [
+            {"type": "choice", "prompt": "Purane AJAX ka object?", "options": ["XMLHttpRequest", "AjaxObj", "HttpSend", "XHRGet2"], "answer": 0, "explain": "XMLHttpRequest."},
+            {"type": "fill", "prompt": "Request bhejne ka method.", "template": "xhr.___()", "answers": ["send"], "distractors": ["post", "go"], "explain": "send() request bhejta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: GET request jo /api ko open kare.", "expected": "xhr.open('GET', '/api');", "accepted": ["xhr.open('GET', '/api');", "xhr.open(\"GET\", \"/api\");"], "explain": "xhr.open('GET', url);"}
+          ]
+        },
+        {
+          "id": "js-m14",
+          "title": "Debugging: console aur debugger",
+          "concept": "console.log, console.table (array ko table mein), console.error, console.time aur console.timeEnd (speed). debugger statement browser ko wahan rokta hai. try/catch error ka message aur stack deta hai.",
+          "example": "console.table([{ a: 1 }, { a: 2 }]);\nconsole.time('loop');\nconsole.timeEnd('loop');",
+          "exercises": [
+            {"type": "choice", "prompt": "Array ko table mein dikhane ke liye?", "options": ["console.table", "console.grid", "console.list", "console.show"], "answer": 0, "explain": "console.table."},
+            {"type": "fill", "prompt": "Browser ko code par rokne ka statement.", "template": "___;", "answers": ["debugger"], "distractors": ["pause", "stop2"], "explain": "debugger statement."},
+            {"type": "type", "prompt": "Bina dekhe likho: error ka message print karne wala catch.", "expected": "catch (err) { console.log(err.message); }", "accepted": ["catch (err) { console.log(err.message); }", "catch (e) { console.log(e.message); }"], "explain": "err.message."}
+          ]
+        }
+      ]
+    }
+  ]
+}
