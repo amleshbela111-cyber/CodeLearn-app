@@ -19,6 +19,8 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.animation.core.tween
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -98,6 +100,8 @@ private fun App() {
         value = withContext(Dispatchers.IO) { Content.course(ctx, langId) }
     }
     val course: Course = loaded ?: Course(langId, emptyList())
+    val speaker = remember { Speaker(ctx) }
+    DisposableEffect(Unit) { onDispose { speaker.shutdown() } }
 
     var tick by remember { mutableStateOf(0) }
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
@@ -137,6 +141,7 @@ private fun App() {
     fun onAnswer(ex: Exercise, correct: Boolean, peeked: Boolean) {
         val r = run ?: return
         // Dekh lene par ya galat hone par exercise kal dobara aayega.
+        speaker.speak(if (correct && !peeked) "Sahi jawab!" else "Galat. Sahi code dekho aur dobara socho.")
         store.recordAnswer(ex.id, correct && !peeked)
         if (correct) {
             r.correct++
@@ -181,6 +186,17 @@ private fun App() {
     }
 
     Box(Modifier.fillMaxSize()) {
+    LaunchedEffect(tipText) { speaker.speak(tipText) }
+    LaunchedEffect(screen, run?.idx) {
+        when (val s = screen) {
+            is Screen.Concept -> course.lessons.getOrNull(s.lessonIdx)?.let {
+                speaker.speak(it.title + ". " + it.concept + ". Example: " + it.example)
+            }
+            is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { speaker.speak(it.prompt) } }
+            is Screen.Done -> speaker.speak("Shabash! " + s.xp + " XP mile.")
+            else -> {}
+        }
+    }
     AnimatedContent(
         targetState = screen,
         transitionSpec = {

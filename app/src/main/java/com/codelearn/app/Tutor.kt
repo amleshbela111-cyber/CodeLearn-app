@@ -331,7 +331,7 @@ fun TutorOverlay(mood: Mood, tip: String, onTap: () -> Unit, modifier: Modifier 
     var bubble by remember(tip) { mutableStateOf(true) }
     LaunchedEffect(tip) {
         bubble = true
-        delay(4500)
+        delay(7000)
         bubble = false
     }
     Row(modifier, verticalAlignment = Alignment.Top) {
