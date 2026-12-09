@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.sp
  * Ek exercise dikhata hai. Parent key(index) se wrap karta hai, taaki har exercise ka
  * state alag rahe. onResult Check / Dekh lo par, onNext "Aage" par call hota hai.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ExerciseScreen(
     exercise: Exercise,
