@@ -24,28 +24,28 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 // ---- Colorful light palette ----
-val BG_TOP = Color(0xFFEAF6FF)
-val BG_BOTTOM = Color(0xFFCFE8FA)
+val BG_TOP = Color(0xFFFFF8F6)
+val BG_BOTTOM = Color(0xFFFFF0EE)
 val CARD = Color(0xFFFFFFFF)
-val CARD_EDGE = Color(0xFFB8DCF5)
-val INK = Color(0xFF0B2A45)
-val MUTED = Color(0xFF4A6D8C)
-val CYAN = Color(0xFF5BC0EB)
-val VIOLET = Color(0xFF2B8CC4)
-val PINK = Color(0xFF7FD3F5)
-val GOLD = Color(0xFF3AA0D8)
+val CARD_EDGE = Color(0xFFDFC0B9)
+val INK = Color(0xFF241916)
+val MUTED = Color(0xFF58423D)
+val CYAN = Color(0xFF006A63)
+val VIOLET = Color(0xFF932C17)
+val PINK = Color(0xFFB4432C)
+val GOLD = Color(0xFFB45309)
 val GREEN = Color(0xFF16A34A)
-val RED = Color(0xFFE11D48)
-val ORANGE = Color(0xFF5AB4E8)
-val BLUE = Color(0xFF3B9EE8)
-val LOCK = Color(0xFFD9D4E6)
-val CODE_BG = Color(0xFFE3F2FD)
+val RED = Color(0xFFBA1A1A)
+val ORANGE = Color(0xFFB45309)
+val BLUE = Color(0xFF005869)
+val LOCK = Color(0xFFDFC0B9)
+val CODE_BG = Color(0xFFFFF0EE)
 val GREEN_BG = Color(0xFFDCFCE7)
-val RED_BG = Color(0xFFFFE4EA)
-val ORANGE_BG = Color(0xFFE0F0FC)
+val RED_BG = Color(0xFFFFDAD6)
+val ORANGE_BG = Color(0xFFFEF3C7)
 
 val BG_BRUSH = Brush.verticalGradient(listOf(BG_TOP, BG_BOTTOM))
-val ACCENT_BRUSH = Brush.horizontalGradient(listOf(CYAN, VIOLET, PINK))
+val ACCENT_BRUSH = Brush.horizontalGradient(listOf(CYAN, VIOLET))
 
 /** Level ka rang (Beginner / Intermediate / Advanced). */
 fun levelColor(level: String): Color = when (level) {
@@ -69,7 +69,7 @@ fun GlassCard(modifier: Modifier = Modifier, edge: Color = CARD_EDGE, content: @
     Column(
         modifier
             .clip(RoundedCornerShape(20.dp))
-            .background(CARD)
+            .background(Color.White)
             .border(1.dp, edge, RoundedCornerShape(20.dp))
             .padding(16.dp),
         content = content
@@ -88,26 +88,32 @@ fun HomeScreen(
     onReset: () -> Unit
 ) {
     Column(Modifier.fillMaxSize().background(BG_BRUSH)) {
-        // Header: logo, title, stats
+        // Header: language chip, streak/XP/hearts pills (design match)
         Column(
             Modifier.fillMaxWidth()
-                .background(ACCENT_BRUSH, RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp))
-                .padding(start = 18.dp, end = 18.dp, top = 40.dp, bottom = 18.dp)
+                .background(BG_TOP)
+                .padding(start = 18.dp, end = 18.dp, top = 40.dp, bottom = 12.dp)
         ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                AppLogo(52.dp)
-                Spacer(Modifier.width(12.dp))
-                Column {
-                    Text("CodeLearn", style = TextStyle(color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold))
-                    Text("Code karna seekho, bina dekhe.", color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
+                Row(
+                    Modifier.clip(RoundedCornerShape(50))
+                        .background(P_SURFACE_HIGH)
+                        .border(1.dp, CARD_EDGE, RoundedCornerShape(50))
+                        .padding(horizontal = 12.dp, vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(langs.firstOrNull { it.id == langId }?.icon ?: "💻", fontSize = 16.sp)
+                    Spacer(Modifier.width(6.dp))
+                    Text(langs.firstOrNull { it.id == langId }?.name ?: "Python", color = INK, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 }
+                Text("CodeLearn", color = VIOLET, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
             }
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(12.dp))
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                StatPill("🔥", "${stats.streak}", "streak", ORANGE, Modifier.weight(1f))
-                StatPill("⭐", "${stats.xp}", "XP", GOLD, Modifier.weight(1f))
+                StatPill("🔥", "${stats.streak}", "streak", P_GOLD_TEXT, Modifier.weight(1f))
+                StatPill("⭐", "${stats.xp}", "XP", P_TEAL_TEXT, Modifier.weight(1f))
                 val heartSub = if (stats.hearts >= Store.MAX_HEARTS) "full" else "${stats.minsToHeart}m"
-                StatPill("❤️", "${stats.hearts}", heartSub, RED, Modifier.weight(1f))
+                StatPill("❤️", "${stats.hearts}", heartSub, P_ERROR_TEXT, Modifier.weight(1f))
             }
         }
 
@@ -117,14 +123,14 @@ fun HomeScreen(
                 Box(
                     Modifier.padding(end = 8.dp)
                         .clip(RoundedCornerShape(50))
-                        .background(if (sel) VIOLET else CARD)
-                        .border(1.dp, if (sel) CYAN else CARD_EDGE, RoundedCornerShape(50))
+                        .background(if (sel) VIOLET else P_SURFACE_HIGH)
+                        .border(1.dp, if (sel) VIOLET else CARD_EDGE, RoundedCornerShape(50))
                         .tappable { onPickLang(l) }
                         .padding(horizontal = 14.dp, vertical = 8.dp)
                 ) {
                     Text(
                         l.icon + " " + l.name + if (l.available) "" else " · soon",
-                        color = if (sel) Color.White else MUTED,
+                        color = if (sel) Color.White else INK,
                         fontWeight = FontWeight.SemiBold, fontSize = 14.sp
                     )
                 }
@@ -218,8 +224,8 @@ fun HomeScreen(
 @Composable
 private fun StatPill(icon: String, value: String, sub: String, color: Color, modifier: Modifier) {
     Column(
-        modifier.clip(RoundedCornerShape(16.dp)).background(CARD)
-            .border(1.dp, CARD_EDGE, RoundedCornerShape(16.dp)).padding(vertical = 10.dp, horizontal = 12.dp)
+        modifier.clip(RoundedCornerShape(16.dp)).background(color.copy(alpha = 0.12f))
+            .padding(vertical = 10.dp, horizontal = 12.dp)
     ) {
         Text("$icon $value", color = color, fontWeight = FontWeight.Bold, fontSize = 17.sp)
         Text(sub, color = MUTED, fontSize = 11.sp)
@@ -229,39 +235,38 @@ private fun StatPill(icon: String, value: String, sub: String, color: Color, mod
 @Composable
 fun ConceptScreen(lesson: Lesson, onStart: () -> Unit, onBack: () -> Unit) {
     Column(
-        Modifier.fillMaxSize().background(BG_BRUSH).padding(16.dp).verticalScroll(rememberScrollState())
+        Modifier.fillMaxSize().background(Color(0xFFFFF8F6)).padding(16.dp).verticalScroll(rememberScrollState())
     ) {
-        Text(
-            "← Wapas",
-            color = MUTED,
-            fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.padding(8.dp).tappable { onBack() }
-        )
-        Text(lesson.title, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, color = INK)
-        Spacer(Modifier.height(12.dp))
-        GlassCard {
-            Text("1 · SAMJHO", color = CYAN, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        Row(
+            Modifier.padding(vertical = 8.dp).clip(RoundedCornerShape(50))
+                .background(Color(0xFFFCE9E5)).tappable { onBack() }
+                .padding(horizontal = 12.dp, vertical = 6.dp)
+        ) { Text("← Wapas", color = Color(0xFF58423D), fontWeight = FontWeight.SemiBold, fontSize = 14.sp) }
+        Text(lesson.title, fontWeight = FontWeight.Bold, fontSize = 30.sp, lineHeight = 36.sp, color = Color(0xFF241916))
+        Spacer(Modifier.height(14.dp))
+        GlassCard(edge = Color(0xFFDFC0B9)) {
+            Text("1 · SAMJHO", color = Color(0xFF006A63), fontSize = 12.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(6.dp))
-            Text(lesson.concept, fontSize = 16.sp, color = INK)
+            Text(lesson.concept, fontSize = 16.sp, lineHeight = 24.sp, color = Color(0xFF241916))
         }
         Spacer(Modifier.height(14.dp))
-        GlassCard {
-            Text("2 · DEKHO (dhyan se padho)", color = GOLD, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        GlassCard(edge = Color(0xFFDFC0B9)) {
+            Text("2 · DEKHO (dhyan se padho)", color = Color(0xFFB45309), fontSize = 12.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(8.dp))
             CodeBlock(lesson.example)
         }
         Spacer(Modifier.height(14.dp))
-        GlassCard(edge = PINK) {
-            Text("3 · YAAD SE LIKHO", color = PINK, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        GlassCard(edge = Color(0xFFFFDAD6)) {
+            Text("3 · YAAD SE LIKHO", color = Color(0xFF932C17), fontSize = 12.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(6.dp))
             Text(
                 "Aage ke exercises mein last wala sawal bina example ke hoga. " +
                     "Wahan khud se code likhna hi asli learning hai.",
-                color = MUTED, fontSize = 14.sp
+                color = Color(0xFF58423D), fontSize = 14.sp, lineHeight = 20.sp
             )
         }
         Spacer(Modifier.height(22.dp))
-        BounceButton("Shuru karo ▶", VIOLET, Modifier.fillMaxWidth().height(54.dp), onClick = onStart)
+        BounceButton("Shuru karo ▶", Color(0xFF932C17), Modifier.fillMaxWidth().height(54.dp), onClick = onStart)
     }
 }
 
@@ -276,7 +281,7 @@ fun ResultScreen(title: String, xp: Int, correct: Int, total: Int, onDone: () ->
         Spacer(Modifier.height(12.dp))
         Text(
             title,
-            style = TextStyle(brush = ACCENT_BRUSH, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold),
+            style = TextStyle(color = VIOLET, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold),
             textAlign = TextAlign.Center
         )
         Spacer(Modifier.height(18.dp))
@@ -304,3 +309,8 @@ fun CodeBlock(code: String, modifier: Modifier = Modifier) {
         Text(code, fontFamily = FontFamily.Monospace, fontSize = 14.sp, color = Color(0xFF4B2BB0))
     }
 }
+
+val P_SURFACE_HIGH = Color(0xFFFCE9E5)
+val P_GOLD_TEXT = Color(0xFF78350F)
+val P_TEAL_TEXT = Color(0xFF00504B)
+val P_ERROR_TEXT = Color(0xFFBA1A1A)

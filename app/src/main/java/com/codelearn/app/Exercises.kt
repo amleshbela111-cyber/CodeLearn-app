@@ -57,25 +57,34 @@ fun ExerciseScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Box(
-                Modifier.size(40.dp).clip(CircleShape).background(CARD)
+                Modifier.size(40.dp).clip(CircleShape).background(E_SURFACE_HIGH)
+                    .border(1.dp, E_OUTLINE, CircleShape)
                     .tappable { onClose() },
                 contentAlignment = Alignment.Center
-            ) { Text("✕", fontSize = 18.sp, color = INK) }
+            ) { Text("✕", fontSize = 16.sp, color = E_INK, fontWeight = FontWeight.Bold) }
             Spacer(Modifier.width(10.dp))
             LinearProgressIndicator(
                 progress = index.toFloat() / total.toFloat(),
-                modifier = Modifier.weight(1f).height(12.dp).clip(RoundedCornerShape(6.dp)),
-                color = VIOLET,
-                trackColor = LOCK
+                modifier = Modifier.weight(1f).height(12.dp).clip(RoundedCornerShape(50)),
+                color = E_SECONDARY,
+                trackColor = E_SURFACE_HIGH
             )
             Spacer(Modifier.width(12.dp))
-            Text("❤️ $hearts", color = RED, fontWeight = FontWeight.Bold)
+            Row(
+                Modifier.clip(RoundedCornerShape(50)).background(E_ERROR_CONTAINER)
+                    .padding(horizontal = 10.dp, vertical = 5.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text("❤️", fontSize = 13.sp)
+                Spacer(Modifier.width(4.dp))
+                Text("$hearts", color = E_ON_ERROR_CONTAINER, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+            }
         }
 
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
-            Text(exercise.prompt, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = INK)
+            Text(exercise.prompt, fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 30.sp, color = E_INK)
             Spacer(Modifier.height(16.dp))
 
             when (exercise) {
@@ -85,18 +94,18 @@ fun ExerciseScreen(
                         val borderColor = when {
                             checked && i == exercise.answer -> GREEN
                             checked && sel -> RED
-                            sel -> VIOLET
-                            else -> CARD_EDGE
+                            sel -> E_PRIMARY
+                            else -> E_OUTLINE
                         }
                         Surface(
                             modifier = Modifier.fillMaxWidth().padding(vertical = 5.dp)
                                 .tappable(enabled = !checked) { answer = i },
-                            shape = RoundedCornerShape(14.dp),
+                            shape = RoundedCornerShape(20.dp),
                             border = BorderStroke(2.dp, borderColor),
-                            color = if (sel) VIOLET.copy(alpha = 0.08f) else CARD
+                            color = if (sel) E_PRIMARY_CONTAINER_SOFT else Color.White
                         ) {
-                            Text(opt, modifier = Modifier.padding(14.dp),
-                                fontFamily = FontFamily.Monospace, fontSize = 16.sp, color = INK)
+                            Text(opt, modifier = Modifier.padding(16.dp),
+                                fontFamily = FontFamily.Monospace, fontSize = 15.sp, color = E_INK)
                         }
                     }
                 }
@@ -119,7 +128,7 @@ fun ExerciseScreen(
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         bank.forEach { w ->
-                            Chip(text = w, color = BLUE, enabled = !checked) {
+                            Chip(text = w, color = E_SECONDARY, enabled = !checked) {
                                 val idx = filled.indexOf("")
                                 if (idx >= 0) answer = filled.toMutableList().also { it[idx] = w }.toList()
                             }
@@ -130,7 +139,7 @@ fun ExerciseScreen(
                         verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         filled.forEachIndexed { i, v ->
                             if (v.isNotEmpty()) {
-                                Chip(text = "✕ $v", color = PINK, enabled = !checked) {
+                                Chip(text = "✕ $v", color = E_PRIMARY, enabled = !checked) {
                                     answer = filled.toMutableList().also { it[i] = "" }.toList()
                                 }
                             }
@@ -150,11 +159,11 @@ fun ExerciseScreen(
                             modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
                                 .tappable(enabled = !checked) { answer = chosen - li },
                             shape = RoundedCornerShape(12.dp),
-                            color = CODE_BG,
-                            border = BorderStroke(1.dp, VIOLET.copy(alpha = 0.4f))
+                            color = E_CODE_SURFACE,
+                            border = BorderStroke(1.dp, E_PRIMARY.copy(alpha = 0.4f))
                         ) {
                             Text(exercise.lines[li], modifier = Modifier.padding(12.dp),
-                                fontFamily = FontFamily.Monospace, fontSize = 15.sp, color = INK)
+                                fontFamily = FontFamily.Monospace, fontSize = 15.sp, color = E_CODE_TEXT)
                         }
                     }
                     Spacer(Modifier.height(14.dp))
@@ -163,8 +172,8 @@ fun ExerciseScreen(
                     order.filter { !chosen.contains(it) }.forEach { li ->
                         Box(
                             Modifier.fillMaxWidth().padding(vertical = 4.dp)
-                                .clip(RoundedCornerShape(12.dp)).background(CARD)
-                                .border(1.dp, BLUE, RoundedCornerShape(12.dp))
+                                .clip(RoundedCornerShape(16.dp)).background(Color.White)
+                                .border(1.dp, E_OUTLINE, RoundedCornerShape(16.dp))
                                 .tappable(enabled = !checked) { answer = chosen + li }
                                 .padding(12.dp)
                         ) {
@@ -192,12 +201,12 @@ fun ExerciseScreen(
 
         // Bottom panel: check / feedback / next
         val panelColor = when {
-            !checked -> CARD
+            !checked -> E_SURFACE_LOW
             ok -> GREEN_BG
             peeked -> ORANGE_BG
             else -> RED_BG
         }
-        Surface(modifier = Modifier.fillMaxWidth(), color = panelColor, shadowElevation = 6.dp) {
+        Surface(modifier = Modifier.fillMaxWidth(), color = panelColor, shadowElevation = 4.dp) {
             Column(Modifier.padding(16.dp)) {
                 if (checked) {
                     val header = when {
@@ -219,11 +228,11 @@ fun ExerciseScreen(
                     Spacer(Modifier.height(6.dp))
                     Text(exercise.explain, color = INK, fontSize = 15.sp)
                     Spacer(Modifier.height(12.dp))
-                    BounceButton("Aage ▶", VIOLET, Modifier.fillMaxWidth().height(50.dp), onClick = onNext)
+                    BounceButton("Aage ▶", E_PRIMARY, Modifier.fillMaxWidth().height(52.dp), onClick = onNext)
                 } else {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (exercise is Exercise.Type) {
-                            BounceButton("Dekh lo", ORANGE, Modifier.height(50.dp)) {
+                            BounceButton("Dekh lo", E_GOLD, Modifier.height(52.dp)) {
                                 checked = true
                                 ok = false
                                 peeked = true
@@ -231,8 +240,8 @@ fun ExerciseScreen(
                             }
                         }
                         BounceButton(
-                            "Check ✓", VIOLET,
-                            Modifier.weight(1f).height(50.dp),
+                            "Check ✓", E_PRIMARY,
+                            Modifier.weight(1f).height(52.dp),
                             enabled = complete(exercise, answer)
                         ) {
                             val r = correct(exercise, answer)
@@ -300,3 +309,17 @@ private fun correctText(ex: Exercise): String = when (ex) {
     is Exercise.Order -> ex.lines.joinToString("\n")
     is Exercise.Type -> ex.expected
 }
+
+// Design ke exact rang (light, Stitch design se) — exercise screen ke liye
+private val E_PRIMARY = Color(0xFF932C17)
+private val E_PRIMARY_CONTAINER_SOFT = Color(0xFFFFE2DC)
+private val E_SECONDARY = Color(0xFF006A63)
+private val E_INK = Color(0xFF241916)
+private val E_OUTLINE = Color(0xFFDFC0B9)
+private val E_SURFACE_LOW = Color(0xFFFFF0EE)
+private val E_SURFACE_HIGH = Color(0xFFFCE9E5)
+private val E_CODE_SURFACE = Color(0xFF1E1B18)
+private val E_CODE_TEXT = Color(0xFFF4EDE6)
+private val E_GOLD = Color(0xFFB45309)
+private val E_ERROR_CONTAINER = Color(0xFFFFDAD6)
+private val E_ON_ERROR_CONTAINER = Color(0xFF93000A)

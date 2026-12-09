@@ -81,7 +81,7 @@ fun AppLogo(size: Dp = 56.dp) {
     Box(
         Modifier.size(size)
             .clip(RoundedCornerShape(16.dp))
-            .background(Brush.linearGradient(listOf(CYAN, VIOLET, PINK)), RoundedCornerShape(16.dp)),
+            .background(VIOLET, RoundedCornerShape(16.dp)),
         contentAlignment = Alignment.Center
     ) {
         Text(

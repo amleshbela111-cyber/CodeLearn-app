@@ -107,6 +107,7 @@ private fun App() {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     var run by remember { mutableStateOf<RunState?>(null) }
     var message by remember { mutableStateOf<String?>(null) }
+    var tab by remember { mutableStateOf(0) }
     var mood by remember { mutableStateOf(Mood.IDLE) }
     var tipIdx by remember { mutableStateOf(0) }
 
@@ -286,6 +287,22 @@ private fun App() {
         onTap = { tipIdx++ },
         modifier = Modifier.align(Alignment.TopEnd).padding(top = 10.dp, end = 10.dp)
     )
+        if (screen == Screen.Home && tab == 2) {
+            Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { RanksScreen(xp = stats.xp, streak = stats.streak) }
+        }
+        if (screen == Screen.Home && tab == 3) {
+            Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) {
+                ProfileScreen(xp = stats.xp, streak = stats.streak, lessonsDone = stats.done.size)
+            }
+        }
+        if (screen == Screen.Home && tab == 1) {
+            Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { PracticeScreen() }
+        }
+        if (screen == Screen.Home) {
+            Box(Modifier.align(Alignment.BottomCenter)) {
+                CodeBottomNav(selected = tab, onSelect = { tab = it })
+            }
+        }
     }
 
     message?.let { msg ->
