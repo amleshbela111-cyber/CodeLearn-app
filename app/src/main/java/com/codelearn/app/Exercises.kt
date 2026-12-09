@@ -1,9 +1,11 @@
 package com.codelearn.app
 
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -20,9 +22,8 @@ import androidx.compose.ui.unit.sp
 
 /**
  * Ek exercise dikhata hai. Parent key(index) se wrap karta hai, taaki har exercise ka
- * state alag rahe. onResult Check/Dekh lo par call hota hai; onNext "Aage" par.
+ * state alag rahe. onResult Check / Dekh lo par, onNext "Aage" par call hota hai.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ExerciseScreen(
     exercise: Exercise,
@@ -31,12 +32,17 @@ fun ExerciseScreen(
     hearts: Int,
     onClose: () -> Unit,
     onResult: (correct: Boolean, peeked: Boolean) -> Unit,
-    onNext: () -> Unit
+    onNext: () -> Unit,
+    onSelectionChange: (Boolean) -> Unit = {}
 ) {
     var answer by remember { mutableStateOf<Any?>(initialAnswer(exercise)) }
     var checked by remember { mutableStateOf(false) }
     var ok by remember { mutableStateOf(false) }
     var peeked by remember { mutableStateOf(false) }
+    // Jab user jawab chunta/likhta hai, Pixo curious ho jaata hai
+    LaunchedEffect(answer, checked) {
+        if (!checked) onSelectionChange(complete(exercise, answer))
+    }
     val bank = remember {
         if (exercise is Exercise.Fill) (exercise.answers + exercise.distractors).shuffled() else emptyList()
     }
@@ -44,17 +50,22 @@ fun ExerciseScreen(
         if (exercise is Exercise.Order) exercise.lines.indices.shuffled() else emptyList()
     }
 
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxSize().background(BG_BRUSH)) {
         Row(
-            Modifier.fillMaxWidth().padding(12.dp),
+            Modifier.fillMaxWidth().padding(start = 12.dp, top = 12.dp, bottom = 12.dp, end = 80.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            TextButton(onClick = onClose) { Text("✕", fontSize = 18.sp) }
+            Box(
+                Modifier.size(40.dp).clip(CircleShape).background(CARD)
+                    .tappable { onClose() },
+                contentAlignment = Alignment.Center
+            ) { Text("✕", fontSize = 18.sp, color = INK) }
+            Spacer(Modifier.width(10.dp))
             LinearProgressIndicator(
                 progress = index.toFloat() / total.toFloat(),
                 modifier = Modifier.weight(1f).height(12.dp).clip(RoundedCornerShape(6.dp)),
-                color = GREEN,
-                trackColor = GRAY
+                color = VIOLET,
+                trackColor = LOCK
             )
             Spacer(Modifier.width(12.dp))
             Text("❤️ $hearts", color = RED, fontWeight = FontWeight.Bold)
@@ -63,25 +74,25 @@ fun ExerciseScreen(
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
-            Text(exercise.prompt, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = INK)
+            Text(exercise.prompt, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = INK)
             Spacer(Modifier.height(16.dp))
 
             when (exercise) {
                 is Exercise.Choice -> {
                     exercise.options.forEachIndexed { i, opt ->
                         val sel = answer == i
-                        val border = when {
+                        val borderColor = when {
                             checked && i == exercise.answer -> GREEN
                             checked && sel -> RED
-                            sel -> BLUE
-                            else -> GRAY
+                            sel -> VIOLET
+                            else -> CARD_EDGE
                         }
                         Surface(
                             modifier = Modifier.fillMaxWidth().padding(vertical = 5.dp)
-                                .clickable(enabled = !checked) { answer = i },
-                            shape = RoundedCornerShape(12.dp),
-                            border = BorderStroke(2.dp, border),
-                            color = Color.White
+                                .tappable(enabled = !checked) { answer = i },
+                            shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(2.dp, borderColor),
+                            color = if (sel) VIOLET.copy(alpha = 0.08f) else CARD
                         ) {
                             Text(opt, modifier = Modifier.padding(14.dp),
                                 fontFamily = FontFamily.Monospace, fontSize = 16.sp, color = INK)
@@ -107,23 +118,20 @@ fun ExerciseScreen(
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         bank.forEach { w ->
-                            OutlinedButton(
-                                enabled = !checked,
-                                onClick = {
-                                    val idx = filled.indexOf("")
-                                    if (idx >= 0) answer = filled.toMutableList().also { it[idx] = w }.toList()
-                                }
-                            ) { Text(w, fontFamily = FontFamily.Monospace) }
+                            Chip(text = w, color = BLUE, enabled = !checked) {
+                                val idx = filled.indexOf("")
+                                if (idx >= 0) answer = filled.toMutableList().also { it[idx] = w }.toList()
+                            }
                         }
                     }
                     Spacer(Modifier.height(8.dp))
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         filled.forEachIndexed { i, v ->
                             if (v.isNotEmpty()) {
-                                TextButton(
-                                    enabled = !checked,
-                                    onClick = { answer = filled.toMutableList().also { it[i] = "" }.toList() }
-                                ) { Text("✕ $v", fontFamily = FontFamily.Monospace) }
+                                Chip(text = "✕ $v", color = PINK, enabled = !checked) {
+                                    answer = filled.toMutableList().also { it[i] = "" }.toList()
+                                }
                             }
                         }
                     }
@@ -139,9 +147,10 @@ fun ExerciseScreen(
                     chosen.forEach { li ->
                         Surface(
                             modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
-                                .clickable(enabled = !checked) { answer = chosen - li },
-                            shape = RoundedCornerShape(10.dp),
-                            color = CODE_BG
+                                .tappable(enabled = !checked) { answer = chosen - li },
+                            shape = RoundedCornerShape(12.dp),
+                            color = CODE_BG,
+                            border = BorderStroke(1.dp, VIOLET.copy(alpha = 0.4f))
                         ) {
                             Text(exercise.lines[li], modifier = Modifier.padding(12.dp),
                                 fontFamily = FontFamily.Monospace, fontSize = 15.sp, color = INK)
@@ -151,12 +160,14 @@ fun ExerciseScreen(
                     Text("Lines (tap karke chuno):", color = MUTED, fontSize = 13.sp)
                     Spacer(Modifier.height(6.dp))
                     order.filter { !chosen.contains(it) }.forEach { li ->
-                        OutlinedButton(
-                            enabled = !checked,
-                            onClick = { answer = chosen + li },
-                            modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp)
+                        Box(
+                            Modifier.fillMaxWidth().padding(vertical = 4.dp)
+                                .clip(RoundedCornerShape(12.dp)).background(CARD)
+                                .border(1.dp, BLUE, RoundedCornerShape(12.dp))
+                                .tappable(enabled = !checked) { answer = chosen + li }
+                                .padding(12.dp)
                         ) {
-                            Text(exercise.lines[li], fontFamily = FontFamily.Monospace, fontSize = 15.sp)
+                            Text(exercise.lines[li], fontFamily = FontFamily.Monospace, fontSize = 15.sp, color = INK)
                         }
                     }
                 }
@@ -180,16 +191,16 @@ fun ExerciseScreen(
 
         // Bottom panel: check / feedback / next
         val panelColor = when {
-            !checked -> Color.White
+            !checked -> CARD
             ok -> GREEN_BG
             peeked -> ORANGE_BG
             else -> RED_BG
         }
-        Surface(modifier = Modifier.fillMaxWidth(), color = panelColor, shadowElevation = 4.dp) {
+        Surface(modifier = Modifier.fillMaxWidth(), color = panelColor, shadowElevation = 6.dp) {
             Column(Modifier.padding(16.dp)) {
                 if (checked) {
                     val header = when {
-                        ok -> "Sahi! +10 XP"
+                        ok -> "Sahi! +10 XP 🎉"
                         peeked -> "Dekh liya. Kal dobara khud se likhna."
                         else -> "Galat."
                     }
@@ -198,7 +209,7 @@ fun ExerciseScreen(
                         peeked -> ORANGE
                         else -> RED
                     }
-                    Text(header, fontWeight = FontWeight.Bold, fontSize = 18.sp, color = headColor)
+                    Text(header, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = headColor)
                     if (!ok) {
                         Spacer(Modifier.height(8.dp))
                         Text("Sahi code:", color = MUTED, fontSize = 13.sp)
@@ -207,37 +218,46 @@ fun ExerciseScreen(
                     Spacer(Modifier.height(6.dp))
                     Text(exercise.explain, color = INK, fontSize = 15.sp)
                     Spacer(Modifier.height(12.dp))
-                    Button(
-                        onClick = onNext,
-                        colors = ButtonDefaults.buttonColors(containerColor = GREEN),
-                        modifier = Modifier.fillMaxWidth().height(50.dp)
-                    ) { Text("Aage", fontWeight = FontWeight.Bold) }
+                    BounceButton("Aage ▶", VIOLET, Modifier.fillMaxWidth().height(50.dp), onClick = onNext)
                 } else {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (exercise is Exercise.Type) {
-                            OutlinedButton(onClick = {
+                            BounceButton("Dekh lo", ORANGE, Modifier.height(50.dp)) {
                                 checked = true
                                 ok = false
                                 peeked = true
                                 onResult(false, true)
-                            }) { Text("Dekh lo") }
-                        }
-                        Button(
-                            enabled = complete(exercise, answer),
-                            colors = ButtonDefaults.buttonColors(containerColor = GREEN),
-                            modifier = Modifier.weight(1f).height(50.dp),
-                            onClick = {
-                                val r = correct(exercise, answer)
-                                checked = true
-                                ok = r
-                                peeked = false
-                                onResult(r, false)
                             }
-                        ) { Text("Check", fontWeight = FontWeight.Bold) }
+                        }
+                        BounceButton(
+                            "Check ✓", VIOLET,
+                            Modifier.weight(1f).height(50.dp),
+                            enabled = complete(exercise, answer)
+                        ) {
+                            val r = correct(exercise, answer)
+                            checked = true
+                            ok = r
+                            peeked = false
+                            onResult(r, false)
+                        }
                     }
                 }
             }
         }
+    }
+}
+
+/** Fill-blank ke chips: dabane par bounce, aur border ka rang alag. */
+@Composable
+private fun Chip(text: String, color: Color, enabled: Boolean, onClick: () -> Unit) {
+    Box(
+        Modifier.clip(RoundedCornerShape(12.dp))
+            .background(color.copy(alpha = 0.12f))
+            .border(1.dp, color, RoundedCornerShape(12.dp))
+            .tappable(enabled = enabled, onClick = onClick)
+            .padding(horizontal = 12.dp, vertical = 8.dp)
+    ) {
+        Text(text, fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, color = INK)
     }
 }
 

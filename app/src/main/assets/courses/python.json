@@ -2,7 +2,8 @@
   "id": "python",
   "units": [
     {
-      "title": "Unit 1: Print aur Variables",
+      "title": "Print aur Variables",
+      "level": "Beginner",
       "lessons": [
         {
           "id": "py-1",
@@ -10,10 +11,10 @@
           "concept": "print() screen par text dikhata hai. Text ko quotes ' ' ya \" \" mein likhte hain.",
           "example": "print(\"Hello, World!\")",
           "exercises": [
-            {"type": "choice", "prompt": "Screen par 'Hi' print karne ka sahi code kaunsa hai?", "options": ["print(Hi)", "print(\"Hi\")", "echo \"Hi\"", "console.log(Hi)"], "answer": 1, "explain": "Text ko quotes mein likhna zaroori hai, aur Python mein print() use hota hai."},
+            {"type": "choice", "prompt": "Screen par 'Hi' print karne ka sahi code kaunsa hai?", "options": ["print(Hi)", "print(\"Hi\")", "echo \"Hi\"", "console.log(Hi)"], "answer": 1, "explain": "Text ko quotes mein likhna zaroori hai. Python mein print() use hota hai."},
             {"type": "fill", "prompt": "Blank bharo taaki 42 print ho.", "template": "print(___)", "answers": ["42"], "distractors": ["\"42\"", "x"], "explain": "42 ek number hai, isliye quotes nahi lagte."},
-            {"type": "order", "prompt": "Lines ko sahi order mein lagao: variable banao, phir print karo.", "lines": ["print(naam)", "naam = \"Ravi\""], "explain": "Pehle variable banta hai, phir use print hota hai."},
-            {"type": "type", "prompt": "Bina example dekhe likho: text \"Namaste\" print karo.", "expected": "print(\"Namaste\")", "accepted": ["print(\"Namaste\")", "print('Namaste')"], "explain": "print() ke andar text quotes mein."}
+            {"type": "order", "prompt": "Lines ko sahi order mein lagao: pehle variable, phir print.", "lines": ["naam = \"Ravi\"", "print(naam)"], "explain": "Pehle variable banta hai, phir use print hota hai."},
+            {"type": "type", "prompt": "Bina example dekhe likho: text \"Namaste\" print karo.", "expected": "print(\"Namaste\")", "accepted": ["print('Namaste')"], "explain": "print() ke andar text quotes mein."}
           ]
         },
         {
@@ -24,24 +25,25 @@
           "exercises": [
             {"type": "choice", "prompt": "x mein 5 store karne ka sahi tareeka?", "options": ["x == 5", "x = 5", "5 = x", "x := 5 ;"], "answer": 1, "explain": "Assignment ke liye single = use hota hai. == comparison hai."},
             {"type": "fill", "prompt": "score ko 10 set karo, phir print karo.", "template": "___ = 10\nprint(score)", "answers": ["score"], "distractors": ["10", "print"], "explain": "Pehle variable ka naam likhte hain."},
-            {"type": "type", "prompt": "Bina dekhe likho: city naam ka variable \"Delhi\" par set karo.", "expected": "city = \"Delhi\"", "accepted": ["city=\"Delhi\"", "city = \"Delhi\"", "city = 'Delhi'"], "explain": "naam = value, spaces optional hain."}
+            {"type": "type", "prompt": "Bina dekhe likho: city naam ka variable \"Delhi\" par set karo.", "expected": "city = \"Delhi\"", "accepted": ["city = 'Delhi'"], "explain": "naam = value, spaces optional hain."}
           ]
         }
       ]
     },
     {
-      "title": "Unit 2: Condition aur Loop",
+      "title": "Condition aur Loop",
+      "level": "Beginner",
       "lessons": [
         {
           "id": "py-3",
           "title": "if aur else",
-          "concept": "if ke baad condition likhte hain, aur line ke end mein colon (:). Jo code indent (4 spaces) mein hai, wo tab chalta hai jab condition true ho.",
+          "concept": "if ke baad condition likhte hain, aur line ke end mein colon (:). Jo code 4 spaces indent mein hai, wo tab chalta hai jab condition true ho.",
           "example": "age = 18\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
           "exercises": [
             {"type": "choice", "prompt": "if statement ke end mein kya lagta hai?", "options": [";", ":", ".", "{}"], "answer": 1, "explain": "Python mein if ke baad colon lagta hai."},
             {"type": "fill", "prompt": "Agar x 0 se bada ho to print karo.", "template": "if x ___ 0:\n    print(\"Positive\")", "answers": [">"], "distractors": ["<", "="], "explain": "'Bada hai' ke liye > use hota hai."},
-            {"type": "order", "prompt": "if-else ko sahi order mein lagao.", "lines": ["else:", "    print(\"No\")", "if ok:", "    print(\"Yes\")"], "explain": "if pehle aata hai, phir else."},
-            {"type": "type", "prompt": "Bina dekhe likho: agar n 0 ke barabar ho, to print \"Zero\".", "expected": "if n == 0:\n    print(\"Zero\")", "accepted": ["if n==0:print(\"Zero\")", "if n == 0:print(\"Zero\")", "if n==0:print('Zero')"], "explain": "Barabar ke liye == aur colon ke baad indent."}
+            {"type": "order", "prompt": "if-else ko sahi order mein lagao.", "lines": ["if ok:", "    print(\"Yes\")", "else:", "    print(\"No\")"], "explain": "if pehle aata hai, phir else."},
+            {"type": "type", "prompt": "Bina dekhe likho: agar n 0 ke barabar ho, to \"Zero\" print karo.", "expected": "if n == 0:\n    print(\"Zero\")", "accepted": ["if n == 0:\n    print('Zero')"], "explain": "Barabar ke liye == aur colon ke baad indent."}
           ]
         },
         {
@@ -52,7 +54,64 @@
           "exercises": [
             {"type": "choice", "prompt": "range(3) kin numbers deta hai?", "options": ["1, 2, 3", "0, 1, 2", "0, 1, 2, 3", "3, 3, 3"], "answer": 1, "explain": "range 0 se shuru hota hai aur end se pehle ruk jata hai."},
             {"type": "fill", "prompt": "fruits list ke har item ko print karo.", "template": "for f ___ fruits:\n    print(f)", "answers": ["in"], "distractors": ["of", "to"], "explain": "Python mein 'for x in list' likhte hain."},
-            {"type": "type", "prompt": "Bina dekhe likho: 1 se 3 tak (1,2,3) print karne ka loop.", "expected": "for i in range(1, 4):\n    print(i)", "accepted": ["for i in range(1,4):print(i)", "for i in range(1, 4):print(i)"], "explain": "range(1, 4) 1,2,3 deta hai, 4 shamil nahi hota."}
+            {"type": "type", "prompt": "Bina dekhe likho: 1 se 3 tak (1, 2, 3) print karne ka loop.", "expected": "for i in range(1, 4):\n    print(i)", "accepted": ["for i in range(1, 4):\n    print(i)"], "explain": "range(1, 4) 1, 2, 3 deta hai, 4 shamil nahi hota."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Functions aur Lists",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "py-5",
+          "title": "Functions",
+          "concept": "def se function banate hain. return value wapas deta hai. Function ko baar-baar use kar sakte ho, isliye code chhota aur saaf rehta hai.",
+          "example": "def square(n):\n    return n * n\n\nprint(square(4))",
+          "exercises": [
+            {"type": "choice", "prompt": "Function kaun se keyword se banate hain?", "options": ["func", "def", "function", "fn"], "answer": 1, "explain": "Python mein function def keyword se banta hai."},
+            {"type": "fill", "prompt": "double naam ka function banao jo n ko 2 se multiply karke return kare.", "template": "def double(n):\n    ___ n * 2", "answers": ["return"], "distractors": ["print", "yield2"], "explain": "Value wapas dene ke liye return."},
+            {"type": "order", "prompt": "Sahi order mein function likho.", "lines": ["def add(a, b):", "    return a + b", "print(add(2, 3))"], "explain": "Pehle def, phir uska use."},
+            {"type": "type", "prompt": "Bina dekhe likho: function greet jo name le aur \"Hi \" + name return kare.", "expected": "def greet(name):\n    return \"Hi \" + name", "accepted": ["def greet(name):\n    return 'Hi ' + name"], "explain": "def, parameter, aur return."}
+          ]
+        },
+        {
+          "id": "py-6",
+          "title": "Lists aur dictionary",
+          "concept": "List ek ordered collection hai: [1, 2, 3]. Dictionary key-value store karti hai: {\"naam\": \"Ravi\"}. Dono se data ko organize karte hain.",
+          "example": "marks = [90, 75, 88]\nuser = {\"name\": \"Ravi\", \"age\": 20}\nprint(marks[0], user[\"name\"])",
+          "exercises": [
+            {"type": "choice", "prompt": "List ka pehla item kis index par hota hai?", "options": ["1", "0", "-1", "first"], "answer": 1, "explain": "Python mein index 0 se shuru hota hai."},
+            {"type": "fill", "prompt": "list mein naya item 7 jodo.", "template": "nums = [1, 2]\nnums.___(7)", "answers": ["append"], "distractors": ["push", "add"], "explain": "append() list ke end mein item jodta hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: dictionary d banao jisme \"city\" ki value \"Pune\" ho.", "expected": "d = {\"city\": \"Pune\"}", "accepted": ["d = {'city': 'Pune'}"], "explain": "Dictionary curly braces mein key: value pairs."}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Classes aur Comprehensions",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-7",
+          "title": "List comprehension",
+          "concept": "List comprehension ek line mein nayi list banata hai: [expression for item in list if condition]. Loop aur append ka chhota rasta.",
+          "example": "nums = [1, 2, 3, 4]\nsquares = [n * n for n in nums if n % 2 == 0]\nprint(squares)",
+          "exercises": [
+            {"type": "choice", "prompt": "[x * 2 for x in [1, 2, 3]] ka result?", "options": ["[1, 2, 3]", "[2, 4, 6]", "[2, 3, 4]", "[1, 4, 9]"], "answer": 1, "explain": "Har element ko 2 se multiply karke nayi list banti hai."},
+            {"type": "fill", "prompt": "Even numbers ki list banao.", "template": "evens = [n for n in nums ___ n % 2 == 0]", "answers": ["if"], "distractors": ["in", "when"], "explain": "Condition ke liye comprehension mein if use hota hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: nums ke har number ka square ek list mein.", "expected": "squares = [n * n for n in nums]", "accepted": ["squares = [x * x for x in nums]", "squares=[n*n for n in nums]"], "explain": "[expression for item in list] pattern."}
+          ]
+        },
+        {
+          "id": "py-8",
+          "title": "Class aur object",
+          "concept": "class blueprint hai, object us blueprint se bana ek item hai. __init__ object banate waqt values set karta hai, aur self object ko refer karta hai.",
+          "example": "class Dog:\n    def __init__(self, name):\n        self.name = name\n\nd = Dog(\"Tommy\")\nprint(d.name)",
+          "exercises": [
+            {"type": "choice", "prompt": "Object ke andar value set karne wala special function?", "options": ["__start__", "__init__", "main", "create"], "answer": 1, "explain": "__init__ constructor hai, jo object banate waqt chalta hai."},
+            {"type": "fill", "prompt": "Class ke andar apni value ko refer karne ka naam.", "template": "class Cat:\n    def __init__(___, name):\n        ___.name = name", "answers": ["self", "self"], "distractors": ["this", "me"], "explain": "Python mein method ka pehla parameter self hota hai."},
+            {"type": "type", "prompt": "Bina dekhe likho: class Box jiska __init__ value parameter le aur self.value mein rakhe.", "expected": "class Box:\n    def __init__(self, value):\n        self.value = value", "accepted": ["class Box:\n    def __init__(self, value):\n        self.value = value"], "explain": "class, __init__, aur self.attribute."}
           ]
         }
       ]

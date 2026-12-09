@@ -1,11 +1,18 @@
 [
   {"id": "python", "name": "Python", "icon": "🐍", "available": true},
   {"id": "javascript", "name": "JavaScript", "icon": "🟨", "available": true},
+  {"id": "typescript", "name": "TypeScript", "icon": "🔷", "available": false},
   {"id": "java", "name": "Java", "icon": "☕", "available": false},
   {"id": "kotlin", "name": "Kotlin", "icon": "🟣", "available": false},
   {"id": "c", "name": "C", "icon": "🔵", "available": false},
   {"id": "cpp", "name": "C++", "icon": "⚙️", "available": false},
+  {"id": "csharp", "name": "C#", "icon": "🎯", "available": false},
   {"id": "go", "name": "Go", "icon": "🐹", "available": false},
+  {"id": "rust", "name": "Rust", "icon": "🦀", "available": false},
+  {"id": "swift", "name": "Swift", "icon": "🕊️", "available": false},
+  {"id": "dart", "name": "Dart", "icon": "🎯", "available": false},
+  {"id": "php", "name": "PHP", "icon": "🐘", "available": false},
+  {"id": "ruby", "name": "Ruby", "icon": "💎", "available": false},
   {"id": "sql", "name": "SQL", "icon": "🗄️", "available": false},
   {"id": "html", "name": "HTML & CSS", "icon": "🌐", "available": false},
   {"id": "bash", "name": "Bash", "icon": "💻", "available": false}

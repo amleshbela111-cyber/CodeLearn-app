@@ -57,7 +57,7 @@ data class Lesson(
     val exercises: List<Exercise>
 )
 
-data class CourseUnit(val title: String, val lessons: List<Lesson>)
+data class CourseUnit(val title: String, val level: String, val lessons: List<Lesson>)
 
 data class Course(val id: String, val units: List<CourseUnit>) {
     val lessons: List<Lesson> get() = units.flatMap { it.lessons }
@@ -79,7 +79,7 @@ object Content {
             Course(langId, (0 until units.length()).map { ui ->
                 val u = units.getJSONObject(ui)
                 val ls = u.getJSONArray("lessons")
-                CourseUnit(u.getString("title"), (0 until ls.length()).map { li ->
+                CourseUnit(u.getString("title"), u.optString("level", "Beginner"), (0 until ls.length()).map { li ->
                     parseLesson(ls.getJSONObject(li))
                 })
             })

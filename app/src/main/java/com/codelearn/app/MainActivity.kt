@@ -12,12 +12,19 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.animation.core.tween
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -29,19 +36,39 @@ class MainActivity : ComponentActivity() {
         setContent {
             MaterialTheme(
                 colorScheme = lightColorScheme(
-                    primary = GREEN,
+                    primary = VIOLET,
                     onPrimary = Color.White,
-                    surface = Color.White,
-                    background = Color.White
+                    secondary = PINK,
+                    tertiary = CYAN,
+                    surface = CARD,
+                    onSurface = INK,
+                    background = BG_TOP,
+                    onBackground = INK
                 )
             ) {
-                Surface(Modifier.fillMaxSize(), color = Color.White) {
+                Surface(Modifier.fillMaxSize(), color = BG_TOP) {
                     App()
                 }
             }
         }
     }
 }
+
+private val HOME_TIPS = listOf(
+    "Main Pixo hoon! Aaj ka lesson shuru karo aur streak banao 🔥",
+    "Galat jawab se darna mat, wahi sabse zyada sikhata hai.",
+    "Review button se purane sawal dobara karo, yaad pakka hota hai."
+)
+private val CONCEPT_TIPS = listOf(
+    "Pehle SAMJHO padho, phir example ko dhyan se dekho.",
+    "Example ki har line ka kaam samajhne ki koshish karo."
+)
+private val EXERCISE_TIPS = listOf(
+    "Pehle code ka structure dekho, phir blank bharo.",
+    "Blank ke aas-paas ka code hi hint hai.",
+    "Last wala sawal bina example ke hai, khud se likhne ki koshish karo!"
+)
+private val DONE_TIPS = listOf("Kamaal kar diya! Kal phir aana, streak tootni nahi chahiye.")
 
 private sealed class Screen {
     object Home : Screen()
@@ -69,6 +96,8 @@ private fun App() {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     var run by remember { mutableStateOf<RunState?>(null) }
     var message by remember { mutableStateOf<String?>(null) }
+    var mood by remember { mutableStateOf(Mood.IDLE) }
+    var tipIdx by remember { mutableStateOf(0) }
 
     // Store badalne par tick badhta hai, taaki stats dobara bane.
     val stats = remember(tick, screen) {
@@ -108,6 +137,7 @@ private fun App() {
         } else if (!peeked) {
             store.loseHeart()
         }
+        mood = if (correct) Mood.HAPPY else if (peeked) Mood.THINK else Mood.SAD
         tick++
     }
 
@@ -116,17 +146,42 @@ private fun App() {
         store.touchStreak()
         if (r.lessonId != null) store.markLessonDone(r.lessonId)
         run = null
+        mood = Mood.LAUGH
         screen = Screen.Done(r.title, r.xp, r.correct, r.items.size)
         tick++
     }
 
     fun nextItem() {
         val r = run ?: return
+        mood = Mood.IDLE
         r.idx++
         if (r.idx >= r.items.size) finishRun(r)
     }
 
-    when (val s = screen) {
+    val baseTips = when (screen) {
+        is Screen.Home -> HOME_TIPS
+        is Screen.Concept -> CONCEPT_TIPS
+        is Screen.Exercises -> EXERCISE_TIPS
+        is Screen.Done -> DONE_TIPS
+    }
+    val tipText = when (mood) {
+        Mood.HAPPY -> "Shabash! Sahi jawab. 🎉"
+        Mood.SAD -> "Koi baat nahi! Sahi code dekho aur dobara soch ke likho."
+        Mood.THINK -> "Dekh liya? Theek hai, kal yeh sawal dobara aayega."
+        Mood.LAUGH -> "Haha! Lesson mast nikla! 😂"
+        Mood.CURIOUS -> "Hmm, achha option hai! Ab Check dabao."
+        Mood.IDLE -> baseTips[tipIdx % baseTips.size]
+    }
+
+    Box(Modifier.fillMaxSize()) {
+    AnimatedContent(
+        targetState = screen,
+        transitionSpec = {
+            (fadeIn(tween(300)) + slideInHorizontally(tween(300)) { it / 6 }) togetherWith fadeOut(tween(200))
+        },
+        label = "screen"
+    ) { s ->
+        when (s) {
         is Screen.Home -> HomeScreen(
             langs = langs,
             langId = langId,
@@ -175,11 +230,13 @@ private fun App() {
                         total = r.items.size,
                         hearts = stats.hearts,
                         onClose = {
+                            mood = Mood.IDLE
                             run = null
                             screen = Screen.Home
                         },
                         onResult = { ok, peeked -> onAnswer(ex, ok, peeked) },
-                        onNext = { nextItem() }
+                        onNext = { nextItem() },
+                        onSelectionChange = { done -> mood = if (done) Mood.CURIOUS else Mood.IDLE }
                     )
                 }
             } else {
@@ -192,8 +249,20 @@ private fun App() {
             xp = s.xp,
             correct = s.correct,
             total = s.total,
-            onDone = { screen = Screen.Home }
+            onDone = {
+                mood = Mood.IDLE
+                screen = Screen.Home
+            }
         )
+        }
+    }
+
+    TutorOverlay(
+        mood = mood,
+        tip = tipText,
+        onTap = { tipIdx++ },
+        modifier = Modifier.align(Alignment.TopEnd).padding(top = 10.dp, end = 10.dp)
+    )
     }
 
     message?.let { msg ->

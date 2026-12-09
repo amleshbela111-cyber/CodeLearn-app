@@ -1,7 +1,7 @@
 package com.codelearn.app
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
@@ -14,27 +14,47 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-val GREEN = Color(0xFF58CC02)
-val BLUE = Color(0xFF1CB0F6)
-val RED = Color(0xFFFF4B4B)
-val ORANGE = Color(0xFFFF9600)
-val GOLD = Color(0xFFFFC800)
-val GRAY = Color(0xFFCECECE)
-val INK = Color(0xFF3C3C3C)
-val MUTED = Color(0xFF777777)
-val CODE_BG = Color(0xFFF2F2F2)
-val GREEN_BG = Color(0xFFDFF5C8)
-val RED_BG = Color(0xFFFFDEDE)
-val ORANGE_BG = Color(0xFFFFEBD0)
+// ---- Colorful light palette ----
+val BG_TOP = Color(0xFFFFF4E6)
+val BG_BOTTOM = Color(0xFFE6F3FF)
+val CARD = Color(0xFFFFFFFF)
+val CARD_EDGE = Color(0xFFFFD1E6)
+val INK = Color(0xFF241B3A)
+val MUTED = Color(0xFF6E6685)
+val CYAN = Color(0xFF00B4D8)
+val VIOLET = Color(0xFF7B2FF7)
+val PINK = Color(0xFFFF2E7E)
+val GOLD = Color(0xFFFFA800)
+val GREEN = Color(0xFF16A34A)
+val RED = Color(0xFFE11D48)
+val ORANGE = Color(0xFFFF7A00)
+val BLUE = Color(0xFF2D9CFF)
+val LOCK = Color(0xFFD9D4E6)
+val CODE_BG = Color(0xFFF3EEFF)
+val GREEN_BG = Color(0xFFDCFCE7)
+val RED_BG = Color(0xFFFFE4EA)
+val ORANGE_BG = Color(0xFFFFEDD5)
 
-/** Home screen ke liye ek snapshot of progress. */
+val BG_BRUSH = Brush.verticalGradient(listOf(BG_TOP, BG_BOTTOM))
+val ACCENT_BRUSH = Brush.horizontalGradient(listOf(CYAN, VIOLET, PINK))
+
+/** Level ka rang (Beginner / Intermediate / Advanced). */
+fun levelColor(level: String): Color = when (level) {
+    "Intermediate" -> GOLD
+    "Advanced" -> PINK
+    else -> GREEN
+}
+
+/** Home screen ke liye progress ka snapshot. */
 data class Stats(
     val xp: Int,
     val streak: Int,
@@ -43,6 +63,18 @@ data class Stats(
     val due: Int,
     val done: Set<String>
 )
+
+@Composable
+fun GlassCard(modifier: Modifier = Modifier, edge: Color = CARD_EDGE, content: @Composable ColumnScope.() -> Unit) {
+    Column(
+        modifier
+            .clip(RoundedCornerShape(20.dp))
+            .background(CARD)
+            .border(1.dp, edge, RoundedCornerShape(20.dp))
+            .padding(16.dp),
+        content = content
+    )
+}
 
 @Composable
 fun HomeScreen(
@@ -55,64 +87,105 @@ fun HomeScreen(
     onReview: () -> Unit,
     onReset: () -> Unit
 ) {
-    Column(Modifier.fillMaxSize()) {
-        Row(
-            Modifier.fillMaxWidth().padding(16.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+    Column(Modifier.fillMaxSize().background(BG_BRUSH)) {
+        // Header: logo, title, stats
+        Column(
+            Modifier.fillMaxWidth()
+                .background(ACCENT_BRUSH, RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp))
+                .padding(start = 18.dp, end = 18.dp, top = 40.dp, bottom = 18.dp)
         ) {
-            Text("🔥 ${stats.streak}", color = ORANGE, fontWeight = FontWeight.Bold, fontSize = 18.sp)
-            Text("⭐ ${stats.xp} XP", color = GOLD, fontWeight = FontWeight.Bold, fontSize = 18.sp)
-            val heartsText = if (stats.hearts >= Store.MAX_HEARTS) "❤️ ${stats.hearts}"
-                             else "❤️ ${stats.hearts} · ${stats.minsToHeart}m"
-            Text(heartsText, color = RED, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                AppLogo(52.dp)
+                Spacer(Modifier.width(12.dp))
+                Column {
+                    Text("CodeLearn", style = TextStyle(color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold))
+                    Text("Code karna seekho, bina dekhe.", color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                StatPill("🔥", "${stats.streak}", "streak", ORANGE, Modifier.weight(1f))
+                StatPill("⭐", "${stats.xp}", "XP", GOLD, Modifier.weight(1f))
+                val heartSub = if (stats.hearts >= Store.MAX_HEARTS) "full" else "${stats.minsToHeart}m"
+                StatPill("❤️", "${stats.hearts}", heartSub, RED, Modifier.weight(1f))
+            }
         }
 
-        LazyRow(Modifier.padding(horizontal = 12.dp)) {
+        LazyRow(Modifier.padding(start = 12.dp, top = 12.dp, bottom = 6.dp)) {
             items(langs) { l ->
-                FilterChip(
-                    selected = l.id == langId,
-                    onClick = { onPickLang(l) },
-                    label = { Text(l.icon + " " + l.name + if (l.available) "" else " (jald)") },
-                    modifier = Modifier.padding(end = 8.dp)
-                )
+                val sel = l.id == langId
+                Box(
+                    Modifier.padding(end = 8.dp)
+                        .clip(RoundedCornerShape(50))
+                        .background(if (sel) VIOLET else CARD)
+                        .border(1.dp, if (sel) CYAN else CARD_EDGE, RoundedCornerShape(50))
+                        .tappable { onPickLang(l) }
+                        .padding(horizontal = 14.dp, vertical = 8.dp)
+                ) {
+                    Text(
+                        l.icon + " " + l.name + if (l.available) "" else " · soon",
+                        color = if (sel) Color.White else MUTED,
+                        fontWeight = FontWeight.SemiBold, fontSize = 14.sp
+                    )
+                }
             }
         }
 
         if (course == null) {
             Box(Modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
-                Text("Is language ka content jald aayega. Abhi Python ya JavaScript chuno.",
-                    textAlign = TextAlign.Center, color = MUTED)
+                Text(
+                    "Is language ka content jald aayega.\nAbhi Python ya JavaScript chuno.",
+                    textAlign = TextAlign.Center, color = MUTED
+                )
             }
             return@Column
         }
 
+        val lessons = course.lessons
+        val nextIdx = lessons.indices.firstOrNull { !stats.done.contains(lessons[it].id) }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp)
         ) {
+            if (nextIdx != null) {
+                GlassCard(edge = CYAN) {
+                    Text("AGLA LESSON", color = CYAN, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(4.dp))
+                    Text(lessons[nextIdx].title, color = INK, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(12.dp))
+                    BounceButton("Shuru karo ▶", VIOLET, Modifier.fillMaxWidth().height(48.dp)) {
+                        onOpenLesson(nextIdx)
+                    }
+                }
+                Spacer(Modifier.height(18.dp))
+            }
+
             var g = 0
             val xs = listOf(0, -60, 0, 60)
             course.units.forEach { unit ->
-                Text(unit.title, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = INK,
-                    modifier = Modifier.padding(vertical = 12.dp))
+                val lc = levelColor(unit.level)
+                Row(Modifier.padding(top = 12.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        Modifier.clip(RoundedCornerShape(8.dp)).background(lc.copy(alpha = 0.18f))
+                            .padding(horizontal = 8.dp, vertical = 3.dp)
+                    ) { Text(unit.level.uppercase(), color = lc, fontSize = 11.sp, fontWeight = FontWeight.Bold) }
+                    Spacer(Modifier.width(10.dp))
+                    Text(unit.title, color = INK, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                }
                 unit.lessons.forEach { lesson ->
                     val gi = g
-                    val unlocked = gi == 0 || stats.done.contains(course.lessons[gi - 1].id)
+                    val unlocked = gi == 0 || stats.done.contains(lessons[gi - 1].id)
                     val isDone = stats.done.contains(lesson.id)
-                    val color = when {
-                        isDone -> GREEN
-                        unlocked -> BLUE
-                        else -> GRAY
-                    }
-                    Box(Modifier.fillMaxWidth().padding(vertical = 10.dp), contentAlignment = Alignment.Center) {
+                    Box(Modifier.fillMaxWidth().padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
                         Column(
                             Modifier.offset(x = xs[gi % xs.size].dp),
                             horizontalAlignment = Alignment.CenterHorizontally
                         ) {
+                            val nodeBrush = if (unlocked)
+                                Brush.linearGradient(listOf(if (isDone) GREEN else lc, VIOLET))
+                            else Brush.linearGradient(listOf(LOCK, LOCK))
                             Box(
-                                Modifier.size(72.dp).clip(CircleShape).background(color)
-                                    .clickable(enabled = unlocked) { onOpenLesson(gi) },
+                                Modifier.size(70.dp).clip(CircleShape).background(nodeBrush)
+                                    .tappable(enabled = unlocked) { onOpenLesson(gi) },
                                 contentAlignment = Alignment.Center
                             ) {
                                 Text(
@@ -120,19 +193,22 @@ fun HomeScreen(
                                     color = Color.White, fontWeight = FontWeight.Bold, fontSize = 22.sp
                                 )
                             }
-                            Text(lesson.title, fontSize = 12.sp, color = MUTED, textAlign = TextAlign.Center)
+                            Spacer(Modifier.height(4.dp))
+                            Text(lesson.title, fontSize = 12.sp, color = if (unlocked) INK else MUTED,
+                                textAlign = TextAlign.Center)
                         }
                     }
                     g++
                 }
             }
-            Spacer(Modifier.height(16.dp))
-            Button(
-                onClick = onReview,
+
+            Spacer(Modifier.height(18.dp))
+            BounceButton(
+                "Review karo · ${stats.due} due", ORANGE,
+                Modifier.fillMaxWidth().height(50.dp),
                 enabled = stats.due > 0,
-                colors = ButtonDefaults.buttonColors(containerColor = ORANGE),
-                modifier = Modifier.fillMaxWidth()
-            ) { Text("Review karo (${stats.due} due)", fontWeight = FontWeight.Bold) }
+                onClick = onReview
+            )
             TextButton(onClick = onReset) { Text("Progress reset", color = MUTED) }
             Spacer(Modifier.height(24.dp))
         }
@@ -140,62 +216,91 @@ fun HomeScreen(
 }
 
 @Composable
+private fun StatPill(icon: String, value: String, sub: String, color: Color, modifier: Modifier) {
+    Column(
+        modifier.clip(RoundedCornerShape(16.dp)).background(CARD)
+            .border(1.dp, CARD_EDGE, RoundedCornerShape(16.dp)).padding(vertical = 10.dp, horizontal = 12.dp)
+    ) {
+        Text("$icon $value", color = color, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+        Text(sub, color = MUTED, fontSize = 11.sp)
+    }
+}
+
+@Composable
 fun ConceptScreen(lesson: Lesson, onStart: () -> Unit, onBack: () -> Unit) {
-    Column(Modifier.fillMaxSize().padding(16.dp).verticalScroll(rememberScrollState())) {
-        TextButton(onClick = onBack) { Text("← Wapas") }
-        Text(lesson.title, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = INK)
-        Spacer(Modifier.height(12.dp))
-        Text(lesson.concept, fontSize = 17.sp, color = INK)
-        Spacer(Modifier.height(16.dp))
-        Text("Example (dhyan se dekho):", fontWeight = FontWeight.Bold, color = MUTED)
-        Spacer(Modifier.height(6.dp))
-        CodeBlock(lesson.example)
-        Spacer(Modifier.height(16.dp))
+    Column(
+        Modifier.fillMaxSize().background(BG_BRUSH).padding(16.dp).verticalScroll(rememberScrollState())
+    ) {
         Text(
-            "Ab practice shuru hoga. Last ke 'Yaad se likho' exercise mein example nahi dikhega. " +
-                "Yahin se asli learning hoti hai, isliye khud se try karo.",
-            color = MUTED, fontSize = 14.sp
+            "← Wapas",
+            color = MUTED,
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier.padding(8.dp).tappable { onBack() }
         )
-        Spacer(Modifier.height(24.dp))
-        Button(
-            onClick = onStart,
-            colors = ButtonDefaults.buttonColors(containerColor = GREEN),
-            modifier = Modifier.fillMaxWidth().height(52.dp)
-        ) { Text("Shuru karo", fontWeight = FontWeight.Bold, fontSize = 16.sp) }
+        Text(lesson.title, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, color = INK)
+        Spacer(Modifier.height(12.dp))
+        GlassCard {
+            Text("1 · SAMJHO", color = CYAN, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            Text(lesson.concept, fontSize = 16.sp, color = INK)
+        }
+        Spacer(Modifier.height(14.dp))
+        GlassCard {
+            Text("2 · DEKHO (dhyan se padho)", color = GOLD, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(8.dp))
+            CodeBlock(lesson.example)
+        }
+        Spacer(Modifier.height(14.dp))
+        GlassCard(edge = PINK) {
+            Text("3 · YAAD SE LIKHO", color = PINK, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            Text(
+                "Aage ke exercises mein last wala sawal bina example ke hoga. " +
+                    "Wahan khud se code likhna hi asli learning hai.",
+                color = MUTED, fontSize = 14.sp
+            )
+        }
+        Spacer(Modifier.height(22.dp))
+        BounceButton("Shuru karo ▶", VIOLET, Modifier.fillMaxWidth().height(54.dp), onClick = onStart)
     }
 }
 
 @Composable
 fun ResultScreen(title: String, xp: Int, correct: Int, total: Int, onDone: () -> Unit) {
     Column(
-        Modifier.fillMaxSize().padding(24.dp),
+        Modifier.fillMaxSize().background(BG_BRUSH).padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        Text("🎉", fontSize = 64.sp)
-        Spacer(Modifier.height(8.dp))
-        Text(title, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = INK, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(16.dp))
-        Text("+$xp XP", color = GOLD, fontWeight = FontWeight.Bold, fontSize = 28.sp)
-        Text("Sahi: $correct / $total", color = MUTED, fontSize = 16.sp)
-        Spacer(Modifier.height(32.dp))
-        Button(
-            onClick = onDone,
-            colors = ButtonDefaults.buttonColors(containerColor = GREEN),
-            modifier = Modifier.fillMaxWidth().height(52.dp)
-        ) { Text("Aage badho", fontWeight = FontWeight.Bold) }
+        AppLogo(72.dp)
+        Spacer(Modifier.height(12.dp))
+        Text(
+            title,
+            style = TextStyle(brush = ACCENT_BRUSH, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold),
+            textAlign = TextAlign.Center
+        )
+        Spacer(Modifier.height(18.dp))
+        GlassCard(Modifier.fillMaxWidth()) {
+            Text(
+                "+$xp XP", color = GOLD, fontWeight = FontWeight.ExtraBold, fontSize = 32.sp,
+                modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center
+            )
+            Text(
+                "Sahi: $correct / $total", color = MUTED, fontSize = 15.sp,
+                modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center
+            )
+        }
+        Spacer(Modifier.height(28.dp))
+        BounceButton("Aage badho", VIOLET, Modifier.fillMaxWidth().height(54.dp), onClick = onDone)
     }
 }
 
 @Composable
 fun CodeBlock(code: String, modifier: Modifier = Modifier) {
-    Surface(modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp), color = CODE_BG) {
-        Text(
-            code,
-            modifier = Modifier.padding(12.dp),
-            fontFamily = FontFamily.Monospace,
-            fontSize = 15.sp,
-            color = INK
-        )
+    Column(
+        modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(CODE_BG)
+            .border(1.dp, CARD_EDGE, RoundedCornerShape(12.dp)).padding(12.dp)
+    ) {
+        Text(code, fontFamily = FontFamily.Monospace, fontSize = 14.sp, color = Color(0xFF4B2BB0))
     }
 }
