@@ -1,0 +1,278 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics 2: Objects, Async, Meta",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-h1-javascript_13",
+          "title": "Object protection: freeze aur seal",
+          "concept": "freeze() object ko badalne se rokta hai. seal() naye property add nahi hone deta.",
+          "example": "const o = Object.freeze({a:1});\no.a = 2;\nconsole.log(o.a);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object.freeze ke baad value badlegi?",
+              "options": [
+                "Haan",
+                "Nahi",
+                "Error",
+                "Sirf number"
+              ],
+              "answer": 1,
+              "explain": "freeze badalne nahi deta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Object ko lock karne ka method.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "freeze"
+              ],
+              "distractors": [
+                "lock",
+                "stop"
+              ],
+              "explain": "freeze."
+            }
+          ]
+        },
+        {
+          "id": "js-h2-javascript_13",
+          "title": "Object get/set aur iterations",
+          "concept": "Object.getOwnPropertyNames property names deta hai. for...in object ki keys par chalta hai.",
+          "example": "for (const k in {a:1,b:2}) console.log(k);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "for...in kis par chalta hai?",
+              "options": [
+                "Object keys",
+                "Numbers",
+                "Functions",
+                "Loops"
+              ],
+              "answer": 0,
+              "explain": "for...in keys par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Object ki properties ke names ke liye.",
+              "template": "Object.___(o)",
+              "answers": [
+                "getOwnPropertyNames"
+              ],
+              "distractors": [
+                "names",
+                "keysList"
+              ],
+              "explain": "getOwnPropertyNames."
+            }
+          ]
+        },
+        {
+          "id": "js-h3-javascript_13",
+          "title": "Object prototypes",
+          "concept": "Har object ka prototype hota hai. Object.create se prototype set kar sakte hain.",
+          "example": "const base = {hi(){return 'hi';}};\nconst o = Object.create(base);\nconsole.log(o.hi());",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object.create kya karta hai?",
+              "options": [
+                "Prototype wala naya object",
+                "Array",
+                "Number",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "Prototype ke saath object.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Prototype set karne ka function.",
+              "template": "Object.___(base)",
+              "answers": [
+                "create"
+              ],
+              "distractors": [
+                "make",
+                "proto"
+              ],
+              "explain": "Object.create.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            }
+          ]
+        },
+        {
+          "id": "js-h4-javascript_13",
+          "title": "Async parallel aur event loop",
+          "concept": "Promise.all parallel chalata hai. Event loop call stack khaali hone ke baad callbacks chalata hai.",
+          "example": "setTimeout(() => console.log('B'), 0);\nconsole.log('A');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ye pehle kya print hoga?",
+              "options": [
+                "A",
+                "B",
+                "Dono same time",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "Sync pehle, timeout baad mein.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sab promises parallel ke liye.",
+              "template": "Promise.___([p1,p2])",
+              "answers": [
+                "all"
+              ],
+              "distractors": [
+                "race",
+                "any"
+              ],
+              "explain": "Promise.all.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-h5-javascript_13",
+          "title": "AbortController aur Web Workers",
+          "concept": "AbortController fetch ko cancel karta hai. Web Worker alag thread mein code chalata hai.",
+          "example": "const c = new AbortController();\nfetch('/a', {signal: c.signal});\nc.abort();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Fetch cancel karne ka tool?",
+              "options": [
+                "AbortController",
+                "Stopper",
+                "Killer",
+                "Timer"
+              ],
+              "answer": 0,
+              "explain": "AbortController."
+            },
+            {
+              "type": "fill",
+              "prompt": "Worker banane ka constructor.",
+              "template": "new ___('w.js')",
+              "answers": [
+                "Worker"
+              ],
+              "distractors": [
+                "Thread",
+                "Task"
+              ],
+              "explain": "new Worker."
+            }
+          ]
+        },
+        {
+          "id": "js-h6-javascript_13",
+          "title": "Meta Reflect aur Proxy ka detail",
+          "concept": "Reflect.get default kaam karta hai. Proxy set/get trap se control deta hai.",
+          "example": "const p = new Proxy({}, {set(t,k,v){t[k]=v*2;return true;}});\np.x = 5;\nconsole.log(p.x);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "set trap kya karta hai?",
+              "options": [
+                "Set hone par chalta hai",
+                "Print karta hai",
+                "Delete karta hai",
+                "Sort karta hai"
+              ],
+              "answer": 0,
+              "explain": "set trap set ke time chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Proxy ka get trap naam.",
+              "template": "{ ___(t,k){} }",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "read",
+                "fetch"
+              ],
+              "explain": "get trap."
+            }
+          ]
+        },
+        {
+          "id": "js-h7",
+          "title": "Typed arrays, ArrayBuffer aur DataView",
+          "concept": "ArrayBuffer raw bytes ka block hai. DataView usse read/write karta hai.",
+          "example": "const b = new ArrayBuffer(8);\nconst v = new DataView(b);\nconsole.log(b.byteLength);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "ArrayBuffer kya rakhta hai?",
+              "options": [
+                "Raw bytes",
+                "Strings",
+                "Objects",
+                "Functions"
+              ],
+              "answer": 0,
+              "explain": "Raw bytes block."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bytes ka size dekhne ka property.",
+              "template": "b.___",
+              "answers": [
+                "byteLength"
+              ],
+              "distractors": [
+                "size",
+                "length"
+              ],
+              "explain": "byteLength."
+            }
+          ]
+        },
+        {
+          "id": "js-h8",
+          "title": "Temporal API basics",
+          "concept": "Temporal naya date API hai. Temporal.Now.plainDateISO() aaj ki date deta hai.",
+          "example": "const d = Temporal.Now.plainDateISO();\nconsole.log(d.year);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya date API ka naam?",
+              "options": [
+                "Temporal",
+                "Moment",
+                "DateX",
+                "Calendar"
+              ],
+              "answer": 0,
+              "explain": "Temporal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Aaj ki date ka function.",
+              "template": "Temporal.Now.___()",
+              "answers": [
+                "plainDateISO"
+              ],
+              "distractors": [
+                "today",
+                "date"
+              ],
+              "explain": "plainDateISO."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

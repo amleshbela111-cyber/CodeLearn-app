@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "JavaScript String Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jss-1",
+          "title": "JS String Methods 1",
+          "concept": "charAt — index par character; charCodeAt — index par character code; concat — strings jodta hai; includes — substring hai ya nahi; startsWith — shuru hota hai?; endsWith — khatam hota hai?; indexOf — substring ka pehla index; lastIndexOf — substring ka aakhri index",
+          "example": "s.charAt(0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index par character' kaun sa string method hai?",
+              "options": [
+                "charAt",
+                "charCodeAt",
+                "concat",
+                "includes"
+              ],
+              "answer": 0,
+              "explain": "charAt: index par character."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (index par character code).",
+              "template": "s.___(0)",
+              "answers": [
+                "charCodeAt"
+              ],
+              "distractors": [
+                "at",
+                "normalize"
+              ],
+              "explain": "charCodeAt: index par character code."
+            }
+          ]
+        },
+        {
+          "id": "jss-2",
+          "title": "JS String Methods 2",
+          "concept": "search — regex ka index; slice — hissa (negative bhi); substring — hissa (negative nahi); substr — start se length tak (purana); toUpperCase — sab capital; toLowerCase — sab chhota; trim — start aur end ki spaces hatata; trimStart — start ki spaces hatata",
+          "example": "s.search(/l/)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'regex ka index' kaun sa string method hai?",
+              "options": [
+                "search",
+                "charAt",
+                "charCodeAt",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "search: regex ka index."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (hissa (negative bhi)).",
+              "template": "s.___(1, 3)",
+              "answers": [
+                "slice"
+              ],
+              "distractors": [
+                "at",
+                "normalize"
+              ],
+              "explain": "slice: hissa (negative bhi)."
+            }
+          ]
+        },
+        {
+          "id": "jss-3",
+          "title": "JS String Methods 3",
+          "concept": "trimEnd — end ki spaces hatata; padStart — start mein pad karta hai; padEnd — end mein pad karta hai; repeat — string ko n baar; replace — pehla match badalta hai; replaceAll — sab matches badalta hai; split — array mein todta hai; match — regex matches deta hai",
+          "example": "s.trimEnd()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end ki spaces hatata' kaun sa string method hai?",
+              "options": [
+                "trimEnd",
+                "charAt",
+                "charCodeAt",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "trimEnd: end ki spaces hatata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (start mein pad karta hai).",
+              "template": "s.___(5, \"0\")",
+              "answers": [
+                "padStart"
+              ],
+              "distractors": [
+                "at",
+                "normalize"
+              ],
+              "explain": "padStart: start mein pad karta hai."
+            }
+          ]
+        },
+        {
+          "id": "jss-4",
+          "title": "JS String Methods 4",
+          "concept": "matchAll — sab matches iterator; localeCompare — do strings compare karta hai; at — index se character (negative bhi); normalize — unicode normalize",
+          "example": "s.matchAll(/a/g)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab matches iterator' kaun sa string method hai?",
+              "options": [
+                "matchAll",
+                "charAt",
+                "charCodeAt",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "matchAll: sab matches iterator."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (do strings compare karta hai).",
+              "template": "s.___(\"b\")",
+              "answers": [
+                "localeCompare"
+              ],
+              "distractors": [
+                "at",
+                "normalize"
+              ],
+              "explain": "localeCompare: do strings compare karta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

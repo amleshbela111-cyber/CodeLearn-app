@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "Python Pandas: Aur Gehrai",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pypd-1",
+          "title": "Pandas: concat axis",
+          "concept": "Columns ya rows par jodna.",
+          "example": "pd.concat([a, b], axis=1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Columns ke side jodne ke liye axis?",
+              "options": [
+                "axis=1",
+                "axis=0 2",
+                "side=1 2",
+                "col=1 2"
+              ],
+              "answer": 0,
+              "explain": "axis=1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "pd.concat([a, b], ___=1)",
+              "answers": [
+                "axis"
+              ],
+              "distractors": [
+                "side2",
+                "col2"
+              ],
+              "explain": "axis."
+            }
+          ]
+        },
+        {
+          "id": "pypd-2",
+          "title": "Pandas: merge how",
+          "concept": "Join ke types.",
+          "example": "pd.merge(a, b, how='left')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab left rows rakhne wala join?",
+              "options": [
+                "left",
+                "right2",
+                "full2",
+                "cross2"
+              ],
+              "answer": 0,
+              "explain": "how='left'."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "pd.merge(a, b, how='___')",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "all2",
+                "both2"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "pypd-3",
+          "title": "Pandas: cut bins",
+          "concept": "Values ko bins mein todna.",
+          "example": "pd.cut(df['age'], bins=3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Values ko bins mein todna?",
+              "options": [
+                "cut",
+                "bin2",
+                "split2",
+                "group2"
+              ],
+              "answer": 0,
+              "explain": "pd.cut()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "pd.___(df['age'], bins=3)",
+              "answers": [
+                "cut"
+              ],
+              "distractors": [
+                "bin2",
+                "split2"
+              ],
+              "explain": "cut."
+            }
+          ]
+        },
+        {
+          "id": "pypd-4",
+          "title": "Pandas: str accessor",
+          "concept": "Column ke strings par kaam.",
+          "example": "df['name'].str.upper()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "String methods ka accessor?",
+              "options": [
+                ".str",
+                ".text2",
+                ".string2",
+                ".s2"
+              ],
+              "answer": 0,
+              "explain": ".str."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df['name'].___.upper()",
+              "answers": [
+                "str"
+              ],
+              "distractors": [
+                "text2",
+                "string2"
+              ],
+              "explain": "str."
+            }
+          ]
+        },
+        {
+          "id": "pypd-5",
+          "title": "Pandas: astype",
+          "concept": "Data type badalna.",
+          "example": "df['a'].astype(int)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Type badalne ka method?",
+              "options": [
+                "astype",
+                "cast2",
+                "convert2",
+                "to2"
+              ],
+              "answer": 0,
+              "explain": "astype()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df['a'].___(float)",
+              "answers": [
+                "astype"
+              ],
+              "distractors": [
+                "cast2",
+                "to2"
+              ],
+              "explain": "astype."
+            }
+          ]
+        },
+        {
+          "id": "pypd-6",
+          "title": "Pandas: drop_duplicates",
+          "concept": "Duplicate rows hatana.",
+          "example": "df.drop_duplicates()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Duplicates hatane ka method?",
+              "options": [
+                "drop_duplicates",
+                "remove_dup2",
+                "unique_rows2",
+                "dedupe2"
+              ],
+              "answer": 0,
+              "explain": "drop_duplicates()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.___()",
+              "answers": [
+                "drop_duplicates"
+              ],
+              "distractors": [
+                "dedupe2",
+                "unique_rows2"
+              ],
+              "explain": "drop_duplicates."
+            }
+          ]
+        },
+        {
+          "id": "pypd-7",
+          "title": "Pandas: apply axis",
+          "concept": "Row ke hisaab se kaam.",
+          "example": "df.apply(f, axis=1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Row-wise apply ke liye axis?",
+              "options": [
+                "axis=1",
+                "axis=0 2",
+                "row=1 2",
+                "by=1 2"
+              ],
+              "answer": 0,
+              "explain": "axis=1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.apply(f, ___=1)",
+              "answers": [
+                "axis"
+              ],
+              "distractors": [
+                "row2",
+                "by2"
+              ],
+              "explain": "axis."
+            }
+          ]
+        },
+        {
+          "id": "pypd-8",
+          "title": "Pandas: to_csv",
+          "concept": "File mein save karna.",
+          "example": "df.to_csv('out.csv')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSV mein save?",
+              "options": [
+                "to_csv",
+                "save_csv2",
+                "write_csv2",
+                "export2"
+              ],
+              "answer": 0,
+              "explain": "to_csv()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.___('out.csv')",
+              "answers": [
+                "to_csv"
+              ],
+              "distractors": [
+                "save_csv2",
+                "write2"
+              ],
+              "explain": "to_csv."
+            }
+          ]
+        },
+        {
+          "id": "pypd-9",
+          "title": "Pandas: query",
+          "concept": "String condition se filter.",
+          "example": "df.query('a > 2')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "String query ka method?",
+              "options": [
+                "query",
+                "filter2",
+                "where2",
+                "select2"
+              ],
+              "answer": 0,
+              "explain": "query()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.___('a > 2')",
+              "answers": [
+                "query"
+              ],
+              "distractors": [
+                "filter2",
+                "where2"
+              ],
+              "explain": "query."
+            }
+          ]
+        },
+        {
+          "id": "pypd-10",
+          "title": "Pandas: diff",
+          "concept": "Previous row se difference.",
+          "example": "df['a'].diff()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Previous row se difference?",
+              "options": [
+                "diff",
+                "delta2",
+                "gap2",
+                "minus2"
+              ],
+              "answer": 0,
+              "explain": "diff()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df['a'].___()",
+              "answers": [
+                "diff"
+              ],
+              "distractors": [
+                "delta2",
+                "gap2"
+              ],
+              "explain": "diff."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

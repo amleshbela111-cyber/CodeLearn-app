@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "HTTP Status Codes: Poori List",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "hx-1",
+          "title": "1xx aur 2xx ke extra codes",
+          "concept": "202 Accepted, 203, 205 Reset Content.",
+          "example": "202 Accepted",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kaam queue mein, abhi pura nahi?",
+              "options": [
+                "202",
+                "201",
+                "200",
+                "204"
+              ],
+              "answer": 0,
+              "explain": "202 Accepted."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form reset.",
+              "template": "205 ___ Content",
+              "answers": [
+                "Reset"
+              ],
+              "distractors": [
+                "Clear",
+                "Empty"
+              ],
+              "explain": "205 Reset Content."
+            }
+          ]
+        },
+        {
+          "id": "hx-2",
+          "title": "3xx extra: 300, 303, 305, 306",
+          "concept": "multiple choices, see other, proxy.",
+          "example": "303 See Other",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "POST ke baad GET par redirect?",
+              "options": [
+                "303",
+                "301",
+                "304",
+                "200"
+              ],
+              "answer": 0,
+              "explain": "303 See Other."
+            },
+            {
+              "type": "fill",
+              "prompt": "Multiple choices.",
+              "template": "300 ___ Choices",
+              "answers": [
+                "Multiple"
+              ],
+              "distractors": [
+                "Many",
+                "Some"
+              ],
+              "explain": "300 Multiple Choices."
+            }
+          ]
+        },
+        {
+          "id": "hx-3",
+          "title": "4xx extra: 402, 406, 407, 409, 410",
+          "concept": "payment, not acceptable, proxy auth, conflict, gone.",
+          "example": "410 Gone",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Permanent delete ho gaya?",
+              "options": [
+                "410",
+                "404",
+                "400",
+                "403"
+              ],
+              "answer": 0,
+              "explain": "410 Gone."
+            },
+            {
+              "type": "fill",
+              "prompt": "Conflict status.",
+              "template": "409 ___",
+              "answers": [
+                "Conflict"
+              ],
+              "distractors": [
+                "Clash",
+                "Dup"
+              ],
+              "explain": "409 Conflict."
+            }
+          ]
+        },
+        {
+          "id": "hx-4",
+          "title": "4xx extra: 411, 412, 413, 414, 415",
+          "concept": "length required, precondition, payload too large, URI too long, unsupported media.",
+          "example": "413 Payload Too Large",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File bahut badi?",
+              "options": [
+                "413",
+                "414",
+                "415",
+                "411"
+              ],
+              "answer": 0,
+              "explain": "413 Payload Too Large."
+            },
+            {
+              "type": "fill",
+              "prompt": "Unsupported media type.",
+              "template": "415 Unsupported ___",
+              "answers": [
+                "Media Type"
+              ],
+              "distractors": [
+                "File",
+                "Format"
+              ],
+              "explain": "415 Unsupported Media Type."
+            }
+          ]
+        },
+        {
+          "id": "hx-5",
+          "title": "4xx extra: 416, 417, 418, 421, 422, 423, 425, 426, 428, 431, 451",
+          "concept": "range, expectation, teapot, misdirected, unprocessable, locked, too early, upgrade, precondition required, unavailable legal.",
+          "example": "422 Unprocessable Content",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data samajh aaya par invalid?",
+              "options": [
+                "422",
+                "400",
+                "415",
+                "500"
+              ],
+              "answer": 0,
+              "explain": "422 Unprocessable Content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Legal reasons se block.",
+              "template": "451 Unavailable For ___ Reasons",
+              "answers": [
+                "Legal"
+              ],
+              "distractors": [
+                "Law",
+                "Court"
+              ],
+              "explain": "451 Unavailable For Legal Reasons."
+            }
+          ]
+        },
+        {
+          "id": "hx-6",
+          "title": "5xx extra: 501, 502, 504, 505, 507, 508, 511",
+          "concept": "not implemented, bad gateway, gateway timeout, version not supported.",
+          "example": "502 Bad Gateway",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Upstream server galat response?",
+              "options": [
+                "502",
+                "500",
+                "504",
+                "501"
+              ],
+              "answer": 0,
+              "explain": "502 Bad Gateway."
+            },
+            {
+              "type": "fill",
+              "prompt": "Gateway timeout.",
+              "template": "504 Gateway ___",
+              "answers": [
+                "Timeout"
+              ],
+              "distractors": [
+                "Late",
+                "Wait"
+              ],
+              "explain": "504 Gateway Timeout."
+            }
+          ]
+        },
+        {
+          "id": "hx-7",
+          "title": "Status code classes ka rule",
+          "concept": "pehla digit category batata hai.",
+          "example": "1xx info, 2xx success, 3xx redirect, 4xx client, 5xx server",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "4 se shuru hone wale codes?",
+              "options": [
+                "client error",
+                "server error",
+                "success",
+                "redirect"
+              ],
+              "answer": 0,
+              "explain": "4xx client error."
+            },
+            {
+              "type": "fill",
+              "prompt": "3 se shuru hone wale codes.",
+              "template": "___xx: redirection",
+              "answers": [
+                "3"
+              ],
+              "distractors": [
+                "4",
+                "2"
+              ],
+              "explain": "3xx redirection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

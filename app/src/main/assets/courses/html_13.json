@@ -1,0 +1,210 @@
+{
+  "units": [
+    {
+      "title": "HTML Advanced Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ha-1",
+          "title": "Meta tags aur Open Graph",
+          "concept": "meta description aur og:title link preview ke liye hote hain.",
+          "example": "<meta name=\"description\" content=\"Learn\">\n<meta property=\"og:title\" content=\"CodeLearn\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Search snippet ke liye meta?",
+              "options": [
+                "description",
+                "keywords",
+                "robots",
+                "author"
+              ],
+              "answer": 0,
+              "explain": "description."
+            },
+            {
+              "type": "fill",
+              "prompt": "Open Graph title ka property.",
+              "template": "<meta property=\"og:___\">",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "name",
+                "heading"
+              ],
+              "explain": "og:title."
+            }
+          ]
+        },
+        {
+          "id": "ha-2",
+          "title": "Table accessibility aur scope",
+          "concept": "th scope column ya row batata hai, caption table ka naam hai.",
+          "example": "<table>\n<caption>Marks</caption>\n<tr><th scope=\"col\">Name</th></tr>\n</table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column header ke liye scope?",
+              "options": [
+                "col",
+                "column",
+                "top",
+                "head"
+              ],
+              "answer": 0,
+              "explain": "col."
+            },
+            {
+              "type": "fill",
+              "prompt": "Table ka title tag.",
+              "template": "<___>Marks</caption>",
+              "answers": [
+                "caption"
+              ],
+              "distractors": [
+                "title",
+                "label"
+              ],
+              "explain": "caption."
+            }
+          ]
+        },
+        {
+          "id": "ha-3",
+          "title": "Picture aur srcset ka detail",
+          "concept": "srcset screen density ke hisaab se image choose karta hai. sizes width batata hai.",
+          "example": "<img src=\"a.jpg\" srcset=\"a-2x.jpg 2x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Density ke liye srcset ka descriptor?",
+              "options": [
+                "2x",
+                "2px2",
+                "w2",
+                "high"
+              ],
+              "answer": 0,
+              "explain": "2x."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka alternate text attribute.",
+              "template": "<img ___=\"logo\">",
+              "answers": [
+                "alt"
+              ],
+              "distractors": [
+                "title",
+                "desc"
+              ],
+              "explain": "alt."
+            }
+          ]
+        },
+        {
+          "id": "ha-4",
+          "title": "Iframe aur sandbox",
+          "concept": "iframe dusra page embed karta hai, sandbox security ke liye restrict karta hai.",
+          "example": "<iframe src=\"a.html\" sandbox></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe ko restrict karne ka attribute?",
+              "options": [
+                "sandbox",
+                "safe",
+                "lock",
+                "block"
+              ],
+              "answer": 0,
+              "explain": "sandbox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Embed ka tag.",
+              "template": "<___ src=\"x\"></iframe>",
+              "answers": [
+                "iframe"
+              ],
+              "distractors": [
+                "embed",
+                "frame"
+              ],
+              "explain": "iframe."
+            }
+          ]
+        },
+        {
+          "id": "ha-5",
+          "title": "Script async aur module",
+          "concept": "script type=module ES module chalata hai, async jab ready ho tab chalata hai.",
+          "example": "<script type=\"module\" src=\"m.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "ES module ke liye type?",
+              "options": [
+                "module",
+                "es",
+                "js",
+                "text"
+              ],
+              "answer": 0,
+              "explain": "module.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Async script attribute.",
+              "template": "<script ___ src=\"a.js\">",
+              "answers": [
+                "async"
+              ],
+              "distractors": [
+                "fast",
+                "now"
+              ],
+              "explain": "async.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        },
+        {
+          "id": "ha-6",
+          "title": "Semantic forms: fieldset aur legend",
+          "concept": "fieldset form group karta hai, legend uska title hai.",
+          "example": "<fieldset>\n<legend>Details</legend>\n<input name=\"n\">\n</fieldset>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form group ka tag?",
+              "options": [
+                "fieldset",
+                "group",
+                "section",
+                "div"
+              ],
+              "answer": 0,
+              "explain": "fieldset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Fieldset ka title tag.",
+              "template": "<___>Details</legend>",
+              "answers": [
+                "legend"
+              ],
+              "distractors": [
+                "title",
+                "head"
+              ],
+              "explain": "legend."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

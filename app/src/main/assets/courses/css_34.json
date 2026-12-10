@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "CSS Property Values: Aur Baaki",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "mv-1",
+          "title": "hyphens values: none, manual, auto",
+          "concept": "word ko hyphen se todna.",
+          "example": "p { hyphens: auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser khud hyphen lagaye?",
+              "options": [
+                "auto",
+                "manual",
+                "yes",
+                "on"
+              ],
+              "answer": 0,
+              "explain": "auto."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf jahan &shy; ho.",
+              "template": "p { hyphens: ___; }",
+              "answers": [
+                "manual"
+              ],
+              "distractors": [
+                "hand",
+                "custom"
+              ],
+              "explain": "manual."
+            }
+          ]
+        },
+        {
+          "id": "mv-2",
+          "title": "scroll-behavior: smooth aur scroll-snap-type",
+          "concept": "smooth scroll aur snap points.",
+          "example": "html { scroll-behavior: smooth; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Smooth scroll value?",
+              "options": [
+                "smooth",
+                "animate",
+                "slide",
+                "soft"
+              ],
+              "answer": 0,
+              "explain": "smooth."
+            },
+            {
+              "type": "fill",
+              "prompt": "Snap ki type value.",
+              "template": "div { scroll-snap-type: y ___; }",
+              "answers": [
+                "mandatory"
+              ],
+              "distractors": [
+                "strict",
+                "forced"
+              ],
+              "explain": "mandatory (ya proximity)."
+            }
+          ]
+        },
+        {
+          "id": "mv-3",
+          "title": "pointer-events aur user-select",
+          "concept": "click band karna, text select band.",
+          "example": "div { pointer-events: none; user-select: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Click pass-through?",
+              "options": [
+                "pointer-events: none",
+                "click: none2",
+                "events: off2",
+                "block"
+              ],
+              "answer": 0,
+              "explain": "pointer-events: none.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text select band.",
+              "template": "div { user-select: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off",
+                "disabled"
+              ],
+              "explain": "none.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "mv-4",
+          "title": "will-change aur performance",
+          "concept": "browser ko pehle batana.",
+          "example": "div { will-change: transform; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Transform change ka hint?",
+              "options": [
+                "will-change: transform",
+                "speed: fast2",
+                "gpu",
+                "hint"
+              ],
+              "answer": 0,
+              "explain": "will-change: transform."
+            },
+            {
+              "type": "fill",
+              "prompt": "Opacity ke liye hint.",
+              "template": "div { will-change: ___; }",
+              "answers": [
+                "opacity"
+              ],
+              "distractors": [
+                "alpha",
+                "fade"
+              ],
+              "explain": "opacity."
+            }
+          ]
+        },
+        {
+          "id": "mv-5",
+          "title": "content values: none, normal, open-quote, attr()",
+          "concept": "pseudo element ka content.",
+          "example": "q::before { content: open-quote; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Quote ka content?",
+              "options": [
+                "open-quote",
+                "quote",
+                "\\\"2",
+                "q2"
+              ],
+              "answer": 0,
+              "explain": "open-quote."
+            },
+            {
+              "type": "fill",
+              "prompt": "Attribute ki value dikhane ke liye.",
+              "template": "a::after { content: ___(href); }",
+              "answers": [
+                "attr"
+              ],
+              "distractors": [
+                "value",
+                "get"
+              ],
+              "explain": "attr()."
+            }
+          ]
+        },
+        {
+          "id": "mv-6",
+          "title": "quotes property aur quote marks",
+          "concept": "kaunse quote marks use hon.",
+          "example": "q { quotes: '\"' '\"'; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Quotes set karne wali property?",
+              "options": [
+                "quotes",
+                "quote-marks",
+                "marks",
+                "qt"
+              ],
+              "answer": 0,
+              "explain": "quotes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Quote ka content.",
+              "template": "q::before { content: open-___; }",
+              "answers": [
+                "quote"
+              ],
+              "distractors": [
+                "mark",
+                "q2"
+              ],
+              "explain": "open-quote."
+            }
+          ]
+        },
+        {
+          "id": "mv-7",
+          "title": "aspect-ratio values: auto aur ratio",
+          "concept": "box ka ratio.",
+          "example": "div { aspect-ratio: 16 / 9; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "16:9 ratio?",
+              "options": [
+                "16 / 9",
+                "16x92",
+                "9 / 162",
+                "1690"
+              ],
+              "answer": 0,
+              "explain": "16 / 9."
+            },
+            {
+              "type": "fill",
+              "prompt": "Auto value.",
+              "template": "div { aspect-ratio: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "none",
+                "square"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "mv-8",
+          "title": "resize values: none, both, horizontal, vertical",
+          "concept": "user box resize.",
+          "example": "textarea { resize: both; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dono taraf resize?",
+              "options": [
+                "both",
+                "all",
+                "full",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "both."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf horizontal.",
+              "template": "div { resize: ___; }",
+              "answers": [
+                "horizontal"
+              ],
+              "distractors": [
+                "width",
+                "x2"
+              ],
+              "explain": "horizontal."
+            }
+          ]
+        },
+        {
+          "id": "mv-9",
+          "title": "font-kerning aur text-rendering",
+          "concept": "letter ke beech gap ka auto adjust.",
+          "example": "p { font-kerning: normal; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kerning on karne wali value?",
+              "options": [
+                "normal",
+                "on",
+                "auto",
+                "yes"
+              ],
+              "answer": 0,
+              "explain": "normal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text rendering speed mode.",
+              "template": "p { text-rendering: ___; }",
+              "answers": [
+                "optimizeSpeed"
+              ],
+              "distractors": [
+                "fast",
+                "quick"
+              ],
+              "explain": "optimizeSpeed."
+            }
+          ]
+        },
+        {
+          "id": "mv-10",
+          "title": "contain values: layout, paint, size, strict",
+          "concept": "element ka browser ke andar isolation.",
+          "example": "div { contain: layout paint; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab se strict containment?",
+              "options": [
+                "strict",
+                "full",
+                "all",
+                "max"
+              ],
+              "answer": 0,
+              "explain": "strict."
+            },
+            {
+              "type": "fill",
+              "prompt": "Paint containment.",
+              "template": "div { contain: ___; }",
+              "answers": [
+                "paint"
+              ],
+              "distractors": [
+                "render",
+                "draw"
+              ],
+              "explain": "paint."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

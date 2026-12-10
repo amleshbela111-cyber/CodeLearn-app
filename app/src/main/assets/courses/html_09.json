@@ -1,0 +1,114 @@
+{
+  "units": [
+    {
+      "title": "Forms aur Media Advanced",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "html-a8",
+          "title": "Canvas aur SVG",
+          "concept": "canvas pixel-based drawing hai, svg vector hai. Dono HTML mein embed hote hain.",
+          "example": "<canvas id=\"c\" width=\"100\" height=\"50\"></canvas>\n<svg width=\"50\" height=\"50\"><circle cx=\"25\" cy=\"25\" r=\"20\"/></svg>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vector graphics ke liye kaunsa tag?",
+              "options": [
+                "<canvas>",
+                "<svg>",
+                "<img>",
+                "<draw>"
+              ],
+              "answer": 1,
+              "explain": "svg vector hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Canvas ka tag.",
+              "template": "<___ id=\"c\"></canvas>",
+              "answers": [
+                "canvas"
+              ],
+              "distractors": [
+                "draw",
+                "paint"
+              ],
+              "explain": "canvas tag hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Ek SVG circle ka order.",
+              "lines": [
+                "<svg>",
+                "<circle cx=\"10\" cy=\"10\" r=\"5\"/>",
+                "</svg>"
+              ],
+              "explain": "Open, shape, close."
+            },
+            {
+              "type": "type",
+              "prompt": "Circle tag ka naam likho.",
+              "expected": "circle",
+              "accepted": [
+                "circle"
+              ],
+              "explain": "svg ke andar circle hota hai."
+            }
+          ]
+        },
+        {
+          "id": "html-a9",
+          "title": "Template aur Custom Attributes",
+          "concept": "template content ko chhupa kar rakhta hai, data-* attributes apna data rakhte hain.",
+          "example": "<template id=\"t\"><p>Hi</p></template>\n<div data-user=\"ravi\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "template ka content kab dikhta hai?",
+              "options": [
+                "Hamesha",
+                "JS se clone karne par",
+                "Kabhi nahi",
+                "Error par"
+              ],
+              "answer": 1,
+              "explain": "template JS se clone hone par dikhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom data attribute ka prefix.",
+              "template": "<div ___user=\"x\">",
+              "answers": [
+                "data-"
+              ],
+              "distractors": [
+                "custom-",
+                "x-"
+              ],
+              "explain": "data-* attributes hote hain."
+            },
+            {
+              "type": "order",
+              "prompt": "template ka order.",
+              "lines": [
+                "<template id=\"t\">",
+                "  <p>Hi</p>",
+                "</template>"
+              ],
+              "explain": "Open, content, close."
+            },
+            {
+              "type": "type",
+              "prompt": "data-id attribute ka naam likho.",
+              "expected": "data-id",
+              "accepted": [
+                "data-id"
+              ],
+              "explain": "data- prefix ke saath."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

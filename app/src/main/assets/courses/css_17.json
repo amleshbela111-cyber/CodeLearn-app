@@ -1,0 +1,183 @@
+{
+  "units": [
+    {
+      "title": "Flexbox aur Grid Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "fx-1",
+          "title": "Flex-direction aur flex-wrap",
+          "concept": "flex-direction row ya column dikhata hai, flex-wrap items ko agli line par bhejta hai.",
+          "example": "div {\n  display: flex;\n  flex-direction: column;\n  flex-wrap: wrap;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ko vertical lene ke liye?",
+              "options": [
+                "column",
+                "vertical",
+                "down",
+                "stack"
+              ],
+              "answer": 0,
+              "explain": "column.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Items ko next line par jaane do.",
+              "template": "flex-___: wrap;",
+              "answers": [
+                "wrap"
+              ],
+              "distractors": [
+                "line",
+                "next"
+              ],
+              "explain": "flex-wrap.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-2",
+          "title": "Flex-grow, shrink aur basis",
+          "concept": "flex-grow extra space bharta hai, flex-basis starting size hai.",
+          "example": "div > p {\n  flex: 1 1 200px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Extra space kaun bharta hai?",
+              "options": [
+                "flex-grow",
+                "flex-shrink",
+                "flex-basis",
+                "order"
+              ],
+              "answer": 0,
+              "explain": "flex-grow.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Starting size ki property.",
+              "template": "flex-___: 200px;",
+              "answers": [
+                "basis"
+              ],
+              "distractors": [
+                "size",
+                "width"
+              ],
+              "explain": "flex-basis.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-3",
+          "title": "Order aur align-self",
+          "concept": "order items ka order badalta hai, align-self ek item ko alag align karta hai.",
+          "example": "p {\n  order: -1;\n  align-self: flex-end;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ka order badalne ke liye?",
+              "options": [
+                "order",
+                "position",
+                "index",
+                "sort"
+              ],
+              "answer": 0,
+              "explain": "order."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek item ko alag align.",
+              "template": "align-___: center;",
+              "answers": [
+                "self"
+              ],
+              "distractors": [
+                "item",
+                "one"
+              ],
+              "explain": "align-self."
+            }
+          ]
+        },
+        {
+          "id": "gr-1",
+          "title": "Grid-template-columns aur fr",
+          "concept": "fr unit space ko barabar bantata hai. repeat() pattern dohrata hai.",
+          "example": "div {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Equal columns ke liye unit?",
+              "options": [
+                "fr",
+                "px",
+                "em",
+                "vw"
+              ],
+              "answer": 0,
+              "explain": "fr.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pattern dohrane ka function.",
+              "template": "grid-template-columns: ___(2, 1fr);",
+              "answers": [
+                "repeat"
+              ],
+              "distractors": [
+                "loop",
+                "copy"
+              ],
+              "explain": "repeat.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "gr-2",
+          "title": "Grid-row, span aur gap",
+          "concept": "grid-row items ko rows mein span karwata hai, gap spacing deta hai.",
+          "example": "div > p {\n  grid-column: span 2;\n  gap: 12px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column mein 2 cell lene ke liye?",
+              "options": [
+                "span 2",
+                "width",
+                "cols",
+                "wide"
+              ],
+              "answer": 0,
+              "explain": "span 2.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Items ke beech gap.",
+              "template": "___: 12px;",
+              "answers": [
+                "gap"
+              ],
+              "distractors": [
+                "space",
+                "margin"
+              ],
+              "explain": "gap.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

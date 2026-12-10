@@ -1,0 +1,284 @@
+{
+  "units": [
+    {
+      "title": "CSS Layout Values: Flexbox aur Grid Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "lx-1",
+          "title": "justify-self aur align-self",
+          "concept": "grid/flex item ko uski cell mein align karna.",
+          "example": "div { justify-self: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek item ko horizontal center?",
+              "options": [
+                "justify-self: center",
+                "justify-content: center2",
+                "text-align",
+                "margin: auto2"
+              ],
+              "answer": 0,
+              "explain": "justify-self: center."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vertical align ek item ka.",
+              "template": "div { ___: end; }",
+              "answers": [
+                "align-self"
+              ],
+              "distractors": [
+                "vertical",
+                "align-item"
+              ],
+              "explain": "align-self."
+            }
+          ]
+        },
+        {
+          "id": "lx-2",
+          "title": "justify-items aur align-items grid mein",
+          "concept": "saari items ka alignment.",
+          "example": "div { justify-items: stretch; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default stretch value?",
+              "options": [
+                "stretch",
+                "start",
+                "auto",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "stretch.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid mein items ko center karna.",
+              "template": "div { align-items: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "lx-3",
+          "title": "grid-auto-flow: row, column, dense",
+          "concept": "auto placement ka tareeka.",
+          "example": "div { grid-auto-flow: column; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column mein bharne wala?",
+              "options": [
+                "column",
+                "col",
+                "vertical",
+                "down"
+              ],
+              "answer": 0,
+              "explain": "column.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Gaps bharne wali value.",
+              "template": "div { grid-auto-flow: row ___; }",
+              "answers": [
+                "dense"
+              ],
+              "distractors": [
+                "fill",
+                "tight"
+              ],
+              "explain": "dense.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "lx-4",
+          "title": "grid-column: span aur grid-row: span",
+          "concept": "ek item kitne cells le.",
+          "example": "div { grid-column: span 2; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2 columns mein phailne?",
+              "options": [
+                "span 2",
+                "2 2",
+                "cols 22",
+                "wide"
+              ],
+              "answer": 0,
+              "explain": "span 2.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row mein 3 span.",
+              "template": "div { grid-row: ___ 3; }",
+              "answers": [
+                "span"
+              ],
+              "distractors": [
+                "cover",
+                "merge"
+              ],
+              "explain": "span.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "lx-5",
+          "title": "flex-direction: row-reverse, column-reverse",
+          "concept": "direction ulta karna.",
+          "example": "div { flex-direction: row-reverse; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Right se left items?",
+              "options": [
+                "row-reverse",
+                "reverse",
+                "rtl",
+                "left"
+              ],
+              "answer": 0,
+              "explain": "row-reverse.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column ulta.",
+              "template": "div { flex-direction: ___; }",
+              "answers": [
+                "column-reverse"
+              ],
+              "distractors": [
+                "vert-reverse",
+                "up"
+              ],
+              "explain": "column-reverse.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "lx-6",
+          "title": "flex-wrap: nowrap, wrap, wrap-reverse",
+          "concept": "line tootne ka tareeka.",
+          "example": "div { flex-wrap: wrap; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ko nayi line mein bhejne wali?",
+              "options": [
+                "wrap",
+                "break",
+                "next",
+                "multi"
+              ],
+              "answer": 0,
+              "explain": "wrap.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ulta wrap.",
+              "template": "div { flex-wrap: ___; }",
+              "answers": [
+                "wrap-reverse"
+              ],
+              "distractors": [
+                "reverse-wrap",
+                "back"
+              ],
+              "explain": "wrap-reverse.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "lx-7",
+          "title": "gap, row-gap aur column-gap",
+          "concept": "items ke beech space.",
+          "example": "div { gap: 16px 8px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column gap ke liye property?",
+              "options": [
+                "column-gap",
+                "col-gap",
+                "gutter",
+                "space"
+              ],
+              "answer": 0,
+              "explain": "column-gap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row gap ke liye property.",
+              "template": "div { ___: 10px; }",
+              "answers": [
+                "row-gap"
+              ],
+              "distractors": [
+                "gap-row",
+                "row-spacing"
+              ],
+              "explain": "row-gap."
+            }
+          ]
+        },
+        {
+          "id": "lx-8",
+          "title": "place-content aur place-self",
+          "concept": "shorthand alignment.",
+          "example": "div { place-content: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dono axis ka center shorthand?",
+              "options": [
+                "place-content: center",
+                "align-items: center2",
+                "center: both2",
+                "place: 02"
+              ],
+              "answer": 0,
+              "explain": "place-content: center."
+            },
+            {
+              "type": "fill",
+              "prompt": "Item ke liye shorthand.",
+              "template": "div { ___: center; }",
+              "answers": [
+                "place-self"
+              ],
+              "distractors": [
+                "place",
+                "self"
+              ],
+              "explain": "place-self."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,868 @@
+{
+  "units": [
+    {
+      "title": "HTML Attributes: Har Attribute Alag",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "hattr-1",
+          "title": "attr: href",
+          "concept": "Link ka destination.",
+          "example": "<a href=\"https://x.com\">x</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Link ka destination attribute?",
+              "options": [
+                "href",
+                "src2",
+                "link2",
+                "url2"
+              ],
+              "answer": 0,
+              "explain": "href."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<a ___=\"#\">x</a>",
+              "answers": [
+                "href"
+              ],
+              "distractors": [
+                "src2",
+                "link2"
+              ],
+              "explain": "href."
+            }
+          ]
+        },
+        {
+          "id": "hattr-2",
+          "title": "attr: src",
+          "concept": "Media ka source file.",
+          "example": "<img src=\"a.png\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image/script ka source attribute?",
+              "options": [
+                "src",
+                "href2",
+                "link2",
+                "file2"
+              ],
+              "answer": 0,
+              "explain": "src."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<img ___=\"a.png\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "href2",
+                "file2"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "hattr-3",
+          "title": "attr: alt",
+          "concept": "Image ka text (screen reader).",
+          "example": "<img alt=\"Logo\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ka vikalp text?",
+              "options": [
+                "alt",
+                "title2",
+                "desc2",
+                "label2"
+              ],
+              "answer": 0,
+              "explain": "alt."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<img ___=\"Logo\">",
+              "answers": [
+                "alt"
+              ],
+              "distractors": [
+                "title2",
+                "desc2"
+              ],
+              "explain": "alt."
+            }
+          ]
+        },
+        {
+          "id": "hattr-4",
+          "title": "attr: title",
+          "concept": "Tooltip text.",
+          "example": "<p title=\"info\">x</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hover par tooltip text?",
+              "options": [
+                "title",
+                "tip2",
+                "hint2",
+                "alt2"
+              ],
+              "answer": 0,
+              "explain": "title."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<p ___=\"info\">x</p>",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "tip2",
+                "hint2"
+              ],
+              "explain": "title."
+            }
+          ]
+        },
+        {
+          "id": "hattr-5",
+          "title": "attr: class",
+          "concept": "CSS class naam.",
+          "example": "<p class=\"big\">x</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSS class ke liye attribute?",
+              "options": [
+                "class",
+                "css2",
+                "style2",
+                "group2"
+              ],
+              "answer": 0,
+              "explain": "class."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<p ___=\"big\">x</p>",
+              "answers": [
+                "class"
+              ],
+              "distractors": [
+                "css2",
+                "group2"
+              ],
+              "explain": "class."
+            }
+          ]
+        },
+        {
+          "id": "hattr-6",
+          "title": "attr: id",
+          "concept": "Unique naam.",
+          "example": "<p id=\"intro\">x</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Unique element naam?",
+              "options": [
+                "id",
+                "key2",
+                "uid2",
+                "name2"
+              ],
+              "answer": 0,
+              "explain": "id."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<p ___=\"intro\">x</p>",
+              "answers": [
+                "id"
+              ],
+              "distractors": [
+                "key2",
+                "uid2"
+              ],
+              "explain": "id."
+            }
+          ]
+        },
+        {
+          "id": "hattr-7",
+          "title": "attr: style",
+          "concept": "Inline CSS.",
+          "example": "<p style=\"color:red\">x</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline CSS attribute?",
+              "options": [
+                "style",
+                "css2",
+                "design2",
+                "look2"
+              ],
+              "answer": 0,
+              "explain": "style."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<p ___=\"color:red\">x</p>",
+              "answers": [
+                "style"
+              ],
+              "distractors": [
+                "css2",
+                "look2"
+              ],
+              "explain": "style."
+            }
+          ]
+        },
+        {
+          "id": "hattr-8",
+          "title": "attr: target",
+          "concept": "Link kahan khule.",
+          "example": "<a href=\"#\" target=\"_blank\">x</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naye tab mein khulne ki value?",
+              "options": [
+                "_blank",
+                "_new2",
+                "_tab2",
+                "_open2"
+              ],
+              "answer": 0,
+              "explain": "_blank."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<a target=\"___\">x</a>",
+              "answers": [
+                "_blank"
+              ],
+              "distractors": [
+                "_new2",
+                "_tab2"
+              ],
+              "explain": "_blank."
+            }
+          ]
+        },
+        {
+          "id": "hattr-9",
+          "title": "attr: rel",
+          "concept": "Link ka relation.",
+          "example": "<a rel=\"noopener\">x</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Link ka relation attribute?",
+              "options": [
+                "rel",
+                "relation2",
+                "type2",
+                "kind2"
+              ],
+              "answer": 0,
+              "explain": "rel."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<a ___=\"nofollow\">x</a>",
+              "answers": [
+                "rel"
+              ],
+              "distractors": [
+                "relation2",
+                "type2"
+              ],
+              "explain": "rel."
+            }
+          ]
+        },
+        {
+          "id": "hattr-10",
+          "title": "attr: name",
+          "concept": "Form field ka naam.",
+          "example": "<input name=\"age\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form data mein field naam?",
+              "options": [
+                "name",
+                "id2",
+                "key2",
+                "field2"
+              ],
+              "answer": 0,
+              "explain": "name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input ___=\"age\">",
+              "answers": [
+                "name"
+              ],
+              "distractors": [
+                "key2",
+                "field2"
+              ],
+              "explain": "name."
+            }
+          ]
+        },
+        {
+          "id": "hattr-11",
+          "title": "attr: value",
+          "concept": "Field ki value.",
+          "example": "<input value=\"x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input ki value attribute?",
+              "options": [
+                "value",
+                "val2",
+                "text2",
+                "data2"
+              ],
+              "answer": 0,
+              "explain": "value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input ___=\"x\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "val2",
+                "text2"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "hattr-12",
+          "title": "attr: type",
+          "concept": "Input ka type.",
+          "example": "<input type=\"email\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input type attribute?",
+              "options": [
+                "type",
+                "kind2",
+                "format2",
+                "mode2"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input ___=\"email\">",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "kind2",
+                "mode2"
+              ],
+              "explain": "type."
+            }
+          ]
+        },
+        {
+          "id": "hattr-13",
+          "title": "attr: placeholder",
+          "concept": "Hint text input mein.",
+          "example": "<input placeholder=\"Naam\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input mein hint text?",
+              "options": [
+                "placeholder",
+                "hint2",
+                "label2",
+                "tip2"
+              ],
+              "answer": 0,
+              "explain": "placeholder."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input ___=\"Naam\">",
+              "answers": [
+                "placeholder"
+              ],
+              "distractors": [
+                "hint2",
+                "label2"
+              ],
+              "explain": "placeholder."
+            }
+          ]
+        },
+        {
+          "id": "hattr-14",
+          "title": "attr: required",
+          "concept": "Field zaroori.",
+          "example": "<input required>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Zaroori field attribute?",
+              "options": [
+                "required",
+                "must2",
+                "needed2",
+                "mandatory2"
+              ],
+              "answer": 0,
+              "explain": "required."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input ___>",
+              "answers": [
+                "required"
+              ],
+              "distractors": [
+                "must2",
+                "mandatory2"
+              ],
+              "explain": "required."
+            }
+          ]
+        },
+        {
+          "id": "hattr-15",
+          "title": "attr: disabled",
+          "concept": "Field band.",
+          "example": "<button disabled>x</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Band karne ka attribute?",
+              "options": [
+                "disabled",
+                "off2",
+                "locked2",
+                "inactive2"
+              ],
+              "answer": 0,
+              "explain": "disabled."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<button ___>x</button>",
+              "answers": [
+                "disabled"
+              ],
+              "distractors": [
+                "off2",
+                "locked2"
+              ],
+              "explain": "disabled."
+            }
+          ]
+        },
+        {
+          "id": "hattr-16",
+          "title": "attr: checked",
+          "concept": "Checkbox pehle se chuna.",
+          "example": "<input type=\"checkbox\" checked>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehle se tick attribute?",
+              "options": [
+                "checked",
+                "selected2",
+                "active2",
+                "on2"
+              ],
+              "answer": 0,
+              "explain": "checked."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<input type=\"checkbox\" ___>",
+              "answers": [
+                "checked"
+              ],
+              "distractors": [
+                "selected2",
+                "on2"
+              ],
+              "explain": "checked."
+            }
+          ]
+        },
+        {
+          "id": "hattr-17",
+          "title": "attr: selected",
+          "concept": "Option pehle se chuna.",
+          "example": "<option selected>A</option>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dropdown option pehle se chuna?",
+              "options": [
+                "selected",
+                "checked2",
+                "chosen2",
+                "default2"
+              ],
+              "answer": 0,
+              "explain": "selected."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<option ___>A</option>",
+              "answers": [
+                "selected"
+              ],
+              "distractors": [
+                "checked2",
+                "chosen2"
+              ],
+              "explain": "selected."
+            }
+          ]
+        },
+        {
+          "id": "hattr-18",
+          "title": "attr: width aur height",
+          "concept": "Size (image, canvas).",
+          "example": "<img width=\"100\" height=\"50\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ki width attribute?",
+              "options": [
+                "width",
+                "size2",
+                "w2",
+                "wide2"
+              ],
+              "answer": 0,
+              "explain": "width."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<img ___=\"100\">",
+              "answers": [
+                "width"
+              ],
+              "distractors": [
+                "size2",
+                "w2"
+              ],
+              "explain": "width."
+            }
+          ]
+        },
+        {
+          "id": "hattr-19",
+          "title": "attr: lang",
+          "concept": "Page/element ki bhasha.",
+          "example": "<html lang=\"hi\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bhasha batane wala attribute?",
+              "options": [
+                "lang",
+                "language2",
+                "locale2",
+                "tongue2"
+              ],
+              "answer": 0,
+              "explain": "lang."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<html ___=\"hi\">",
+              "answers": [
+                "lang"
+              ],
+              "distractors": [
+                "language2",
+                "locale2"
+              ],
+              "explain": "lang."
+            }
+          ]
+        },
+        {
+          "id": "hattr-20",
+          "title": "attr: data-*",
+          "concept": "Custom data attribute.",
+          "example": "<div data-id=\"5\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Custom data ka prefix?",
+              "options": [
+                "data-",
+                "custom-2",
+                "x-2",
+                "meta-2"
+              ],
+              "answer": 0,
+              "explain": "data-."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<div ___id=\"5\">",
+              "answers": [
+                "data-"
+              ],
+              "distractors": [
+                "custom-2",
+                "x-2"
+              ],
+              "explain": "data-."
+            }
+          ]
+        },
+        {
+          "id": "hattr-21",
+          "title": "attr: hidden",
+          "concept": "Element chhupana.",
+          "example": "<p hidden>x</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element chhupane ka attribute?",
+              "options": [
+                "hidden",
+                "none2",
+                "invisible2",
+                "off2"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<p ___>x</p>",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none2",
+                "off2"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "hattr-22",
+          "title": "attr: tabindex",
+          "concept": "Keyboard focus order.",
+          "example": "<div tabindex=\"0\">x</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Focus order attribute?",
+              "options": [
+                "tabindex",
+                "focus2",
+                "order2",
+                "tab2"
+              ],
+              "answer": 0,
+              "explain": "tabindex."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<div ___=\"0\">x</div>",
+              "answers": [
+                "tabindex"
+              ],
+              "distractors": [
+                "focus2",
+                "order2"
+              ],
+              "explain": "tabindex."
+            }
+          ]
+        },
+        {
+          "id": "hattr-23",
+          "title": "attr: role",
+          "concept": "Accessibility role.",
+          "example": "<div role=\"button\">x</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Accessibility role attribute?",
+              "options": [
+                "role",
+                "aria2",
+                "type2",
+                "kind2"
+              ],
+              "answer": 0,
+              "explain": "role."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<div ___=\"button\">x</div>",
+              "answers": [
+                "role"
+              ],
+              "distractors": [
+                "aria2",
+                "type2"
+              ],
+              "explain": "role."
+            }
+          ]
+        },
+        {
+          "id": "hattr-24",
+          "title": "attr: aria-label",
+          "concept": "Screen reader label.",
+          "example": "<button aria-label=\"Close\">x</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen reader ke liye label?",
+              "options": [
+                "aria-label",
+                "label2",
+                "alt2",
+                "desc2"
+              ],
+              "answer": 0,
+              "explain": "aria-label."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<button ___=\"Close\">x</button>",
+              "answers": [
+                "aria-label"
+              ],
+              "distractors": [
+                "label2",
+                "alt2"
+              ],
+              "explain": "aria-label."
+            }
+          ]
+        },
+        {
+          "id": "hattr-25",
+          "title": "attr: loading",
+          "concept": "Image lazy load.",
+          "example": "<img loading=\"lazy\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lazy loading attribute?",
+              "options": [
+                "loading",
+                "lazy2",
+                "load2",
+                "defer2"
+              ],
+              "answer": 0,
+              "explain": "loading."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<img ___=\"lazy\">",
+              "answers": [
+                "loading"
+              ],
+              "distractors": [
+                "lazy2",
+                "defer2"
+              ],
+              "explain": "loading."
+            }
+          ]
+        },
+        {
+          "id": "hattr-26",
+          "title": "attr: download",
+          "concept": "File download naam.",
+          "example": "<a href=\"a.pdf\" download>x</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Download attribute?",
+              "options": [
+                "download",
+                "save2",
+                "get2",
+                "file2"
+              ],
+              "answer": 0,
+              "explain": "download."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<a href=\"a.pdf\" ___>x</a>",
+              "answers": [
+                "download"
+              ],
+              "distractors": [
+                "save2",
+                "get2"
+              ],
+              "explain": "download."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

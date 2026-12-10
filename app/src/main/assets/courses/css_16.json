@@ -1,0 +1,212 @@
+{
+  "units": [
+    {
+      "title": "CSS Advanced Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ca-1",
+          "title": "Specificity aur cascade layers",
+          "concept": "Specificity se pata chalta hai kaunsa rule jeeta. @layer order set karta hai.",
+          "example": "@layer base, theme;\n@layer base { p { color: gray; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Specificity mein ID ka weight?",
+              "options": [
+                "Sabse zyada",
+                "Sabse kam",
+                "Zero",
+                "Same"
+              ],
+              "answer": 0,
+              "explain": "ID sabse zyada.",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Layer banane ka at-rule.",
+              "template": "___ base { }",
+              "answers": [
+                "@layer"
+              ],
+              "distractors": [
+                "@group",
+                "@set"
+              ],
+              "explain": "@layer.",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            }
+          ]
+        },
+        {
+          "id": "ca-2",
+          "title": "Logical properties",
+          "concept": "margin-inline aur padding-block writing direction ke hisaab se kaam karte hain.",
+          "example": "p {\n  margin-inline: 10px;\n  padding-block: 4px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Horizontal margin ka logical property?",
+              "options": [
+                "margin-inline",
+                "margin-x",
+                "margin-h",
+                "margin-side"
+              ],
+              "answer": 0,
+              "explain": "margin-inline."
+            },
+            {
+              "type": "fill",
+              "prompt": "Block padding ke liye.",
+              "template": "padding-___: 4px;",
+              "answers": [
+                "block"
+              ],
+              "distractors": [
+                "vertical",
+                "top"
+              ],
+              "explain": "padding-block."
+            }
+          ]
+        },
+        {
+          "id": "ca-3",
+          "title": "Container queries",
+          "concept": "container query parent size ke hisaab se style deti hai.",
+          "example": ".box { container-type: inline-size; }\n@container (min-width: 400px) {\n  p { font-size: 18px; }\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Parent size par query ka at-rule?",
+              "options": [
+                "@container",
+                "@parent",
+                "@size",
+                "@box"
+              ],
+              "answer": 0,
+              "explain": "@container."
+            },
+            {
+              "type": "fill",
+              "prompt": "Container type set karne ki property.",
+              "template": "___-type: inline-size;",
+              "answers": [
+                "container"
+              ],
+              "distractors": [
+                "box",
+                "wrap"
+              ],
+              "explain": "container-type."
+            }
+          ]
+        },
+        {
+          "id": "ca-4",
+          "title": "Grid template areas",
+          "concept": "grid-template-areas naam ke areas se layout banata hai.",
+          "example": ".g {\n  grid-template-areas: 'h h' 'a b';\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Layout ke area naam set karne ki property?",
+              "options": [
+                "grid-template-areas",
+                "grid-areas",
+                "grid-name",
+                "area-set"
+              ],
+              "answer": 0,
+              "explain": "grid-template-areas.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Item ko area assign karna.",
+              "template": "grid-___: h;",
+              "answers": [
+                "area"
+              ],
+              "distractors": [
+                "name",
+                "place"
+              ],
+              "explain": "grid-area.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "ca-5",
+          "title": "Nesting aur :has()",
+          "concept": "CSS mein native nesting ho sakti hai. :has() parent ko select karta hai jiske children hon.",
+          "example": "div:has(img) {\n  border: 1px solid;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child ke hisaab se parent select karne ka pseudo-class?",
+              "options": [
+                ":has()",
+                ":with()",
+                ":contains()",
+                ":child()"
+              ],
+              "answer": 0,
+              "explain": ":has()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Native nesting ke andar selector.",
+              "template": ".card { & ___ { color: red; } }",
+              "answers": [
+                "p"
+              ],
+              "distractors": [
+                "x2",
+                "@"
+              ],
+              "explain": "Nested p."
+            }
+          ]
+        },
+        {
+          "id": "ca-6",
+          "title": "Scroll snap aur scroll behavior",
+          "concept": "scroll-snap-type items ko snap karta hai, scroll-behavior smooth scroll deta hai.",
+          "example": "html {\n  scroll-behavior: smooth;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Smooth scroll ke liye property?",
+              "options": [
+                "scroll-behavior",
+                "scroll-smooth",
+                "smooth",
+                "scroll-style"
+              ],
+              "answer": 0,
+              "explain": "scroll-behavior."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scroll snap type ke liye.",
+              "template": "scroll-snap-___: x mandatory;",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "mode",
+                "set"
+              ],
+              "explain": "scroll-snap-type."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

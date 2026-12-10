@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Python Dict aur Set Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pyd-1",
+          "title": "dict/set method 1",
+          "concept": "keys — sab keys; values — sab values; items — key-value pairs; get — key ki value (default ke saath); pop — key hatakar value lena; popitem — aakhri item hatana; setdefault — key na ho to default set; update — dictionary merge",
+          "example": "d.keys()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab keys' kaun sa Python dict/set method hai?",
+              "options": [
+                "keys",
+                "values",
+                "items",
+                "get"
+              ],
+              "answer": 0,
+              "explain": "keys: sab keys."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "values"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "values: sab values."
+            }
+          ]
+        },
+        {
+          "id": "pyd-2",
+          "title": "dict/set method 2",
+          "concept": "clear — sab hatana; copy — shallow copy; fromkeys — keys se naya dict; add — set mein item jodna; discard — set se hatana (error nahi); remove — set se hatana (error ke saath); union — sets ka mel; intersection — common items",
+          "example": "d.clear()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab hatana' kaun sa Python dict/set method hai?",
+              "options": [
+                "clear",
+                "keys",
+                "values",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "clear: sab hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "copy"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "copy: shallow copy."
+            }
+          ]
+        },
+        {
+          "id": "pyd-3",
+          "title": "dict/set method 3",
+          "concept": "difference — a mein jo b mein nahi; issubset — subset hai?",
+          "example": "a.difference(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'a mein jo b mein nahi' kaun sa Python dict/set method hai?",
+              "options": [
+                "difference",
+                "keys",
+                "values",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "difference: a mein jo b mein nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "issubset"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "issubset: subset hai?."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

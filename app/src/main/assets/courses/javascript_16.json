@@ -1,0 +1,214 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Advanced Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ja-1",
+          "title": "Promise states aur chaining",
+          "concept": "Promise pending, fulfilled ya rejected hota hai. then se chain banti hai.",
+          "example": "Promise.resolve(1).then(v => v + 1).then(console.log);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Promise ka ek state?",
+              "options": [
+                "pending",
+                "waiting",
+                "running",
+                "open"
+              ],
+              "answer": 0,
+              "explain": "pending.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Promise ko reject karne ka function.",
+              "template": "Promise.___('err')",
+              "answers": [
+                "reject"
+              ],
+              "distractors": [
+                "fail",
+                "error"
+              ],
+              "explain": "reject.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "ja-2",
+          "title": "Generators: next aur return",
+          "concept": "gen.next() agli value deta hai, return() generator band karta hai.",
+          "example": "function* g() { yield 1; yield 2; }\nconst it = g();\nconsole.log(it.next().value);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Generator ki agli value?",
+              "options": [
+                "next()",
+                "get()",
+                "pull()",
+                "read()"
+              ],
+              "answer": 0,
+              "explain": "next().",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Generator ko band karne ka method.",
+              "template": "it.___()",
+              "answers": [
+                "return"
+              ],
+              "distractors": [
+                "stop",
+                "end"
+              ],
+              "explain": "return().",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "ja-3",
+          "title": "Closures aur counter",
+          "concept": "closure function ko uske outer variables yaad rakhne deta hai.",
+          "example": "function mk() { let c = 0; return () => ++c; }\nconst f = mk(); f();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Closure kya yaad rakhta hai?",
+              "options": [
+                "Outer variables",
+                "Nothing",
+                "Only numbers",
+                "DOM"
+              ],
+              "answer": 0,
+              "explain": "Outer scope.",
+              "hint": "Andar wala function bahar ke variable ko yaad rakhta hai, bhale bahar ka function khatam ho gaya ho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Increment karne wala operator.",
+              "template": "return () => ___c;",
+              "answers": [
+                "++"
+              ],
+              "distractors": [
+                "+=",
+                "--"
+              ],
+              "explain": "++c.",
+              "hint": "Andar wala function bahar ke variable ko yaad rakhta hai, bhale bahar ka function khatam ho gaya ho."
+            }
+          ]
+        },
+        {
+          "id": "ja-4",
+          "title": "Event bubbling aur delegation",
+          "concept": "event child se parent tak bubble karta hai. event.target asli element hai.",
+          "example": "ul.addEventListener('click', e => console.log(e.target.textContent));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Event asli element ko kya deta hai?",
+              "options": [
+                "target",
+                "source",
+                "origin",
+                "from"
+              ],
+              "answer": 0,
+              "explain": "event.target."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bubble rokne ka method.",
+              "template": "e.___()",
+              "answers": [
+                "stopPropagation"
+              ],
+              "distractors": [
+                "stopBubble",
+                "halt"
+              ],
+              "explain": "stopPropagation()."
+            }
+          ]
+        },
+        {
+          "id": "ja-5",
+          "title": "Array.reduce aur flatMap",
+          "concept": "reduce ek value banata hai, flatMap map + flat karta hai.",
+          "example": "console.log([1,2].reduce((a,b)=>a+b, 0));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "reduce ka starting value kaunsa argument?",
+              "options": [
+                "Second",
+                "First",
+                "Third",
+                "Last"
+              ],
+              "answer": 0,
+              "explain": "Second argument."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array flatten aur map.",
+              "template": "arr.___(x => [x])",
+              "answers": [
+                "flatMap"
+              ],
+              "distractors": [
+                "mapFlat",
+                "flatten"
+              ],
+              "explain": "flatMap."
+            }
+          ]
+        },
+        {
+          "id": "ja-6",
+          "title": "Optional chaining aur nullish",
+          "concept": "?. property null par error nahi deta, ?? null/undefined par default deta hai.",
+          "example": "console.log(user?.name ?? 'Guest');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "null par safe access?",
+              "options": [
+                "?.",
+                "!.",
+                "#.",
+                "@."
+              ],
+              "answer": 0,
+              "explain": "?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default value operator.",
+              "template": "x ___ 'def'",
+              "answers": [
+                "??"
+              ],
+              "distractors": [
+                "||2",
+                "&&"
+              ],
+              "explain": "??."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Atomics aur SharedArrayBuffer",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "at1",
+          "title": "SharedArrayBuffer",
+          "concept": "SharedArrayBuffer workers ke beech memory share karta hai.",
+          "example": "const sab = new SharedArrayBuffer(16);\nconst i32 = new Int32Array(sab);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Workers ke beech memory share karne ke liye?",
+              "options": [
+                "SharedArrayBuffer",
+                "ArrayBuffer",
+                "ShareBuffer",
+                "MemoryPool"
+              ],
+              "answer": 0,
+              "explain": "SharedArrayBuffer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shared buffer ka size argument.",
+              "template": "new SharedArrayBuffer(___)",
+              "answers": [
+                "16"
+              ],
+              "distractors": [
+                "0",
+                "-1"
+              ],
+              "explain": "bytes."
+            }
+          ]
+        },
+        {
+          "id": "at2",
+          "title": "Atomics.add aur Atomics.load",
+          "concept": "Atomics operations safe tarike se value badalte aur padhte hain.",
+          "example": "Atomics.add(i32, 0, 1);\nconsole.log(Atomics.load(i32, 0));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Atomic add karne ka method?",
+              "options": [
+                "Atomics.add",
+                "Atomics.plus2",
+                "Atomics.inc2",
+                "Atomics.sum2"
+              ],
+              "answer": 0,
+              "explain": "Atomics.add."
+            },
+            {
+              "type": "fill",
+              "prompt": "Atomic read.",
+              "template": "Atomics.___(i32, 0)",
+              "answers": [
+                "load"
+              ],
+              "distractors": [
+                "read",
+                "get"
+              ],
+              "explain": "Atomics.load."
+            }
+          ]
+        },
+        {
+          "id": "at3",
+          "title": "Atomics.wait aur notify",
+          "concept": "wait thread ko rokta hai, notify use jagata hai.",
+          "example": "Atomics.wait(i32, 0, 0);\nAtomics.notify(i32, 0);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Thread ko rokne ka method?",
+              "options": [
+                "Atomics.wait",
+                "Atomics.sleep2",
+                "Atomics.stop2",
+                "Atomics.block2"
+              ],
+              "answer": 0,
+              "explain": "Atomics.wait."
+            },
+            {
+              "type": "fill",
+              "prompt": "Jagane ka method.",
+              "template": "Atomics.___(i32, 0)",
+              "answers": [
+                "notify"
+              ],
+              "distractors": [
+                "wake",
+                "signal"
+              ],
+              "explain": "notify."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

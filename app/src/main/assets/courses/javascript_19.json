@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "Typed Arrays aur Proxy Patterns",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tp1",
+          "title": "Typed array: BYTES_PER_ELEMENT aur byteOffset",
+          "concept": "BYTES_PER_ELEMENT ek element ke bytes batata hai, byteOffset buffer mein start ka point.",
+          "example": "const u = new Uint16Array(2);\nconsole.log(u.BYTES_PER_ELEMENT);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Uint16 ek element mein kitne bytes?",
+              "options": [
+                "2",
+                "1",
+                "4",
+                "8"
+              ],
+              "answer": 0,
+              "explain": "16 bit = 2 bytes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Buffer ka byte start property.",
+              "template": "u.___",
+              "answers": [
+                "byteOffset"
+              ],
+              "distractors": [
+                "start",
+                "offset"
+              ],
+              "explain": "byteOffset."
+            }
+          ]
+        },
+        {
+          "id": "tp2",
+          "title": "Proxy: getOwnPropertyDescriptor aur defineProperty",
+          "concept": "yeh traps Object.getOwnPropertyDescriptor aur defineProperty ko control karte hain.",
+          "example": "const p = new Proxy({}, {\n  defineProperty(t,k,d){ return Reflect.defineProperty(t,k,d); }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Property define karne par trap?",
+              "options": [
+                "defineProperty",
+                "define",
+                "setup",
+                "create"
+              ],
+              "answer": 0,
+              "explain": "defineProperty."
+            },
+            {
+              "type": "fill",
+              "prompt": "Reflect ka default define function.",
+              "template": "Reflect.___(t,k,d)",
+              "answers": [
+                "defineProperty"
+              ],
+              "distractors": [
+                "define",
+                "setProp"
+              ],
+              "explain": "Reflect.defineProperty."
+            }
+          ]
+        },
+        {
+          "id": "tp3",
+          "title": "Reflect: has aur deleteProperty",
+          "concept": "Reflect.has 'in' jaisa check karta hai, Reflect.deleteProperty delete karta hai.",
+          "example": "console.log(Reflect.has({a:1}, 'a'));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Reflect ka 'in' jaisa method?",
+              "options": [
+                "Reflect.has",
+                "Reflect.in2",
+                "Reflect.exists2",
+                "Reflect.check2"
+              ],
+              "answer": 0,
+              "explain": "Reflect.has."
+            },
+            {
+              "type": "fill",
+              "prompt": "Reflect se property delete.",
+              "template": "Reflect.___(o, 'a')",
+              "answers": [
+                "deleteProperty"
+              ],
+              "distractors": [
+                "remove",
+                "delete"
+              ],
+              "explain": "deleteProperty."
+            }
+          ]
+        },
+        {
+          "id": "tp4",
+          "title": "Typed array: sort aur reverse",
+          "concept": "typed array sort numerically karta hai (normal array jaisa string nahi).",
+          "example": "const f = new Float32Array([3,1,2]);\nf.sort();\nconsole.log(f);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Typed array sort kaise karta hai?",
+              "options": [
+                "Numerically",
+                "Alphabetically",
+                "Randomly",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "Numerically."
+            },
+            {
+              "type": "fill",
+              "prompt": "Reverse ka method.",
+              "template": "f.___()",
+              "answers": [
+                "reverse"
+              ],
+              "distractors": [
+                "flip",
+                "invert"
+              ],
+              "explain": "reverse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

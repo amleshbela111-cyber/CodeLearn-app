@@ -11,9 +11,41 @@
           "concept": "dict.keys() saari keys, dict.values() saari values, dict.items() (key, value) pairs deta hai. dict.get(key, default) key na hone par error ki jagah default deta hai. dict[key] = value naya key jodta ya purana badalta hai. del dict[key] key hataata hai.",
           "example": "user = {\"name\": \"Ravi\", \"age\": 20}\nprint(user.keys())\nfor k, v in user.items():\n    print(k, v)\nprint(user.get(\"city\", \"NA\"))",
           "exercises": [
-            {"type": "choice", "prompt": "Dict mein saari (key, value) pairs lene ka method?", "options": ["keys()", "values()", "items()", "pairs()"], "answer": 2, "explain": "items() key aur value dono ke pairs deta hai."},
-            {"type": "fill", "prompt": "Key na ho to default value dene wala method.", "template": "user.___(\"city\", \"NA\")", "answers": ["get"], "distractors": ["fetch", "find"], "explain": "get() default value deta hai, error nahi."},
-            {"type": "type", "prompt": "Bina dekhe likho: dict d se key \"age\" hatane ka code.", "expected": "del d[\"age\"]", "accepted": ["del d[\"age\"]", "del d['age']"], "explain": "del dict[key] key hataata hai."}
+            {
+              "type": "choice",
+              "prompt": "Dict mein saari (key, value) pairs lene ka method?",
+              "options": [
+                "keys()",
+                "values()",
+                "items()",
+                "pairs()"
+              ],
+              "answer": 2,
+              "explain": "items() key aur value dono ke pairs deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Key na ho to default value dene wala method.",
+              "template": "user.___(\"city\", \"NA\")",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "fetch",
+                "find"
+              ],
+              "explain": "get() default value deta hai, error nahi."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: dict d se key \"age\" hatane ka code.",
+              "expected": "del d[\"age\"]",
+              "accepted": [
+                "del d[\"age\"]",
+                "del d['age']"
+              ],
+              "explain": "del dict[key] key hataata hai."
+            }
           ]
         },
         {
@@ -22,9 +54,40 @@
           "concept": "set.add(x) naya item jodta hai, duplicate chupchaap ignore hota hai. set.remove(x) hataata hai, par na mile to error deta hai (discard() error nahi deta). a | b ya a.union(b) dono sets ka jod hai. a & b ya a.intersection(b) common items deta hai.",
           "example": "a = {1, 2, 3}\nb = {3, 4}\nprint(a | b)   # {1, 2, 3, 4}\nprint(a & b)   # {3}\na.add(2)\nprint(a)",
           "exercises": [
-            {"type": "choice", "prompt": "Dono sets ke common items kaise milenge?", "options": ["a | b", "a & b", "a + b", "a - b"], "answer": 1, "explain": "& intersection (common) deta hai."},
-            {"type": "fill", "prompt": "Set mein item jodne ka method.", "template": "s.___(5)", "answers": ["add"], "distractors": ["append", "push"], "explain": "set mein add() hota hai, append() list mein."},
-            {"type": "type", "prompt": "Bina dekhe likho: set s se 7 hatao, par error na aaye.", "expected": "s.discard(7)", "accepted": ["s.discard(7)"], "explain": "discard() error nahi deta."}
+            {
+              "type": "choice",
+              "prompt": "Dono sets ke common items kaise milenge?",
+              "options": [
+                "a | b",
+                "a & b",
+                "a + b",
+                "a - b"
+              ],
+              "answer": 1,
+              "explain": "& intersection (common) deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Set mein item jodne ka method.",
+              "template": "s.___(5)",
+              "answers": [
+                "add"
+              ],
+              "distractors": [
+                "append",
+                "push"
+              ],
+              "explain": "set mein add() hota hai, append() list mein."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: set s se 7 hatao, par error na aaye.",
+              "expected": "s.discard(7)",
+              "accepted": [
+                "s.discard(7)"
+              ],
+              "explain": "discard() error nahi deta."
+            }
           ]
         }
       ]
@@ -39,9 +102,40 @@
           "concept": "Counter(list) har item ki ginti karta hai. defaultdict(int) naya key aane par default 0 deta hai, to d[key] += 1 bina error ke chalta hai. Ye import collections se aate hain.",
           "example": "from collections import Counter, defaultdict\nprint(Counter([\"a\", \"b\", \"a\"]))\nd = defaultdict(int)\nd[\"x\"] += 1\nprint(d[\"x\"])",
           "exercises": [
-            {"type": "choice", "prompt": "List mein har item ki ginti karne ke liye?", "options": ["len()", "Counter()", "count2()", "sum()"], "answer": 1, "explain": "Counter har item ki ginti deta hai."},
-            {"type": "fill", "prompt": "Naye key par default 0 wali dict.", "template": "d = ___(int)", "answers": ["defaultdict"], "distractors": ["dict2", "safedict"], "explain": "defaultdict(int) default 0 deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: collections se Counter import karne ki line.", "expected": "from collections import Counter", "accepted": ["from collections import Counter"], "explain": "from module import name"}
+            {
+              "type": "choice",
+              "prompt": "List mein har item ki ginti karne ke liye?",
+              "options": [
+                "len()",
+                "Counter()",
+                "count2()",
+                "sum()"
+              ],
+              "answer": 1,
+              "explain": "Counter har item ki ginti deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naye key par default 0 wali dict.",
+              "template": "d = ___(int)",
+              "answers": [
+                "defaultdict"
+              ],
+              "distractors": [
+                "dict",
+                "safedict"
+              ],
+              "explain": "defaultdict(int) default 0 deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: collections se Counter import karne ki line.",
+              "expected": "from collections import Counter",
+              "accepted": [
+                "from collections import Counter"
+              ],
+              "explain": "from module import name"
+            }
           ]
         },
         {
@@ -50,9 +144,40 @@
           "concept": "datetime module se date aur time milte hain. datetime.now() abhi ka time deta hai. strftime(\"%d-%m-%Y\") se string format banta hai. date.today() sirf date deta hai. Ye standard library hai, install nahi karna padta.",
           "example": "from datetime import datetime\nnow = datetime.now()\nprint(now.strftime(\"%d-%m-%Y\"))",
           "exercises": [
-            {"type": "choice", "prompt": "Abhi ka date-time lene ka function?", "options": ["datetime.now()", "time.get()", "date.current()", "now.time()"], "answer": 0, "explain": "datetime.now() abhi ka time deta hai."},
-            {"type": "fill", "prompt": "Date ko string mein format karne ka method.", "template": "now.___(\"%Y\")", "answers": ["strftime"], "distractors": ["format2", "tostring"], "explain": "strftime() format karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: datetime module se date class import karna.", "expected": "from datetime import date", "accepted": ["from datetime import date"], "explain": "from datetime import date"}
+            {
+              "type": "choice",
+              "prompt": "Abhi ka date-time lene ka function?",
+              "options": [
+                "datetime.now()",
+                "time.get()",
+                "date.current()",
+                "now.time()"
+              ],
+              "answer": 0,
+              "explain": "datetime.now() abhi ka time deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date ko string mein format karne ka method.",
+              "template": "now.___(\"%Y\")",
+              "answers": [
+                "strftime"
+              ],
+              "distractors": [
+                "format",
+                "tostring"
+              ],
+              "explain": "strftime() format karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: datetime module se date class import karna.",
+              "expected": "from datetime import date",
+              "accepted": [
+                "from datetime import date"
+              ],
+              "explain": "from datetime import date"
+            }
           ]
         }
       ]
@@ -67,9 +192,41 @@
           "concept": "open(\"a.txt\", \"r\") read mode, \"w\" write (purana hata deta hai), \"a\" append. with open(...) as f block khatam hone par file apne aap band karta hai. f.read() poori file, f.readlines() lines ki list deta hai.",
           "example": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"Hello\\n\")\nwith open(\"notes.txt\") as f:\n    print(f.read())",
           "exercises": [
-            {"type": "choice", "prompt": "File mein purana content hata kar naya likhne ka mode?", "options": ["\"r\"", "\"a\"", "\"w\"", "\"x2\""], "answer": 2, "explain": "\"w\" write mode hai, purana content hata deta hai."},
-            {"type": "fill", "prompt": "File apne aap band karne wala block.", "template": "___ open(\"a.txt\") as f:", "answers": ["with"], "distractors": ["using", "close2"], "explain": "with file ko block ke baad band karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: file data.txt ko append mode mein kholne ki line.", "expected": "with open(\"data.txt\", \"a\") as f:", "accepted": ["with open(\"data.txt\", \"a\") as f:", "with open('data.txt', 'a') as f:"], "explain": "with open(name, \"a\") as f:"}
+            {
+              "type": "choice",
+              "prompt": "File mein purana content hata kar naya likhne ka mode?",
+              "options": [
+                "\"r\"",
+                "\"a\"",
+                "\"w\"",
+                "\"x2\""
+              ],
+              "answer": 2,
+              "explain": "\"w\" write mode hai, purana content hata deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "File apne aap band karne wala block.",
+              "template": "___ open(\"a.txt\") as f:",
+              "answers": [
+                "with"
+              ],
+              "distractors": [
+                "using",
+                "close"
+              ],
+              "explain": "with file ko block ke baad band karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: file data.txt ko append mode mein kholne ki line.",
+              "expected": "with open(\"data.txt\", \"a\") as f:",
+              "accepted": [
+                "with open(\"data.txt\", \"a\") as f:",
+                "with open('data.txt', 'a') as f:"
+              ],
+              "explain": "with open(name, \"a\") as f:"
+            }
           ]
         },
         {
@@ -78,9 +235,41 @@
           "concept": "re module regex ke liye hai. re.search(pattern, text) pehla match deta hai ya None. re.findall(pattern, text) saare matches ki list deta hai. \\d digit, \\w word character, + ek ya zyada. r\"...\" raw string se backslash sahi rehta hai.",
           "example": "import re\nprint(re.findall(r\"\\d+\", \"ab12 cd345\"))\nm = re.search(r\"cd\", \"ab cd\")\nprint(m.group() if m else \"nahi mila\")",
           "exercises": [
-            {"type": "choice", "prompt": "Saare matches ki list lene ke liye?", "options": ["re.search", "re.findall", "re.match2", "re.all"], "answer": 1, "explain": "findall() saare matches deta hai."},
-            {"type": "fill", "prompt": "Ek ya zyada digits ke liye pattern.", "template": "re.findall(r\"___\", text)", "answers": ["\\d+"], "distractors": ["\\D", "d1"], "explain": "\\d+ ek ya zyada digits match karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: raw string pattern jo word characters match kare, r\"\\w+\".", "expected": "r\"\\w+\"", "accepted": ["r\"\\w+\"", "r'\\w+'"], "explain": "r\"\\w+\" raw string mein word pattern hai."}
+            {
+              "type": "choice",
+              "prompt": "Saare matches ki list lene ke liye?",
+              "options": [
+                "re.search",
+                "re.findall",
+                "re.match2",
+                "re.all"
+              ],
+              "answer": 1,
+              "explain": "findall() saare matches deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek ya zyada digits ke liye pattern.",
+              "template": "re.findall(r\"___\", text)",
+              "answers": [
+                "\\d+"
+              ],
+              "distractors": [
+                "\\D",
+                "d1"
+              ],
+              "explain": "\\d+ ek ya zyada digits match karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: raw string pattern jo word characters match kare, r\"\\w+\".",
+              "expected": "r\"\\w+\"",
+              "accepted": [
+                "r\"\\w+\"",
+                "r'\\w+'"
+              ],
+              "explain": "r\"\\w+\" raw string mein word pattern hai."
+            }
           ]
         }
       ]

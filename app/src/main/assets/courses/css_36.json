@@ -1,0 +1,284 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Flex, Grid aur Alignment",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "fx-1-css_36",
+          "title": "flex-basis aur flex-grow values",
+          "concept": "item ka base size aur kitna badhe.",
+          "example": "div { flex: 1 1 200px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Item ko available space bharne wali value?",
+              "options": [
+                "flex-grow",
+                "shrink",
+                "basis",
+                "order"
+              ],
+              "answer": 0,
+              "explain": "flex-grow.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Base size property.",
+              "template": "div { flex-___: 200px; }",
+              "answers": [
+                "basis"
+              ],
+              "distractors": [
+                "size",
+                "width"
+              ],
+              "explain": "flex-basis.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-2-css_36",
+          "title": "flex-shrink aur flex: none, auto",
+          "concept": "chhota hone ka rule.",
+          "example": "div { flex: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "flex: none matlab?",
+              "options": [
+                "0 0 auto",
+                "1 1 auto2",
+                "auto",
+                "1 0 0"
+              ],
+              "answer": 0,
+              "explain": "0 0 auto.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Flex shorthand auto.",
+              "template": "div { flex: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "1 1 auto2",
+                "fill"
+              ],
+              "explain": "auto.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-3-css_36",
+          "title": "align-content values",
+          "concept": "multiple lines ka alignment.",
+          "example": "div { align-content: space-between; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lines ke beech barabar gap?",
+              "options": [
+                "space-between",
+                "stretch",
+                "between",
+                "even"
+              ],
+              "answer": 0,
+              "explain": "space-between."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lines center mein.",
+              "template": "div { align-content: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center."
+            }
+          ]
+        },
+        {
+          "id": "fx-4-css_36",
+          "title": "justify-content: space-around, space-evenly",
+          "concept": "items ke beech gap ka pattern.",
+          "example": "div { justify-content: space-evenly; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kinaron par bhi barabar gap?",
+              "options": [
+                "space-evenly",
+                "space-around",
+                "equal",
+                "spread"
+              ],
+              "answer": 0,
+              "explain": "space-evenly."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har item ke dono taraf barabar.",
+              "template": "div { justify-content: ___; }",
+              "answers": [
+                "space-around"
+              ],
+              "distractors": [
+                "around",
+                "pad"
+              ],
+              "explain": "space-around."
+            }
+          ]
+        },
+        {
+          "id": "fx-5-css_36",
+          "title": "align-items: baseline, stretch, flex-start, flex-end",
+          "concept": "cross axis alignment.",
+          "example": "div { align-items: baseline; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text baseline par align?",
+              "options": [
+                "baseline",
+                "text",
+                "base",
+                "line"
+              ],
+              "answer": 0,
+              "explain": "baseline.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default align-items.",
+              "template": "div { align-items: ___; }",
+              "answers": [
+                "stretch"
+              ],
+              "distractors": [
+                "normal",
+                "auto"
+              ],
+              "explain": "stretch.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-6",
+          "title": "grid-template-columns: fr, minmax, auto, repeat",
+          "concept": "grid columns ki sizing.",
+          "example": "div { grid-template-columns: repeat(3, minmax(100px, 1fr)); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Flexible unit?",
+              "options": [
+                "fr",
+                "flex",
+                "star",
+                "p2"
+              ],
+              "answer": 0,
+              "explain": "fr.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Teen columns ka shorthand.",
+              "template": "div { grid-template-columns: ___(3, 1fr); }",
+              "answers": [
+                "repeat"
+              ],
+              "distractors": [
+                "multi",
+                "triple"
+              ],
+              "explain": "repeat().",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-7",
+          "title": "grid-row-start, grid-row-end, grid-column-start, grid-column-end",
+          "concept": "item ki exact line.",
+          "example": "div { grid-column-start: 1; grid-column-end: 3; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column line 1 se 3 tak?",
+              "options": [
+                "grid-column-start/end",
+                "grid-col-from",
+                "grid-span",
+                "line-x"
+              ],
+              "answer": 0,
+              "explain": "grid-column-start/end.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row end line.",
+              "template": "div { grid-row-___: 3; }",
+              "answers": [
+                "end"
+              ],
+              "distractors": [
+                "stop",
+                "finish"
+              ],
+              "explain": "grid-row-end.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "fx-8",
+          "title": "justify-items aur justify-self values",
+          "concept": "grid cell ke andar horizontal alignment.",
+          "example": "div { justify-items: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items cell mein start par?",
+              "options": [
+                "start",
+                "left",
+                "begin",
+                "top"
+              ],
+              "answer": 0,
+              "explain": "start."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek item end par.",
+              "template": "div { justify-self: ___; }",
+              "answers": [
+                "end"
+              ],
+              "distractors": [
+                "right",
+                "last"
+              ],
+              "explain": "end."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

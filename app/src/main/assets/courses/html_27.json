@@ -1,0 +1,307 @@
+{
+  "units": [
+    {
+      "title": "HTML Media Attributes: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "mda1",
+          "title": "audio/video: src, controls, autoplay, loop, muted",
+          "concept": "src media URL, controls UI, autoplay chalu (browser policy ke saath muted zaroori hota hai), loop repeat, muted shuru mein awaaz band.",
+          "example": "<video src=\"a.mp4\" controls autoplay muted loop></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Autoplay ke saath browser ki zaroorat?",
+              "options": [
+                "muted",
+                "controls",
+                "loop",
+                "poster"
+              ],
+              "answer": 0,
+              "explain": "Autoplay mein aksar muted zaroori hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video ka URL attribute.",
+              "template": "<video ___=\"a.mp4\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "link",
+                "url"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "mda2",
+          "title": "audio/video: preload, poster, playsinline",
+          "concept": "preload load behavior, poster pehle ki image, playsinline mobile inline.",
+          "example": "<video preload=\"none\" poster=\"p.jpg\" playsinline></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Load na karne ka preload value?",
+              "options": [
+                "none",
+                "off",
+                "no",
+                "lazy"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Preload ke teen values mein se ek.",
+              "template": "preload=\"___\"",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "fast",
+                "all"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "mda3",
+          "title": "audio/video: width, height, crossorigin, disableRemotePlayback",
+          "concept": "size, CORS, aur remote playback band karne ka attribute.",
+          "example": "<video width=\"640\" height=\"360\" crossorigin=\"anonymous\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CORS ke liye attribute?",
+              "options": [
+                "crossorigin",
+                "cors",
+                "origin",
+                "allow"
+              ],
+              "answer": 0,
+              "explain": "crossorigin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video ki height.",
+              "template": "<video ___=\"360\">",
+              "answers": [
+                "height"
+              ],
+              "distractors": [
+                "size",
+                "h2"
+              ],
+              "explain": "height."
+            }
+          ]
+        },
+        {
+          "id": "mda4",
+          "title": "source: type, media, srcset aur sizes",
+          "concept": "source ke multiple formats; media, type se browser sahi format chunta hai.",
+          "example": "<video>\n  <source src=\"a.webm\" type=\"video/webm\">\n  <source src=\"a.mp4\" type=\"video/mp4\">\n</video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Format batane ka source attribute?",
+              "options": [
+                "type",
+                "format",
+                "ext",
+                "mime"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Source ka file path.",
+              "template": "<source ___=\"a.mp4\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "path",
+                "link"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "mda5",
+          "title": "track: kind, src, srclang, label, default",
+          "concept": "subtitles/captions ke liye track; kind type, srclang language, default by default on.",
+          "example": "<video>\n  <track kind=\"subtitles\" src=\"hi.vtt\" srclang=\"hi\" label=\"Hindi\" default>\n</video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Captions ka kind?",
+              "options": [
+                "captions",
+                "text",
+                "subs",
+                "title"
+              ],
+              "answer": 0,
+              "explain": "captions."
+            },
+            {
+              "type": "fill",
+              "prompt": "Subtitle language code attribute.",
+              "template": "<track ___=\"hi\">",
+              "answers": [
+                "srclang"
+              ],
+              "distractors": [
+                "lang",
+                "language"
+              ],
+              "explain": "srclang."
+            }
+          ]
+        },
+        {
+          "id": "mda6",
+          "title": "iframe: src, srcdoc, width, height, name",
+          "concept": "iframe ka URL ya inline HTML (srcdoc), size, aur naam jisse link target ho.",
+          "example": "<iframe srcdoc=\"<p>Hi</p>\" width=\"300\" height=\"100\" name=\"f\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline HTML embed karne ka attribute?",
+              "options": [
+                "srcdoc",
+                "html",
+                "content",
+                "body"
+              ],
+              "answer": 0,
+              "explain": "srcdoc."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iframe ka naam taaki link target ho.",
+              "template": "<iframe ___=\"f\">",
+              "answers": [
+                "name"
+              ],
+              "distractors": [
+                "id",
+                "target"
+              ],
+              "explain": "name."
+            }
+          ]
+        },
+        {
+          "id": "mda7",
+          "title": "iframe: sandbox aur allow",
+          "concept": "sandbox permissions restrict karta hai, allow features (camera, geolocation) deta hai.",
+          "example": "<iframe src=\"x\" sandbox=\"allow-scripts\" allow=\"geolocation\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe ke liye feature allow karne ka attribute?",
+              "options": [
+                "allow",
+                "perm",
+                "feature",
+                "grant"
+              ],
+              "answer": 0,
+              "explain": "allow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf scripts allow karne ka sandbox value.",
+              "template": "sandbox=\"___-scripts\"",
+              "answers": [
+                "allow"
+              ],
+              "distractors": [
+                "enable",
+                "on"
+              ],
+              "explain": "allow-scripts."
+            }
+          ]
+        },
+        {
+          "id": "mda8",
+          "title": "iframe: loading, referrerpolicy aur allowfullscreen",
+          "concept": "lazy loading, referrer control, fullscreen allow.",
+          "example": "<iframe src=\"x\" loading=\"lazy\" allowfullscreen></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Fullscreen allow karne ka attribute?",
+              "options": [
+                "allowfullscreen",
+                "fullscreen",
+                "full",
+                "screen"
+              ],
+              "answer": 0,
+              "explain": "allowfullscreen."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lazy load value.",
+              "template": "loading=\"___\"",
+              "answers": [
+                "lazy"
+              ],
+              "distractors": [
+                "late",
+                "defer"
+              ],
+              "explain": "lazy."
+            }
+          ]
+        },
+        {
+          "id": "mda9",
+          "title": "embed aur object: src, data, type, width, height",
+          "concept": "embed src se, object data se external content lata hai.",
+          "example": "<object data=\"a.pdf\" type=\"application/pdf\" width=\"300\" height=\"200\"></object>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object ka data source attribute?",
+              "options": [
+                "data",
+                "src",
+                "file",
+                "url"
+              ],
+              "answer": 0,
+              "explain": "data."
+            },
+            {
+              "type": "fill",
+              "prompt": "Embed ka src attribute.",
+              "template": "<embed ___=\"a.swf\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "data",
+                "url"
+              ],
+              "explain": "src."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

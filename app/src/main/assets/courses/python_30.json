@@ -1,0 +1,650 @@
+{
+  "units": [
+    {
+      "title": "Python Dict aur Set Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pyd-1-python_30",
+          "title": "Dict/Set method: keys",
+          "concept": "keys — sab keys.",
+          "example": "d.keys()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab keys' kaun sa dict/set method method karta hai?",
+              "options": [
+                "keys",
+                "values",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "keys: sab keys."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "keys"
+              ],
+              "distractors": [
+                "zzkey",
+                "qqkey"
+              ],
+              "explain": "keys."
+            }
+          ]
+        },
+        {
+          "id": "pyd-2-python_30",
+          "title": "Dict/Set method: values",
+          "concept": "values — sab values.",
+          "example": "d.values()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab values' kaun sa dict/set method method karta hai?",
+              "options": [
+                "values",
+                "keys",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "values: sab values."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "values"
+              ],
+              "distractors": [
+                "zzval",
+                "qqval"
+              ],
+              "explain": "values."
+            }
+          ]
+        },
+        {
+          "id": "pyd-3-python_30",
+          "title": "Dict/Set method: items",
+          "concept": "items — key-value pairs.",
+          "example": "d.items()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'key-value pairs' kaun sa dict/set method method karta hai?",
+              "options": [
+                "items",
+                "keys",
+                "values"
+              ],
+              "answer": 0,
+              "explain": "items: key-value pairs."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "items"
+              ],
+              "distractors": [
+                "zzite",
+                "qqite"
+              ],
+              "explain": "items."
+            }
+          ]
+        },
+        {
+          "id": "pyd-4",
+          "title": "Dict/Set method: get",
+          "concept": "get — key ki value (default ke saath).",
+          "example": "d.get('a', 0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'key ki value (default ke saath)' kaun sa dict/set method method karta hai?",
+              "options": [
+                "get",
+                "pop",
+                "setdefault"
+              ],
+              "answer": 0,
+              "explain": "get: key ki value (default ke saath)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___('a', 0)",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "get."
+            }
+          ]
+        },
+        {
+          "id": "pyd-5",
+          "title": "Dict/Set method: pop",
+          "concept": "pop — key hatakar value lena.",
+          "example": "d.pop('a')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'key hatakar value lena' kaun sa dict/set method method karta hai?",
+              "options": [
+                "pop",
+                "get",
+                "popitem"
+              ],
+              "answer": 0,
+              "explain": "pop: key hatakar value lena."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___('a')",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "zzpop",
+                "qqpop"
+              ],
+              "explain": "pop."
+            }
+          ]
+        },
+        {
+          "id": "pyd-6",
+          "title": "Dict/Set method: popitem",
+          "concept": "popitem — aakhri item hatana.",
+          "example": "d.popitem()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'aakhri item hatana' kaun sa dict/set method method karta hai?",
+              "options": [
+                "popitem",
+                "pop",
+                "clear"
+              ],
+              "answer": 0,
+              "explain": "popitem: aakhri item hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "popitem"
+              ],
+              "distractors": [
+                "zzpop",
+                "qqpop"
+              ],
+              "explain": "popitem."
+            }
+          ]
+        },
+        {
+          "id": "pyd-7",
+          "title": "Dict/Set method: setdefault",
+          "concept": "setdefault — key na ho to default set.",
+          "example": "d.setdefault('a', 0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'key na ho to default set' kaun sa dict/set method method karta hai?",
+              "options": [
+                "setdefault",
+                "get",
+                "update"
+              ],
+              "answer": 0,
+              "explain": "setdefault: key na ho to default set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___('a', 0)",
+              "answers": [
+                "setdefault"
+              ],
+              "distractors": [
+                "zzset",
+                "qqset"
+              ],
+              "explain": "setdefault."
+            }
+          ]
+        },
+        {
+          "id": "pyd-8",
+          "title": "Dict/Set method: update",
+          "concept": "update — dict merge.",
+          "example": "d.update({'b': 2})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'dict merge' kaun sa dict/set method method karta hai?",
+              "options": [
+                "update",
+                "setdefault",
+                "copy"
+              ],
+              "answer": 0,
+              "explain": "update: dict merge."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___({'b': 2})",
+              "answers": [
+                "update"
+              ],
+              "distractors": [
+                "zzupd",
+                "qqupd"
+              ],
+              "explain": "update."
+            }
+          ]
+        },
+        {
+          "id": "pyd-9",
+          "title": "Dict/Set method: clear",
+          "concept": "clear — sab hatana.",
+          "example": "d.clear()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab hatana' kaun sa dict/set method method karta hai?",
+              "options": [
+                "clear",
+                "popitem",
+                "pop"
+              ],
+              "answer": 0,
+              "explain": "clear: sab hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "clear"
+              ],
+              "distractors": [
+                "zzcle",
+                "qqcle"
+              ],
+              "explain": "clear."
+            }
+          ]
+        },
+        {
+          "id": "pyd-10",
+          "title": "Dict/Set method: copy",
+          "concept": "copy — shallow copy.",
+          "example": "d.copy()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'shallow copy' kaun sa dict/set method method karta hai?",
+              "options": [
+                "copy",
+                "clear",
+                "update"
+              ],
+              "answer": 0,
+              "explain": "copy: shallow copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "copy"
+              ],
+              "distractors": [
+                "zzcop",
+                "qqcop"
+              ],
+              "explain": "copy."
+            }
+          ]
+        },
+        {
+          "id": "pyd-11",
+          "title": "Dict/Set method: fromkeys",
+          "concept": "fromkeys — keys se naya dict.",
+          "example": "dict.fromkeys(['a'], 0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'keys se naya dict' kaun sa dict/set method method karta hai?",
+              "options": [
+                "fromkeys",
+                "keys",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "fromkeys: keys se naya dict."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "dict.___(['a'], 0)",
+              "answers": [
+                "fromkeys"
+              ],
+              "distractors": [
+                "zzfro",
+                "qqfro"
+              ],
+              "explain": "fromkeys."
+            }
+          ]
+        },
+        {
+          "id": "pyd-12",
+          "title": "Dict/Set method: add",
+          "concept": "add — set mein item jodna.",
+          "example": "s.add(5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'set mein item jodna' kaun sa dict/set method method karta hai?",
+              "options": [
+                "add",
+                "update",
+                "discard"
+              ],
+              "answer": 0,
+              "explain": "add: set mein item jodna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5)",
+              "answers": [
+                "add"
+              ],
+              "distractors": [
+                "zzadd",
+                "qqadd"
+              ],
+              "explain": "add."
+            }
+          ]
+        },
+        {
+          "id": "pyd-13",
+          "title": "Dict/Set method: discard",
+          "concept": "discard — set se hatana (error nahi).",
+          "example": "s.discard(5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'set se hatana (error nahi)' kaun sa dict/set method method karta hai?",
+              "options": [
+                "discard",
+                "remove",
+                "pop"
+              ],
+              "answer": 0,
+              "explain": "discard: set se hatana (error nahi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5)",
+              "answers": [
+                "discard"
+              ],
+              "distractors": [
+                "zzdis",
+                "qqdis"
+              ],
+              "explain": "discard."
+            }
+          ]
+        },
+        {
+          "id": "pyd-14",
+          "title": "Dict/Set method: remove",
+          "concept": "remove — set se hatana (missing par error).",
+          "example": "s.remove(5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'set se hatana (missing par error)' kaun sa dict/set method method karta hai?",
+              "options": [
+                "remove",
+                "discard",
+                "pop"
+              ],
+              "answer": 0,
+              "explain": "remove: set se hatana (missing par error)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5)",
+              "answers": [
+                "remove"
+              ],
+              "distractors": [
+                "zzrem",
+                "qqrem"
+              ],
+              "explain": "remove."
+            }
+          ]
+        },
+        {
+          "id": "pyd-15",
+          "title": "Dict/Set method: union",
+          "concept": "union — sets ka mel.",
+          "example": "a.union(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sets ka mel' kaun sa dict/set method method karta hai?",
+              "options": [
+                "union",
+                "intersection",
+                "difference"
+              ],
+              "answer": 0,
+              "explain": "union: sets ka mel."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "union"
+              ],
+              "distractors": [
+                "zzuni",
+                "qquni"
+              ],
+              "explain": "union."
+            }
+          ]
+        },
+        {
+          "id": "pyd-16",
+          "title": "Dict/Set method: intersection",
+          "concept": "intersection — common items.",
+          "example": "a.intersection(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'common items' kaun sa dict/set method method karta hai?",
+              "options": [
+                "intersection",
+                "union",
+                "symmetric_difference"
+              ],
+              "answer": 0,
+              "explain": "intersection: common items."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "intersection"
+              ],
+              "distractors": [
+                "zzint",
+                "qqint"
+              ],
+              "explain": "intersection."
+            }
+          ]
+        },
+        {
+          "id": "pyd-17",
+          "title": "Dict/Set method: difference",
+          "concept": "difference — a mein jo b mein nahi.",
+          "example": "a.difference(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'a mein jo b mein nahi' kaun sa dict/set method method karta hai?",
+              "options": [
+                "difference",
+                "union",
+                "issubset"
+              ],
+              "answer": 0,
+              "explain": "difference: a mein jo b mein nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "difference"
+              ],
+              "distractors": [
+                "zzdif",
+                "qqdif"
+              ],
+              "explain": "difference."
+            }
+          ]
+        },
+        {
+          "id": "pyd-18",
+          "title": "Dict/Set method: issubset",
+          "concept": "issubset — subset hai? True/False.",
+          "example": "a.issubset(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'subset hai? True/False' kaun sa dict/set method method karta hai?",
+              "options": [
+                "issubset",
+                "issuperset",
+                "union"
+              ],
+              "answer": 0,
+              "explain": "issubset: subset hai? True/False."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "issubset"
+              ],
+              "distractors": [
+                "zziss",
+                "qqiss"
+              ],
+              "explain": "issubset."
+            }
+          ]
+        },
+        {
+          "id": "pyd-19",
+          "title": "Dict/Set method: issuperset",
+          "concept": "issuperset — superset hai?.",
+          "example": "a.issuperset(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'superset hai?' kaun sa dict/set method method karta hai?",
+              "options": [
+                "issuperset",
+                "issubset",
+                "union"
+              ],
+              "answer": 0,
+              "explain": "issuperset: superset hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "issuperset"
+              ],
+              "distractors": [
+                "zziss",
+                "qqiss"
+              ],
+              "explain": "issuperset."
+            }
+          ]
+        },
+        {
+          "id": "pyd-20",
+          "title": "Dict/Set method: symmetric_difference",
+          "concept": "symmetric_difference — sirf ek mein wale items.",
+          "example": "a.symmetric_difference(b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sirf ek mein wale items' kaun sa dict/set method method karta hai?",
+              "options": [
+                "symmetric_difference",
+                "difference",
+                "intersection"
+              ],
+              "answer": 0,
+              "explain": "symmetric_difference: sirf ek mein wale items."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(b)",
+              "answers": [
+                "symmetric_difference"
+              ],
+              "distractors": [
+                "zzsym",
+                "qqsym"
+              ],
+              "explain": "symmetric_difference."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

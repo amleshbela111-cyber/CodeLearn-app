@@ -1,0 +1,1136 @@
+{
+  "units": [
+    {
+      "title": "CSS Property Values: Aur Properties Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "cval2-1",
+          "title": "css: grid-template-areas",
+          "concept": "Named areas se layout.",
+          "example": "div { grid-template-areas: \"header header\" \"side main\"; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Grid areas define karne wali property?",
+              "options": [
+                "grid-template-areas",
+                "grid-areas2",
+                "template2",
+                "area2"
+              ],
+              "answer": 0,
+              "explain": "grid-template-areas.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: \"a b\"; }",
+              "answers": [
+                "grid-template-areas"
+              ],
+              "distractors": [
+                "grid-areas2",
+                "area2"
+              ],
+              "explain": "grid-template-areas.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cval2-2",
+          "title": "css: grid-area",
+          "concept": "Item ko area naam dena.",
+          "example": "header { grid-area: header; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Item ko named area dene wali property?",
+              "options": [
+                "grid-area",
+                "area2",
+                "place2",
+                "zone2"
+              ],
+              "answer": 0,
+              "explain": "grid-area.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "header { ___: header; }",
+              "answers": [
+                "grid-area"
+              ],
+              "distractors": [
+                "area2",
+                "zone2"
+              ],
+              "explain": "grid-area.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cval2-3",
+          "title": "css: translate3d",
+          "concept": "3D movement.",
+          "example": "div { transform: translate3d(10px, 0, 0); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "X, Y, Z mein move karne ka function?",
+              "options": [
+                "translate3d",
+                "move3d2",
+                "shift2",
+                "pos3d2"
+              ],
+              "answer": 0,
+              "explain": "translate3d."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { transform: ___(10px, 0, 0); }",
+              "answers": [
+                "translate3d"
+              ],
+              "distractors": [
+                "move3d2",
+                "shift2"
+              ],
+              "explain": "translate3d."
+            }
+          ]
+        },
+        {
+          "id": "cval2-4",
+          "title": "css: rotateX",
+          "concept": "X axis par ghumana.",
+          "example": "div { transform: rotateX(45deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Horizontal axis par flip?",
+              "options": [
+                "rotateX",
+                "flipX2",
+                "spinX2",
+                "turnX2"
+              ],
+              "answer": 0,
+              "explain": "rotateX."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { transform: ___(45deg); }",
+              "answers": [
+                "rotateX"
+              ],
+              "distractors": [
+                "flipX2",
+                "spinX2"
+              ],
+              "explain": "rotateX."
+            }
+          ]
+        },
+        {
+          "id": "cval2-5",
+          "title": "css: perspective",
+          "concept": "3D depth.",
+          "example": "div { transform: perspective(500px) rotateY(20deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "3D depth function?",
+              "options": [
+                "perspective",
+                "depth2",
+                "deep2",
+                "zoom2"
+              ],
+              "answer": 0,
+              "explain": "perspective."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { transform: ___(500px); }",
+              "answers": [
+                "perspective"
+              ],
+              "distractors": [
+                "depth2",
+                "zoom2"
+              ],
+              "explain": "perspective."
+            }
+          ]
+        },
+        {
+          "id": "cval2-6",
+          "title": "css: preserve-3d",
+          "concept": "Child 3D rakhna.",
+          "example": "div { transform-style: preserve-3d; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child elements 3D mein rahen?",
+              "options": [
+                "preserve-3d",
+                "keep3d2",
+                "flat2",
+                "real2"
+              ],
+              "answer": 0,
+              "explain": "preserve-3d."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { transform-style: ___; }",
+              "answers": [
+                "preserve-3d"
+              ],
+              "distractors": [
+                "keep3d2",
+                "real2"
+              ],
+              "explain": "preserve-3d."
+            }
+          ]
+        },
+        {
+          "id": "cval2-7",
+          "title": "css: backface-visibility",
+          "concept": "Ulta side dikhna.",
+          "example": "div { backface-visibility: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ulta side chhupana?",
+              "options": [
+                "hidden",
+                "none2",
+                "off2",
+                "back2"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { backface-visibility: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none2",
+                "off2"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "cval2-8",
+          "title": "css: filter: brightness",
+          "concept": "Chamak badhana.",
+          "example": "img { filter: brightness(1.2); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Brightness ka function?",
+              "options": [
+                "brightness",
+                "light2",
+                "bright2",
+                "lum2"
+              ],
+              "answer": 0,
+              "explain": "brightness."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { filter: ___(1.2); }",
+              "answers": [
+                "brightness"
+              ],
+              "distractors": [
+                "light2",
+                "lum2"
+              ],
+              "explain": "brightness."
+            }
+          ]
+        },
+        {
+          "id": "cval2-9",
+          "title": "css: filter: grayscale",
+          "concept": "Black and white.",
+          "example": "img { filter: grayscale(100%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rang hatane ka filter?",
+              "options": [
+                "grayscale",
+                "bw2",
+                "gray2",
+                "mono2"
+              ],
+              "answer": 0,
+              "explain": "grayscale."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { filter: ___(100%); }",
+              "answers": [
+                "grayscale"
+              ],
+              "distractors": [
+                "bw2",
+                "mono2"
+              ],
+              "explain": "grayscale."
+            }
+          ]
+        },
+        {
+          "id": "cval2-10",
+          "title": "css: filter: blur",
+          "concept": "Dhundhla karna.",
+          "example": "img { filter: blur(4px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Blur filter?",
+              "options": [
+                "blur",
+                "fuzzy2",
+                "soft2",
+                "haze2"
+              ],
+              "answer": 0,
+              "explain": "blur."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { filter: ___(4px); }",
+              "answers": [
+                "blur"
+              ],
+              "distractors": [
+                "fuzzy2",
+                "haze2"
+              ],
+              "explain": "blur."
+            }
+          ]
+        },
+        {
+          "id": "cval2-11",
+          "title": "css: filter: drop-shadow",
+          "concept": "Shape ke hisaab se shadow.",
+          "example": "img { filter: drop-shadow(2px 2px 4px black); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image shape ka shadow filter?",
+              "options": [
+                "drop-shadow",
+                "shadow2",
+                "glow2",
+                "halo2"
+              ],
+              "answer": 0,
+              "explain": "drop-shadow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { filter: ___(2px 2px 4px black); }",
+              "answers": [
+                "drop-shadow"
+              ],
+              "distractors": [
+                "shadow2",
+                "glow2"
+              ],
+              "explain": "drop-shadow."
+            }
+          ]
+        },
+        {
+          "id": "cval2-12",
+          "title": "css: font-variant-caps",
+          "concept": "Small caps.",
+          "example": "p { font-variant-caps: small-caps; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhote capital letters?",
+              "options": [
+                "small-caps",
+                "tiny2",
+                "mini2",
+                "caps2"
+              ],
+              "answer": 0,
+              "explain": "small-caps."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-variant-caps: ___; }",
+              "answers": [
+                "small-caps"
+              ],
+              "distractors": [
+                "tiny2",
+                "mini2"
+              ],
+              "explain": "small-caps."
+            }
+          ]
+        },
+        {
+          "id": "cval2-13",
+          "title": "css: font-variant-numeric",
+          "concept": "Numbers ka style.",
+          "example": "p { font-variant-numeric: tabular-nums; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Numbers ki barabar width?",
+              "options": [
+                "tabular-nums",
+                "equal2",
+                "fixed2",
+                "mono2"
+              ],
+              "answer": 0,
+              "explain": "tabular-nums."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-variant-numeric: ___; }",
+              "answers": [
+                "tabular-nums"
+              ],
+              "distractors": [
+                "equal2",
+                "fixed2"
+              ],
+              "explain": "tabular-nums."
+            }
+          ]
+        },
+        {
+          "id": "cval2-14",
+          "title": "css: font-stretch",
+          "concept": "Font ki width.",
+          "example": "p { font-stretch: condensed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Patli width value?",
+              "options": [
+                "condensed",
+                "narrow2",
+                "thin2",
+                "slim2"
+              ],
+              "answer": 0,
+              "explain": "condensed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-stretch: ___; }",
+              "answers": [
+                "condensed"
+              ],
+              "distractors": [
+                "narrow2",
+                "slim2"
+              ],
+              "explain": "condensed."
+            }
+          ]
+        },
+        {
+          "id": "cval2-15",
+          "title": "css: text-transform",
+          "concept": "Capital ya small.",
+          "example": "p { text-transform: uppercase; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab capital karna?",
+              "options": [
+                "uppercase",
+                "caps2",
+                "upper2",
+                "big2"
+              ],
+              "answer": 0,
+              "explain": "uppercase."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { text-transform: ___; }",
+              "answers": [
+                "uppercase"
+              ],
+              "distractors": [
+                "caps2",
+                "big2"
+              ],
+              "explain": "uppercase."
+            }
+          ]
+        },
+        {
+          "id": "cval2-16",
+          "title": "css: text-overflow",
+          "concept": "Lamba text cut.",
+          "example": "p { text-overflow: ellipsis; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Teen dots dikhane wali value?",
+              "options": [
+                "ellipsis",
+                "dots2",
+                "more2",
+                "cut2"
+              ],
+              "answer": 0,
+              "explain": "ellipsis."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { text-overflow: ___; }",
+              "answers": [
+                "ellipsis"
+              ],
+              "distractors": [
+                "dots2",
+                "cut2"
+              ],
+              "explain": "ellipsis."
+            }
+          ]
+        },
+        {
+          "id": "cval2-17",
+          "title": "css: word-break",
+          "concept": "Lamba word todna.",
+          "example": "p { word-break: break-all; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kahin bhi todne wali value?",
+              "options": [
+                "break-all",
+                "split2",
+                "cut2",
+                "any2"
+              ],
+              "answer": 0,
+              "explain": "break-all."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { word-break: ___; }",
+              "answers": [
+                "break-all"
+              ],
+              "distractors": [
+                "split2",
+                "cut2"
+              ],
+              "explain": "break-all."
+            }
+          ]
+        },
+        {
+          "id": "cval2-18",
+          "title": "css: overflow-wrap",
+          "concept": "Lamba word wrap.",
+          "example": "p { overflow-wrap: anywhere; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kahin bhi wrap karne wali value?",
+              "options": [
+                "anywhere",
+                "any2",
+                "all2",
+                "free2"
+              ],
+              "answer": 0,
+              "explain": "anywhere."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { overflow-wrap: ___; }",
+              "answers": [
+                "anywhere"
+              ],
+              "distractors": [
+                "any2",
+                "free2"
+              ],
+              "explain": "anywhere."
+            }
+          ]
+        },
+        {
+          "id": "cval2-19",
+          "title": "css: text-decoration-style",
+          "concept": "Underline ka style.",
+          "example": "a { text-decoration-style: wavy; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lehar jaisa underline?",
+              "options": [
+                "wavy",
+                "curve2",
+                "zigzag2",
+                "wave2"
+              ],
+              "answer": 0,
+              "explain": "wavy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a { text-decoration-style: ___; }",
+              "answers": [
+                "wavy"
+              ],
+              "distractors": [
+                "curve2",
+                "wave2"
+              ],
+              "explain": "wavy."
+            }
+          ]
+        },
+        {
+          "id": "cval2-20",
+          "title": "css: text-shadow",
+          "concept": "Text par shadow.",
+          "example": "h1 { text-shadow: 2px 2px red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ka shadow property?",
+              "options": [
+                "text-shadow",
+                "shadow2",
+                "tshadow2",
+                "glow2"
+              ],
+              "answer": 0,
+              "explain": "text-shadow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "h1 { ___: 2px 2px red; }",
+              "answers": [
+                "text-shadow"
+              ],
+              "distractors": [
+                "shadow2",
+                "glow2"
+              ],
+              "explain": "text-shadow."
+            }
+          ]
+        },
+        {
+          "id": "cval2-21",
+          "title": "css: background-repeat",
+          "concept": "Image repeat.",
+          "example": "div { background-repeat: no-repeat; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ek hi baar dikhe?",
+              "options": [
+                "no-repeat",
+                "once2",
+                "single2",
+                "none2"
+              ],
+              "answer": 0,
+              "explain": "no-repeat."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { background-repeat: ___; }",
+              "answers": [
+                "no-repeat"
+              ],
+              "distractors": [
+                "once2",
+                "single2"
+              ],
+              "explain": "no-repeat."
+            }
+          ]
+        },
+        {
+          "id": "cval2-22",
+          "title": "css: background-size",
+          "concept": "Image ka size.",
+          "example": "div { background-size: cover; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Poora box bhar de?",
+              "options": [
+                "cover",
+                "fill2",
+                "full2",
+                "stretch2"
+              ],
+              "answer": 0,
+              "explain": "cover."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { background-size: ___; }",
+              "answers": [
+                "cover"
+              ],
+              "distractors": [
+                "fill2",
+                "full2"
+              ],
+              "explain": "cover."
+            }
+          ]
+        },
+        {
+          "id": "cval2-23",
+          "title": "css: background-attachment",
+          "concept": "Scroll ke saath image.",
+          "example": "div { background-attachment: fixed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll par image sthir?",
+              "options": [
+                "fixed",
+                "stay2",
+                "still2",
+                "lock2"
+              ],
+              "answer": 0,
+              "explain": "fixed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { background-attachment: ___; }",
+              "answers": [
+                "fixed"
+              ],
+              "distractors": [
+                "stay2",
+                "lock2"
+              ],
+              "explain": "fixed."
+            }
+          ]
+        },
+        {
+          "id": "cval2-24",
+          "title": "css: border-radius circle",
+          "concept": "Gol shape.",
+          "example": "img { border-radius: 50%; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "50% ka shape?",
+              "options": [
+                "50%",
+                "circle2",
+                "round2",
+                "full2"
+              ],
+              "answer": 0,
+              "explain": "50%."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { border-radius: ___; }",
+              "answers": [
+                "50%"
+              ],
+              "distractors": [
+                "circle2",
+                "round2"
+              ],
+              "explain": "50%."
+            }
+          ]
+        },
+        {
+          "id": "cval2-25",
+          "title": "css: outline-style",
+          "concept": "Focus outline.",
+          "example": "button { outline-style: dashed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dashed outline value?",
+              "options": [
+                "dashed",
+                "dots2",
+                "broken2",
+                "line2"
+              ],
+              "answer": 0,
+              "explain": "dashed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "button { outline-style: ___; }",
+              "answers": [
+                "dashed"
+              ],
+              "distractors": [
+                "dots2",
+                "broken2"
+              ],
+              "explain": "dashed."
+            }
+          ]
+        },
+        {
+          "id": "cval2-26",
+          "title": "css: clip-path circle",
+          "concept": "Circle shape clip.",
+          "example": "img { clip-path: circle(50%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Gol clip function?",
+              "options": [
+                "circle",
+                "round2",
+                "arc2",
+                "disk2"
+              ],
+              "answer": 0,
+              "explain": "circle."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { clip-path: ___(50%); }",
+              "answers": [
+                "circle"
+              ],
+              "distractors": [
+                "round2",
+                "disk2"
+              ],
+              "explain": "circle."
+            }
+          ]
+        },
+        {
+          "id": "cval2-27",
+          "title": "css: mask-image",
+          "concept": "Mask image.",
+          "example": "div { mask-image: url(m.png); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mask image property?",
+              "options": [
+                "mask-image",
+                "mask2",
+                "shape2",
+                "cutout2"
+              ],
+              "answer": 0,
+              "explain": "mask-image."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: url(m.png); }",
+              "answers": [
+                "mask-image"
+              ],
+              "distractors": [
+                "mask2",
+                "cutout2"
+              ],
+              "explain": "mask-image."
+            }
+          ]
+        },
+        {
+          "id": "cval2-28",
+          "title": "css: transition-property",
+          "concept": "Kaunsi property animate ho.",
+          "example": "a { transition-property: color; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kaunsi property ka transition?",
+              "options": [
+                "transition-property",
+                "animate2",
+                "trans2",
+                "target2"
+              ],
+              "answer": 0,
+              "explain": "transition-property."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a { ___: color; }",
+              "answers": [
+                "transition-property"
+              ],
+              "distractors": [
+                "animate2",
+                "target2"
+              ],
+              "explain": "transition-property."
+            }
+          ]
+        },
+        {
+          "id": "cval2-29",
+          "title": "css: animation-direction",
+          "concept": "Animation ki direction.",
+          "example": "div { animation-direction: alternate; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Aage-peeche chalne wali value?",
+              "options": [
+                "alternate",
+                "reverse2",
+                "zigzag2",
+                "both2"
+              ],
+              "answer": 0,
+              "explain": "alternate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { animation-direction: ___; }",
+              "answers": [
+                "alternate"
+              ],
+              "distractors": [
+                "reverse2",
+                "zigzag2"
+              ],
+              "explain": "alternate."
+            }
+          ]
+        },
+        {
+          "id": "cval2-30",
+          "title": "css: animation-iteration-count",
+          "concept": "Animation kitni baar.",
+          "example": "div { animation-iteration-count: infinite; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bina rukke chalne wali value?",
+              "options": [
+                "infinite",
+                "forever2",
+                "always2",
+                "loop2"
+              ],
+              "answer": 0,
+              "explain": "infinite."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { animation-iteration-count: ___; }",
+              "answers": [
+                "infinite"
+              ],
+              "distractors": [
+                "forever2",
+                "loop2"
+              ],
+              "explain": "infinite."
+            }
+          ]
+        },
+        {
+          "id": "cval2-31",
+          "title": "css: scroll-snap-type",
+          "concept": "Scroll par snap.",
+          "example": "html { scroll-snap-type: y mandatory; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vertical snap wali property?",
+              "options": [
+                "scroll-snap-type",
+                "snap2",
+                "scroll-snap2",
+                "align2"
+              ],
+              "answer": 0,
+              "explain": "scroll-snap-type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "html { ___: y mandatory; }",
+              "answers": [
+                "scroll-snap-type"
+              ],
+              "distractors": [
+                "snap2",
+                "align2"
+              ],
+              "explain": "scroll-snap-type."
+            }
+          ]
+        },
+        {
+          "id": "cval2-32",
+          "title": "css: aspect-ratio",
+          "concept": "Box ka ratio.",
+          "example": "img { aspect-ratio: 16 / 9; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ratio property?",
+              "options": [
+                "aspect-ratio",
+                "ratio2",
+                "shape2",
+                "size2"
+              ],
+              "answer": 0,
+              "explain": "aspect-ratio."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { ___: 16 / 9; }",
+              "answers": [
+                "aspect-ratio"
+              ],
+              "distractors": [
+                "ratio2",
+                "shape2"
+              ],
+              "explain": "aspect-ratio."
+            }
+          ]
+        },
+        {
+          "id": "cval2-33",
+          "title": "css: container-type",
+          "concept": "Container query ke liye.",
+          "example": "div { container-type: inline-size; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Width par container query?",
+              "options": [
+                "inline-size",
+                "width2",
+                "horizontal2",
+                "x2"
+              ],
+              "answer": 0,
+              "explain": "inline-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { container-type: ___; }",
+              "answers": [
+                "inline-size"
+              ],
+              "distractors": [
+                "width2",
+                "horizontal2"
+              ],
+              "explain": "inline-size."
+            }
+          ]
+        },
+        {
+          "id": "cval2-34",
+          "title": "css: @supports",
+          "concept": "Feature check.",
+          "example": "@supports (display: grid) { div { display: grid; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Feature check at-rule?",
+              "options": [
+                "@supports",
+                "@check2",
+                "@feature2",
+                "@if2"
+              ],
+              "answer": 0,
+              "explain": "@supports."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (display: grid) { div { display: grid; } }",
+              "answers": [
+                "@supports"
+              ],
+              "distractors": [
+                "@check2",
+                "@if2"
+              ],
+              "explain": "@supports."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

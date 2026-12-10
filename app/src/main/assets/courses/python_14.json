@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "NumPy aur Pandas Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "np-1",
+          "title": "NumPy array shape aur dtype",
+          "concept": "shape array ka size batata hai, dtype data type batata hai.",
+          "example": "import numpy as np\na = np.array([[1,2],[3,4]])\nprint(a.shape)\nprint(a.dtype)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2x2 array ka shape?",
+              "options": [
+                "(2, 2)",
+                "4",
+                "[2,2]",
+                "2"
+              ],
+              "answer": 0,
+              "explain": "shape (rows, cols)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array ka data type.",
+              "template": "a.___",
+              "answers": [
+                "dtype"
+              ],
+              "distractors": [
+                "type",
+                "kind"
+              ],
+              "explain": "dtype."
+            }
+          ]
+        },
+        {
+          "id": "np-2",
+          "title": "Array math aur broadcasting",
+          "concept": "NumPy mein element-wise math hota hai: a * 2 har element ko double karta hai.",
+          "example": "import numpy as np\na = np.array([1,2])\nprint(a * 2)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "np.array([1,2]) * 2 kya dega?",
+              "options": [
+                "[2 4]",
+                "[1 2 2]",
+                "Error",
+                "[1 2]"
+              ],
+              "answer": 0,
+              "explain": "Har element ko 2 se multiply."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sum nikalne ka method.",
+              "template": "a.___()",
+              "answers": [
+                "sum"
+              ],
+              "distractors": [
+                "add",
+                "total"
+              ],
+              "explain": "sum()."
+            }
+          ]
+        },
+        {
+          "id": "np-3",
+          "title": "Arange, zeros aur ones",
+          "concept": "arange range jaisa array deta hai, zeros aur ones bharne wale arrays.",
+          "example": "import numpy as np\nprint(np.arange(3))\nprint(np.zeros(2))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "np.zeros(3) kya banata hai?",
+              "options": [
+                "0 ka array",
+                "1 ka array",
+                "Empty list",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "zeros."
+            },
+            {
+              "type": "fill",
+              "prompt": "Range jaisa array.",
+              "template": "np.___(5)",
+              "answers": [
+                "arange"
+              ],
+              "distractors": [
+                "range",
+                "make"
+              ],
+              "explain": "arange."
+            }
+          ]
+        },
+        {
+          "id": "pd-1",
+          "title": "Pandas Series aur DataFrame",
+          "concept": "Series ek column hai, DataFrame table hai.",
+          "example": "import pandas as pd\ns = pd.Series([1,2])\ndf = pd.DataFrame({'a': [1,2]})\nprint(df.shape)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek hi column ka structure?",
+              "options": [
+                "Series",
+                "DataFrame",
+                "Tuple",
+                "Dict"
+              ],
+              "answer": 0,
+              "explain": "Series."
+            },
+            {
+              "type": "fill",
+              "prompt": "DataFrame ka shape.",
+              "template": "df.___",
+              "answers": [
+                "shape"
+              ],
+              "distractors": [
+                "size",
+                "rows"
+              ],
+              "explain": "shape."
+            }
+          ]
+        },
+        {
+          "id": "pd-2",
+          "title": "Read CSV aur head/tail",
+          "concept": "read_csv file padhta hai, head() pehli 5 rows dikhata hai.",
+          "example": "import pandas as pd\ndf = pd.read_csv('data.csv')\nprint(df.head())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSV file padhne ka function?",
+              "options": [
+                "read_csv",
+                "load_csv",
+                "open_csv",
+                "csv_read"
+              ],
+              "answer": 0,
+              "explain": "read_csv."
+            },
+            {
+              "type": "fill",
+              "prompt": "Last rows dekhne ka method.",
+              "template": "df.___()",
+              "answers": [
+                "tail"
+              ],
+              "distractors": [
+                "end",
+                "last"
+              ],
+              "explain": "tail()."
+            }
+          ]
+        },
+        {
+          "id": "pd-3",
+          "title": "Filter, sort aur groupby",
+          "concept": "df[df['a'] > 1] rows filter karta hai, sort_values sort karta hai, groupby group karta hai.",
+          "example": "import pandas as pd\ndf = pd.DataFrame({'a':[3,1]})\nprint(df[df['a'] > 1])\nprint(df.sort_values('a'))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rows filter karne ka tarika?",
+              "options": [
+                "df[condition]",
+                "df.filter_by()",
+                "df.where2()",
+                "df.pick()"
+              ],
+              "answer": 0,
+              "explain": "df[condition]."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column ke hisaab se sort.",
+              "template": "df.___('a')",
+              "answers": [
+                "sort_values"
+              ],
+              "distractors": [
+                "sort",
+                "order"
+              ],
+              "explain": "sort_values."
+            }
+          ]
+        },
+        {
+          "id": "pd-4",
+          "title": "Missing values aur dropna",
+          "concept": "isna() missing check karta hai, dropna() missing rows hata deta hai.",
+          "example": "import pandas as pd\ndf = pd.DataFrame({'a':[1,None]})\nprint(df.dropna())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Missing rows hatane ka method?",
+              "options": [
+                "dropna()",
+                "clean()",
+                "remove_na()",
+                "fill()"
+              ],
+              "answer": 0,
+              "explain": "dropna()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Missing check ka method.",
+              "template": "df.___()",
+              "answers": [
+                "isna"
+              ],
+              "distractors": [
+                "isnull",
+                "empty"
+              ],
+              "explain": "isna()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

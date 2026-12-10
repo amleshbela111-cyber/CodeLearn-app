@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "ARIA Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ar11",
+          "title": "ARIA: aria-atomic, aria-busy edge",
+          "concept": "atomic poora region, busy update ke dauran.",
+          "example": "<div aria-live=\"assertive\" aria-atomic=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Poora region padhne ka value?",
+              "options": [
+                "true",
+                "all",
+                "full",
+                "region"
+              ],
+              "answer": 0,
+              "explain": "true."
+            },
+            {
+              "type": "fill",
+              "prompt": "Assertive live politeness.",
+              "template": "aria-live=\"___\"",
+              "answers": [
+                "assertive"
+              ],
+              "distractors": [
+                "urgent",
+                "loud"
+              ],
+              "explain": "assertive."
+            }
+          ]
+        },
+        {
+          "id": "ar12",
+          "title": "ARIA: aria-level edge aur aria-rowspan",
+          "concept": "heading level 1-6, row span.",
+          "example": "<div role=\"heading\" aria-level=\"3\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Heading level ka range?",
+              "options": [
+                "1 to 6",
+                "0 to 5",
+                "1 to 10",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "1 se 6."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row span attribute.",
+              "template": "aria-___=\"2\"",
+              "answers": [
+                "rowspan"
+              ],
+              "distractors": [
+                "rowcount",
+                "span"
+              ],
+              "explain": "aria-rowspan."
+            }
+          ]
+        },
+        {
+          "id": "ar13",
+          "title": "ARIA: aria-description aur aria-brailleroledescription",
+          "concept": "extra description, braille role.",
+          "example": "<div aria-description=\"Extra\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Extra description attribute?",
+              "options": [
+                "aria-description",
+                "desc",
+                "info",
+                "note"
+              ],
+              "answer": 0,
+              "explain": "aria-description."
+            },
+            {
+              "type": "fill",
+              "prompt": "Braille role attribute.",
+              "template": "aria-___=\"x\"",
+              "answers": [
+                "brailleroledescription"
+              ],
+              "distractors": [
+                "brailleRole",
+                "braille"
+              ],
+              "explain": "aria-brailleroledescription."
+            }
+          ]
+        },
+        {
+          "id": "ar14",
+          "title": "ARIA: aria-flowto aur aria-grabbed (deprecated)",
+          "concept": "flowto reading order, grabbed drag (deprecated).",
+          "example": "<div aria-flowto=\"next\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Reading order batane wala?",
+              "options": [
+                "aria-flowto",
+                "order",
+                "next",
+                "flow"
+              ],
+              "answer": 0,
+              "explain": "aria-flowto."
+            },
+            {
+              "type": "fill",
+              "prompt": "Deprecated drag attribute.",
+              "template": "aria-___=\"true\"",
+              "answers": [
+                "grabbed"
+              ],
+              "distractors": [
+                "drag",
+                "moved"
+              ],
+              "explain": "aria-grabbed (deprecated)."
+            }
+          ]
+        },
+        {
+          "id": "ar15",
+          "title": "ARIA: aria-hidden false aur aria-disabled edge",
+          "concept": "false ka matlab visible, disabled aur hidden ka difference.",
+          "example": "<button aria-disabled=\"true\">X</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Button ko focus rakhte hue disable batane ke liye?",
+              "options": [
+                "aria-disabled",
+                "disabled",
+                "off",
+                "locked"
+              ],
+              "answer": 0,
+              "explain": "aria-disabled."
+            },
+            {
+              "type": "fill",
+              "prompt": "Visible hone wala value.",
+              "template": "aria-hidden=\"___\"",
+              "answers": [
+                "false"
+              ],
+              "distractors": [
+                "show",
+                "on"
+              ],
+              "explain": "false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "HTML Events aur Security Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ev1",
+          "title": "Event attributes: onclick, onload, onerror",
+          "concept": "inline event handlers HTML mein. onload page/image load par, onerror error par.",
+          "example": "<img src=\"x.jpg\" onerror=\"this.src='fallback.jpg'\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image load fail par chalne wala attribute?",
+              "options": [
+                "onerror",
+                "onfail",
+                "onbroken",
+                "onnone"
+              ],
+              "answer": 0,
+              "explain": "onerror."
+            },
+            {
+              "type": "fill",
+              "prompt": "Click handler.",
+              "template": "<button ___=\"go()\">",
+              "answers": [
+                "onclick"
+              ],
+              "distractors": [
+                "onpress",
+                "ontap"
+              ],
+              "explain": "onclick."
+            }
+          ]
+        },
+        {
+          "id": "ev2",
+          "title": "Event attributes: oninput, onchange, onsubmit",
+          "concept": "input value badalne par, value commit par, form submit par.",
+          "example": "<form onsubmit=\"return check()\"><input oninput=\"f()\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit handler?",
+              "options": [
+                "onsubmit",
+                "onsend",
+                "ondone",
+                "onpost"
+              ],
+              "answer": 0,
+              "explain": "onsubmit."
+            },
+            {
+              "type": "fill",
+              "prompt": "Typing par chalne wala event.",
+              "template": "<input ___=\"f()\">",
+              "answers": [
+                "oninput"
+              ],
+              "distractors": [
+                "onkey",
+                "ontype"
+              ],
+              "explain": "oninput."
+            }
+          ]
+        },
+        {
+          "id": "ev3",
+          "title": "Event attributes: onkeydown, onmouseover, onfocus, onblur",
+          "concept": "keyboard aur mouse events, focus gain aur loss.",
+          "example": "<input onfocus=\"a()\" onblur=\"b()\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Focus hatne par?",
+              "options": [
+                "onblur",
+                "onleave",
+                "onout",
+                "onfocusout"
+              ],
+              "answer": 0,
+              "explain": "onblur."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mouse ke upar aane par.",
+              "template": "<div ___=\"x()\">",
+              "answers": [
+                "onmouseover"
+              ],
+              "distractors": [
+                "onhover",
+                "onenter"
+              ],
+              "explain": "onmouseover."
+            }
+          ]
+        },
+        {
+          "id": "ev4",
+          "title": "Security: javascript: URL aur rel",
+          "concept": "javascript: URL XSS ka risk hai, rel=noopener target ke saath zaroori.",
+          "example": "<a href=\"https://x\" target=\"_blank\" rel=\"noopener\">X</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naye tab ke saath zaroori rel?",
+              "options": [
+                "noopener",
+                "safe",
+                "secure",
+                "isolate"
+              ],
+              "answer": 0,
+              "explain": "noopener."
+            },
+            {
+              "type": "fill",
+              "prompt": "Referrer bhi chhupane ke liye.",
+              "template": "rel=\"noopener ___\"",
+              "answers": [
+                "noreferrer"
+              ],
+              "distractors": [
+                "noref",
+                "hide"
+              ],
+              "explain": "noreferrer."
+            }
+          ]
+        },
+        {
+          "id": "ev5",
+          "title": "Security: mixed content aur CSP nonce",
+          "concept": "http resource https page par block ho sakta, CSP nonce inline script ko allow karta.",
+          "example": "<script nonce=\"r4nd\">run()</script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Https page par http script ka problem?",
+              "options": [
+                "mixed content",
+                "cors",
+                "cache",
+                "redirect"
+              ],
+              "answer": 0,
+              "explain": "Mixed content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Inline script ko allow karne ka CSP key.",
+              "template": "<script ___=\"r4nd\">",
+              "answers": [
+                "nonce"
+              ],
+              "distractors": [
+                "key",
+                "token"
+              ],
+              "explain": "nonce."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,9 +11,40 @@
           "concept": "Python ke numbers: int (poore number, 10), float (decimal, 3.5), complex (2 + 3j). bool sirf True ya False hai, aur ye int ka hi roop hai: True + 1 = 2. 7 // 2 integer division deta hai (3), 7 % 2 remainder (1), 2 ** 3 power (8).",
           "example": "print(type(10), type(3.5), type(2+3j))\nprint(7 // 2, 7 % 2, 2 ** 3)\nprint(True + 1)",
           "exercises": [
-            {"type": "choice", "prompt": "7 // 2 ka output?", "options": ["3.5", "3", "4", "1"], "answer": 1, "explain": "// integer division hai, decimal chhod deta hai."},
-            {"type": "fill", "prompt": "2 ki 3 power nikalne ka operator.", "template": "2 ___ 3", "answers": ["**"], "distractors": ["^^", "pow"], "explain": "** power operator hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: x ka remainder y se (% se).", "expected": "x % y", "accepted": ["x % y"], "explain": "x % y remainder deta hai."}
+            {
+              "type": "choice",
+              "prompt": "7 // 2 ka output?",
+              "options": [
+                "3.5",
+                "3",
+                "4",
+                "1"
+              ],
+              "answer": 1,
+              "explain": "// integer division hai, decimal chhod deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "2 ki 3 power nikalne ka operator.",
+              "template": "2 ___ 3",
+              "answers": [
+                "**"
+              ],
+              "distractors": [
+                "^^",
+                "pow"
+              ],
+              "explain": "** power operator hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: x ka remainder y se (% se).",
+              "expected": "x % y",
+              "accepted": [
+                "x % y"
+              ],
+              "explain": "x % y remainder deta hai."
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "int('5') string ko number banata hai, str(5) number ko string. float('2.5') decimal. bool() kisi value ko True ya False banata hai. Khali string, 0, empty list, None ye sab False hain. Baaki sab True.",
           "example": "print(int('5') + 1)\nprint(str(3) + '4')\nprint(bool(''), bool('a'), bool(0))",
           "exercises": [
-            {"type": "choice", "prompt": "Khali list bool mein kya banegi?", "options": ["True", "False", "None", "Error"], "answer": 1, "explain": "Khali collections falsy hote hain."},
-            {"type": "fill", "prompt": "String '42' ko integer banane ke liye.", "template": "___('42') + 1", "answers": ["int"], "distractors": ["str", "num2"], "explain": "int() string ko integer banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: number 9 ko string mein badalna.", "expected": "str(9)", "accepted": ["str(9)"], "explain": "str(value)"}
+            {
+              "type": "choice",
+              "prompt": "Khali list bool mein kya banegi?",
+              "options": [
+                "True",
+                "False",
+                "None",
+                "Error"
+              ],
+              "answer": 1,
+              "explain": "Khali collections falsy hote hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "String '42' ko integer banane ke liye.",
+              "template": "___('42') + 1",
+              "answers": [
+                "int"
+              ],
+              "distractors": [
+                "str",
+                "num"
+              ],
+              "explain": "int() string ko integer banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: number 9 ko string mein badalna.",
+              "expected": "str(9)",
+              "accepted": [
+                "str(9)"
+              ],
+              "explain": "str(value)"
+            }
           ]
         },
         {
@@ -33,9 +95,41 @@
           "concept": "Purana tareeka: 'Naam: %s, Umar: %d' % (name, age). .format() mein {} placeholder: 'Naam: {}'.format(name). Named: '{n}'.format(n='Ravi'). Positions: '{0} {1}'.format(a, b). f-string sabse aasan hai (pichhle lesson mein).",
           "example": "name = 'Ravi'\nprint('Naam: %s' % name)\nprint('Naam: {}'.format(name))\nprint('{x} aur {y}'.format(x=1, y=2))",
           "exercises": [
-            {"type": "choice", "prompt": "'{}'.format() mein placeholder kis se banta hai?", "options": ["%s", "{}", "$name", "<x>"], "answer": 1, "explain": "{} .format() ka placeholder hai."},
-            {"type": "fill", "prompt": "String ke placeholder ke liye % format ka code.", "template": "'Hi %___' % name", "answers": ["s"], "distractors": ["x", "d2"], "explain": "%s string dalta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: '{}' ko 'Ravi' se format karne ka code.", "expected": "'{}'.format('Ravi')", "accepted": ["'{}'.format('Ravi')", "\"{}\".format(\"Ravi\")"], "explain": "'{}'.format(value)"}
+            {
+              "type": "choice",
+              "prompt": "'{}'.format() mein placeholder kis se banta hai?",
+              "options": [
+                "%s",
+                "{}",
+                "$name",
+                "<x>"
+              ],
+              "answer": 1,
+              "explain": "{} .format() ka placeholder hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "String ke placeholder ke liye % format ka code.",
+              "template": "'Hi %___' % name",
+              "answers": [
+                "s"
+              ],
+              "distractors": [
+                "x",
+                "d2"
+              ],
+              "explain": "%s string dalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: '{}' ko 'Ravi' se format karne ka code.",
+              "expected": "'{}'.format('Ravi')",
+              "accepted": [
+                "'{}'.format('Ravi')",
+                "\"{}\".format(\"Ravi\")"
+              ],
+              "explain": "'{}'.format(value)"
+            }
           ]
         }
       ]
@@ -50,9 +144,40 @@
           "concept": "iter(list) iterator banata hai, aur next(it) agla item deta hai. Jab items khatam hon, StopIteration error aata hai, for loop ye khud sambhalta hai. Har list, tuple, string iterable hai.",
           "example": "it = iter([10, 20])\nprint(next(it))\nprint(next(it))",
           "exercises": [
-            {"type": "choice", "prompt": "Iterator se agla item lene ke liye?", "options": ["next()", "get()", "pop()", "step()"], "answer": 0, "explain": "next(iterator) agla item deta hai."},
-            {"type": "fill", "prompt": "List se iterator banane ke liye.", "template": "it = ___(lst)", "answers": ["iter"], "distractors": ["loop", "make"], "explain": "iter() iterator banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: it iterator ka agla item print karna.", "expected": "print(next(it))", "accepted": ["print(next(it))"], "explain": "print(next(it))"}
+            {
+              "type": "choice",
+              "prompt": "Iterator se agla item lene ke liye?",
+              "options": [
+                "next()",
+                "get()",
+                "pop()",
+                "step()"
+              ],
+              "answer": 0,
+              "explain": "next(iterator) agla item deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "List se iterator banane ke liye.",
+              "template": "it = ___(lst)",
+              "answers": [
+                "iter"
+              ],
+              "distractors": [
+                "loop",
+                "make"
+              ],
+              "explain": "iter() iterator banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: it iterator ka agla item print karna.",
+              "expected": "print(next(it))",
+              "accepted": [
+                "print(next(it))"
+              ],
+              "explain": "print(next(it))"
+            }
           ]
         },
         {
@@ -61,9 +186,40 @@
           "concept": "import module se poora module. from module import name se ek cheez. import module as m se chhota naam. Apni file bhi module hai: dusri file mein import karo, file ka naam bina .py ke.",
           "example": "import math\nfrom random import randint\nimport datetime as dt\nprint(math.sqrt(16))",
           "exercises": [
-            {"type": "choice", "prompt": "Module ko chhote naam se import karne ke liye?", "options": ["import x as y", "import x named y", "alias y = x", "import x -> y"], "answer": 0, "explain": "import module as alias."},
-            {"type": "fill", "prompt": "Module se sirf ek function lene ke liye.", "template": "___ randint from random", "answers": ["from"], "distractors": ["get", "pull"], "explain": "from module import name."},
-            {"type": "type", "prompt": "Bina dekhe likho: math module ko m naam se import karna.", "expected": "import math as m", "accepted": ["import math as m"], "explain": "import module as name"}
+            {
+              "type": "choice",
+              "prompt": "Module ko chhote naam se import karne ke liye?",
+              "options": [
+                "import x as y",
+                "import x named y",
+                "alias y = x",
+                "import x -> y"
+              ],
+              "answer": 0,
+              "explain": "import module as alias."
+            },
+            {
+              "type": "fill",
+              "prompt": "Module se sirf ek function lene ke liye.",
+              "template": "___ randint from random",
+              "answers": [
+                "from"
+              ],
+              "distractors": [
+                "get",
+                "pull"
+              ],
+              "explain": "from module import name."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: math module ko m naam se import karna.",
+              "expected": "import math as m",
+              "accepted": [
+                "import math as m"
+              ],
+              "explain": "import module as name"
+            }
           ]
         },
         {
@@ -72,9 +228,40 @@
           "concept": "math.sqrt(x) square root, math.pi pi ki value, math.ceil(x) upar round, math.floor(x) neeche, math.pow(a, b) power, math.factorial(n) factorial. Ye standard library mein hai, import math chahiye.",
           "example": "import math\nprint(math.sqrt(25))\nprint(math.ceil(2.1))\nprint(math.pi)",
           "exercises": [
-            {"type": "choice", "prompt": "Square root ke liye function?", "options": ["math.root()", "math.sqrt()", "math.square()", "sqrt.math()"], "answer": 1, "explain": "math.sqrt() square root deta hai."},
-            {"type": "fill", "prompt": "Number ko upar round karne ke liye.", "template": "math.___(2.1)", "answers": ["ceil"], "distractors": ["up", "round2"], "explain": "math.ceil upar round karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: math module se factorial of 5.", "expected": "math.factorial(5)", "accepted": ["math.factorial(5)"], "explain": "math.factorial(n)"}
+            {
+              "type": "choice",
+              "prompt": "Square root ke liye function?",
+              "options": [
+                "math.root()",
+                "math.sqrt()",
+                "math.square()",
+                "sqrt.math()"
+              ],
+              "answer": 1,
+              "explain": "math.sqrt() square root deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ko upar round karne ke liye.",
+              "template": "math.___(2.1)",
+              "answers": [
+                "ceil"
+              ],
+              "distractors": [
+                "up",
+                "round"
+              ],
+              "explain": "math.ceil upar round karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: math module se factorial of 5.",
+              "expected": "math.factorial(5)",
+              "accepted": [
+                "math.factorial(5)"
+              ],
+              "explain": "math.factorial(n)"
+            }
           ]
         }
       ]
@@ -89,9 +276,41 @@
           "concept": "Polymorphism ka matlab ek hi naam ka method alag classes mein alag kaam kare. Child class parent ka method override karti hai. Python mein duck typing hai: agar object ka wahi method hai, to use chala sakte hain, type ki zaroorat nahi.",
           "example": "class Dog:\n    def sound(self):\n        return 'Bhau'\nclass Cat:\n    def sound(self):\n        return 'Meow'\nfor a in [Dog(), Cat()]:\n    print(a.sound())",
           "exercises": [
-            {"type": "choice", "prompt": "Same method naam alag classes mein alag kaam kare, ise kya kehte hain?", "options": ["Polymorphism", "Encapsulation", "Abstraction", "Iteration"], "answer": 0, "explain": "Polymorphism ka matlab yahi hai."},
-            {"type": "fill", "prompt": "Parent method ko child mein naye sire se likhna.", "template": "class Cat(Animal):\n    def ___(self):\n        return 'Meow'", "answers": ["sound"], "distractors": ["override", "speak2"], "explain": "Same naam ka method override karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: class Cat jo Animal se inherit kare.", "expected": "class Cat(Animal):", "accepted": ["class Cat(Animal):", "class Cat(Animal): pass"], "explain": "class Child(Parent):"}
+            {
+              "type": "choice",
+              "prompt": "Same method naam alag classes mein alag kaam kare, ise kya kehte hain?",
+              "options": [
+                "Polymorphism",
+                "Encapsulation",
+                "Abstraction",
+                "Iteration"
+              ],
+              "answer": 0,
+              "explain": "Polymorphism ka matlab yahi hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent method ko child mein naye sire se likhna.",
+              "template": "class Cat(Animal):\n    def ___(self):\n        return 'Meow'",
+              "answers": [
+                "sound"
+              ],
+              "distractors": [
+                "override",
+                "speak"
+              ],
+              "explain": "Same naam ka method override karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: class Cat jo Animal se inherit kare.",
+              "expected": "class Cat(Animal):",
+              "accepted": [
+                "class Cat(Animal):",
+                "class Cat(Animal): pass"
+              ],
+              "explain": "class Child(Parent):"
+            }
           ]
         },
         {
@@ -100,9 +319,40 @@
           "concept": "json.dumps(dict) dict ko JSON string banata hai. json.loads(text) JSON string ko dict. json.dump aur json.load file ke saath. JSON mein true/false/null hote hain, Python mein True/False/None.",
           "example": "import json\ndata = {'name': 'Ravi', 'age': 20}\ntext = json.dumps(data)\nprint(json.loads(text)['name'])",
           "exercises": [
-            {"type": "choice", "prompt": "Dict ko JSON string mein badalne ke liye?", "options": ["json.loads", "json.dumps", "json.parse", "json.make"], "answer": 1, "explain": "dumps dict ko string banata hai."},
-            {"type": "fill", "prompt": "JSON string ko dict mein badalne ke liye.", "template": "json.___(text)", "answers": ["loads"], "distractors": ["parse", "read2"], "explain": "loads string se dict banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: dict d ko JSON string mein badalne ka code.", "expected": "json.dumps(d)", "accepted": ["json.dumps(d)"], "explain": "json.dumps(d)"}
+            {
+              "type": "choice",
+              "prompt": "Dict ko JSON string mein badalne ke liye?",
+              "options": [
+                "json.loads",
+                "json.dumps",
+                "json.parse",
+                "json.make"
+              ],
+              "answer": 1,
+              "explain": "dumps dict ko string banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "JSON string ko dict mein badalne ke liye.",
+              "template": "json.___(text)",
+              "answers": [
+                "loads"
+              ],
+              "distractors": [
+                "parse",
+                "read"
+              ],
+              "explain": "loads string se dict banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: dict d ko JSON string mein badalne ka code.",
+              "expected": "json.dumps(d)",
+              "accepted": [
+                "json.dumps(d)"
+              ],
+              "explain": "json.dumps(d)"
+            }
           ]
         },
         {
@@ -111,9 +361,40 @@
           "concept": "pip install package-naam third-party library install karta hai. pip freeze > requirements.txt installed packages ki list file mein. Virtual environment (venv) project ke packages ko alag rakhta hai: python -m venv env, phir activate karke install.",
           "example": "pip install requests\npip freeze > requirements.txt\npython -m venv env",
           "exercises": [
-            {"type": "choice", "prompt": "Third-party library install karne ka command?", "options": ["pip install name", "python get name", "install name", "pip get name"], "answer": 0, "explain": "pip install name."},
-            {"type": "fill", "prompt": "Installed packages ki list file mein likhne ka command.", "template": "pip ___ > requirements.txt", "answers": ["freeze"], "distractors": ["list2", "export"], "explain": "pip freeze packages ki list deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: requests package install karne ka command.", "expected": "pip install requests", "accepted": ["pip install requests"], "explain": "pip install requests"}
+            {
+              "type": "choice",
+              "prompt": "Third-party library install karne ka command?",
+              "options": [
+                "pip install name",
+                "python get name",
+                "install name",
+                "pip get name"
+              ],
+              "answer": 0,
+              "explain": "pip install name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Installed packages ki list file mein likhne ka command.",
+              "template": "pip ___ > requirements.txt",
+              "answers": [
+                "freeze"
+              ],
+              "distractors": [
+                "list",
+                "export"
+              ],
+              "explain": "pip freeze packages ki list deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: requests package install karne ka command.",
+              "expected": "pip install requests",
+              "accepted": [
+                "pip install requests"
+              ],
+              "explain": "pip install requests"
+            }
           ]
         }
       ]

@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "CSS Units, Colors aur Math Functions",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "un-1",
+          "title": "units: px, em, rem, %, vw, vh",
+          "concept": "size ke units; em parent, rem root.",
+          "example": "h1 { font-size: 2rem; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Root font size par based unit?",
+              "options": [
+                "rem",
+                "em",
+                "pt",
+                "vh"
+              ],
+              "answer": 0,
+              "explain": "rem."
+            },
+            {
+              "type": "fill",
+              "prompt": "Viewport width unit.",
+              "template": "div { width: 50___; }",
+              "answers": [
+                "vw"
+              ],
+              "distractors": [
+                "px",
+                "em"
+              ],
+              "explain": "vw."
+            }
+          ]
+        },
+        {
+          "id": "un-2",
+          "title": "units: vmin, vmax, ch, ex, pt, cm",
+          "concept": "viewport ka chhota/bada, character width.",
+          "example": "div { width: 50vmin; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Viewport ka chhota side?",
+              "options": [
+                "vmin",
+                "vmax",
+                "vw",
+                "vh"
+              ],
+              "answer": 0,
+              "explain": "vmin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Character width unit.",
+              "template": "p { max-width: 60___; }",
+              "answers": [
+                "ch"
+              ],
+              "distractors": [
+                "cs",
+                "cw"
+              ],
+              "explain": "ch."
+            }
+          ]
+        },
+        {
+          "id": "un-3",
+          "title": "color: hex, rgb, rgba, hsl, hsla",
+          "concept": "color likhne ke tareeke.",
+          "example": "p { color: rgba(0, 0, 0, 0.5); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Transparency wala rgb?",
+              "options": [
+                "rgba",
+                "rgb",
+                "hsl",
+                "hex"
+              ],
+              "answer": 0,
+              "explain": "rgba."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hue ke saath HSL color.",
+              "template": "p { color: ___(120, 100%, 50%); }",
+              "answers": [
+                "hsl"
+              ],
+              "distractors": [
+                "rgb",
+                "hex"
+              ],
+              "explain": "hsl."
+            }
+          ]
+        },
+        {
+          "id": "un-4",
+          "title": "color: named colors, currentColor aur transparent",
+          "concept": "names, parent border jaisa color.",
+          "example": "div { border-color: currentColor; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ke color ko reuse karne wali value?",
+              "options": [
+                "currentColor",
+                "inherit",
+                "auto",
+                "same"
+              ],
+              "answer": 0,
+              "explain": "currentColor."
+            },
+            {
+              "type": "fill",
+              "prompt": "Fully transparent color.",
+              "template": "div { background: ___; }",
+              "answers": [
+                "transparent"
+              ],
+              "distractors": [
+                "none",
+                "clear"
+              ],
+              "explain": "transparent."
+            }
+          ]
+        },
+        {
+          "id": "un-5",
+          "title": "math: calc() aur calc ke rules",
+          "concept": "mixed units ka math.",
+          "example": "div { width: calc(100% - 20px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Operators ke beech space zaroori?",
+              "options": [
+                "haan (+ aur - ke around)",
+                "nahi",
+                "sirf *",
+                "sirf /"
+              ],
+              "answer": 0,
+              "explain": "+ aur - ke around space zaroori."
+            },
+            {
+              "type": "fill",
+              "prompt": "Calc ke andar subtract.",
+              "template": "div { width: calc(100% ___ 20px); }",
+              "answers": [
+                "-"
+              ],
+              "distractors": [
+                "+2",
+                "*2"
+              ],
+              "explain": "-."
+            }
+          ]
+        },
+        {
+          "id": "un-6",
+          "title": "math: min(), max(), clamp()",
+          "concept": "responsive limits.",
+          "example": "h1 { font-size: clamp(1rem, 2.5vw, 2rem); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value ko min aur max ke beech rakhne wala?",
+              "options": [
+                "clamp()",
+                "min()2",
+                "max()2",
+                "limit()2"
+              ],
+              "answer": 0,
+              "explain": "clamp()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sab se chhota value lene wala function.",
+              "template": "div { width: ___(50%, 300px); }",
+              "answers": [
+                "min"
+              ],
+              "distractors": [
+                "max",
+                "low"
+              ],
+              "explain": "min()."
+            }
+          ]
+        },
+        {
+          "id": "un-7",
+          "title": "math: round(), mod(), rem(), sin(), cos() (naye functions)",
+          "concept": "rounding aur remainder.",
+          "example": "div { width: round(up, 100px, 10px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Remainder function?",
+              "options": [
+                "mod()",
+                "rem()2",
+                "div()2",
+                "rest()2"
+              ],
+              "answer": 0,
+              "explain": "mod()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Round up function.",
+              "template": "div { width: round(___, 10px, 3px); }",
+              "answers": [
+                "up"
+              ],
+              "distractors": [
+                "ceil",
+                "high"
+              ],
+              "explain": "up."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

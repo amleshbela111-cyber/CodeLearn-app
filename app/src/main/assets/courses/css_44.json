@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Cursor, Image, Text Breaking aur Caps",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cu-1",
+          "title": "cursor values: pointer, not-allowed, grab, grabbing, wait, help",
+          "concept": "cursor ke common states.",
+          "example": "button:disabled { cursor: not-allowed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Disabled ke liye cursor?",
+              "options": [
+                "not-allowed",
+                "stop",
+                "block",
+                "no"
+              ],
+              "answer": 0,
+              "explain": "not-allowed.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drag karne ka cursor.",
+              "template": "div { cursor: ___; }",
+              "answers": [
+                "grab"
+              ],
+              "distractors": [
+                "drag",
+                "move"
+              ],
+              "explain": "grab.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "cu-2",
+          "title": "cursor values: crosshair, text, zoom-in, zoom-out, progress",
+          "concept": "special cursors.",
+          "example": "img { cursor: zoom-in; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text select cursor?",
+              "options": [
+                "text",
+                "caret",
+                "i-beam",
+                "select"
+              ],
+              "answer": 0,
+              "explain": "text."
+            },
+            {
+              "type": "fill",
+              "prompt": "Loading progress cursor.",
+              "template": "body { cursor: ___; }",
+              "answers": [
+                "progress"
+              ],
+              "distractors": [
+                "loading",
+                "busy"
+              ],
+              "explain": "progress."
+            }
+          ]
+        },
+        {
+          "id": "cu-3",
+          "title": "image-rendering: auto, pixelated, crisp-edges",
+          "concept": "chhoti image bada karte waqt.",
+          "example": "img { image-rendering: pixelated; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pixel art sharp rakhne ke liye?",
+              "options": [
+                "pixelated",
+                "sharp",
+                "crisp",
+                "clear"
+              ],
+              "answer": 0,
+              "explain": "pixelated."
+            },
+            {
+              "type": "fill",
+              "prompt": "Edges sharp rakhne wali value.",
+              "template": "img { image-rendering: ___; }",
+              "answers": [
+                "crisp-edges"
+              ],
+              "distractors": [
+                "edge",
+                "sharp"
+              ],
+              "explain": "crisp-edges."
+            }
+          ]
+        },
+        {
+          "id": "cu-4",
+          "title": "line-break: auto, loose, normal, strict, anywhere",
+          "concept": "line todne ke rules.",
+          "example": "p { line-break: strict; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse strict line break?",
+              "options": [
+                "strict",
+                "tight",
+                "hard",
+                "max"
+              ],
+              "answer": 0,
+              "explain": "strict."
+            },
+            {
+              "type": "fill",
+              "prompt": "Kahin bhi todne wali value.",
+              "template": "p { line-break: ___; }",
+              "answers": [
+                "anywhere"
+              ],
+              "distractors": [
+                "any",
+                "all"
+              ],
+              "explain": "anywhere."
+            }
+          ]
+        },
+        {
+          "id": "cu-5",
+          "title": "text-combine-upright aur font-variant-caps",
+          "concept": "vertical mein numbers aur caps.",
+          "example": "span { text-combine-upright: all; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vertical mein ek jagah numbers?",
+              "options": [
+                "text-combine-upright",
+                "combine",
+                "stack",
+                "num"
+              ],
+              "answer": 0,
+              "explain": "text-combine-upright."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sab letters chhote capital.",
+              "template": "p { font-variant-caps: ___; }",
+              "answers": [
+                "all-small-caps"
+              ],
+              "distractors": [
+                "small",
+                "caps"
+              ],
+              "explain": "all-small-caps."
+            }
+          ]
+        },
+        {
+          "id": "cu-6",
+          "title": "word-spacing aur letter-spacing normal",
+          "concept": "defaults.",
+          "example": "p { word-spacing: normal; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default word-spacing?",
+              "options": [
+                "normal",
+                "0px2",
+                "auto",
+                "default"
+              ],
+              "answer": 0,
+              "explain": "normal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default letter-spacing.",
+              "template": "p { letter-spacing: ___; }",
+              "answers": [
+                "normal"
+              ],
+              "distractors": [
+                "0px2",
+                "auto"
+              ],
+              "explain": "normal."
+            }
+          ]
+        },
+        {
+          "id": "cu-7",
+          "title": "font-size-adjust aur font-synthesis",
+          "concept": "font ka x-height aur bold/italic fake.",
+          "example": "p { font-synthesis: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Fake bold/italic band karna?",
+              "options": [
+                "none",
+                "off",
+                "auto",
+                "no"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Font size ko x-height se adjust.",
+              "template": "p { font-size-adjust: ___; }",
+              "answers": [
+                "0.5"
+              ],
+              "distractors": [
+                "auto",
+                "big"
+              ],
+              "explain": "number (jaise 0.5)."
+            }
+          ]
+        },
+        {
+          "id": "cu-8",
+          "title": "transform: none aur default transform-style flat",
+          "concept": "default 3D.",
+          "example": "div { transform-style: flat; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default transform-style?",
+              "options": [
+                "flat",
+                "preserve-3d2",
+                "3d2",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "flat."
+            },
+            {
+              "type": "fill",
+              "prompt": "Transform band karna.",
+              "template": "div { transform: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off",
+                "zero"
+              ],
+              "explain": "none."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

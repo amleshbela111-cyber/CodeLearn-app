@@ -11,10 +11,51 @@
           "concept": "CSS batata hai page kaisa dikhe. Rule ka format hai: selector { property: value; }. Selector tag (p), class (.box) ya id (#main) ho sakta hai. CSS teen tareeke se lagti hai: <style> tag mein, alag .css file mein (<link>), ya inline style=\"\" attribute se. Sabse achha tareeka alag .css file hai, kyunki ek file kai pages par chal sakti hai.",
           "example": "p {\n  color: blue;\n}\n.box {\n  background: #fef3c7;\n}\n#main {\n  font-size: 20px;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Class selector ka symbol?", "options": ["#", ".", "*", "&"], "answer": 1, "explain": ". class ke liye, # id ke liye."},
-            {"type": "fill", "prompt": "Text ka rang red karo.", "template": "p {\n  ___: red;\n}", "answers": ["color"], "distractors": ["font", "bg"], "explain": "Text ka rang color property se badalta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: selector, phir braces, phir property.", "lines": ["h1 {", "  color: green;", "}"], "explain": "Selector, { , property, }. Har property ke baad ;"},
-            {"type": "type", "prompt": "Bina dekhe likho: .title class ka font-size 24px.", "expected": ".title {\n  font-size: 24px;\n}", "accepted": [".title { font-size: 24px; }", ".title{font-size:24px;}"], "explain": ".class { property: value; }"}
+            {
+              "type": "choice",
+              "prompt": "Class selector ka symbol?",
+              "options": [
+                "#",
+                ".",
+                "*",
+                "&"
+              ],
+              "answer": 1,
+              "explain": ". class ke liye, # id ke liye."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ka rang red karo.",
+              "template": "p {\n  ___: red;\n}",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "font",
+                "bg"
+              ],
+              "explain": "Text ka rang color property se badalta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: selector, phir braces, phir property.",
+              "lines": [
+                "h1 {",
+                "  color: green;",
+                "}"
+              ],
+              "explain": "Selector, { , property, }. Har property ke baad ;"
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .title class ka font-size 24px.",
+              "expected": ".title {\n  font-size: 24px;\n}",
+              "accepted": [
+                ".title { font-size: 24px; }",
+                ".title{font-size:24px;}"
+              ],
+              "explain": ".class { property: value; }"
+            }
           ]
         },
         {
@@ -23,10 +64,52 @@
           "concept": "Rang teen tareeke se likhte hain: naam (red, blue), hex (#ff0000, #f00), aur rgb(255, 0, 0). color text ka rang hai. background-color element ke peeche ka rang hai. Alpha ke saath rgba(0, 0, 0, 0.5) se halka rang bante hain, 0 se 1 tak.",
           "example": "h1 {\n  color: #1e3a8a;\n}\n.card {\n  background-color: rgba(0, 0, 0, 0.05);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Element ke peeche ka rang set karne wali property?", "options": ["color", "background-color", "bg-text", "fill"], "answer": 1, "explain": "background-color element ka pichhla rang hai."},
-            {"type": "fill", "prompt": "Hex code ka # ke baad kitne characters hote hain (short form, jaise #f00)? Blank mein number likho.", "template": "#f00 mein ___ characters hain", "answers": ["3"], "distractors": ["6", "8"], "explain": "Short hex mein 3 characters, full hex mein 6."},
-            {"type": "order", "prompt": "Sahi order lagao: selector, phir background, phir text color.", "lines": [".box {", "  background-color: #fff;", "  color: #222;", "}"], "explain": "Ek hi block mein kai properties."},
-            {"type": "type", "prompt": "Bina dekhe likho: body ka background-color #f5f5f5.", "expected": "body {\n  background-color: #f5f5f5;\n}", "accepted": ["body { background-color: #f5f5f5; }", "body{background-color:#f5f5f5;}"], "explain": "body { background-color: value; }"}
+            {
+              "type": "choice",
+              "prompt": "Element ke peeche ka rang set karne wali property?",
+              "options": [
+                "color",
+                "background-color",
+                "bg-text",
+                "fill"
+              ],
+              "answer": 1,
+              "explain": "background-color element ka pichhla rang hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hex code ka # ke baad kitne characters hote hain (short form, jaise #f00)? Blank mein number likho.",
+              "template": "#f00 mein ___ characters hain",
+              "answers": [
+                "3"
+              ],
+              "distractors": [
+                "6",
+                "8"
+              ],
+              "explain": "Short hex mein 3 characters, full hex mein 6."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: selector, phir background, phir text color.",
+              "lines": [
+                ".box {",
+                "  background-color: #fff;",
+                "  color: #222;",
+                "}"
+              ],
+              "explain": "Ek hi block mein kai properties."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: body ka background-color #f5f5f5.",
+              "expected": "body {\n  background-color: #f5f5f5;\n}",
+              "accepted": [
+                "body { background-color: #f5f5f5; }",
+                "body{background-color:#f5f5f5;}"
+              ],
+              "explain": "body { background-color: value; }"
+            }
           ]
         },
         {
@@ -35,10 +118,53 @@
           "concept": "font-family font ka naam batata hai, comma se fallback dete hain (Arial, sans-serif). font-size text ka size. font-weight bold (700) ya normal (400). text-align left, center, right. line-height lines ke beech ki height. text-decoration: underline ya none (links par underline hata sakte ho).",
           "example": ".card {\n  font-family: Arial, sans-serif;\n  font-size: 18px;\n  font-weight: bold;\n  text-align: center;\n  line-height: 1.6;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Font ka fallback dene ke liye kya lagate hain?", "options": ["Arial; sans", "Arial, sans-serif", "Arial | sans", "Arial and sans"], "answer": 1, "explain": "Comma se list dete hain, pehla na mile to agla use hota hai."},
-            {"type": "fill", "prompt": "Text ko center mein laao.", "template": "p {\n  text-align: ___;\n}", "answers": ["center"], "distractors": ["middle", "mid"], "explain": "text-align: center text ko beech mein karta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: font-family, font-size, font-weight.", "lines": ["h2 {", "  font-family: Arial;", "  font-size: 24px;", "  font-weight: bold;", "}"], "explain": "Order se farak nahi padta, bas sab ek block mein ho."},
-            {"type": "type", "prompt": "Bina dekhe likho: a (link) ka text-decoration none.", "expected": "a {\n  text-decoration: none;\n}", "accepted": ["a { text-decoration: none; }", "a{text-decoration:none;}"], "explain": "a { text-decoration: none; } link ki underline hata deta hai."}
+            {
+              "type": "choice",
+              "prompt": "Font ka fallback dene ke liye kya lagate hain?",
+              "options": [
+                "Arial; sans",
+                "Arial, sans-serif",
+                "Arial | sans",
+                "Arial and sans"
+              ],
+              "answer": 1,
+              "explain": "Comma se list dete hain, pehla na mile to agla use hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ko center mein laao.",
+              "template": "p {\n  text-align: ___;\n}",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "text-align: center text ko beech mein karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: font-family, font-size, font-weight.",
+              "lines": [
+                "h2 {",
+                "  font-family: Arial;",
+                "  font-size: 24px;",
+                "  font-weight: bold;",
+                "}"
+              ],
+              "explain": "Order se farak nahi padta, bas sab ek block mein ho."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: a (link) ka text-decoration none.",
+              "expected": "a {\n  text-decoration: none;\n}",
+              "accepted": [
+                "a { text-decoration: none; }",
+                "a{text-decoration:none;}"
+              ],
+              "explain": "a { text-decoration: none; } link ki underline hata deta hai."
+            }
           ]
         }
       ]
@@ -53,10 +179,52 @@
           "concept": "px fixed size hai. % parent ke size ka hissa hai. em us element ke font-size ke barabar hai. rem poore page ke root font-size (aam taur par 16px) ke barabar hai, isliye rem zyada predictable hai. vw aur vh screen ki width aur height ka percent hain.",
           "example": "h1 {\n  font-size: 2rem;\n}\n.box {\n  width: 50%;\n  padding: 1em;\n}\n.hero {\n  height: 100vh;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Screen ki poori height ke barabar size ke liye unit?", "options": ["%", "vh", "px", "em"], "answer": 1, "explain": "vh = viewport height, 100vh poori screen hai."},
-            {"type": "fill", "prompt": "Root font-size par based unit.", "template": "font-size: 1___;", "answers": ["rem"], "distractors": ["pt2", "ex2"], "explain": "rem root (html) ke font-size par chalta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: selector, phir width %, phir padding em.", "lines": [".box {", "  width: 50%;", "  padding: 1em;", "}"], "explain": "Ek block mein sab properties."},
-            {"type": "type", "prompt": "Bina dekhe likho: .full width 100%.", "expected": ".full {\n  width: 100%;\n}", "accepted": [".full { width: 100%; }", ".full{width:100%;}"], "explain": ".class { width: 100%; }"}
+            {
+              "type": "choice",
+              "prompt": "Screen ki poori height ke barabar size ke liye unit?",
+              "options": [
+                "%",
+                "vh",
+                "px",
+                "em"
+              ],
+              "answer": 1,
+              "explain": "vh = viewport height, 100vh poori screen hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Root font-size par based unit.",
+              "template": "font-size: 1___;",
+              "answers": [
+                "rem"
+              ],
+              "distractors": [
+                "pt",
+                "ex"
+              ],
+              "explain": "rem root (html) ke font-size par chalta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: selector, phir width %, phir padding em.",
+              "lines": [
+                ".box {",
+                "  width: 50%;",
+                "  padding: 1em;",
+                "}"
+              ],
+              "explain": "Ek block mein sab properties."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .full width 100%.",
+              "expected": ".full {\n  width: 100%;\n}",
+              "accepted": [
+                ".full { width: 100%; }",
+                ".full{width:100%;}"
+              ],
+              "explain": ".class { width: 100%; }"
+            }
           ]
         },
         {
@@ -65,10 +233,52 @@
           "concept": "display batata hai element kaise dikhe. block poori line leta hai (div, p, h1). inline sirf text jitni jagah leta hai (span, a), aur width/height nahi lagti. inline-block dono ka mix hai: inline bhi, aur width/height bhi lagti hai. display: none element ko poori tarah chhupa deta hai, jagah bhi nahi leta.",
           "example": "div {\n  display: block;\n}\nspan {\n  display: inline;\n}\n.hidden {\n  display: none;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Element ko poori tarah chhupane ke liye?", "options": ["visibility: none", "display: none", "hide: true", "opacity: 1"], "answer": 1, "explain": "display: none element ko hata deta hai, jagah bhi nahi rakhta."},
-            {"type": "fill", "prompt": "Element ko line mein rakhna aur width/height dena dono.", "template": "display: inline-___;", "answers": ["block"], "distractors": ["flex2", "row"], "explain": "inline-block inline bhi rehta hai aur size bhi le sakta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: selector, phir display, phir width.", "lines": [".btn {", "  display: inline-block;", "  width: 120px;", "}"], "explain": "Properties ek block mein."},
-            {"type": "type", "prompt": "Bina dekhe likho: .menu ko display none karo.", "expected": ".menu {\n  display: none;\n}", "accepted": [".menu { display: none; }", ".menu{display:none;}"], "explain": ".class { display: none; }"}
+            {
+              "type": "choice",
+              "prompt": "Element ko poori tarah chhupane ke liye?",
+              "options": [
+                "visibility: none",
+                "display: none",
+                "hide: true",
+                "opacity: 1"
+              ],
+              "answer": 1,
+              "explain": "display: none element ko hata deta hai, jagah bhi nahi rakhta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ko line mein rakhna aur width/height dena dono.",
+              "template": "display: inline-___;",
+              "answers": [
+                "block"
+              ],
+              "distractors": [
+                "flex",
+                "row"
+              ],
+              "explain": "inline-block inline bhi rehta hai aur size bhi le sakta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: selector, phir display, phir width.",
+              "lines": [
+                ".btn {",
+                "  display: inline-block;",
+                "  width: 120px;",
+                "}"
+              ],
+              "explain": "Properties ek block mein."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .menu ko display none karo.",
+              "expected": ".menu {\n  display: none;\n}",
+              "accepted": [
+                ".menu { display: none; }",
+                ".menu{display:none;}"
+              ],
+              "explain": ".class { display: none; }"
+            }
           ]
         },
         {
@@ -77,10 +287,51 @@
           "concept": "background-image url(\"photo.jpg\") se image lagti hai. background-size: cover image ko poore box mein bharta hai. border: 2px solid #333 teen cheezein ek saath deta hai: width, style, color. border-radius kone gol karta hai, 50% se circle banta hai.",
           "example": ".avatar {\n  width: 80px;\n  height: 80px;\n  border: 2px solid #333;\n  border-radius: 50%;\n  background-image: url(\"me.jpg\");\n  background-size: cover;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Kone gol karne ke liye property?", "options": ["corner", "border-round", "border-radius", "radius"], "answer": 2, "explain": "border-radius kone gol karta hai, 50% circle banata hai."},
-            {"type": "fill", "prompt": "Image ko box mein poora bharne ke liye size value.", "template": "background-size: ___;", "answers": ["cover"], "distractors": ["fill2", "full"], "explain": "cover image ko box ke poore area mein bharta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: border width, style, color.", "lines": ["border: 1px", "solid", "#999;"], "explain": "Format: width style color."},
-            {"type": "type", "prompt": "Bina dekhe likho: .circle ka border-radius 50%.", "expected": ".circle {\n  border-radius: 50%;\n}", "accepted": [".circle { border-radius: 50%; }", ".circle{border-radius:50%;}"], "explain": "border-radius: 50%; se circle banta hai."}
+            {
+              "type": "choice",
+              "prompt": "Kone gol karne ke liye property?",
+              "options": [
+                "corner",
+                "border-round",
+                "border-radius",
+                "radius"
+              ],
+              "answer": 2,
+              "explain": "border-radius kone gol karta hai, 50% circle banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ko box mein poora bharne ke liye size value.",
+              "template": "background-size: ___;",
+              "answers": [
+                "cover"
+              ],
+              "distractors": [
+                "fill",
+                "full"
+              ],
+              "explain": "cover image ko box ke poore area mein bharta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: border width, style, color.",
+              "lines": [
+                "border: 1px",
+                "solid",
+                "#999;"
+              ],
+              "explain": "Format: width style color."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .circle ka border-radius 50%.",
+              "expected": ".circle {\n  border-radius: 50%;\n}",
+              "accepted": [
+                ".circle { border-radius: 50%; }",
+                ".circle{border-radius:50%;}"
+              ],
+              "explain": "border-radius: 50%; se circle banta hai."
+            }
           ]
         }
       ]

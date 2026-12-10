@@ -11,9 +11,40 @@
           "concept": "C++ mein output cout se dete hain, operator << se. endl nayi line deta hai. #include <iostream> aur std::cout ya using namespace std;.",
           "example": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Hello, C++!\" << endl;\n    return 0;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "C++ mein output ka operator?", "options": ["->", "<<", "=>", "::"], "answer": 1, "explain": "cout << value ka format hai."},
-            {"type": "fill", "prompt": "Nayi line ke liye keyword bharo.", "template": "cout << \"Hi\" << ___;", "answers": ["endl"], "distractors": ["newline", "nl"], "explain": "endl nayi line deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: \"Namaste\" cout se print karo (endl ke saath).", "expected": "cout << \"Namaste\" << endl;", "accepted": ["cout << \"Namaste\" << endl;"], "explain": "cout << \"text\" << endl;"}
+            {
+              "type": "choice",
+              "prompt": "C++ mein output ka operator?",
+              "options": [
+                "->",
+                "<<",
+                "=>",
+                "::"
+              ],
+              "answer": 1,
+              "explain": "cout << value ka format hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Nayi line ke liye keyword bharo.",
+              "template": "cout << \"Hi\" << ___;",
+              "answers": [
+                "endl"
+              ],
+              "distractors": [
+                "newline",
+                "nl"
+              ],
+              "explain": "endl nayi line deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: \"Namaste\" cout se print karo (endl ke saath).",
+              "expected": "cout << \"Namaste\" << endl;",
+              "accepted": [
+                "cout << \"Namaste\" << endl;"
+              ],
+              "explain": "cout << \"text\" << endl;"
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "C++ mein type pehle: int, double, char, bool, string. string ke liye #include <string> chahiye.",
           "example": "int age = 20;\ndouble price = 99.5;\nstring name = \"Ravi\";\nbool ok = true;",
           "exercises": [
-            {"type": "choice", "prompt": "Text rakhne ke liye standard type?", "options": ["char", "string", "text", "word"], "answer": 1, "explain": "std::string poora text rakhta hai."},
-            {"type": "fill", "prompt": "Whole number ke liye type.", "template": "___ marks = 90;", "answers": ["int"], "distractors": ["float2", "word"], "explain": "int whole numbers ke liye."},
-            {"type": "type", "prompt": "Bina dekhe likho: double pi ko 3.14 set karo.", "expected": "double pi = 3.14;", "accepted": ["double pi = 3.14;"], "explain": "type naam = value;"}
+            {
+              "type": "choice",
+              "prompt": "Text rakhne ke liye standard type?",
+              "options": [
+                "char",
+                "string",
+                "text",
+                "word"
+              ],
+              "answer": 1,
+              "explain": "std::string poora text rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Whole number ke liye type.",
+              "template": "___ marks = 90;",
+              "answers": [
+                "int"
+              ],
+              "distractors": [
+                "float",
+                "word"
+              ],
+              "explain": "int whole numbers ke liye."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: double pi ko 3.14 set karo.",
+              "expected": "double pi = 3.14;",
+              "accepted": [
+                "double pi = 3.14;"
+              ],
+              "explain": "type naam = value;"
+            }
           ]
         },
         {
@@ -33,9 +95,40 @@
           "concept": "if condition check karta hai. for loop counter ke saath kai baar chalata hai. Ye C jaise hi hai.",
           "example": "for (int i = 0; i < 3; i++) {\n    if (i % 2 == 0) {\n        cout << i << endl;\n    }\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Barabar check karne ka operator?", "options": ["=", "==", "=>", "!="], "answer": 1, "explain": "== comparison karta hai."},
-            {"type": "fill", "prompt": "0 se 4 tak (4 shamil nahi) loop.", "template": "for (int i = 0; i ___ 4; i++) { }", "answers": ["<"], "distractors": ["<=", "=>"], "explain": "i < 4 ka matlab 0 se 3 tak."},
-            {"type": "type", "prompt": "Bina dekhe likho: 1 se 3 tak i ka loop, body khaali.", "expected": "for (int i = 1; i <= 3; i++) { }", "accepted": ["for (int i = 1; i <= 3; i++) {}"], "explain": "for (int i = 1; i <= 3; i++)"}
+            {
+              "type": "choice",
+              "prompt": "Barabar check karne ka operator?",
+              "options": [
+                "=",
+                "==",
+                "=>",
+                "!="
+              ],
+              "answer": 1,
+              "explain": "== comparison karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "0 se 4 tak (4 shamil nahi) loop.",
+              "template": "for (int i = 0; i ___ 4; i++) { }",
+              "answers": [
+                "<"
+              ],
+              "distractors": [
+                "<=",
+                "=>"
+              ],
+              "explain": "i < 4 ka matlab 0 se 3 tak."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: 1 se 3 tak i ka loop, body khaali.",
+              "expected": "for (int i = 1; i <= 3; i++) { }",
+              "accepted": [
+                "for (int i = 1; i <= 3; i++) {}"
+              ],
+              "explain": "for (int i = 1; i <= 3; i++)"
+            }
           ]
         }
       ]
@@ -50,9 +143,40 @@
           "concept": "Function ka return type pehle. & se reference pass karte hain, taaki original variable badle, copy nahi.",
           "example": "int add(int a, int b) {\n    return a + b;\n}\n\nvoid increase(int &x) {\n    x++;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Reference banane ka symbol?", "options": ["*", "&", "%", "@"], "answer": 1, "explain": "int &x reference hai, original ko badalta hai."},
-            {"type": "fill", "prompt": "Reference parameter bharo.", "template": "void setTen(int ___x) { x = 10; }", "answers": ["&"], "distractors": ["*", "@"], "explain": "& se original variable change hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: int square(int n) jo n*n return kare.", "expected": "int square(int n) {\n    return n * n;\n}", "accepted": ["int square(int n) { return n * n; }"], "explain": "return type naam(parameter) { return ...; }"}
+            {
+              "type": "choice",
+              "prompt": "Reference banane ka symbol?",
+              "options": [
+                "*",
+                "&",
+                "%",
+                "@"
+              ],
+              "answer": 1,
+              "explain": "int &x reference hai, original ko badalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Reference parameter bharo.",
+              "template": "void setTen(int ___x) { x = 10; }",
+              "answers": [
+                "&"
+              ],
+              "distractors": [
+                "*",
+                "@"
+              ],
+              "explain": "& se original variable change hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int square(int n) jo n*n return kare.",
+              "expected": "int square(int n) {\n    return n * n;\n}",
+              "accepted": [
+                "int square(int n) { return n * n; }"
+              ],
+              "explain": "return type naam(parameter) { return ...; }"
+            }
           ]
         },
         {
@@ -61,9 +185,40 @@
           "concept": "vector ek badhne wali list hai. push_back se end mein item jodte hain, size() se length milti hai. #include <vector> chahiye.",
           "example": "#include <vector>\n\nvector<int> nums;\nnums.push_back(5);\nnums.push_back(7);\ncout << nums.size() << endl;",
           "exercises": [
-            {"type": "choice", "prompt": "Vector mein end par item jodne ka method?", "options": ["add()", "push_back()", "append()", "insert_end()"], "answer": 1, "explain": "push_back() end mein element jodta hai."},
-            {"type": "fill", "prompt": "Vector ka size nikalo.", "template": "cout << nums.___() << endl;", "answers": ["size"], "distractors": ["length2", "count2"], "explain": "size() elements ki ginti deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: vector<string> names banao.", "expected": "vector<string> names;", "accepted": ["vector<string> names;"], "explain": "vector<type> naam;"}
+            {
+              "type": "choice",
+              "prompt": "Vector mein end par item jodne ka method?",
+              "options": [
+                "add()",
+                "push_back()",
+                "append()",
+                "insert_end()"
+              ],
+              "answer": 1,
+              "explain": "push_back() end mein element jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vector ka size nikalo.",
+              "template": "cout << nums.___() << endl;",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "length",
+                "count"
+              ],
+              "explain": "size() elements ki ginti deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: vector<string> names banao.",
+              "expected": "vector<string> names;",
+              "accepted": [
+                "vector<string> names;"
+              ],
+              "explain": "vector<type> naam;"
+            }
           ]
         }
       ]
@@ -78,9 +233,40 @@
           "concept": "class mein data (members) aur functions (methods) hote hain. Constructor object banate waqt chalta hai, aur this->name se object ki value.",
           "example": "class Dog {\npublic:\n    string name;\n    Dog(string n) {\n        this->name = n;\n    }\n};\n\nDog d(\"Tommy\");",
           "exercises": [
-            {"type": "choice", "prompt": "Constructor ka naam kya hota hai?", "options": ["init", "class ka naam", "new", "start"], "answer": 1, "explain": "Constructor class ke naam ka hota hai."},
-            {"type": "fill", "prompt": "Class ke members public karne ka keyword.", "template": "class Car {\n___:\n    int speed;\n};", "answers": ["public"], "distractors": ["open", "global"], "explain": "public: se members bahar se access hote hain."},
-            {"type": "type", "prompt": "Bina dekhe likho: object d ko Dog class se banao, naam \"Tommy\" ke saath.", "expected": "Dog d(\"Tommy\");", "accepted": ["Dog d(\"Tommy\");"], "explain": "Class naam obj(args);"}
+            {
+              "type": "choice",
+              "prompt": "Constructor ka naam kya hota hai?",
+              "options": [
+                "init",
+                "class ka naam",
+                "new",
+                "start"
+              ],
+              "answer": 1,
+              "explain": "Constructor class ke naam ka hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Class ke members public karne ka keyword.",
+              "template": "class Car {\n___:\n    int speed;\n};",
+              "answers": [
+                "public"
+              ],
+              "distractors": [
+                "open",
+                "global"
+              ],
+              "explain": "public: se members bahar se access hote hain."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: object d ko Dog class se banao, naam \"Tommy\" ke saath.",
+              "expected": "Dog d(\"Tommy\");",
+              "accepted": [
+                "Dog d(\"Tommy\");"
+              ],
+              "explain": "Class naam obj(args);"
+            }
           ]
         },
         {
@@ -89,9 +275,44 @@
           "concept": "Pointer address store karta hai: int *p = &x;. Aaj kal unique_ptr memory apne aap free karta hai, delete ki zaroorat nahi.",
           "example": "int x = 5;\nint *p = &x;\ncout << *p << endl;\n\nauto u = make_unique<int>(10);",
           "exercises": [
-            {"type": "choice", "prompt": "Pointer ki value tak jaane ka operator?", "options": ["&", "*", "%", "#"], "answer": 1, "explain": "*p pointer ki value deta hai."},
-            {"type": "fill", "prompt": "Automatically memory free karne wala smart pointer.", "template": "auto u = make___<int>(10);", "answers": ["unique"], "distractors": ["single", "auto"], "explain": "make_unique memory apne aap free karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: int y = 7 aur uska pointer q.", "expected": "int y = 7;\nint *q = &y;", "accepted": ["int y = 7;\nint *q = &y;", "int y=7;int *q=&y;"], "explain": "int *q = &y;"}
+            {
+              "type": "choice",
+              "prompt": "Pointer ki value tak jaane ka operator?",
+              "options": [
+                "&",
+                "*",
+                "%",
+                "#"
+              ],
+              "answer": 1,
+              "explain": "*p pointer ki value deta hai.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Automatically memory free karne wala smart pointer.",
+              "template": "auto u = make___<int>(10);",
+              "answers": [
+                "unique"
+              ],
+              "distractors": [
+                "single",
+                "auto"
+              ],
+              "explain": "make_unique memory apne aap free karta hai.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int y = 7 aur uska pointer q.",
+              "expected": "int y = 7;\nint *q = &y;",
+              "accepted": [
+                "int y = 7;\nint *q = &y;",
+                "int y=7;int *q=&y;"
+              ],
+              "explain": "int *q = &y;",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
           ]
         }
       ]

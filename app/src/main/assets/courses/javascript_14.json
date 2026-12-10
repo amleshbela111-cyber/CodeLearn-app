@@ -1,0 +1,76 @@
+{
+  "units": [
+    {
+      "title": "Libraries: jQuery aur Chart.js Intro",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-t1",
+          "title": "jQuery ka intro",
+          "concept": "jQuery DOM ko aasan banata hai, $ se selector milta hai.",
+          "example": "$('p').hide();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "jQuery ka shortcut?",
+              "options": [
+                "$",
+                "@",
+                "#!",
+                "jq"
+              ],
+              "answer": 0,
+              "explain": "$."
+            },
+            {
+              "type": "fill",
+              "prompt": "Paragraphs chhupane ka jQuery method.",
+              "template": "$('p').___()",
+              "answers": [
+                "hide"
+              ],
+              "distractors": [
+                "remove",
+                "off"
+              ],
+              "explain": "hide()."
+            }
+          ]
+        },
+        {
+          "id": "js-t2",
+          "title": "Chart.js ka intro",
+          "concept": "Chart.js canvas par chart banata hai.",
+          "example": "new Chart(ctx, { type: 'bar', data: {} });",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chart.js kis par chart banata hai?",
+              "options": [
+                "Canvas",
+                "Table",
+                "Text",
+                "Audio"
+              ],
+              "answer": 0,
+              "explain": "canvas."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart ka type bar set karne ka key.",
+              "template": "{ ___: 'bar' }",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "kind",
+                "shape"
+              ],
+              "explain": "type."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

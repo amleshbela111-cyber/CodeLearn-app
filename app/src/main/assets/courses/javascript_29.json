@@ -1,0 +1,439 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Intro Topics aur Browser Basics",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "ji-1",
+          "title": "Where To: script kahan likhein (HTML ke andar)",
+          "concept": "JS HTML ke <script> tag mein ya external file mein.",
+          "example": "<script src=\"app.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "External JS file ka tag?",
+              "options": [
+                "<script src>",
+                "<js src>2",
+                "<link js2",
+                "<code src2"
+              ],
+              "answer": 0,
+              "explain": "<script src=\"...\">."
+            },
+            {
+              "type": "fill",
+              "prompt": "Script ko body ke end mein load karna.",
+              "template": "<body> ... <script src=\"a.js\"></script></___>",
+              "answers": [
+                "body"
+              ],
+              "distractors": [
+                "html2",
+                "end2"
+              ],
+              "explain": "</body>."
+            }
+          ]
+        },
+        {
+          "id": "ji-2",
+          "title": "Output: console.log, alert, document.write, innerHTML",
+          "concept": "JS output ke tareeke.",
+          "example": "console.log('hi'); alert('hi');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser console mein output?",
+              "options": [
+                "console.log()",
+                "alert()2",
+                "print()2",
+                "echo2"
+              ],
+              "answer": 0,
+              "explain": "console.log()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup dikhane ke liye.",
+              "template": "___('Hello');",
+              "answers": [
+                "alert"
+              ],
+              "distractors": [
+                "popup2",
+                "show2"
+              ],
+              "explain": "alert()."
+            }
+          ]
+        },
+        {
+          "id": "ji-3",
+          "title": "Statements aur semicolon",
+          "concept": "har statement ke baad ; achha practice hai.",
+          "example": "let a = 1;\nlet b = 2;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Statement khatam karne ka symbol?",
+              "options": [
+                ";",
+                ".",
+                " :",
+                "!2"
+              ],
+              "answer": 0,
+              "explain": ";."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek line mein do statements.",
+              "template": "let a = 1___ let b = 2;",
+              "answers": [
+                ";"
+              ],
+              "distractors": [
+                ",2",
+                "."
+              ],
+              "explain": ";."
+            }
+          ]
+        },
+        {
+          "id": "ji-4",
+          "title": "Comments: // aur /* */",
+          "concept": "code ke notes.",
+          "example": "// ek line\n/* multi line */",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multi-line comment syntax?",
+              "options": [
+                "/* */",
+                "<!-- -->2",
+                "# #2",
+                "// //2"
+              ],
+              "answer": 0,
+              "explain": "/* */."
+            },
+            {
+              "type": "fill",
+              "prompt": "Single line comment.",
+              "template": "___ ye ek comment hai",
+              "answers": [
+                "//"
+              ],
+              "distractors": [
+                "#2",
+                "--2"
+              ],
+              "explain": "//."
+            }
+          ]
+        },
+        {
+          "id": "ji-5",
+          "title": "Syntax: case-sensitive aur identifiers",
+          "concept": "naam capital/small se alag.",
+          "example": "let name = 1; let Name = 2;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "JS mein Name aur name?",
+              "options": [
+                "alag variable",
+                "same2",
+                "error2",
+                "ek hi2"
+              ],
+              "answer": 0,
+              "explain": "alag, case-sensitive."
+            },
+            {
+              "type": "fill",
+              "prompt": "Identifier mein kya allowed nahi.",
+              "template": "let 1x = 5; // ___",
+              "answers": [
+                "error"
+              ],
+              "distractors": [
+                "ok2",
+                "fine2"
+              ],
+              "explain": "number se shuru nahi ho sakta."
+            }
+          ]
+        },
+        {
+          "id": "ji-6",
+          "title": "Iterables aur Symbol.iterator",
+          "concept": "for...of kisi bhi iterable par chalta.",
+          "example": "for (const ch of 'hi') { }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "for...of kaunse par chalta?",
+              "options": [
+                "iterable",
+                "sirf array2",
+                "sirf object2",
+                "sirf number2"
+              ],
+              "answer": 0,
+              "explain": "iterable par."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iterator method ka symbol.",
+              "template": "obj[Symbol.___]",
+              "answers": [
+                "iterator"
+              ],
+              "distractors": [
+                "iter2",
+                "loop2"
+              ],
+              "explain": "Symbol.iterator."
+            }
+          ]
+        },
+        {
+          "id": "ji-7",
+          "title": "Sets methods aur Map methods",
+          "concept": "unique values aur key-value.",
+          "example": "const s = new Set([1,1,2]); const m = new Map();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Set mein duplicate?",
+              "options": [
+                "nahi, unique",
+                "haan2",
+                "error2",
+                "sirf numbers2"
+              ],
+              "answer": 0,
+              "explain": "unique."
+            },
+            {
+              "type": "fill",
+              "prompt": "Map mein key-value set karna.",
+              "template": "m.___('a', 1);",
+              "answers": [
+                "set"
+              ],
+              "distractors": [
+                "add2",
+                "put2"
+              ],
+              "explain": "set()."
+            }
+          ]
+        },
+        {
+          "id": "ji-8",
+          "title": "Bitwise operators: & | ^ ~ << >>",
+          "concept": "bits par kaam.",
+          "example": "5 & 3 // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bitwise AND?",
+              "options": [
+                "&",
+                "&&2",
+                "and2",
+                "|2"
+              ],
+              "answer": 0,
+              "explain": "&."
+            },
+            {
+              "type": "fill",
+              "prompt": "Left shift.",
+              "template": "2 ___ 1 // 4",
+              "answers": [
+                "<<"
+              ],
+              "distractors": [
+                "<2",
+                ">>2"
+              ],
+              "explain": "<<."
+            }
+          ]
+        },
+        {
+          "id": "ji-9",
+          "title": "Browser DOM aur window object",
+          "concept": "browser ke global objects.",
+          "example": "window.innerWidth; navigator.userAgent",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser ka global object?",
+              "options": [
+                "window",
+                "global2",
+                "browser2",
+                "root2"
+              ],
+              "answer": 0,
+              "explain": "window."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser ki info.",
+              "template": "___.userAgent",
+              "answers": [
+                "navigator"
+              ],
+              "distractors": [
+                "browser2",
+                "agent2"
+              ],
+              "explain": "navigator."
+            }
+          ]
+        },
+        {
+          "id": "ji-10",
+          "title": "Graphics: canvas aur drawing basics",
+          "concept": "JS se canvas par shapes.",
+          "example": "const ctx = canvas.getContext('2d'); ctx.fillRect(0,0,50,50);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2D drawing context method?",
+              "options": [
+                "getContext('2d')",
+                "draw2d2",
+                "context2",
+                "paint2"
+              ],
+              "answer": 0,
+              "explain": "getContext('2d')."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rectangle bharne ka method.",
+              "template": "ctx.___(0, 0, 50, 50);",
+              "answers": [
+                "fillRect"
+              ],
+              "distractors": [
+                "drawRect2",
+                "fill2"
+              ],
+              "explain": "fillRect()."
+            }
+          ]
+        },
+        {
+          "id": "ji-11",
+          "title": "Versions aur ES6 features",
+          "concept": "ES6 se let/const, arrow functions, classes aaye.",
+          "example": "const f = () => 1;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "ES6 mein kya aaya?",
+              "options": [
+                "let/const aur arrow",
+                "jQuery2",
+                "Node only2",
+                "HTML52"
+              ],
+              "answer": 0,
+              "explain": "let/const, arrow, classes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Modern module syntax keyword.",
+              "template": "___ x from './a.js';",
+              "answers": [
+                "import"
+              ],
+              "distractors": [
+                "include2",
+                "require2"
+              ],
+              "explain": "import."
+            }
+          ]
+        },
+        {
+          "id": "ji-12",
+          "title": "Reserved words aur keywords",
+          "concept": "kuch naam JS ke liye reserved hain.",
+          "example": "// let, class, function reserved hain",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Variable naam ke liye reserved?",
+              "options": [
+                "class",
+                "myClass2",
+                "data2",
+                "name2"
+              ],
+              "answer": 0,
+              "explain": "class reserved hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Function ka keyword.",
+              "template": "___ hi() {}",
+              "answers": [
+                "function"
+              ],
+              "distractors": [
+                "fun2",
+                "def2"
+              ],
+              "explain": "function."
+            }
+          ]
+        },
+        {
+          "id": "ji-13",
+          "title": "Style guide aur best naming",
+          "concept": "naam aur formatting ke rules.",
+          "example": "const userName = 'x';",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Variable naming style?",
+              "options": [
+                "camelCase",
+                "UPPER_CASE2 (sirf constants)",
+                "kebab-case2",
+                "PascalCase2 (sirf classes)"
+              ],
+              "answer": 0,
+              "explain": "camelCase (variables ke liye)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Class naming ka style.",
+              "template": "class ___ {}",
+              "answers": [
+                "User"
+              ],
+              "distractors": [
+                "user2",
+                "user_name2"
+              ],
+              "explain": "PascalCase."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

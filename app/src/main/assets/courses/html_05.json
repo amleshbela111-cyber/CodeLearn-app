@@ -11,9 +11,40 @@
           "concept": "Ek page par <title> ek hi hota hai. <a> ke andar text ya image dono ho sakte hain. Empty image ke liye alt=\"\" aur logo ke liye alt text. ul ke andar sirf li rakhte hain, div ya p nahi.",
           "example": "<title>Home</title>\n<a href=\"/\"><img src=\"logo.png\" alt=\"Logo\"></a>\n<ul>\n  <li>Ek</li>\n</ul>",
           "exercises": [
-            {"type": "choice", "prompt": "ul ke andar seedhe kya rakh sakte hain?", "options": ["div", "p", "li", "span"], "answer": 2, "explain": "ul ke andar sirf li (list items)."},
-            {"type": "fill", "prompt": "Link ke andar image rakhna.", "template": "<a href=\"/\"><___ src=\"logo.png\" alt=\"Logo\"></a>", "answers": ["img"], "distractors": ["image", "pic"], "explain": "img image dikhata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: link jo '#top' par le jaye aur text 'Upar' ho.", "expected": "<a href=\"#top\">Upar</a>", "accepted": ["<a href=\"#top\">Upar</a>"], "explain": "<a href=\"#id\">text</a>"}
+            {
+              "type": "choice",
+              "prompt": "ul ke andar seedhe kya rakh sakte hain?",
+              "options": [
+                "div",
+                "p",
+                "li",
+                "span"
+              ],
+              "answer": 2,
+              "explain": "ul ke andar sirf li (list items)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Link ke andar image rakhna.",
+              "template": "<a href=\"/\"><___ src=\"logo.png\" alt=\"Logo\"></a>",
+              "answers": [
+                "img"
+              ],
+              "distractors": [
+                "image",
+                "pic"
+              ],
+              "explain": "img image dikhata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: link jo '#top' par le jaye aur text 'Upar' ho.",
+              "expected": "<a href=\"#top\">Upar</a>",
+              "accepted": [
+                "<a href=\"#top\">Upar</a>"
+              ],
+              "explain": "<a href=\"#id\">text</a>"
+            }
           ]
         }
       ]
@@ -28,9 +59,40 @@
           "concept": "<picture> ke andar <source media=\"(min-width: 800px)\" srcset=\"big.jpg\"> se bade screen par alag image milti hai. srcset ek se zyada size deta hai, browser apne aap sahi chunta hai. <img> hamesha fallback ke roop mein aakhir mein hota hai.",
           "example": "<picture>\n  <source media=\"(min-width: 800px)\" srcset=\"big.jpg\">\n  <img src=\"small.jpg\" alt=\"Shahar\">\n</picture>",
           "exercises": [
-            {"type": "choice", "prompt": "Alag screen size ke liye alag image dene ka tag?", "options": ["<picture>", "<photo>", "<gallery>", "<img2>"], "answer": 0, "explain": "picture aur source se responsive image banti hai."},
-            {"type": "fill", "prompt": "Ek se zyada image sizes dene wala attribute.", "template": "<img src=\"a.jpg\" ___=\"a.jpg 1x, b.jpg 2x\">", "answers": ["srcset"], "distractors": ["sizes2", "multi"], "explain": "srcset ek se zyada image options deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: source jiska media min-width 600px ho aur srcset wide.jpg ho.", "expected": "<source media=\"(min-width: 600px)\" srcset=\"wide.jpg\">", "accepted": ["<source media=\"(min-width: 600px)\" srcset=\"wide.jpg\">"], "explain": "<source media=\"(...)\" srcset=\"file\">"}
+            {
+              "type": "choice",
+              "prompt": "Alag screen size ke liye alag image dene ka tag?",
+              "options": [
+                "<picture>",
+                "<photo>",
+                "<gallery>",
+                "<img2>"
+              ],
+              "answer": 0,
+              "explain": "picture aur source se responsive image banti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek se zyada image sizes dene wala attribute.",
+              "template": "<img src=\"a.jpg\" ___=\"a.jpg 1x, b.jpg 2x\">",
+              "answers": [
+                "srcset"
+              ],
+              "distractors": [
+                "sizes",
+                "multi"
+              ],
+              "explain": "srcset ek se zyada image options deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: source jiska media min-width 600px ho aur srcset wide.jpg ho.",
+              "expected": "<source media=\"(min-width: 600px)\" srcset=\"wide.jpg\">",
+              "accepted": [
+                "<source media=\"(min-width: 600px)\" srcset=\"wide.jpg\">"
+              ],
+              "explain": "<source media=\"(...)\" srcset=\"file\">"
+            }
           ]
         },
         {
@@ -39,9 +101,40 @@
           "concept": "role=\"button\" non-button element ko button ka role deta hai, par zyada tar jagah sahi tag hi use karo. aria-expanded=\"false\" batata hai ki menu band hai. hidden attribute element ko chhupata hai, aur display: none ki tarah screen reader se bhi hata deta hai.",
           "example": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\">Menu</div>\n<p hidden>Ye chhupa hai</p>",
           "exercises": [
-            {"type": "choice", "prompt": "Element chhupane ka simple attribute?", "options": ["display=none", "hidden", "invisible", "off"], "answer": 1, "explain": "hidden attribute element chhupata hai."},
-            {"type": "fill", "prompt": "Menu khula hai ya nahi, batane wala ARIA attribute.", "template": "aria-___=\"false\"", "answers": ["expanded"], "distractors": ["open", "active2"], "explain": "aria-expanded khula/band batata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: p element jo hidden ho.", "expected": "<p hidden></p>", "accepted": ["<p hidden></p>"], "explain": "<p hidden></p>"}
+            {
+              "type": "choice",
+              "prompt": "Element chhupane ka simple attribute?",
+              "options": [
+                "display=none",
+                "hidden",
+                "invisible",
+                "off"
+              ],
+              "answer": 1,
+              "explain": "hidden attribute element chhupata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Menu khula hai ya nahi, batane wala ARIA attribute.",
+              "template": "aria-___=\"false\"",
+              "answers": [
+                "expanded"
+              ],
+              "distractors": [
+                "open",
+                "active"
+              ],
+              "explain": "aria-expanded khula/band batata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: p element jo hidden ho.",
+              "expected": "<p hidden></p>",
+              "accepted": [
+                "<p hidden></p>"
+              ],
+              "explain": "<p hidden></p>"
+            }
           ]
         }
       ]
@@ -56,9 +149,41 @@
           "concept": "autocomplete=\"email\" browser ko bataata hai kaun sa data bharna hai, taaki autofill chale. inputmode=\"numeric\" mobile par number keypad dikhata hai, type bina bhi. autocomplete=\"off\" autofill band karta hai.",
           "example": "<input type=\"text\" autocomplete=\"email\">\n<input type=\"text\" inputmode=\"numeric\">",
           "exercises": [
-            {"type": "choice", "prompt": "Mobile par number keypad dikhane ke liye?", "options": ["keyboard=num", "inputmode=\"numeric\"", "numpad=true", "type=pad"], "answer": 1, "explain": "inputmode numeric keypad deta hai."},
-            {"type": "fill", "prompt": "Browser ko email autofill batane ke liye.", "template": "<input ___=\"email\">", "answers": ["autocomplete"], "distractors": ["autofill", "fill"], "explain": "autocomplete autofill ka type batata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: input jiska autocomplete off ho.", "expected": "<input autocomplete=\"off\">", "accepted": ["<input autocomplete=\"off\">", "<input type=\"text\" autocomplete=\"off\">"], "explain": "autocomplete=\"off\""}
+            {
+              "type": "choice",
+              "prompt": "Mobile par number keypad dikhane ke liye?",
+              "options": [
+                "keyboard=num",
+                "inputmode=\"numeric\"",
+                "numpad=true",
+                "type=pad"
+              ],
+              "answer": 1,
+              "explain": "inputmode numeric keypad deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser ko email autofill batane ke liye.",
+              "template": "<input ___=\"email\">",
+              "answers": [
+                "autocomplete"
+              ],
+              "distractors": [
+                "autofill",
+                "fill"
+              ],
+              "explain": "autocomplete autofill ka type batata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: input jiska autocomplete off ho.",
+              "expected": "<input autocomplete=\"off\">",
+              "accepted": [
+                "<input autocomplete=\"off\">",
+                "<input type=\"text\" autocomplete=\"off\">"
+              ],
+              "explain": "autocomplete=\"off\""
+            }
           ]
         },
         {
@@ -67,9 +192,40 @@
           "concept": "contenteditable=\"true\" element ko user edit karne deta hai. draggable=\"true\" element ko mouse se khinchne deta hai (drag). Ye attributes JavaScript ke saath kaam karte hain, jaise drag events. spellcheck=\"false\" spelling check band karta hai.",
           "example": "<p contenteditable=\"true\">Yahan likho</p>\n<div draggable=\"true\">Khinchu</div>",
           "exercises": [
-            {"type": "choice", "prompt": "User ko element edit karne dene ke liye?", "options": ["editable", "contenteditable=\"true\"", "edit=true", "write"], "answer": 1, "explain": "contenteditable element ko editable banata hai."},
-            {"type": "fill", "prompt": "Element ko mouse se khinchne layak banane ke liye.", "template": "<div ___=\"true\">Drag</div>", "answers": ["draggable"], "distractors": ["dragable", "move"], "explain": "draggable element ko drag karne deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: spellcheck band wala p tag.", "expected": "<p spellcheck=\"false\"></p>", "accepted": ["<p spellcheck=\"false\"></p>"], "explain": "spellcheck=\"false\""}
+            {
+              "type": "choice",
+              "prompt": "User ko element edit karne dene ke liye?",
+              "options": [
+                "editable",
+                "contenteditable=\"true\"",
+                "edit=true",
+                "write"
+              ],
+              "answer": 1,
+              "explain": "contenteditable element ko editable banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ko mouse se khinchne layak banane ke liye.",
+              "template": "<div ___=\"true\">Drag</div>",
+              "answers": [
+                "draggable"
+              ],
+              "distractors": [
+                "dragable",
+                "move"
+              ],
+              "explain": "draggable element ko drag karne deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: spellcheck band wala p tag.",
+              "expected": "<p spellcheck=\"false\"></p>",
+              "accepted": [
+                "<p spellcheck=\"false\"></p>"
+              ],
+              "explain": "spellcheck=\"false\""
+            }
           ]
         }
       ]

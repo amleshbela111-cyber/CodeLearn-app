@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "HTML Sandbox aur Iframe Allow Values",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sb-1",
+          "title": "sandbox: allow-scripts aur allow-same-origin",
+          "concept": "scripts chalana, same origin access.",
+          "example": "<iframe sandbox=\"allow-scripts\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scripts allow karne ka value?",
+              "options": [
+                "allow-scripts",
+                "scripts",
+                "js",
+                "enable"
+              ],
+              "answer": 0,
+              "explain": "allow-scripts."
+            },
+            {
+              "type": "fill",
+              "prompt": "Same origin ka value.",
+              "template": "sandbox=\"___-same-origin\"",
+              "answers": [
+                "allow"
+              ],
+              "distractors": [
+                "enable",
+                "on"
+              ],
+              "explain": "allow-same-origin."
+            }
+          ]
+        },
+        {
+          "id": "sb-2",
+          "title": "sandbox: allow-forms aur allow-popups",
+          "concept": "form submit, popup window.",
+          "example": "<iframe sandbox=\"allow-forms allow-popups\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit allow?",
+              "options": [
+                "allow-forms",
+                "forms",
+                "submit",
+                "form-ok"
+              ],
+              "answer": 0,
+              "explain": "allow-forms."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup allow.",
+              "template": "sandbox=\"___-popups\"",
+              "answers": [
+                "allow"
+              ],
+              "distractors": [
+                "enable",
+                "on"
+              ],
+              "explain": "allow-popups."
+            }
+          ]
+        },
+        {
+          "id": "sb-3",
+          "title": "sandbox: allow-top-navigation aur allow-modals",
+          "concept": "top page navigate, alert/confirm/dialog.",
+          "example": "<iframe sandbox=\"allow-modals\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Alert/dialog allow?",
+              "options": [
+                "allow-modals",
+                "modals",
+                "alert",
+                "dialog"
+              ],
+              "answer": 0,
+              "explain": "allow-modals."
+            },
+            {
+              "type": "fill",
+              "prompt": "Top navigation allow.",
+              "template": "sandbox=\"allow-___\"",
+              "answers": [
+                "top-navigation"
+              ],
+              "distractors": [
+                "nav",
+                "top"
+              ],
+              "explain": "allow-top-navigation."
+            }
+          ]
+        },
+        {
+          "id": "sb-4",
+          "title": "sandbox: allow-downloads, allow-pointer-lock, allow-presentation",
+          "concept": "download, mouse lock, presentation API.",
+          "example": "<iframe sandbox=\"allow-downloads\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Download allow?",
+              "options": [
+                "allow-downloads",
+                "download",
+                "save",
+                "file"
+              ],
+              "answer": 0,
+              "explain": "allow-downloads.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pointer lock allow.",
+              "template": "sandbox=\"allow-___\"",
+              "answers": [
+                "pointer-lock"
+              ],
+              "distractors": [
+                "mouse",
+                "cursor"
+              ],
+              "explain": "allow-pointer-lock.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "sb-5",
+          "title": "sandbox: allow-orientation-lock, allow-storage-access-by-user-activation",
+          "concept": "orientation lock, storage access.",
+          "example": "<iframe sandbox=\"allow-storage-access-by-user-activation\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Orientation lock allow?",
+              "options": [
+                "allow-orientation-lock",
+                "rotate",
+                "screen",
+                "lock"
+              ],
+              "answer": 0,
+              "explain": "allow-orientation-lock."
+            },
+            {
+              "type": "fill",
+              "prompt": "Storage access by user activation.",
+              "template": "sandbox=\"allow-storage-access-by-___\"",
+              "answers": [
+                "user-activation"
+              ],
+              "distractors": [
+                "click",
+                "touch"
+              ],
+              "explain": "user-activation."
+            }
+          ]
+        },
+        {
+          "id": "sb-6",
+          "title": "sandbox: allow-popups-to-escape-sandbox aur allow-same-origin danger",
+          "concept": "popups sandbox se bahar, same-origin + scripts ek saath risky hai.",
+          "example": "<iframe sandbox=\"allow-scripts allow-same-origin\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scripts + same-origin saath mein kya risk?",
+              "options": [
+                "sandbox escape ka risk",
+                "speed issue",
+                "layout issue",
+                "no risk"
+              ],
+              "answer": 0,
+              "explain": "Ye combination sandbox ka faida kam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup escape allow.",
+              "template": "sandbox=\"allow-___-escape-sandbox\"",
+              "answers": [
+                "popups-to"
+              ],
+              "distractors": [
+                "popup",
+                "escape"
+              ],
+              "explain": "allow-popups-to-escape-sandbox."
+            }
+          ]
+        },
+        {
+          "id": "sb-7",
+          "title": "iframe allow: camera, microphone, geolocation, fullscreen",
+          "concept": "allow permissions iframe ke liye.",
+          "example": "<iframe allow=\"camera; microphone\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Camera permission allow karne ka attribute?",
+              "options": [
+                "allow",
+                "perm",
+                "feature",
+                "grant"
+              ],
+              "answer": 0,
+              "explain": "allow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Geolocation permission.",
+              "template": "allow=\"___\"",
+              "answers": [
+                "geolocation"
+              ],
+              "distractors": [
+                "location",
+                "gps"
+              ],
+              "explain": "geolocation."
+            }
+          ]
+        },
+        {
+          "id": "sb-8",
+          "title": "iframe allow: payment, autoplay, clipboard-write",
+          "concept": "payment API, autoplay media, clipboard write.",
+          "example": "<iframe allow=\"autoplay; clipboard-write\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Clipboard likhne ki permission?",
+              "options": [
+                "clipboard-write",
+                "clipboard",
+                "copy",
+                "paste"
+              ],
+              "answer": 0,
+              "explain": "clipboard-write."
+            },
+            {
+              "type": "fill",
+              "prompt": "Payment request permission.",
+              "template": "allow=\"___\"",
+              "answers": [
+                "payment"
+              ],
+              "distractors": [
+                "pay",
+                "money"
+              ],
+              "explain": "payment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

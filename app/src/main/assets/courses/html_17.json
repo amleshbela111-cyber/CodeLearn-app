@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "ARIA Roles Complete",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ro1",
+          "title": "ARIA: heading aur img role",
+          "concept": "heading role aur img role content ko semantic banate hain.",
+          "example": "<div role=\"heading\" aria-level=\"2\">Title</div>\n<div role=\"img\" aria-label=\"logo\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Heading ka level attribute?",
+              "options": [
+                "aria-level",
+                "level",
+                "h-level",
+                "aria-h"
+              ],
+              "answer": 0,
+              "explain": "aria-level."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "img"
+              ],
+              "distractors": [
+                "image",
+                "pic"
+              ],
+              "explain": "role img."
+            }
+          ]
+        },
+        {
+          "id": "ro2",
+          "title": "ARIA: list aur listitem",
+          "concept": "custom list ke liye role list aur listitem.",
+          "example": "<div role=\"list\">\n  <div role=\"listitem\">A</div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Custom list ka role?",
+              "options": [
+                "list",
+                "ul",
+                "items",
+                "group"
+              ],
+              "answer": 0,
+              "explain": "list."
+            },
+            {
+              "type": "fill",
+              "prompt": "List item role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "listitem"
+              ],
+              "distractors": [
+                "item",
+                "li"
+              ],
+              "explain": "listitem."
+            }
+          ]
+        },
+        {
+          "id": "ro3",
+          "title": "ARIA: menu aur menuitem",
+          "concept": "dropdown menu ke liye role menu aur menuitem.",
+          "example": "<div role=\"menu\">\n  <div role=\"menuitem\">Open</div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dropdown menu ka role?",
+              "options": [
+                "menu",
+                "dropdown",
+                "nav",
+                "list"
+              ],
+              "answer": 0,
+              "explain": "menu."
+            },
+            {
+              "type": "fill",
+              "prompt": "Menu item role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "menuitem"
+              ],
+              "distractors": [
+                "item",
+                "option"
+              ],
+              "explain": "menuitem."
+            }
+          ]
+        },
+        {
+          "id": "ro4",
+          "title": "ARIA: alert aur status",
+          "concept": "alert turant dhyan khinchta hai, status halka update batata hai.",
+          "example": "<div role=\"alert\">Error!</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Turant dhyan khinchne wala role?",
+              "options": [
+                "alert",
+                "notice",
+                "warn",
+                "urgent"
+              ],
+              "answer": 0,
+              "explain": "alert."
+            },
+            {
+              "type": "fill",
+              "prompt": "Halka status update ke liye.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "status"
+              ],
+              "distractors": [
+                "info",
+                "message"
+              ],
+              "explain": "status."
+            }
+          ]
+        },
+        {
+          "id": "ro5",
+          "title": "ARIA: region aur separator",
+          "concept": "region ek section ko naam deta hai, separator divider batata hai.",
+          "example": "<section role=\"region\" aria-label=\"News\"></section>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naam wala section role?",
+              "options": [
+                "region",
+                "section",
+                "area",
+                "block"
+              ],
+              "answer": 0,
+              "explain": "region."
+            },
+            {
+              "type": "fill",
+              "prompt": "Divider role.",
+              "template": "<hr role=\"___\">",
+              "answers": [
+                "separator"
+              ],
+              "distractors": [
+                "divider",
+                "line"
+              ],
+              "explain": "separator."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

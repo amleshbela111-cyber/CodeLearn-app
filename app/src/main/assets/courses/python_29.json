@@ -1,0 +1,682 @@
+{
+  "units": [
+    {
+      "title": "Python List Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pyl-1-python_29",
+          "title": "List method: append",
+          "concept": "append — end mein ek item.",
+          "example": "lst.append(4)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end mein ek item' kaun sa list method method karta hai?",
+              "options": [
+                "append",
+                "extend",
+                "insert"
+              ],
+              "answer": 0,
+              "explain": "append: end mein ek item."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___(4)",
+              "answers": [
+                "append"
+              ],
+              "distractors": [
+                "zzapp",
+                "qqapp"
+              ],
+              "explain": "append."
+            }
+          ]
+        },
+        {
+          "id": "pyl-2-python_29",
+          "title": "List method: extend",
+          "concept": "extend — kai items end mein.",
+          "example": "lst.extend([4, 5])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'kai items end mein' kaun sa list method method karta hai?",
+              "options": [
+                "extend",
+                "append",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "extend: kai items end mein."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___([4, 5])",
+              "answers": [
+                "extend"
+              ],
+              "distractors": [
+                "zzext",
+                "qqext"
+              ],
+              "explain": "extend."
+            }
+          ]
+        },
+        {
+          "id": "pyl-3-python_29",
+          "title": "List method: insert",
+          "concept": "insert — index par item.",
+          "example": "lst.insert(0, 9)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index par item' kaun sa list method method karta hai?",
+              "options": [
+                "insert",
+                "append",
+                "pop"
+              ],
+              "answer": 0,
+              "explain": "insert: index par item."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___(0, 9)",
+              "answers": [
+                "insert"
+              ],
+              "distractors": [
+                "zzins",
+                "qqins"
+              ],
+              "explain": "insert."
+            }
+          ]
+        },
+        {
+          "id": "pyl-4",
+          "title": "List method: remove",
+          "concept": "remove — pehla matching value hatana.",
+          "example": "lst.remove(3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla matching value hatana' kaun sa list method method karta hai?",
+              "options": [
+                "remove",
+                "pop",
+                "del"
+              ],
+              "answer": 0,
+              "explain": "remove: pehla matching value hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___(3)",
+              "answers": [
+                "remove"
+              ],
+              "distractors": [
+                "zzrem",
+                "qqrem"
+              ],
+              "explain": "remove."
+            }
+          ]
+        },
+        {
+          "id": "pyl-5",
+          "title": "List method: pop",
+          "concept": "pop — index se (default last) hatakar return.",
+          "example": "lst.pop()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index se (default last) hatakar return' kaun sa list method method karta hai?",
+              "options": [
+                "pop",
+                "remove",
+                "clear"
+              ],
+              "answer": 0,
+              "explain": "pop: index se (default last) hatakar return."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "zzpop",
+                "qqpop"
+              ],
+              "explain": "pop."
+            }
+          ]
+        },
+        {
+          "id": "pyl-6",
+          "title": "List method: clear",
+          "concept": "clear — sab items hatana.",
+          "example": "lst.clear()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab items hatana' kaun sa list method method karta hai?",
+              "options": [
+                "clear",
+                "pop",
+                "del"
+              ],
+              "answer": 0,
+              "explain": "clear: sab items hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "clear"
+              ],
+              "distractors": [
+                "zzcle",
+                "qqcle"
+              ],
+              "explain": "clear."
+            }
+          ]
+        },
+        {
+          "id": "pyl-7",
+          "title": "List method: index",
+          "concept": "index — value ka pehla index.",
+          "example": "lst.index(3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'value ka pehla index' kaun sa list method method karta hai?",
+              "options": [
+                "index",
+                "count",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "index: value ka pehla index."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___(3)",
+              "answers": [
+                "index"
+              ],
+              "distractors": [
+                "zzind",
+                "qqind"
+              ],
+              "explain": "index."
+            }
+          ]
+        },
+        {
+          "id": "pyl-8",
+          "title": "List method: count",
+          "concept": "count — value kitni baar.",
+          "example": "lst.count(2)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'value kitni baar' kaun sa list method method karta hai?",
+              "options": [
+                "count",
+                "index",
+                "len"
+              ],
+              "answer": 0,
+              "explain": "count: value kitni baar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___(2)",
+              "answers": [
+                "count"
+              ],
+              "distractors": [
+                "zzcou",
+                "qqcou"
+              ],
+              "explain": "count."
+            }
+          ]
+        },
+        {
+          "id": "pyl-9",
+          "title": "List method: sort",
+          "concept": "sort — list sort (in place).",
+          "example": "lst.sort()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'list sort (in place)' kaun sa list method method karta hai?",
+              "options": [
+                "sort",
+                "sorted",
+                "reverse"
+              ],
+              "answer": 0,
+              "explain": "sort: list sort (in place)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "sort"
+              ],
+              "distractors": [
+                "zzsor",
+                "qqsor"
+              ],
+              "explain": "sort."
+            }
+          ]
+        },
+        {
+          "id": "pyl-10",
+          "title": "List method: reverse",
+          "concept": "reverse — list ulta (in place).",
+          "example": "lst.reverse()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'list ulta (in place)' kaun sa list method method karta hai?",
+              "options": [
+                "reverse",
+                "sort",
+                "copy"
+              ],
+              "answer": 0,
+              "explain": "reverse: list ulta (in place)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "reverse"
+              ],
+              "distractors": [
+                "zzrev",
+                "qqrev"
+              ],
+              "explain": "reverse."
+            }
+          ]
+        },
+        {
+          "id": "pyl-11",
+          "title": "List method: copy",
+          "concept": "copy — shallow copy.",
+          "example": "new = lst.copy()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'shallow copy' kaun sa list method method karta hai?",
+              "options": [
+                "copy",
+                "sort",
+                "list"
+              ],
+              "answer": 0,
+              "explain": "copy: shallow copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "copy"
+              ],
+              "distractors": [
+                "zzcop",
+                "qqcop"
+              ],
+              "explain": "copy."
+            }
+          ]
+        },
+        {
+          "id": "pyl-12",
+          "title": "List method: sorted",
+          "concept": "sorted — sorted naya list (original same).",
+          "example": "sorted(lst)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sorted naya list (original same)' kaun sa list method method karta hai?",
+              "options": [
+                "sorted",
+                "sort",
+                "reversed"
+              ],
+              "answer": 0,
+              "explain": "sorted: sorted naya list (original same)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___(lst)",
+              "answers": [
+                "sorted"
+              ],
+              "distractors": [
+                "zzsor",
+                "qqsor"
+              ],
+              "explain": "sorted."
+            }
+          ]
+        },
+        {
+          "id": "pyl-13",
+          "title": "List method: reversed",
+          "concept": "reversed — ulta iterator.",
+          "example": "list(reversed(lst))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ulta iterator' kaun sa list method method karta hai?",
+              "options": [
+                "reversed",
+                "sorted",
+                "reverse"
+              ],
+              "answer": 0,
+              "explain": "reversed: ulta iterator."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___(lst)",
+              "answers": [
+                "reversed"
+              ],
+              "distractors": [
+                "zzrev",
+                "qqrev"
+              ],
+              "explain": "reversed."
+            }
+          ]
+        },
+        {
+          "id": "pyl-14",
+          "title": "List method: min",
+          "concept": "min — sabse chhota.",
+          "example": "min([3, 1]) # 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sabse chhota' kaun sa list method method karta hai?",
+              "options": [
+                "min",
+                "max",
+                "sum"
+              ],
+              "answer": 0,
+              "explain": "min: sabse chhota."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___([3, 1])",
+              "answers": [
+                "min"
+              ],
+              "distractors": [
+                "zzmin",
+                "qqmin"
+              ],
+              "explain": "min."
+            }
+          ]
+        },
+        {
+          "id": "pyl-15",
+          "title": "List method: max",
+          "concept": "max — sabse bada.",
+          "example": "max([3, 1]) # 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sabse bada' kaun sa list method method karta hai?",
+              "options": [
+                "max",
+                "min",
+                "sum"
+              ],
+              "answer": 0,
+              "explain": "max: sabse bada."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___([3, 1])",
+              "answers": [
+                "max"
+              ],
+              "distractors": [
+                "zzmax",
+                "qqmax"
+              ],
+              "explain": "max."
+            }
+          ]
+        },
+        {
+          "id": "pyl-16",
+          "title": "List method: sum",
+          "concept": "sum — sab numbers ka total.",
+          "example": "sum([1, 2]) # 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab numbers ka total' kaun sa list method method karta hai?",
+              "options": [
+                "sum",
+                "len",
+                "max"
+              ],
+              "answer": 0,
+              "explain": "sum: sab numbers ka total."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___([1, 2])",
+              "answers": [
+                "sum"
+              ],
+              "distractors": [
+                "zzsum",
+                "qqsum"
+              ],
+              "explain": "sum."
+            }
+          ]
+        },
+        {
+          "id": "pyl-17",
+          "title": "List method: len",
+          "concept": "len — length.",
+          "example": "len([1, 2]) # 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'length' kaun sa list method method karta hai?",
+              "options": [
+                "len",
+                "count",
+                "sum"
+              ],
+              "answer": 0,
+              "explain": "len: length."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___([1, 2])",
+              "answers": [
+                "len"
+              ],
+              "distractors": [
+                "zzlen",
+                "qqlen"
+              ],
+              "explain": "len."
+            }
+          ]
+        },
+        {
+          "id": "pyl-18",
+          "title": "List method: del",
+          "concept": "del — index ya slice hatana (statement).",
+          "example": "del lst[0]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index ya slice hatana (statement)' kaun sa list method method karta hai?",
+              "options": [
+                "del",
+                "pop",
+                "remove"
+              ],
+              "answer": 0,
+              "explain": "del: index ya slice hatana (statement)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ lst[0]",
+              "answers": [
+                "del"
+              ],
+              "distractors": [
+                "zzdel",
+                "qqdel"
+              ],
+              "explain": "del."
+            }
+          ]
+        },
+        {
+          "id": "pyl-19",
+          "title": "List method: slice",
+          "concept": "slice — hissa (lst[1:3]).",
+          "example": "lst[1:3]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'hissa (lst[1:3])' kaun sa list method method karta hai?",
+              "options": [
+                "slice",
+                "lst[1]",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "slice: hissa (lst[1:3])."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst[___]",
+              "answers": [
+                "slice"
+              ],
+              "distractors": [
+                "zzsli",
+                "qqsli"
+              ],
+              "explain": "slice."
+            }
+          ]
+        },
+        {
+          "id": "pyl-20",
+          "title": "List method: in",
+          "concept": "in — value hai? True/False.",
+          "example": "3 in lst",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'value hai? True/False' kaun sa list method method karta hai?",
+              "options": [
+                "in",
+                "index",
+                "count"
+              ],
+              "answer": 0,
+              "explain": "in: value hai? True/False."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ lst",
+              "answers": [
+                "in"
+              ],
+              "distractors": [
+                "zzin",
+                "qqin"
+              ],
+              "explain": "in."
+            }
+          ]
+        },
+        {
+          "id": "pyl-21",
+          "title": "List method: comprehension",
+          "concept": "comprehension — shart ke saath naya list.",
+          "example": "[x for x in lst if x > 1]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'shart ke saath naya list' kaun sa list method method karta hai?",
+              "options": [
+                "comprehension",
+                "map",
+                "filter"
+              ],
+              "answer": 0,
+              "explain": "comprehension: shart ke saath naya list."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "[x for x in lst ___ x > 1]",
+              "answers": [
+                "if"
+              ],
+              "distractors": [
+                "for2",
+                "when2"
+              ],
+              "explain": "comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

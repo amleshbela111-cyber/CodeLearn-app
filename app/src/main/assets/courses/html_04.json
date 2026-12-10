@@ -11,9 +11,40 @@
           "concept": "<code> chhota code dikhata hai, <pre> spaces aur line breaks waise hi rakhta hai. <mark> highlight karta hai. <abbr title=\"HyperText\"> short form ka matlab batata hai. <time datetime=\"2026-12-09\"> date batata hai. <kbd> keyboard key dikhata hai. <sub> aur <sup> neeche aur upar ka text hain.",
           "example": "<p>Use <code>console.log()</code> to print.</p>\n<pre>line 1\n  line 2</pre>\n<p><mark>Important</mark> <abbr title=\"HyperText Markup Language\">HTML</abbr></p>",
           "exercises": [
-            {"type": "choice", "prompt": "Spaces aur line breaks waise hi dikhane wala tag?", "options": ["<code>", "<pre>", "<span>", "<text>"], "answer": 1, "explain": "<pre> preformatted text ko waise hi dikhata hai."},
-            {"type": "fill", "prompt": "Text ko highlight karne wala tag.", "template": "<___>Note</mark>", "answers": ["mark"], "distractors": ["hi", "highlight"], "explain": "<mark> highlight karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: ek time tag jiska datetime 2026-01-01 ho.", "expected": "<time datetime=\"2026-01-01\"></time>", "accepted": ["<time datetime=\"2026-01-01\"></time>"], "explain": "<time datetime=\"date\"></time>"}
+            {
+              "type": "choice",
+              "prompt": "Spaces aur line breaks waise hi dikhane wala tag?",
+              "options": [
+                "<code>",
+                "<pre>",
+                "<span>",
+                "<text>"
+              ],
+              "answer": 1,
+              "explain": "<pre> preformatted text ko waise hi dikhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ko highlight karne wala tag.",
+              "template": "<___>Note</mark>",
+              "answers": [
+                "mark"
+              ],
+              "distractors": [
+                "hi",
+                "highlight"
+              ],
+              "explain": "<mark> highlight karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: ek time tag jiska datetime 2026-01-01 ho.",
+              "expected": "<time datetime=\"2026-01-01\"></time>",
+              "accepted": [
+                "<time datetime=\"2026-01-01\"></time>"
+              ],
+              "explain": "<time datetime=\"date\"></time>"
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "<figure> image ya chart ko group karta hai, <figcaption> uska caption. <blockquote> lamba quote hai. <picture> ke andar <source> se screen size ke hisaab se alag image milti hai, aur <img> fallback hai.",
           "example": "<figure>\n  <img src=\"a.jpg\" alt=\"Pahad\">\n  <figcaption>Pahad ka view</figcaption>\n</figure>\n<blockquote>Quote yahan</blockquote>",
           "exercises": [
-            {"type": "choice", "prompt": "Image ka caption kis tag mein?", "options": ["<caption>", "<figcaption>", "<label>", "<desc>"], "answer": 1, "explain": "figcaption figure ka caption hai."},
-            {"type": "fill", "prompt": "Lamba quote dikhane ka tag.", "template": "<___>Quote</blockquote>", "answers": ["blockquote"], "distractors": ["quote2", "cite2"], "explain": "blockquote lamba quote dikhata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: figure ke andar figcaption \"Hi\" ke saath.", "expected": "<figure><figcaption>Hi</figcaption></figure>", "accepted": ["<figure><figcaption>Hi</figcaption></figure>"], "explain": "<figure><figcaption>text</figcaption></figure>"}
+            {
+              "type": "choice",
+              "prompt": "Image ka caption kis tag mein?",
+              "options": [
+                "<caption>",
+                "<figcaption>",
+                "<label>",
+                "<desc>"
+              ],
+              "answer": 1,
+              "explain": "figcaption figure ka caption hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lamba quote dikhane ka tag.",
+              "template": "<___>Quote</blockquote>",
+              "answers": [
+                "blockquote"
+              ],
+              "distractors": [
+                "quote",
+                "cite"
+              ],
+              "explain": "blockquote lamba quote dikhata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: figure ke andar figcaption \"Hi\" ke saath.",
+              "expected": "<figure><figcaption>Hi</figcaption></figure>",
+              "accepted": [
+                "<figure><figcaption>Hi</figcaption></figure>"
+              ],
+              "explain": "<figure><figcaption>text</figcaption></figure>"
+            }
           ]
         }
       ]
@@ -39,9 +101,40 @@
           "concept": "<link rel=\"stylesheet\" href=\"style.css\"> head mein CSS jodta hai. <script src=\"app.js\" defer> HTML padhne ke baad JavaScript chalata hai. <base href=\"/\"> saare relative links ka base URL set karta hai. <a download> file download karata hai.",
           "example": "<head>\n  <link rel=\"stylesheet\" href=\"style.css\">\n  <script src=\"app.js\" defer></script>\n</head>\n<a href=\"file.pdf\" download>PDF</a>",
           "exercises": [
-            {"type": "choice", "prompt": "CSS file jodne ka sahi tag?", "options": ["<style src>", "<link rel=\"stylesheet\">", "<css>", "<import>"], "answer": 1, "explain": "link rel=\"stylesheet\" external CSS jodta hai."},
-            {"type": "fill", "prompt": "Script ko HTML ke baad chalane ke liye attribute.", "template": "<script src=\"a.js\" ___></script>", "answers": ["defer"], "distractors": ["later", "wait"], "explain": "defer script ko HTML parse hone ke baad chalata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: link ka download attribute wala anchor jiska href file.zip ho.", "expected": "<a href=\"file.zip\" download>Download</a>", "accepted": ["<a href=\"file.zip\" download>Download</a>"], "explain": "download attribute file download karata hai."}
+            {
+              "type": "choice",
+              "prompt": "CSS file jodne ka sahi tag?",
+              "options": [
+                "<style src>",
+                "<link rel=\"stylesheet\">",
+                "<css>",
+                "<import>"
+              ],
+              "answer": 1,
+              "explain": "link rel=\"stylesheet\" external CSS jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Script ko HTML ke baad chalane ke liye attribute.",
+              "template": "<script src=\"a.js\" ___></script>",
+              "answers": [
+                "defer"
+              ],
+              "distractors": [
+                "later",
+                "wait"
+              ],
+              "explain": "defer script ko HTML parse hone ke baad chalata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: link ka download attribute wala anchor jiska href file.zip ho.",
+              "expected": "<a href=\"file.zip\" download>Download</a>",
+              "accepted": [
+                "<a href=\"file.zip\" download>Download</a>"
+              ],
+              "explain": "download attribute file download karata hai."
+            }
           ]
         },
         {
@@ -50,9 +143,40 @@
           "concept": "<progress value=\"70\" max=\"100\"> progress bar hai. <meter> ek fixed range ki value (jaise disk space) dikhata hai. <datalist> input ke liye suggestions deta hai, input ki list attribute se judta hai. <output> form ka result dikhata hai.",
           "example": "<progress value=\"70\" max=\"100\"></progress>\n<input list=\"fruits\">\n<datalist id=\"fruits\">\n  <option value=\"Aam\">\n  <option value=\"Seb\">\n</datalist>",
           "exercises": [
-            {"type": "choice", "prompt": "Progress bar ka tag?", "options": ["<bar>", "<progress>", "<loading>", "<status>"], "answer": 1, "explain": "progress bar ka standard tag hai."},
-            {"type": "fill", "prompt": "Input ko datalist se jodne ke liye attribute.", "template": "<input ___=\"fruits\">", "answers": ["list"], "distractors": ["data", "options"], "explain": "list attribute input ko datalist se jodta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: progress jiska value 40 aur max 100 ho.", "expected": "<progress value=\"40\" max=\"100\"></progress>", "accepted": ["<progress value=\"40\" max=\"100\"></progress>"], "explain": "<progress value=\"x\" max=\"y\">"}
+            {
+              "type": "choice",
+              "prompt": "Progress bar ka tag?",
+              "options": [
+                "<bar>",
+                "<progress>",
+                "<loading>",
+                "<status>"
+              ],
+              "answer": 1,
+              "explain": "progress bar ka standard tag hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input ko datalist se jodne ke liye attribute.",
+              "template": "<input ___=\"fruits\">",
+              "answers": [
+                "list"
+              ],
+              "distractors": [
+                "data",
+                "options"
+              ],
+              "explain": "list attribute input ko datalist se jodta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: progress jiska value 40 aur max 100 ho.",
+              "expected": "<progress value=\"40\" max=\"100\"></progress>",
+              "accepted": [
+                "<progress value=\"40\" max=\"100\"></progress>"
+              ],
+              "explain": "<progress value=\"x\" max=\"y\">"
+            }
           ]
         }
       ]
@@ -67,9 +191,40 @@
           "concept": "<noscript> wo content dikhata hai jab JavaScript band ho. <address> contact info ke liye hai. lang attribute page ki bhasha batata hai, jaise <html lang=\"hi\">, screen reader aur translation ke liye zaroori.",
           "example": "<html lang=\"hi\">\n<body>\n  <noscript>JavaScript on karo</noscript>\n  <address>email@site.com</address>\n</body>",
           "exercises": [
-            {"type": "choice", "prompt": "JavaScript band hone par dikhane wala tag?", "options": ["<nojs>", "<noscript>", "<fallback>", "<off>"], "answer": 1, "explain": "noscript JS band hone par content dikhata hai."},
-            {"type": "fill", "prompt": "Page ki bhasha batane wala attribute.", "template": "<html ___=\"en\">", "answers": ["lang"], "distractors": ["language", "locale"], "explain": "lang bhasha batata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: html tag jiska lang hi ho.", "expected": "<html lang=\"hi\">", "accepted": ["<html lang=\"hi\">"], "explain": "<html lang=\"code\">"}
+            {
+              "type": "choice",
+              "prompt": "JavaScript band hone par dikhane wala tag?",
+              "options": [
+                "<nojs>",
+                "<noscript>",
+                "<fallback>",
+                "<off>"
+              ],
+              "answer": 1,
+              "explain": "noscript JS band hone par content dikhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page ki bhasha batane wala attribute.",
+              "template": "<html ___=\"en\">",
+              "answers": [
+                "lang"
+              ],
+              "distractors": [
+                "language",
+                "locale"
+              ],
+              "explain": "lang bhasha batata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: html tag jiska lang hi ho.",
+              "expected": "<html lang=\"hi\">",
+              "accepted": [
+                "<html lang=\"hi\">"
+              ],
+              "explain": "<html lang=\"code\">"
+            }
           ]
         },
         {
@@ -78,9 +233,40 @@
           "concept": "Iframe mein bahar ki site chalti hai, isliye security zaroori hai. sandbox attribute iframe ki permissions limit karta hai. loading=\"lazy\" iframe ya image ko tab load karta hai jab wo screen par aaye. referrerpolicy se referrer info control hoti hai.",
           "example": "<iframe src=\"https://example.com\" sandbox=\"allow-scripts\" loading=\"lazy\"></iframe>",
           "exercises": [
-            {"type": "choice", "prompt": "Iframe ki permissions limit karne ke liye attribute?", "options": ["limit", "sandbox", "secure", "block"], "answer": 1, "explain": "sandbox iframe ko restrict karta hai."},
-            {"type": "fill", "prompt": "Image ko lazy load karne ke liye.", "template": "<img src=\"a.jpg\" loading=\"___\">", "answers": ["lazy"], "distractors": ["slow", "later2"], "explain": "loading=\"lazy\" screen par aane par load karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: iframe jiska loading lazy ho aur src x.html ho.", "expected": "<iframe src=\"x.html\" loading=\"lazy\"></iframe>", "accepted": ["<iframe src=\"x.html\" loading=\"lazy\"></iframe>"], "explain": "<iframe src=\"file\" loading=\"lazy\"></iframe>"}
+            {
+              "type": "choice",
+              "prompt": "Iframe ki permissions limit karne ke liye attribute?",
+              "options": [
+                "limit",
+                "sandbox",
+                "secure",
+                "block"
+              ],
+              "answer": 1,
+              "explain": "sandbox iframe ko restrict karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ko lazy load karne ke liye.",
+              "template": "<img src=\"a.jpg\" loading=\"___\">",
+              "answers": [
+                "lazy"
+              ],
+              "distractors": [
+                "slow",
+                "later"
+              ],
+              "explain": "loading=\"lazy\" screen par aane par load karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: iframe jiska loading lazy ho aur src x.html ho.",
+              "expected": "<iframe src=\"x.html\" loading=\"lazy\"></iframe>",
+              "accepted": [
+                "<iframe src=\"x.html\" loading=\"lazy\"></iframe>"
+              ],
+              "explain": "<iframe src=\"file\" loading=\"lazy\"></iframe>"
+            }
           ]
         }
       ]

@@ -1,0 +1,144 @@
+{
+  "units": [
+    {
+      "title": "ARIA Widgets Complete",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "aw1",
+          "title": "ARIA: slider aur aria-valuetext",
+          "concept": "slider range value ke liye, aria-valuetext readable value deta hai.",
+          "example": "<div role=\"slider\" aria-valuenow=\"5\" aria-valuetext=\"5 of 10\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Slider ka role?",
+              "options": [
+                "slider",
+                "range",
+                "scale",
+                "track"
+              ],
+              "answer": 0,
+              "explain": "slider."
+            },
+            {
+              "type": "fill",
+              "prompt": "Readable value text.",
+              "template": "aria-___=\"5 of 10\"",
+              "answers": [
+                "valuetext"
+              ],
+              "distractors": [
+                "valuename",
+                "text"
+              ],
+              "explain": "aria-valuetext."
+            }
+          ]
+        },
+        {
+          "id": "aw2",
+          "title": "ARIA: tree aur treeitem",
+          "concept": "tree hierarchical list hai, treeitem uska item hai.",
+          "example": "<div role=\"tree\">\n  <div role=\"treeitem\">Folder</div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hierarchical list ka role?",
+              "options": [
+                "tree",
+                "nest",
+                "hier",
+                "branch"
+              ],
+              "answer": 0,
+              "explain": "tree."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tree ka item role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "treeitem"
+              ],
+              "distractors": [
+                "item",
+                "branch"
+              ],
+              "explain": "treeitem."
+            }
+          ]
+        },
+        {
+          "id": "aw3",
+          "title": "ARIA: grid aur gridcell",
+          "concept": "data table ke interactive grid ke liye role grid aur gridcell.",
+          "example": "<div role=\"grid\">\n  <div role=\"row\"><div role=\"gridcell\">1</div></div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Interactive table ka role?",
+              "options": [
+                "grid",
+                "table",
+                "sheet",
+                "matrix"
+              ],
+              "answer": 0,
+              "explain": "grid.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid cell role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "gridcell"
+              ],
+              "distractors": [
+                "cell",
+                "td"
+              ],
+              "explain": "gridcell.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "aw4",
+          "title": "ARIA: combobox aur listbox",
+          "concept": "combobox input + list hai, listbox options ki list hai.",
+          "example": "<input role=\"combobox\" aria-expanded=\"false\">\n<ul role=\"listbox\"></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input + dropdown ka role?",
+              "options": [
+                "combobox",
+                "select",
+                "dropdown",
+                "picker"
+              ],
+              "answer": 0,
+              "explain": "combobox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Options ki list ka role.",
+              "template": "<ul role=\"___\">",
+              "answers": [
+                "listbox"
+              ],
+              "distractors": [
+                "options",
+                "menu"
+              ],
+              "explain": "listbox."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

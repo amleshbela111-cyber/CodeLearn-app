@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "CSS Selectors aur Pseudo Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "se-1",
+          "title": "nth-child formulas: odd, even, an+b",
+          "concept": "pattern wale elements.",
+          "example": "li:nth-child(odd) { background: #eee; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har dusra element (odd)?",
+              "options": [
+                "odd",
+                "even",
+                "first",
+                "last"
+              ],
+              "answer": 0,
+              "explain": "odd."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har 3rd element.",
+              "template": "li:nth-child(___) { color: red; }",
+              "answers": [
+                "3n"
+              ],
+              "distractors": [
+                "n3",
+                "3x2"
+              ],
+              "explain": "3n."
+            }
+          ]
+        },
+        {
+          "id": "se-2",
+          "title": "nth-of-type aur nth-last-child",
+          "concept": "type ke hisaab se ya peeche se.",
+          "example": "p:nth-last-child(1) { font-weight: bold; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Aakhri element?",
+              "options": [
+                "nth-last-child(1)",
+                "nth-child(-1)2",
+                "last-child",
+                "end"
+              ],
+              "answer": 0,
+              "explain": "nth-last-child(1) ya :last-child."
+            },
+            {
+              "type": "fill",
+              "prompt": "Type ke hisaab se teesra paragraph.",
+              "template": "p:___(3) { color: blue; }",
+              "answers": [
+                "nth-of-type"
+              ],
+              "distractors": [
+                "nth-type",
+                "of-type"
+              ],
+              "explain": "nth-of-type."
+            }
+          ]
+        },
+        {
+          "id": "se-3",
+          "title": "::first-line aur ::first-letter",
+          "concept": "pehli line aur pehla letter.",
+          "example": "p::first-letter { font-size: 2em; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehla letter style?",
+              "options": [
+                "::first-letter",
+                "::letter2",
+                "::initial2",
+                "::start2"
+              ],
+              "answer": 0,
+              "explain": "::first-letter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehli line style.",
+              "template": "p::___ { font-weight: bold; }",
+              "answers": [
+                "first-line"
+              ],
+              "distractors": [
+                "line",
+                "top"
+              ],
+              "explain": "first-line."
+            }
+          ]
+        },
+        {
+          "id": "se-4",
+          "title": "::selection aur ::placeholder",
+          "concept": "selected text aur input placeholder style.",
+          "example": "::selection { background: yellow; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Selected text ka style?",
+              "options": [
+                "::selection",
+                "::highlight2",
+                "::select2",
+                "::chosen2"
+              ],
+              "answer": 0,
+              "explain": "::selection."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input placeholder ka style.",
+              "template": "input::___ { color: gray; }",
+              "answers": [
+                "placeholder"
+              ],
+              "distractors": [
+                "hint",
+                "text"
+              ],
+              "explain": "placeholder."
+            }
+          ]
+        },
+        {
+          "id": "se-5",
+          "title": "::marker aur list bullets",
+          "concept": "list item ka bullet/number style.",
+          "example": "li::marker { color: red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "List bullet ka style?",
+              "options": [
+                "::marker",
+                "::bullet2",
+                "::li2",
+                "::dot2"
+              ],
+              "answer": 0,
+              "explain": "::marker."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bullet ka color property.",
+              "template": "li::marker { ___: blue; }",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "fill",
+                "bg"
+              ],
+              "explain": "color."
+            }
+          ]
+        },
+        {
+          "id": "se-6",
+          "title": ":where() aur :is() zero specificity",
+          "concept": "specificity ko kam rakhne ke liye.",
+          "example": ":where(nav, footer) a { color: blue; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Specificity zero wala selector?",
+              "options": [
+                ":where()",
+                ":is()2",
+                ":not()2",
+                ":has()2"
+              ],
+              "answer": 0,
+              "explain": ":where().",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dono selectors ka group.",
+              "template": "___(h1, h2) { margin: 0; }",
+              "answers": [
+                ":is"
+              ],
+              "distractors": [
+                ":has2",
+                ":not2"
+              ],
+              "explain": ":is().",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            }
+          ]
+        },
+        {
+          "id": "se-7",
+          "title": ":has() aur :not()",
+          "concept": "parent ko select karna aur exclude karna.",
+          "example": "div:has(img) { padding: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child wali condition wala parent?",
+              "options": [
+                ":has()",
+                ":is()2",
+                ":not()2",
+                ":contains()2"
+              ],
+              "answer": 0,
+              "explain": ":has()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Button ko chhodkar baaki.",
+              "template": "p:___(.hide) { color: red; }",
+              "answers": [
+                ":not"
+              ],
+              "distractors": [
+                ":exclude2",
+                ":but2"
+              ],
+              "explain": ":not()."
+            }
+          ]
+        },
+        {
+          "id": "se-8",
+          "title": "attribute selectors: ^=, $=, *=, ~=, |=",
+          "concept": "attribute ke value se match.",
+          "example": "a[href^=\"https\"] { color: green; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ends-with selector?",
+              "options": [
+                "$=",
+                "^=2",
+                "*=2",
+                "~=2"
+              ],
+              "answer": 0,
+              "explain": "$= (ends with)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Contains selector.",
+              "template": "a[href___=\"login\"] { color: red; }",
+              "answers": [
+                "*="
+              ],
+              "distractors": [
+                "~=2",
+                "^=2"
+              ],
+              "explain": "*= (contains)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

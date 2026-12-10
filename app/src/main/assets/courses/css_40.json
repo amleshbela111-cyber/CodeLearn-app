@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Sizes, Min/Max aur Logical Properties",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sz-1",
+          "title": "width: fit-content, max-content, min-content",
+          "concept": "content ke hisaab se size.",
+          "example": "div { width: fit-content; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Content jitna chaude?",
+              "options": [
+                "fit-content",
+                "auto",
+                "full",
+                "wrap"
+              ],
+              "answer": 0,
+              "explain": "fit-content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sabse lamba content line.",
+              "template": "div { width: ___; }",
+              "answers": [
+                "max-content"
+              ],
+              "distractors": [
+                "long",
+                "all"
+              ],
+              "explain": "max-content."
+            }
+          ]
+        },
+        {
+          "id": "sz-2",
+          "title": "width: stretch aur fill-available",
+          "concept": "parent ka pura space.",
+          "example": "div { width: stretch; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Parent ka poora width (margin ke saath)?",
+              "options": [
+                "stretch",
+                "full",
+                "100vw2",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "stretch."
+            },
+            {
+              "type": "fill",
+              "prompt": "Available space legacy value.",
+              "template": "div { width: -webkit-___; }",
+              "answers": [
+                "fill-available"
+              ],
+              "distractors": [
+                "available",
+                "fill"
+              ],
+              "explain": "fill-available."
+            }
+          ]
+        },
+        {
+          "id": "sz-3",
+          "title": "min-width aur max-width: none",
+          "concept": "limit hatana.",
+          "example": "div { max-width: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Max limit hatane wali value?",
+              "options": [
+                "none",
+                "auto",
+                "unset",
+                "inf"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Minimum width zero.",
+              "template": "div { min-width: ___; }",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "auto",
+                "null"
+              ],
+              "explain": "0."
+            }
+          ]
+        },
+        {
+          "id": "sz-4",
+          "title": "min-height, max-height aur height: auto",
+          "concept": "vertical limits.",
+          "example": "div { min-height: 100vh; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ki poori height ka minimum?",
+              "options": [
+                "min-height: 100vh",
+                "height: 100vh2",
+                "max-height",
+                "min-width"
+              ],
+              "answer": 0,
+              "explain": "min-height: 100vh."
+            },
+            {
+              "type": "fill",
+              "prompt": "Height auto.",
+              "template": "div { height: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "none",
+                "fit"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "sz-5",
+          "title": "block-size aur inline-size",
+          "concept": "logical size.",
+          "example": "div { inline-size: 200px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Writing mode ke hisaab se width?",
+              "options": [
+                "inline-size",
+                "width",
+                "x-size",
+                "length"
+              ],
+              "answer": 0,
+              "explain": "inline-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Block direction ka size.",
+              "template": "div { ___: 100px; }",
+              "answers": [
+                "block-size"
+              ],
+              "distractors": [
+                "height",
+                "vertical"
+              ],
+              "explain": "block-size."
+            }
+          ]
+        },
+        {
+          "id": "sz-6",
+          "title": "inset-inline aur inset-block",
+          "concept": "logical offsets.",
+          "example": "div { inset-inline: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Left aur right ek saath?",
+              "options": [
+                "inset-inline",
+                "inset-x",
+                "left-right",
+                "offset-x"
+              ],
+              "answer": 0,
+              "explain": "inset-inline."
+            },
+            {
+              "type": "fill",
+              "prompt": "Top aur bottom ek saath.",
+              "template": "div { ___-block: 0; }",
+              "answers": [
+                "inset"
+              ],
+              "distractors": [
+                "offset",
+                "pos"
+              ],
+              "explain": "inset-block."
+            }
+          ]
+        },
+        {
+          "id": "sz-7",
+          "title": "object-view-box aur zoom",
+          "concept": "image ka view aur zoom.",
+          "example": "img { zoom: 1.5; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element ka size zoom?",
+              "options": [
+                "zoom",
+                "scale",
+                "enlarge",
+                "magnify"
+              ],
+              "answer": 0,
+              "explain": "zoom."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default zoom.",
+              "template": "img { zoom: ___; }",
+              "answers": [
+                "1"
+              ],
+              "distractors": [
+                "100%2",
+                "0"
+              ],
+              "explain": "1."
+            }
+          ]
+        },
+        {
+          "id": "sz-8",
+          "title": "vertical-align values",
+          "concept": "inline elements ka vertical alignment.",
+          "example": "img { vertical-align: middle; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Baseline se upar?",
+              "options": [
+                "super2",
+                "top",
+                "above",
+                "up"
+              ],
+              "answer": 0,
+              "explain": "super (ya top)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ke saath center.",
+              "template": "img { vertical-align: ___; }",
+              "answers": [
+                "middle"
+              ],
+              "distractors": [
+                "center",
+                "mid"
+              ],
+              "explain": "middle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

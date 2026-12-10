@@ -1,0 +1,114 @@
+{
+  "units": [
+    {
+      "title": "Forms aur Head Advanced",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "html-a10",
+          "title": "Form method aur action (GET/POST)",
+          "concept": "action server ka URL hai, method GET data URL mein bhejta hai, POST chhupa kar bhejta hai.",
+          "example": "<form action=\"/save\" method=\"post\">\n  <input name=\"user\">\n  <button>Save</button>\n</form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Password bhejne ke liye kaunsa method?",
+              "options": [
+                "GET",
+                "POST",
+                "PUT",
+                "SEND"
+              ],
+              "answer": 1,
+              "explain": "POST data URL mein nahi dikhata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form ka method POST set karo.",
+              "template": "<form method=\"___\">",
+              "answers": [
+                "post"
+              ],
+              "distractors": [
+                "send",
+                "put"
+              ],
+              "explain": "method=\"post\" HTML mein likha jata hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Form ka order.",
+              "lines": [
+                "<form action=\"/go\">",
+                "  <input name=\"q\">",
+                "</form>"
+              ],
+              "explain": "Open, input, close."
+            },
+            {
+              "type": "type",
+              "prompt": "Form ka action attribute ka naam likho.",
+              "expected": "action",
+              "accepted": [
+                "action"
+              ],
+              "explain": "action server URL deta hai."
+            }
+          ]
+        },
+        {
+          "id": "html-a11",
+          "title": "Favicon aur link rel",
+          "concept": "favicon browser tab ka icon hai, link rel=\"icon\" se set hota hai.",
+          "example": "<link rel=\"icon\" href=\"icon.png\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab icon ke liye link ka rel?",
+              "options": [
+                "stylesheet",
+                "icon",
+                "author",
+                "help"
+              ],
+              "answer": 1,
+              "explain": "rel=\"icon\" favicon hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Favicon ka rel value.",
+              "template": "<link rel=\"___\">",
+              "answers": [
+                "icon"
+              ],
+              "distractors": [
+                "favicon",
+                "tab"
+              ],
+              "explain": "rel=\"icon\" hi sahi hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Favicon tag ka order.",
+              "lines": [
+                "<head>",
+                "<link rel=\"icon\" href=\"f.png\">",
+                "</head>"
+              ],
+              "explain": "Head ke andar."
+            },
+            {
+              "type": "type",
+              "prompt": "Stylesheet link ka rel value likho.",
+              "expected": "stylesheet",
+              "accepted": [
+                "stylesheet"
+              ],
+              "explain": "rel=\"stylesheet\" CSS ke liye hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

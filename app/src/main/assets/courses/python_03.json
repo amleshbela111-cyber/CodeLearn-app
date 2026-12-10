@@ -11,10 +11,50 @@
           "concept": "class ek blueprint hai, object us blueprint se bana ek item. __init__ object banate waqt chalta hai aur attributes set karta hai. self us object ko refer karta hai, aur har method ka pehla parameter self hota hai. Attributes self.name se store hote hain.",
           "example": "class Dog:\n    def __init__(self, name):\n        self.name = name\n\n    def bark(self):\n        return f\"{self.name}: bhau!\"\n\nd = Dog(\"Tommy\")\nprint(d.bark())",
           "exercises": [
-            {"type": "choice", "prompt": "Object ke attribute ko kis se refer karte hain?", "options": ["this.name", "self.name", "me.name", "obj.name"], "answer": 1, "explain": "Python mein method ke andar self se object refer hota hai."},
-            {"type": "fill", "prompt": "Constructor ka naam bharo.", "template": "class Cat:\n    def ___(self, name):\n        self.name = name", "answers": ["__init__"], "distractors": ["init", "__new__x"], "explain": "__init__ constructor hai, double underscore ke saath."},
-            {"type": "order", "prompt": "Sahi order lagao: class banao, object banao, method call karo.", "lines": ["class Box:\n    def show(self):\n        return \"box\"", "b = Box()", "print(b.show())"], "explain": "Class pehle, object uske baad, method call aakhir mein."},
-            {"type": "type", "prompt": "Bina dekhe likho: class Car jiska __init__ model le aur self.model mein rakhe.", "expected": "class Car:\n    def __init__(self, model):\n        self.model = model", "accepted": ["class Car:\n    def __init__(self, model):\n        self.model = model"], "explain": "class, __init__, self.attribute."}
+            {
+              "type": "choice",
+              "prompt": "Object ke attribute ko kis se refer karte hain?",
+              "options": [
+                "this.name",
+                "self.name",
+                "me.name",
+                "obj.name"
+              ],
+              "answer": 1,
+              "explain": "Python mein method ke andar self se object refer hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Constructor ka naam bharo.",
+              "template": "class Cat:\n    def ___(self, name):\n        self.name = name",
+              "answers": [
+                "__init__"
+              ],
+              "distractors": [
+                "init",
+                "__new__x"
+              ],
+              "explain": "__init__ constructor hai, double underscore ke saath."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: class banao, object banao, method call karo.",
+              "lines": [
+                "class Box:\n    def show(self):\n        return \"box\"",
+                "b = Box()",
+                "print(b.show())"
+              ],
+              "explain": "Class pehle, object uske baad, method call aakhir mein."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: class Car jiska __init__ model le aur self.model mein rakhe.",
+              "expected": "class Car:\n    def __init__(self, model):\n        self.model = model",
+              "accepted": [
+                "class Car:\n    def __init__(self, model):\n        self.model = model"
+              ],
+              "explain": "class, __init__, self.attribute."
+            }
           ]
         },
         {
@@ -23,10 +63,51 @@
           "concept": "Inheritance mein ek class doosri ki sab cheezein le leti hai: class Child(Parent). Child apne methods override kar sakta hai. super() parent ke method ko call karta hai, jaise parent ka __init__.",
           "example": "class Animal:\n    def __init__(self, name):\n        self.name = name\n    def speak(self):\n        return \"...\"\n\nclass Dog(Animal):\n    def speak(self):\n        return \"Bhau\"\n\nprint(Dog(\"Tommy\").speak())",
           "exercises": [
-            {"type": "choice", "prompt": "Child class banane ka syntax?", "options": ["class Child < Parent", "class Child(Parent)", "class Child extends Parent", "inherit Parent"], "answer": 1, "explain": "Python mein parent brackets mein likhte hain."},
-            {"type": "fill", "prompt": "Parent ke __init__ ko call karo.", "template": "class Dog(Animal):\n    def __init__(self, name):\n        ___().__init__(name)", "answers": ["super"], "distractors": ["parent", "base"], "explain": "super() parent class ko refer karta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: parent class, phir child class, phir object.", "lines": ["class A:\n    pass", "class B(A):\n    pass", "obj = B()"], "explain": "Parent pehle define hona chahiye."},
-            {"type": "type", "prompt": "Bina dekhe likho: class Cat jo Animal se inherit kare.", "expected": "class Cat(Animal):\n    pass", "accepted": ["class Cat(Animal):\n    pass", "class Cat(Animal): pass"], "explain": "class Child(Parent):"}
+            {
+              "type": "choice",
+              "prompt": "Child class banane ka syntax?",
+              "options": [
+                "class Child < Parent",
+                "class Child(Parent)",
+                "class Child extends Parent",
+                "inherit Parent"
+              ],
+              "answer": 1,
+              "explain": "Python mein parent brackets mein likhte hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent ke __init__ ko call karo.",
+              "template": "class Dog(Animal):\n    def __init__(self, name):\n        ___().__init__(name)",
+              "answers": [
+                "super"
+              ],
+              "distractors": [
+                "parent",
+                "base"
+              ],
+              "explain": "super() parent class ko refer karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: parent class, phir child class, phir object.",
+              "lines": [
+                "class A:\n    pass",
+                "class B(A):\n    pass",
+                "obj = B()"
+              ],
+              "explain": "Parent pehle define hona chahiye."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: class Cat jo Animal se inherit kare.",
+              "expected": "class Cat(Animal):\n    pass",
+              "accepted": [
+                "class Cat(Animal):\n    pass",
+                "class Cat(Animal): pass"
+              ],
+              "explain": "class Child(Parent):"
+            }
           ]
         },
         {
@@ -35,10 +116,50 @@
           "concept": "__str__ se print(obj) ka output set hota hai, __len__ se len(obj) kaam karta hai. @property se method ko attribute ki tarah use karte hain, bina () ke. Ye encapsulation mein madad karta hai.",
           "example": "class Book:\n    def __init__(self, pages):\n        self._pages = pages\n\n    @property\n    def pages(self):\n        return self._pages\n\n    def __str__(self):\n        return f\"Book({self._pages})\"\n\nb = Book(200)\nprint(b.pages)\nprint(b)",
           "exercises": [
-            {"type": "choice", "prompt": "print(obj) ka text kaun set karta hai?", "options": ["__repr__", "__str__", "__print__", "__text__"], "answer": 1, "explain": "__str__ user-friendly text deta hai."},
-            {"type": "fill", "prompt": "Method ko attribute ki tarah banane wala decorator.", "template": "___\ndef total(self):\n    return 5", "answers": ["@property"], "distractors": ["@method", "@attr"], "explain": "@property ke baad obj.total bina () ke chalega."},
-            {"type": "order", "prompt": "Sahi order lagao: @property method, phir object banao, phir attribute print.", "lines": ["class C:\n    @property\n    def v(self):\n        return 3", "c = C()", "print(c.v)"], "explain": "Class pehle, object, phir use."},
-            {"type": "type", "prompt": "Bina dekhe likho: __len__ method jo 4 return kare.", "expected": "def __len__(self):\n    return 4", "accepted": ["def __len__(self):\n    return 4"], "explain": "def __len__(self): return 4"}
+            {
+              "type": "choice",
+              "prompt": "print(obj) ka text kaun set karta hai?",
+              "options": [
+                "__repr__",
+                "__str__",
+                "__print__",
+                "__text__"
+              ],
+              "answer": 1,
+              "explain": "__str__ user-friendly text deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Method ko attribute ki tarah banane wala decorator.",
+              "template": "___\ndef total(self):\n    return 5",
+              "answers": [
+                "@property"
+              ],
+              "distractors": [
+                "@method",
+                "@attr"
+              ],
+              "explain": "@property ke baad obj.total bina () ke chalega."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: @property method, phir object banao, phir attribute print.",
+              "lines": [
+                "class C:\n    @property\n    def v(self):\n        return 3",
+                "c = C()",
+                "print(c.v)"
+              ],
+              "explain": "Class pehle, object, phir use."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: __len__ method jo 4 return kare.",
+              "expected": "def __len__(self):\n    return 4",
+              "accepted": [
+                "def __len__(self):\n    return 4"
+              ],
+              "explain": "def __len__(self): return 4"
+            }
           ]
         }
       ]
@@ -53,10 +174,50 @@
           "concept": "Galti se program crash na ho, isliye risky code try mein likhte hain. except galti pakadta hai. finally hamesha chalta hai, error ho ya na ho. raise se apni galti bhejte hain. Specific error pakadna behtar hai (ValueError), sab ko Exception se nahi.",
           "example": "try:\n    n = int(\"abc\")\nexcept ValueError:\n    print(\"Number nahi hai\")\nfinally:\n    print(\"Done\")",
           "exercises": [
-            {"type": "choice", "prompt": "Galti chahe ho ya na ho, hamesha kaun sa block chalta hai?", "options": ["except", "else", "finally", "raise"], "answer": 2, "explain": "finally hamesha chalta hai."},
-            {"type": "fill", "prompt": "Galat text ko number banane par aane wali error.", "template": "try:\n    int(\"x\")\nexcept ___:\n    print(\"Error\")", "answers": ["ValueError"], "distractors": ["TypeError2", "Error"], "explain": "int(\"x\") ValueError deta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: try, except, finally.", "lines": ["try:\n    x = 1 / 0", "except ZeroDivisionError:\n    print(\"zero\")", "finally:\n    print(\"end\")"], "explain": "Pehle try, error par except, aakhir mein finally."},
-            {"type": "type", "prompt": "Bina dekhe likho: raise ValueError(\"galat\") ek line mein.", "expected": "raise ValueError(\"galat\")", "accepted": ["raise ValueError('galat')"], "explain": "raise ErrorType(\"message\")"}
+            {
+              "type": "choice",
+              "prompt": "Galti chahe ho ya na ho, hamesha kaun sa block chalta hai?",
+              "options": [
+                "except",
+                "else",
+                "finally",
+                "raise"
+              ],
+              "answer": 2,
+              "explain": "finally hamesha chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Galat text ko number banane par aane wali error.",
+              "template": "try:\n    int(\"x\")\nexcept ___:\n    print(\"Error\")",
+              "answers": [
+                "ValueError"
+              ],
+              "distractors": [
+                "TypeError",
+                "Error"
+              ],
+              "explain": "int(\"x\") ValueError deta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: try, except, finally.",
+              "lines": [
+                "try:\n    x = 1 / 0",
+                "except ZeroDivisionError:\n    print(\"zero\")",
+                "finally:\n    print(\"end\")"
+              ],
+              "explain": "Pehle try, error par except, aakhir mein finally."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: raise ValueError(\"galat\") ek line mein.",
+              "expected": "raise ValueError(\"galat\")",
+              "accepted": [
+                "raise ValueError('galat')"
+              ],
+              "explain": "raise ErrorType(\"message\")"
+            }
           ]
         },
         {
@@ -65,10 +226,54 @@
           "concept": "generator yield se ek-ek value deta hai, sab ek saath memory mein nahi banata. yield wala function generator banata hai. Comprehension [x*x for x in range(3)] ek line mein list banata hai, aur condition if se jud sakti hai.",
           "example": "def count_up(n):\n    for i in range(n):\n        yield i\n\nfor v in count_up(3):\n    print(v)\n\nsq = [x * x for x in range(5) if x % 2 == 0]",
           "exercises": [
-            {"type": "choice", "prompt": "Generator banane wala keyword?", "options": ["return", "yield", "gen", "next"], "answer": 1, "explain": "yield ek value deta hai aur function ko pause karta hai."},
-            {"type": "fill", "prompt": "Ek line mein 1 se 5 tak ke squares ki list.", "template": "[x * x ___ x in range(1, 6)]", "answers": ["for"], "distractors": ["in", "while"], "explain": "[expr for x in iterable]."},
-            {"type": "order", "prompt": "Sahi order lagao: generator function, phir loop se values lo.", "lines": ["def g():\n    yield 1\n    yield 2", "for v in g():\n    print(v)"], "explain": "Function pehle, use uske baad."},
-            {"type": "type", "prompt": "Bina dekhe likho: list comprehension jo 0 se 4 tak har number ka double de.", "expected": "[x * 2 for x in range(5)]", "accepted": ["[x * 2 for x in range(5)]", "[x*2 for x in range(5)]"], "explain": "[expr for x in range(n)]"}
+            {
+              "type": "choice",
+              "prompt": "Generator banane wala keyword?",
+              "options": [
+                "return",
+                "yield",
+                "gen",
+                "next"
+              ],
+              "answer": 1,
+              "explain": "yield ek value deta hai aur function ko pause karta hai.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek line mein 1 se 5 tak ke squares ki list.",
+              "template": "[x * x ___ x in range(1, 6)]",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "in",
+                "while"
+              ],
+              "explain": "[expr for x in iterable].",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: generator function, phir loop se values lo.",
+              "lines": [
+                "def g():\n    yield 1\n    yield 2",
+                "for v in g():\n    print(v)"
+              ],
+              "explain": "Function pehle, use uske baad.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: list comprehension jo 0 se 4 tak har number ka double de.",
+              "expected": "[x * 2 for x in range(5)]",
+              "accepted": [
+                "[x * 2 for x in range(5)]",
+                "[x*2 for x in range(5)]"
+              ],
+              "explain": "[expr for x in range(n)]",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            }
           ]
         },
         {
@@ -77,10 +282,56 @@
           "concept": "decorator @ se function ko naye behaviour ke saath wrap karta hai. open(\"file.txt\") file kholta hai, with statement file apne aap band karta hai. 'r' read, 'w' write (purana hata deta), 'a' append mode hai.",
           "example": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"Hello\\n\")\n\nwith open(\"notes.txt\") as f:\n    print(f.read())",
           "exercises": [
-            {"type": "choice", "prompt": "File ko purana content hataye bina end mein likhne ka mode?", "options": ["'r'", "'w'", "'a'", "'x'"], "answer": 2, "explain": "'a' append karta hai, file ko khaali nahi karta."},
-            {"type": "fill", "prompt": "File apne aap band karne wala statement.", "template": "___ open(\"a.txt\") as f:\n    data = f.read()", "answers": ["with"], "distractors": ["using", "open2"], "explain": "with file ko safely band karta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: decorator define, function par lagao, call karo.", "lines": ["def log(fn):\n    def wrap():\n        print(\"start\")\n        return fn()\n    return wrap", "@log\ndef hi():\n    print(\"hi\")", "hi()"], "explain": "Decorator pehle define hota hai, phir use hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: file \"data.txt\" ko read mode mein with se kholo as f.", "expected": "with open(\"data.txt\") as f:", "accepted": ["with open(\"data.txt\") as f:", "with open('data.txt') as f:", "with open(\"data.txt\", \"r\") as f:"], "explain": "with open(\"name\") as f:"}
+            {
+              "type": "choice",
+              "prompt": "File ko purana content hataye bina end mein likhne ka mode?",
+              "options": [
+                "'r'",
+                "'w'",
+                "'a'",
+                "'x'"
+              ],
+              "answer": 2,
+              "explain": "'a' append karta hai, file ko khaali nahi karta.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "File apne aap band karne wala statement.",
+              "template": "___ open(\"a.txt\") as f:\n    data = f.read()",
+              "answers": [
+                "with"
+              ],
+              "distractors": [
+                "using",
+                "open"
+              ],
+              "explain": "with file ko safely band karta hai.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: decorator define, function par lagao, call karo.",
+              "lines": [
+                "def log(fn):\n    def wrap():\n        print(\"start\")\n        return fn()\n    return wrap",
+                "@log\ndef hi():\n    print(\"hi\")",
+                "hi()"
+              ],
+              "explain": "Decorator pehle define hota hai, phir use hota hai.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: file \"data.txt\" ko read mode mein with se kholo as f.",
+              "expected": "with open(\"data.txt\") as f:",
+              "accepted": [
+                "with open(\"data.txt\") as f:",
+                "with open('data.txt') as f:",
+                "with open(\"data.txt\", \"r\") as f:"
+              ],
+              "explain": "with open(\"name\") as f:",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            }
           ]
         }
       ]

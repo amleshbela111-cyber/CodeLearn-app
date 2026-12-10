@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Border, Outline, Margin, Padding",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "bd-1",
+          "title": "border-style values: hidden, none, groove, ridge, inset, outset",
+          "concept": "border ke saare style.",
+          "example": "div { border-style: groove; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Border na dikhe par jagah le?",
+              "options": [
+                "hidden",
+                "none",
+                "invisible",
+                "blank"
+              ],
+              "answer": 0,
+              "explain": "hidden (conflict resolution ke liye)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ubhra hua 3D style.",
+              "template": "div { border-style: ___; }",
+              "answers": [
+                "ridge"
+              ],
+              "distractors": [
+                "raised",
+                "bump"
+              ],
+              "explain": "ridge."
+            }
+          ]
+        },
+        {
+          "id": "bd-2",
+          "title": "border-width keywords: thin, medium, thick",
+          "concept": "keyword widths.",
+          "example": "div { border-width: thick; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse patla keyword?",
+              "options": [
+                "thin",
+                "small",
+                "fine",
+                "min"
+              ],
+              "answer": 0,
+              "explain": "thin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default border width.",
+              "template": "div { border-width: ___; }",
+              "answers": [
+                "medium"
+              ],
+              "distractors": [
+                "normal",
+                "default"
+              ],
+              "explain": "medium."
+            }
+          ]
+        },
+        {
+          "id": "bd-3",
+          "title": "border-image-slice, width, outset, repeat",
+          "concept": "image se border.",
+          "example": "div { border-image: url(b.png) 30 round; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image border tile karna?",
+              "options": [
+                "round",
+                "repeat",
+                "fill",
+                "tile"
+              ],
+              "answer": 0,
+              "explain": "round (ya repeat)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Border image slice property.",
+              "template": "div { ___: 30; }",
+              "answers": [
+                "border-image-slice"
+              ],
+              "distractors": [
+                "border-slice",
+                "slice"
+              ],
+              "explain": "border-image-slice."
+            }
+          ]
+        },
+        {
+          "id": "bd-4",
+          "title": "border-inline aur border-block logical",
+          "concept": "direction ke hisaab se border.",
+          "example": "div { border-inline: 2px solid; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Start aur end border (inline)?",
+              "options": [
+                "border-inline",
+                "border-x",
+                "border-side",
+                "border-h"
+              ],
+              "answer": 0,
+              "explain": "border-inline."
+            },
+            {
+              "type": "fill",
+              "prompt": "Block start border.",
+              "template": "div { border-block-start: ___; }",
+              "answers": [
+                "2px solid"
+              ],
+              "distractors": [
+                "2px2",
+                "solid"
+              ],
+              "explain": "2px solid (value)."
+            }
+          ]
+        },
+        {
+          "id": "bd-5",
+          "title": "outline-style values aur outline vs border",
+          "concept": "outline layout mein jagah nahi leta.",
+          "example": "button { outline-style: auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Outline ne layout badla?",
+              "options": [
+                "nahi, outline jagah nahi leta",
+                "haan",
+                "sirf width",
+                "sirf height"
+              ],
+              "answer": 0,
+              "explain": "outline layout nahi badalta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser ka default focus style.",
+              "template": "button { outline-style: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "default",
+                "focus"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "bd-6",
+          "title": "margin: auto, negative margin, margin-inline",
+          "concept": "center aur overlap.",
+          "example": "div { margin: -10px auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Negative margin kya karta?",
+              "options": [
+                "element ko upar/aage khinchta",
+                "width badhata",
+                "padding deta",
+                "border deta"
+              ],
+              "answer": 0,
+              "explain": "overlap karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dono taraf auto margin.",
+              "template": "div { margin-inline: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "center",
+                "0 auto2"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "bd-7",
+          "title": "padding-inline aur padding-block",
+          "concept": "logical padding.",
+          "example": "div { padding-inline: 16px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Left-right padding ek saath?",
+              "options": [
+                "padding-inline",
+                "padding-x",
+                "padding-h",
+                "padding-side"
+              ],
+              "answer": 0,
+              "explain": "padding-inline."
+            },
+            {
+              "type": "fill",
+              "prompt": "Top-bottom padding.",
+              "template": "div { padding-block: ___; }",
+              "answers": [
+                "8px"
+              ],
+              "distractors": [
+                "top",
+                "bottom"
+              ],
+              "explain": "value (8px ya koi aur)."
+            }
+          ]
+        },
+        {
+          "id": "bd-8",
+          "title": "margin-trim aur box-decoration-break",
+          "concept": "box ke break par.",
+          "example": "span { box-decoration-break: clone; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har line par border/padding copy?",
+              "options": [
+                "clone",
+                "copy",
+                "repeat",
+                "slice"
+              ],
+              "answer": 0,
+              "explain": "clone."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default slice behavior.",
+              "template": "span { box-decoration-break: ___; }",
+              "answers": [
+                "slice"
+              ],
+              "distractors": [
+                "cut",
+                "split"
+              ],
+              "explain": "slice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

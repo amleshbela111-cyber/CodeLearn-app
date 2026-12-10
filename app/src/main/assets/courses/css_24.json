@@ -1,0 +1,243 @@
+{
+  "units": [
+    {
+      "title": "CSS Background aur Border Values",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "bb-1",
+          "title": "background-repeat: repeat, no-repeat, repeat-x, repeat-y, space, round",
+          "concept": "image kaise repeat ho.",
+          "example": "div { background-repeat: no-repeat; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ek hi baar?",
+              "options": [
+                "no-repeat",
+                "once",
+                "single",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "no-repeat."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf horizontal repeat.",
+              "template": "div { background-repeat: ___; }",
+              "answers": [
+                "repeat-x"
+              ],
+              "distractors": [
+                "horizontal",
+                "x2"
+              ],
+              "explain": "repeat-x."
+            }
+          ]
+        },
+        {
+          "id": "bb-2",
+          "title": "background-size: cover, contain, auto",
+          "concept": "image box ko kaise bhare.",
+          "example": "div { background-size: cover; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Poora box bhare, crop ho sakta hai?",
+              "options": [
+                "cover",
+                "contain",
+                "stretch",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "cover."
+            },
+            {
+              "type": "fill",
+              "prompt": "Poori image dikhe, khali jagah ho sakti.",
+              "template": "div { background-size: ___; }",
+              "answers": [
+                "contain"
+              ],
+              "distractors": [
+                "fit",
+                "all"
+              ],
+              "explain": "contain."
+            }
+          ]
+        },
+        {
+          "id": "bb-3",
+          "title": "background-position aur background-attachment",
+          "concept": "image ki jagah; fixed scroll ke saath nahi chalti.",
+          "example": "div { background-attachment: fixed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll ke saath na chalne wali value?",
+              "options": [
+                "fixed",
+                "static",
+                "sticky",
+                "locked"
+              ],
+              "answer": 0,
+              "explain": "fixed.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ko center mein rakhna.",
+              "template": "div { background-position: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "bb-4",
+          "title": "border-style: solid, dashed, dotted, double, groove, ridge, inset, outset",
+          "concept": "border ka style.",
+          "example": "div { border-style: dashed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do lines wala border?",
+              "options": [
+                "double",
+                "triple",
+                "line",
+                "dual"
+              ],
+              "answer": 0,
+              "explain": "double."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dotted border.",
+              "template": "div { border-style: ___; }",
+              "answers": [
+                "dotted"
+              ],
+              "distractors": [
+                "dots",
+                "point"
+              ],
+              "explain": "dotted."
+            }
+          ]
+        },
+        {
+          "id": "bb-5",
+          "title": "border-radius: alag corners aur percent",
+          "concept": "ek ya alag-alag corner gol karna.",
+          "example": "div { border-radius: 10px 0 10px 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Circle banane ka common value?",
+              "options": [
+                "50%",
+                "100px2",
+                "circle",
+                "round"
+              ],
+              "answer": 0,
+              "explain": "50% (square par)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Top-left corner ka property.",
+              "template": "div { ___: 8px; }",
+              "answers": [
+                "border-top-left-radius"
+              ],
+              "distractors": [
+                "corner",
+                "top-left"
+              ],
+              "explain": "border-top-left-radius."
+            }
+          ]
+        },
+        {
+          "id": "bb-6",
+          "title": "outline aur outline-offset",
+          "concept": "focus ke liye outline, border ke bahar.",
+          "example": "button:focus { outline: 2px solid blue; outline-offset: 3px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Outline border ke bahar kitni jagah?",
+              "options": [
+                "outline-offset",
+                "outline-gap",
+                "margin",
+                "padding"
+              ],
+              "answer": 0,
+              "explain": "outline-offset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Outline ka color property.",
+              "template": "div { outline-___: red; }",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "fill"
+              ],
+              "explain": "outline-color."
+            }
+          ]
+        },
+        {
+          "id": "bb-7",
+          "title": "background: linear-gradient aur multiple backgrounds",
+          "concept": "ek se zyada background layers.",
+          "example": "div { background: url(a.png) no-repeat, #fff; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multiple backgrounds kaise alag hote?",
+              "options": [
+                "comma se",
+                "space se",
+                "slash se",
+                "pipe se"
+              ],
+              "answer": 0,
+              "explain": "comma (,) se."
+            },
+            {
+              "type": "fill",
+              "prompt": "Background image shorthand property.",
+              "template": "div { ___: url(x.png); }",
+              "answers": [
+                "background-image"
+              ],
+              "distractors": [
+                "image",
+                "bg-img"
+              ],
+              "explain": "background-image."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ sealed class Exercise {
     abstract val id: String
     abstract val prompt: String
     abstract val explain: String
+    abstract val hint: String
 
     /** Sahi option chuno. */
     data class Choice(
@@ -18,7 +19,8 @@ sealed class Exercise {
         override val prompt: String,
         val options: List<String>,
         val answer: Int,
-        override val explain: String
+        override val explain: String,
+        override val hint: String = ""
     ) : Exercise()
 
     /** Blank bharo. parts = template ko "___" par todkar bani list. */
@@ -28,7 +30,8 @@ sealed class Exercise {
         val parts: List<String>,
         val answers: List<String>,
         val distractors: List<String>,
-        override val explain: String
+        override val explain: String,
+        override val hint: String = ""
     ) : Exercise()
 
     /** Lines ko sahi order mein lagao. */
@@ -36,7 +39,8 @@ sealed class Exercise {
         override val id: String,
         override val prompt: String,
         val lines: List<String>,
-        override val explain: String
+        override val explain: String,
+        override val hint: String = ""
     ) : Exercise()
 
     /** Bina example dekhe khud likho (recall). */
@@ -45,7 +49,8 @@ sealed class Exercise {
         override val prompt: String,
         val expected: String,
         val accepted: List<String>,
-        override val explain: String
+        override val explain: String,
+        override val hint: String = ""
     ) : Exercise()
 }
 
@@ -125,17 +130,17 @@ object Content {
             val eid = "$id-$i"
             when (e.getString("type")) {
                 "choice" -> Exercise.Choice(eid, e.getString("prompt"), strings(e.getJSONArray("options")),
-                    e.getInt("answer"), e.getString("explain"))
+                    e.getInt("answer"), e.getString("explain"), e.optString("hint", ""))
                 "fill" -> {
                     val template = e.getString("template")
                     Exercise.Fill(eid, e.getString("prompt"), template.split("___"),
                         strings(e.getJSONArray("answers")), strings(e.getJSONArray("distractors")),
-                        e.getString("explain"))
+                        e.getString("explain"), e.optString("hint", ""))
                 }
                 "order" -> Exercise.Order(eid, e.getString("prompt"), strings(e.getJSONArray("lines")),
-                    e.getString("explain"))
+                    e.getString("explain"), e.optString("hint", ""))
                 else -> Exercise.Type(eid, e.getString("prompt"), e.getString("expected"),
-                    strings(e.getJSONArray("accepted")), e.getString("explain"))
+                    strings(e.getJSONArray("accepted")), e.getString("explain"), e.optString("hint", ""))
             }
         }
         return Lesson(id, o.getString("title"), o.getString("concept"), o.getString("example"), list)

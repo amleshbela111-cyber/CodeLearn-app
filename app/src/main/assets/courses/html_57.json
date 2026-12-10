@@ -1,0 +1,901 @@
+{
+  "units": [
+    {
+      "title": "HTML Semantic aur Special Tags: Har Tag Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "htag2-1",
+          "title": "tag: <main>",
+          "concept": "Page ka main content.",
+          "example": "<main><p>x</p></main>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ka main content tag?",
+              "options": [
+                "main",
+                "body2",
+                "content2",
+                "center2"
+              ],
+              "answer": 0,
+              "explain": "main."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><p>x</p></main>",
+              "answers": [
+                "main"
+              ],
+              "distractors": [
+                "body2",
+                "center2"
+              ],
+              "explain": "main."
+            }
+          ]
+        },
+        {
+          "id": "htag2-2",
+          "title": "tag: <article>",
+          "concept": "Independent content block.",
+          "example": "<article>News</article>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khud se complete content?",
+              "options": [
+                "article",
+                "post2",
+                "block2",
+                "story2"
+              ],
+              "answer": 0,
+              "explain": "article."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>News</article>",
+              "answers": [
+                "article"
+              ],
+              "distractors": [
+                "post2",
+                "story2"
+              ],
+              "explain": "article."
+            }
+          ]
+        },
+        {
+          "id": "htag2-3",
+          "title": "tag: <section>",
+          "concept": "Thematic group.",
+          "example": "<section>Intro</section>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Thematic group tag?",
+              "options": [
+                "section",
+                "group2",
+                "div2",
+                "part2"
+              ],
+              "answer": 0,
+              "explain": "section."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Intro</section>",
+              "answers": [
+                "section"
+              ],
+              "distractors": [
+                "group2",
+                "part2"
+              ],
+              "explain": "section."
+            }
+          ]
+        },
+        {
+          "id": "htag2-4",
+          "title": "tag: <aside>",
+          "concept": "Side content.",
+          "example": "<aside>Tip</aside>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Side note tag?",
+              "options": [
+                "aside",
+                "side2",
+                "sidebar2",
+                "extra2"
+              ],
+              "answer": 0,
+              "explain": "aside."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Tip</aside>",
+              "answers": [
+                "aside"
+              ],
+              "distractors": [
+                "side2",
+                "extra2"
+              ],
+              "explain": "aside."
+            }
+          ]
+        },
+        {
+          "id": "htag2-5",
+          "title": "tag: <header>",
+          "concept": "Section ka header.",
+          "example": "<header>Top</header>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Header tag?",
+              "options": [
+                "header",
+                "top2",
+                "head2",
+                "title2"
+              ],
+              "answer": 0,
+              "explain": "header."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Top</header>",
+              "answers": [
+                "header"
+              ],
+              "distractors": [
+                "top2",
+                "head2"
+              ],
+              "explain": "header."
+            }
+          ]
+        },
+        {
+          "id": "htag2-6",
+          "title": "tag: <footer>",
+          "concept": "Section ka footer.",
+          "example": "<footer>Bottom</footer>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Footer tag?",
+              "options": [
+                "footer",
+                "bottom2",
+                "end2",
+                "foot2"
+              ],
+              "answer": 0,
+              "explain": "footer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Bottom</footer>",
+              "answers": [
+                "footer"
+              ],
+              "distractors": [
+                "bottom2",
+                "end2"
+              ],
+              "explain": "footer."
+            }
+          ]
+        },
+        {
+          "id": "htag2-7",
+          "title": "tag: <nav>",
+          "concept": "Navigation links.",
+          "example": "<nav><a href=\"#\">x</a></nav>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Navigation tag?",
+              "options": [
+                "nav",
+                "menu2",
+                "links2",
+                "bar2"
+              ],
+              "answer": 0,
+              "explain": "nav."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><a href=\"#\">x</a></nav>",
+              "answers": [
+                "nav"
+              ],
+              "distractors": [
+                "menu2",
+                "links2"
+              ],
+              "explain": "nav."
+            }
+          ]
+        },
+        {
+          "id": "htag2-8",
+          "title": "tag: <figure>",
+          "concept": "Image ya diagram ka group.",
+          "example": "<figure><img src=\"a.png\"></figure>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Media ka group tag?",
+              "options": [
+                "figure",
+                "fig2",
+                "picture2",
+                "group2"
+              ],
+              "answer": 0,
+              "explain": "figure."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><img src=\"a.png\"></figure>",
+              "answers": [
+                "figure"
+              ],
+              "distractors": [
+                "fig2",
+                "group2"
+              ],
+              "explain": "figure."
+            }
+          ]
+        },
+        {
+          "id": "htag2-9",
+          "title": "tag: <figcaption>",
+          "concept": "Figure ka caption.",
+          "example": "<figcaption>Photo</figcaption>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Figure ka caption tag?",
+              "options": [
+                "figcaption",
+                "caption2",
+                "label2",
+                "desc2"
+              ],
+              "answer": 0,
+              "explain": "figcaption."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Photo</figcaption>",
+              "answers": [
+                "figcaption"
+              ],
+              "distractors": [
+                "caption2",
+                "desc2"
+              ],
+              "explain": "figcaption."
+            }
+          ]
+        },
+        {
+          "id": "htag2-10",
+          "title": "tag: <time>",
+          "concept": "Date ya time.",
+          "example": "<time datetime=\"2026-12-10\">Today</time>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Date/time tag?",
+              "options": [
+                "time",
+                "date2",
+                "clock2",
+                "when2"
+              ],
+              "answer": 0,
+              "explain": "time."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ datetime=\"2026-12-10\">Today</time>",
+              "answers": [
+                "time"
+              ],
+              "distractors": [
+                "date2",
+                "clock2"
+              ],
+              "explain": "time."
+            }
+          ]
+        },
+        {
+          "id": "htag2-11",
+          "title": "tag: <mark>",
+          "concept": "Highlighted text.",
+          "example": "<mark>Important</mark>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Highlight tag?",
+              "options": [
+                "mark",
+                "hl2",
+                "highlight2",
+                "light2"
+              ],
+              "answer": 0,
+              "explain": "mark."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Important</mark>",
+              "answers": [
+                "mark"
+              ],
+              "distractors": [
+                "hl2",
+                "light2"
+              ],
+              "explain": "mark."
+            }
+          ]
+        },
+        {
+          "id": "htag2-12",
+          "title": "tag: <details>",
+          "concept": "Expand/collapse.",
+          "example": "<details><summary>More</summary></details>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Collapsible tag?",
+              "options": [
+                "details",
+                "collapse2",
+                "expand2",
+                "fold2"
+              ],
+              "answer": 0,
+              "explain": "details."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><summary>More</summary></details>",
+              "answers": [
+                "details"
+              ],
+              "distractors": [
+                "collapse2",
+                "fold2"
+              ],
+              "explain": "details."
+            }
+          ]
+        },
+        {
+          "id": "htag2-13",
+          "title": "tag: <summary>",
+          "concept": "Details ka heading.",
+          "example": "<summary>Click</summary>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Details ka title tag?",
+              "options": [
+                "summary",
+                "title2",
+                "head2",
+                "label2"
+              ],
+              "answer": 0,
+              "explain": "summary."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Click</summary>",
+              "answers": [
+                "summary"
+              ],
+              "distractors": [
+                "title2",
+                "head2"
+              ],
+              "explain": "summary."
+            }
+          ]
+        },
+        {
+          "id": "htag2-14",
+          "title": "tag: <progress>",
+          "concept": "Progress bar.",
+          "example": "<progress value=\"70\" max=\"100\"></progress>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Progress bar tag?",
+              "options": [
+                "progress",
+                "bar2",
+                "load2",
+                "meter2"
+              ],
+              "answer": 0,
+              "explain": "progress."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ value=\"70\" max=\"100\"></progress>",
+              "answers": [
+                "progress"
+              ],
+              "distractors": [
+                "bar2",
+                "load2"
+              ],
+              "explain": "progress."
+            }
+          ]
+        },
+        {
+          "id": "htag2-15",
+          "title": "tag: <meter>",
+          "concept": "Fixed range value.",
+          "example": "<meter value=\"6\" max=\"10\"></meter>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Range value tag?",
+              "options": [
+                "meter",
+                "gauge2",
+                "scale2",
+                "range2"
+              ],
+              "answer": 0,
+              "explain": "meter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ value=\"6\" max=\"10\"></meter>",
+              "answers": [
+                "meter"
+              ],
+              "distractors": [
+                "gauge2",
+                "scale2"
+              ],
+              "explain": "meter."
+            }
+          ]
+        },
+        {
+          "id": "htag2-16",
+          "title": "tag: <datalist>",
+          "concept": "Input ke liye suggestions.",
+          "example": "<datalist id=\"c\"><option>x</option></datalist>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Suggestions list tag?",
+              "options": [
+                "datalist",
+                "list2",
+                "options2",
+                "hints2"
+              ],
+              "answer": 0,
+              "explain": "datalist."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ id=\"c\"><option>x</option></datalist>",
+              "answers": [
+                "datalist"
+              ],
+              "distractors": [
+                "list2",
+                "hints2"
+              ],
+              "explain": "datalist."
+            }
+          ]
+        },
+        {
+          "id": "htag2-17",
+          "title": "tag: <output>",
+          "concept": "Calculation ka result.",
+          "example": "<output>42</output>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Result dikhane wala tag?",
+              "options": [
+                "output",
+                "result2",
+                "out2",
+                "sum2"
+              ],
+              "answer": 0,
+              "explain": "output."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>42</output>",
+              "answers": [
+                "output"
+              ],
+              "distractors": [
+                "result2",
+                "out2"
+              ],
+              "explain": "output."
+            }
+          ]
+        },
+        {
+          "id": "htag2-18",
+          "title": "tag: <template>",
+          "concept": "Hidden template.",
+          "example": "<template><p>x</p></template>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhupa hua template tag?",
+              "options": [
+                "template",
+                "tpl2",
+                "hidden2",
+                "clone2"
+              ],
+              "answer": 0,
+              "explain": "template."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><p>x</p></template>",
+              "answers": [
+                "template"
+              ],
+              "distractors": [
+                "tpl2",
+                "clone2"
+              ],
+              "explain": "template."
+            }
+          ]
+        },
+        {
+          "id": "htag2-19",
+          "title": "tag: <slot>",
+          "concept": "Web component ka slot.",
+          "example": "<slot name=\"title\"></slot>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Web component mein content slot?",
+              "options": [
+                "slot",
+                "place2",
+                "hole2",
+                "spot2"
+              ],
+              "answer": 0,
+              "explain": "slot."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ name=\"title\"></slot>",
+              "answers": [
+                "slot"
+              ],
+              "distractors": [
+                "place2",
+                "hole2"
+              ],
+              "explain": "slot."
+            }
+          ]
+        },
+        {
+          "id": "htag2-20",
+          "title": "tag: <canvas>",
+          "concept": "Drawing area.",
+          "example": "<canvas id=\"c\"></canvas>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Drawing surface tag?",
+              "options": [
+                "canvas",
+                "paint2",
+                "draw2",
+                "board2"
+              ],
+              "answer": 0,
+              "explain": "canvas."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ id=\"c\"></canvas>",
+              "answers": [
+                "canvas"
+              ],
+              "distractors": [
+                "paint2",
+                "draw2"
+              ],
+              "explain": "canvas."
+            }
+          ]
+        },
+        {
+          "id": "htag2-21",
+          "title": "tag: <svg>",
+          "concept": "Vector graphics.",
+          "example": "<svg width=\"50\"></svg>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vector graphics tag?",
+              "options": [
+                "svg",
+                "vector2",
+                "shape2",
+                "vec2"
+              ],
+              "answer": 0,
+              "explain": "svg."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ width=\"50\"></svg>",
+              "answers": [
+                "svg"
+              ],
+              "distractors": [
+                "vector2",
+                "shape2"
+              ],
+              "explain": "svg."
+            }
+          ]
+        },
+        {
+          "id": "htag2-22",
+          "title": "tag: <dialog>",
+          "concept": "Popup box.",
+          "example": "<dialog open>Hi</dialog>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Popup dialog tag?",
+              "options": [
+                "dialog",
+                "popup2",
+                "modal2",
+                "box2"
+              ],
+              "answer": 0,
+              "explain": "dialog."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ open>Hi</dialog>",
+              "answers": [
+                "dialog"
+              ],
+              "distractors": [
+                "popup2",
+                "modal2"
+              ],
+              "explain": "dialog."
+            }
+          ]
+        },
+        {
+          "id": "htag2-23",
+          "title": "tag: <picture>",
+          "concept": "Alag screen ke liye image.",
+          "example": "<picture><source srcset=\"a.webp\"><img src=\"a.jpg\"></picture>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Responsive image wrapper tag?",
+              "options": [
+                "picture",
+                "image2",
+                "responsive2",
+                "img2"
+              ],
+              "answer": 0,
+              "explain": "picture."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___><source srcset=\"a.webp\"><img src=\"a.jpg\"></picture>",
+              "answers": [
+                "picture"
+              ],
+              "distractors": [
+                "image2",
+                "img2"
+              ],
+              "explain": "picture."
+            }
+          ]
+        },
+        {
+          "id": "htag2-24",
+          "title": "tag: <bdi>",
+          "concept": "Bidirectional text.",
+          "example": "<bdi>Ravi</bdi>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Alag direction ka text tag?",
+              "options": [
+                "bdi",
+                "bidi2",
+                "rtl2",
+                "dir2"
+              ],
+              "answer": 0,
+              "explain": "bdi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Ravi</bdi>",
+              "answers": [
+                "bdi"
+              ],
+              "distractors": [
+                "bidi2",
+                "rtl2"
+              ],
+              "explain": "bdi."
+            }
+          ]
+        },
+        {
+          "id": "htag2-25",
+          "title": "tag: <wbr>",
+          "concept": "Line break ka mauka.",
+          "example": "Super<wbr>cali",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Optional line break tag?",
+              "options": [
+                "wbr",
+                "br2",
+                "break2",
+                "nobr2"
+              ],
+              "answer": 0,
+              "explain": "wbr."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Super<___>cali",
+              "answers": [
+                "wbr"
+              ],
+              "distractors": [
+                "br2",
+                "nobr2"
+              ],
+              "explain": "wbr."
+            }
+          ]
+        },
+        {
+          "id": "htag2-26",
+          "title": "tag: <hr>",
+          "concept": "Thematic break.",
+          "example": "<hr>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Horizontal line tag?",
+              "options": [
+                "hr",
+                "line2",
+                "divider2",
+                "sep2"
+              ],
+              "answer": 0,
+              "explain": "hr."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>",
+              "answers": [
+                "hr"
+              ],
+              "distractors": [
+                "line2",
+                "sep2"
+              ],
+              "explain": "hr."
+            }
+          ]
+        },
+        {
+          "id": "htag2-27",
+          "title": "tag: <address>",
+          "concept": "Contact info.",
+          "example": "<address>Delhi</address>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Contact address tag?",
+              "options": [
+                "address",
+                "location2",
+                "contact2",
+                "addr2"
+              ],
+              "answer": 0,
+              "explain": "address."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Delhi</address>",
+              "answers": [
+                "address"
+              ],
+              "distractors": [
+                "location2",
+                "contact2"
+              ],
+              "explain": "address."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

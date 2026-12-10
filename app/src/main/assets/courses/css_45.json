@@ -1,0 +1,278 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Filter, Mask, 3D aur Scroll-driven Animation",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "mx-1",
+          "title": "filter: blur, opacity, grayscale values ka range",
+          "concept": "0 se 1 ya %.",
+          "example": "img { filter: opacity(50%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Opacity filter function?",
+              "options": [
+                "opacity()",
+                "alpha()2",
+                "fade()2",
+                "transparent()2"
+              ],
+              "answer": 0,
+              "explain": "opacity()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grayscale 100%.",
+              "template": "img { filter: ___(100%); }",
+              "answers": [
+                "grayscale"
+              ],
+              "distractors": [
+                "gray",
+                "bw"
+              ],
+              "explain": "grayscale."
+            }
+          ]
+        },
+        {
+          "id": "mx-2",
+          "title": "backdrop-filter aur frosted glass",
+          "concept": "piche ka background blur.",
+          "example": "div { backdrop-filter: blur(10px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Piche ka blur?",
+              "options": [
+                "backdrop-filter",
+                "background-blur",
+                "glass",
+                "bg-filter"
+              ],
+              "answer": 0,
+              "explain": "backdrop-filter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Frosted glass ke liye blur value.",
+              "template": "div { backdrop-filter: ___(8px); }",
+              "answers": [
+                "blur"
+              ],
+              "distractors": [
+                "fog",
+                "soft"
+              ],
+              "explain": "blur."
+            }
+          ]
+        },
+        {
+          "id": "mx-3",
+          "title": "mask-mode, mask-repeat, mask-position",
+          "concept": "mask ke options.",
+          "example": "div { mask-repeat: no-repeat; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mask repeat band?",
+              "options": [
+                "no-repeat",
+                "none",
+                "off",
+                "single"
+              ],
+              "answer": 0,
+              "explain": "no-repeat.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mask position center.",
+              "template": "div { mask-position: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "mx-4",
+          "title": "clip-path: path() aur url()",
+          "concept": "custom SVG path se shape.",
+          "example": "div { clip-path: path('M0 0 L100 0 L50 100 Z'); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Custom shape ka function?",
+              "options": [
+                "path()",
+                "shape()2",
+                "svg()2",
+                "draw()2"
+              ],
+              "answer": 0,
+              "explain": "path()."
+            },
+            {
+              "type": "fill",
+              "prompt": "SVG se shape reference.",
+              "template": "div { clip-path: ___(#myclip); }",
+              "answers": [
+                "url"
+              ],
+              "distractors": [
+                "ref",
+                "svg"
+              ],
+              "explain": "url()."
+            }
+          ]
+        },
+        {
+          "id": "mx-5",
+          "title": "transform: scale3d aur rotate3d",
+          "concept": "3D axis par ghumana.",
+          "example": "div { transform: rotate3d(1, 0, 0, 45deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Custom axis rotation?",
+              "options": [
+                "rotate3d",
+                "rotateAxis",
+                "spin3d2",
+                "turn3d2"
+              ],
+              "answer": 0,
+              "explain": "rotate3d."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scale on Z axis.",
+              "template": "div { transform: ___(1, 1, 2); }",
+              "answers": [
+                "scale3d"
+              ],
+              "distractors": [
+                "scaleZ",
+                "zoom3d2"
+              ],
+              "explain": "scale3d."
+            }
+          ]
+        },
+        {
+          "id": "mx-6",
+          "title": "perspective-origin aur perspective property",
+          "concept": "3D vanishing point.",
+          "example": "div { perspective: 800px; perspective-origin: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vanishing point kahan?",
+              "options": [
+                "perspective-origin",
+                "view-origin",
+                "vp",
+                "camera"
+              ],
+              "answer": 0,
+              "explain": "perspective-origin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Depth property.",
+              "template": "div { ___: 500px; }",
+              "answers": [
+                "perspective"
+              ],
+              "distractors": [
+                "depth",
+                "z-view"
+              ],
+              "explain": "perspective."
+            }
+          ]
+        },
+        {
+          "id": "mx-7",
+          "title": "animation-composition aur animation-range",
+          "concept": "animation ko mix karna aur range.",
+          "example": "div { animation-composition: add; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Animations jod kar?",
+              "options": [
+                "add",
+                "sum",
+                "combine",
+                "merge"
+              ],
+              "answer": 0,
+              "explain": "add.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scroll range start.",
+              "template": "div { animation-range: ___; }",
+              "answers": [
+                "entry"
+              ],
+              "distractors": [
+                "start",
+                "begin"
+              ],
+              "explain": "entry (scroll-driven range).",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "mx-8",
+          "title": "view-transition-name aur view transitions",
+          "concept": "page badalne ka smooth animation.",
+          "example": "h1 { view-transition-name: title; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element ka transition name?",
+              "options": [
+                "view-transition-name",
+                "transition-name",
+                "vt-name",
+                "name"
+              ],
+              "answer": 0,
+              "explain": "view-transition-name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Same-document view transition API ka function.",
+              "template": "document.___()",
+              "answers": [
+                "startViewTransition"
+              ],
+              "distractors": [
+                "beginTransition",
+                "startTransition"
+              ],
+              "explain": "startViewTransition()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

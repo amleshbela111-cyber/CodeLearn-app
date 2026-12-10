@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "HTML Global Attributes: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ga1",
+          "title": "Global: id aur class",
+          "concept": "id page mein unique hona chahiye, class ek se zyada elements par ho sakti hai.",
+          "example": "<p id=\"intro\" class=\"note big\">Hi</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek page par unique attribute?",
+              "options": [
+                "id",
+                "class",
+                "name",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "id unique hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Class ka multiple value.",
+              "template": "<p ___=\"a b\">",
+              "answers": [
+                "class"
+              ],
+              "distractors": [
+                "classes",
+                "css"
+              ],
+              "explain": "class."
+            }
+          ]
+        },
+        {
+          "id": "ga2",
+          "title": "Global: title aur style",
+          "concept": "title hover par tooltip dikhata hai, style inline CSS deta hai.",
+          "example": "<p title=\"Info\" style=\"color:red\">Hi</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hover tooltip attribute?",
+              "options": [
+                "title",
+                "tip",
+                "hint",
+                "alt"
+              ],
+              "answer": 0,
+              "explain": "title."
+            },
+            {
+              "type": "fill",
+              "prompt": "Inline CSS attribute.",
+              "template": "<p ___=\"color:red\">",
+              "answers": [
+                "style"
+              ],
+              "distractors": [
+                "css",
+                "look"
+              ],
+              "explain": "style."
+            }
+          ]
+        },
+        {
+          "id": "ga3",
+          "title": "Global: hidden, tabindex aur accesskey",
+          "concept": "hidden element chhupata hai, tabindex keyboard focus order deta hai, accesskey shortcut.",
+          "example": "<div hidden></div>\n<button tabindex=\"0\" accesskey=\"s\">Save</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element chhupane ka attribute?",
+              "options": [
+                "hidden",
+                "display",
+                "none",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Keyboard focus ke liye tabindex value.",
+              "template": "tabindex=\"___\"",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "-2",
+                "1000"
+              ],
+              "explain": "0 focus mein laata hai."
+            }
+          ]
+        },
+        {
+          "id": "ga4",
+          "title": "Global: dir, lang aur translate",
+          "concept": "dir text direction, lang language batata hai, translate=no auto-translation rokta hai.",
+          "example": "<html lang=\"hi\">\n<p dir=\"rtl\" translate=\"no\">Brand</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Right-to-left ke liye dir value?",
+              "options": [
+                "rtl",
+                "ltr",
+                "left",
+                "right"
+              ],
+              "answer": 0,
+              "explain": "rtl."
+            },
+            {
+              "type": "fill",
+              "prompt": "Language batane wala attribute.",
+              "template": "<html ___=\"hi\">",
+              "answers": [
+                "lang"
+              ],
+              "distractors": [
+                "language",
+                "locale"
+              ],
+              "explain": "lang."
+            }
+          ]
+        },
+        {
+          "id": "ga5",
+          "title": "Global: contenteditable, draggable aur spellcheck",
+          "concept": "contenteditable text edit karne deta hai, draggable drag, spellcheck spelling check.",
+          "example": "<p contenteditable=\"true\" spellcheck=\"false\">Edit</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text edit karne ke liye?",
+              "options": [
+                "contenteditable",
+                "editable",
+                "edit",
+                "write"
+              ],
+              "answer": 0,
+              "explain": "contenteditable."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drag allow karne ka value.",
+              "template": "draggable=\"___\"",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "yes",
+                "on"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "ga6",
+          "title": "Global: inert, popover aur autofocus",
+          "concept": "inert element ko interact nahi karne deta, popover top-layer popup banata hai, autofocus page load par focus.",
+          "example": "<div inert>Blocked</div>\n<div popover id=\"p\">Pop</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Interaction band karne wala attribute?",
+              "options": [
+                "inert",
+                "disabled",
+                "lock",
+                "freeze"
+              ],
+              "answer": 0,
+              "explain": "inert."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup banane wala attribute.",
+              "template": "<div ___ id=\"p\">",
+              "answers": [
+                "popover"
+              ],
+              "distractors": [
+                "modal",
+                "float"
+              ],
+              "explain": "popover."
+            }
+          ]
+        },
+        {
+          "id": "ga7",
+          "title": "Global: slot aur itemprop (microdata)",
+          "concept": "slot web component ke andar jagah deta hai, itemprop structured data ke liye.",
+          "example": "<div itemscope itemtype=\"https://schema.org/Person\">\n  <span itemprop=\"name\">Ravi</span>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Structured data ka property attribute?",
+              "options": [
+                "itemprop",
+                "data",
+                "schema",
+                "meta"
+              ],
+              "answer": 0,
+              "explain": "itemprop."
+            },
+            {
+              "type": "fill",
+              "prompt": "Structured data ka type attribute.",
+              "template": "<div ___=\"https://schema.org/Person\">",
+              "answers": [
+                "itemtype"
+              ],
+              "distractors": [
+                "schema",
+                "type"
+              ],
+              "explain": "itemtype."
+            }
+          ]
+        },
+        {
+          "id": "ga8",
+          "title": "Global: nonce aur writingsuggestions",
+          "concept": "nonce CSP ke liye ek baar ki key, writingsuggestions grammar suggestion control.",
+          "example": "<script nonce=\"abc123\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSP ke liye one-time key?",
+              "options": [
+                "nonce",
+                "token",
+                "key",
+                "hash"
+              ],
+              "answer": 0,
+              "explain": "nonce."
+            },
+            {
+              "type": "fill",
+              "prompt": "Writing suggestion off karne ka value.",
+              "template": "writingsuggestions=\"___\"",
+              "answers": [
+                "false"
+              ],
+              "distractors": [
+                "off",
+                "no"
+              ],
+              "explain": "false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

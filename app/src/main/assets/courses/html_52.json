@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "ARIA Sub-widgets: Keyboard aur Roles",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sw-1",
+          "title": "menuitemradio aur menuitemcheckbox",
+          "concept": "menu mein radio/checkbox items.",
+          "example": "<li role=\"menuitemcheckbox\" aria-checked=\"true\">Bold</li>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Menu mein checkable item?",
+              "options": [
+                "menuitemcheckbox",
+                "menucheck",
+                "checkmenu",
+                "checkitem"
+              ],
+              "answer": 0,
+              "explain": "menuitemcheckbox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radio menu item.",
+              "template": "<li role=\"___\">",
+              "answers": [
+                "menuitemradio"
+              ],
+              "distractors": [
+                "radiomenu",
+                "menuradio"
+              ],
+              "explain": "menuitemradio."
+            }
+          ]
+        },
+        {
+          "id": "sw-2",
+          "title": "treeitem aur keyboard",
+          "concept": "tree mein node; Right/Left expand/collapse.",
+          "example": "<li role=\"treeitem\" aria-expanded=\"false\">Folder</li>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tree node role?",
+              "options": [
+                "treeitem",
+                "node",
+                "leaf",
+                "branch"
+              ],
+              "answer": 0,
+              "explain": "treeitem."
+            },
+            {
+              "type": "fill",
+              "prompt": "Expand key in tree.",
+              "template": "Right arrow se ___ hota hai",
+              "answers": [
+                "expand"
+              ],
+              "distractors": [
+                "open",
+                "show"
+              ],
+              "explain": "expand."
+            }
+          ]
+        },
+        {
+          "id": "sw-3",
+          "title": "grid aur gridcell keys",
+          "concept": "grid cells mein arrow navigation.",
+          "example": "<div role=\"grid\"><div role=\"gridcell\"></div></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Grid cell role?",
+              "options": [
+                "gridcell",
+                "cell",
+                "td",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "gridcell.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid ke andar arrow keys se ___.",
+              "template": "Arrow se cell ___",
+              "answers": [
+                "move"
+              ],
+              "distractors": [
+                "jump",
+                "select"
+              ],
+              "explain": "move.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "sw-4",
+          "title": "listbox aur option keys",
+          "concept": "listbox mein choose; Up/Down, Enter.",
+          "example": "<ul role=\"listbox\"><li role=\"option\">A</li></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Listbox ka selected option attribute?",
+              "options": [
+                "aria-selected",
+                "selected",
+                "chosen",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "aria-selected."
+            },
+            {
+              "type": "fill",
+              "prompt": "Option role.",
+              "template": "<li role=\"___\">",
+              "answers": [
+                "option"
+              ],
+              "distractors": [
+                "item",
+                "choice"
+              ],
+              "explain": "option."
+            }
+          ]
+        },
+        {
+          "id": "sw-5",
+          "title": "dialog aur alertdialog focus trap",
+          "concept": "modal ke andar focus rakhna.",
+          "example": "<div role=\"alertdialog\" aria-modal=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Modal focus ko andar rakhna kehte?",
+              "options": [
+                "focus trap",
+                "focus loop",
+                "tab stop",
+                "lock"
+              ],
+              "answer": 0,
+              "explain": "focus trap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Urgent dialog role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "alertdialog"
+              ],
+              "distractors": [
+                "alert",
+                "urgent"
+              ],
+              "explain": "alertdialog."
+            }
+          ]
+        },
+        {
+          "id": "sw-6",
+          "title": "tab aur tabpanel",
+          "concept": "tabs aur uska content; Arrow keys aur aria-selected.",
+          "example": "<div role=\"tab\" aria-selected=\"true\">A</div><div role=\"tabpanel\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab content ka role?",
+              "options": [
+                "tabpanel",
+                "panel",
+                "content",
+                "pane"
+              ],
+              "answer": 0,
+              "explain": "tabpanel."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tab role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "tab"
+              ],
+              "distractors": [
+                "tabs",
+                "link"
+              ],
+              "explain": "tab."
+            }
+          ]
+        },
+        {
+          "id": "sw-7",
+          "title": "menu aur menubar keys",
+          "concept": "menu ke arrow keys, Escape se band.",
+          "example": "<div role=\"menubar\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Menu bar role?",
+              "options": [
+                "menubar",
+                "toolbar",
+                "nav",
+                "bar"
+              ],
+              "answer": 0,
+              "explain": "menubar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Escape key se kya hota?",
+              "template": "Esc se menu ___",
+              "answers": [
+                "closes"
+              ],
+              "distractors": [
+                "opens",
+                "moves"
+              ],
+              "explain": "closes."
+            }
+          ]
+        },
+        {
+          "id": "sw-8",
+          "title": "toolbar aur combobox keys",
+          "concept": "toolbar arrow keys; combobox Down se list khulti.",
+          "example": "<div role=\"toolbar\" aria-label=\"Format\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Toolbar role?",
+              "options": [
+                "toolbar",
+                "tools",
+                "bar",
+                "menu"
+              ],
+              "answer": 0,
+              "explain": "toolbar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Combobox list kholne ki key.",
+              "template": "Down arrow se ___",
+              "answers": [
+                "list opens"
+              ],
+              "distractors": [
+                "page scrolls",
+                "nothing"
+              ],
+              "explain": "list opens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

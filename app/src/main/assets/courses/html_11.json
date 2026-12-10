@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics: HTML Basics aur Global",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "html-g1-html_11",
+          "title": "Page title aur head",
+          "concept": "<title> browser tab ka naam hai, head mein likhte hain.",
+          "example": "<head>\n  <title>Mera Page</title>\n</head>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab ka naam kaunsa tag set karta hai?",
+              "options": [
+                "<title>",
+                "<h1>",
+                "<head>",
+                "<name>"
+              ],
+              "answer": 0,
+              "explain": "<title> tab ka naam hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Title tag ka naam.",
+              "template": "<___>Hi</title>",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "name",
+                "h1"
+              ],
+              "explain": "<title> hi hai."
+            }
+          ]
+        },
+        {
+          "id": "html-g2-html_11",
+          "title": "Global attributes",
+          "concept": "id, class, style, title, lang sab elements par lag sakte hain.",
+          "example": "<p id=\"x\" class=\"c\" title=\"tip\">Hi</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab elements par chalne wala attribute?",
+              "options": [
+                "class",
+                "src",
+                "href",
+                "value"
+              ],
+              "answer": 0,
+              "explain": "class global hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Unique pehchan ke liye attribute.",
+              "template": "<p ___=\"main\">",
+              "answers": [
+                "id"
+              ],
+              "distractors": [
+                "name",
+                "key"
+              ],
+              "explain": "id unique hota hai."
+            }
+          ]
+        },
+        {
+          "id": "html-g3-html_11",
+          "title": "Buttons",
+          "concept": "<button> click karne ka element hai, type submit/reset/button hota hai.",
+          "example": "<button type=\"button\">Click</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form ke bahar button type?",
+              "options": [
+                "button",
+                "submit",
+                "reset",
+                "link"
+              ],
+              "answer": 0,
+              "explain": "type=button form submit nahi karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Button ka type.",
+              "template": "<button type=\"___\">",
+              "answers": [
+                "submit"
+              ],
+              "distractors": [
+                "send",
+                "go"
+              ],
+              "explain": "Form submit ke liye submit."
+            }
+          ]
+        },
+        {
+          "id": "html-g4-html_11",
+          "title": "File paths",
+          "concept": "Relative path folder se shuru hota hai, ../ ek folder upar le jaata hai.",
+          "example": "<img src=\"images/a.png\">\n<a href=\"../index.html\">Home</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek folder upar jaane ke liye?",
+              "options": [
+                "../",
+                "./",
+                "/",
+                "~/"
+              ],
+              "answer": 0,
+              "explain": "../ upar jata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka relative path.",
+              "template": "<img src=\"___/a.png\">",
+              "answers": [
+                "images"
+              ],
+              "distractors": [
+                "img",
+                "pics"
+              ],
+              "explain": "Folder ka naam."
+            }
+          ]
+        },
+        {
+          "id": "html-g5-html_11",
+          "title": "JavaScript HTML mein",
+          "concept": "<script> tag JS daalta hai. defer script ko HTML ke baad chalata hai.",
+          "example": "<script src=\"app.js\" defer></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Script HTML ke parse hone ke baad chalane ke liye?",
+              "options": [
+                "defer",
+                "async-none",
+                "now",
+                "late"
+              ],
+              "answer": 0,
+              "explain": "defer baad mein chalata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Script tag ka open.",
+              "template": "<___ src=\"a.js\"></script>",
+              "answers": [
+                "script"
+              ],
+              "distractors": [
+                "js",
+                "code"
+              ],
+              "explain": "script tag."
+            }
+          ]
+        },
+        {
+          "id": "html-g6-html_11",
+          "title": "Entities, symbols, emojis aur character sets",
+          "concept": "&copy; ya &amp; special characters dikhate hain. UTF-8 charset sab language support karta hai.",
+          "example": "<p>&copy; 2026 &amp; more</p>\n<meta charset=\"UTF-8\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Copyright symbol ka entity?",
+              "options": [
+                "&copy;",
+                "&cp;",
+                "&c;",
+                "&copyright"
+              ],
+              "answer": 0,
+              "explain": "&copy; sahi entity hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ampersand dikhane ke liye entity.",
+              "template": "___amp;",
+              "answers": [
+                "&"
+              ],
+              "distractors": [
+                "&&",
+                "#"
+              ],
+              "explain": "&amp; hai."
+            }
+          ]
+        },
+        {
+          "id": "html-g7",
+          "title": "Responsive viewport aur performance",
+          "concept": "viewport meta mobile par layout ko theek rakhta hai. loading=\"lazy\" image ko late load karta hai.",
+          "example": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<img src=\"a.jpg\" loading=\"lazy\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mobile responsive ke liye meta kaunsa?",
+              "options": [
+                "viewport",
+                "charset",
+                "refresh",
+                "robots"
+              ],
+              "answer": 0,
+              "explain": "viewport mobile ke liye hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image lazy load ke liye.",
+              "template": "<img loading=\"___\">",
+              "answers": [
+                "lazy"
+              ],
+              "distractors": [
+                "late",
+                "wait"
+              ],
+              "explain": "lazy load."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

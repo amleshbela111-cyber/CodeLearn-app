@@ -1,0 +1,406 @@
+{
+  "units": [
+    {
+      "title": "HTML Autocomplete Tokens: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ac-n1",
+          "title": "autocomplete: name tokens",
+          "concept": "name, given-name, family-name, honorific-prefix, additional-name.",
+          "example": "<input autocomplete=\"given-name\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehla naam token?",
+              "options": [
+                "given-name",
+                "first",
+                "fname",
+                "name-first"
+              ],
+              "answer": 0,
+              "explain": "given-name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Surname token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "family-name"
+              ],
+              "distractors": [
+                "last-name",
+                "surname"
+              ],
+              "explain": "family-name."
+            }
+          ]
+        },
+        {
+          "id": "ac-n2",
+          "title": "autocomplete: email, username, new-password, current-password",
+          "concept": "account tokens; new-password naya password banane ke liye, current-password login ke liye.",
+          "example": "<input type=\"password\" autocomplete=\"new-password\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya password banane ka token?",
+              "options": [
+                "new-password",
+                "password",
+                "pass",
+                "fresh"
+              ],
+              "answer": 0,
+              "explain": "new-password."
+            },
+            {
+              "type": "fill",
+              "prompt": "Login password token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "current-password"
+              ],
+              "distractors": [
+                "login",
+                "old-password"
+              ],
+              "explain": "current-password."
+            }
+          ]
+        },
+        {
+          "id": "ac-n3",
+          "title": "autocomplete: tel tokens: tel-national, tel-country-code",
+          "concept": "phone number ke parts.",
+          "example": "<input autocomplete=\"tel-national\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Country code token?",
+              "options": [
+                "tel-country-code",
+                "country",
+                "code",
+                "cc-tel"
+              ],
+              "answer": 0,
+              "explain": "tel-country-code."
+            },
+            {
+              "type": "fill",
+              "prompt": "Phone ka bina country code wala token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "tel-national"
+              ],
+              "distractors": [
+                "tel",
+                "phone"
+              ],
+              "explain": "tel-national."
+            }
+          ]
+        },
+        {
+          "id": "ac-a1",
+          "title": "autocomplete: address-line1, address-line2, postal-code, country",
+          "concept": "address ke parts.",
+          "example": "<input autocomplete=\"postal-code\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "PIN code ka token?",
+              "options": [
+                "postal-code",
+                "zip",
+                "pin",
+                "code"
+              ],
+              "answer": 0,
+              "explain": "postal-code."
+            },
+            {
+              "type": "fill",
+              "prompt": "Address line 1 token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "address-line1"
+              ],
+              "distractors": [
+                "street",
+                "addr"
+              ],
+              "explain": "address-line1."
+            }
+          ]
+        },
+        {
+          "id": "ac-a2",
+          "title": "autocomplete: street-address, address-level1, address-level2",
+          "concept": "state aur city tokens.",
+          "example": "<input autocomplete=\"address-level2\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "City ka token?",
+              "options": [
+                "address-level2",
+                "city",
+                "town",
+                "locality"
+              ],
+              "answer": 0,
+              "explain": "address-level2."
+            },
+            {
+              "type": "fill",
+              "prompt": "State ka token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "address-level1"
+              ],
+              "distractors": [
+                "state",
+                "region"
+              ],
+              "explain": "address-level1."
+            }
+          ]
+        },
+        {
+          "id": "ac-p1",
+          "title": "autocomplete: cc-name, cc-number, cc-exp, cc-csc",
+          "concept": "payment card tokens.",
+          "example": "<input autocomplete=\"cc-number\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Card number ka token?",
+              "options": [
+                "cc-number",
+                "card",
+                "number",
+                "cc"
+              ],
+              "answer": 0,
+              "explain": "cc-number."
+            },
+            {
+              "type": "fill",
+              "prompt": "Card security code token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "cc-csc"
+              ],
+              "distractors": [
+                "cvv",
+                "cvc"
+              ],
+              "explain": "cc-csc."
+            }
+          ]
+        },
+        {
+          "id": "ac-p2",
+          "title": "autocomplete: cc-exp-month, cc-exp-year, cc-type",
+          "concept": "card expiry tokens.",
+          "example": "<input autocomplete=\"cc-exp-month\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Expiry month token?",
+              "options": [
+                "cc-exp-month",
+                "exp",
+                "month",
+                "cc-month"
+              ],
+              "answer": 0,
+              "explain": "cc-exp-month."
+            },
+            {
+              "type": "fill",
+              "prompt": "Card type token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "cc-type"
+              ],
+              "distractors": [
+                "card-type",
+                "brand"
+              ],
+              "explain": "cc-type."
+            }
+          ]
+        },
+        {
+          "id": "ac-o1",
+          "title": "autocomplete: bday aur sex",
+          "concept": "birthday tokens, sex ke liye token.",
+          "example": "<input autocomplete=\"bday\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Birthday token?",
+              "options": [
+                "bday",
+                "birthday",
+                "dob",
+                "date"
+              ],
+              "answer": 0,
+              "explain": "bday."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sex/gender token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "sex"
+              ],
+              "distractors": [
+                "gender",
+                "sexo"
+              ],
+              "explain": "sex."
+            }
+          ]
+        },
+        {
+          "id": "ac-o2",
+          "title": "autocomplete: url, photo, organization, language",
+          "concept": "website, photo URL, company naam, language.",
+          "example": "<input autocomplete=\"organization\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Company naam token?",
+              "options": [
+                "organization",
+                "company",
+                "org",
+                "firm"
+              ],
+              "answer": 0,
+              "explain": "organization."
+            },
+            {
+              "type": "fill",
+              "prompt": "Language token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "language"
+              ],
+              "distractors": [
+                "lang",
+                "locale"
+              ],
+              "explain": "language."
+            }
+          ]
+        },
+        {
+          "id": "ac-x1",
+          "title": "autocomplete: transaction-amount, one-time-code, webauthn",
+          "concept": "OTP ke liye one-time-code, webauthn passkey, transaction amount.",
+          "example": "<input autocomplete=\"one-time-code\" inputmode=\"numeric\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "OTP autofill token?",
+              "options": [
+                "one-time-code",
+                "otp",
+                "code",
+                "sms"
+              ],
+              "answer": 0,
+              "explain": "one-time-code."
+            },
+            {
+              "type": "fill",
+              "prompt": "Passkey token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "webauthn"
+              ],
+              "distractors": [
+                "passkey",
+                "key"
+              ],
+              "explain": "webauthn."
+            }
+          ]
+        },
+        {
+          "id": "ac-x2",
+          "title": "autocomplete: section-, shipping, billing, home, work, mobile, fax, pager",
+          "concept": "section group, shipping/billing address type, home/work/mobile phone types.",
+          "example": "<input autocomplete=\"shipping street-address\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Shipping address ka token?",
+              "options": [
+                "shipping",
+                "delivery",
+                "ship",
+                "dispatch"
+              ],
+              "answer": 0,
+              "explain": "shipping."
+            },
+            {
+              "type": "fill",
+              "prompt": "Billing address token.",
+              "template": "autocomplete=\"___ street-address\"",
+              "answers": [
+                "billing"
+              ],
+              "distractors": [
+                "invoice",
+                "pay"
+              ],
+              "explain": "billing."
+            }
+          ]
+        },
+        {
+          "id": "ac-x3",
+          "title": "autocomplete: off, on aur default edge",
+          "concept": "off browser ko autofill se rokta, on allow karta, default browser par.",
+          "example": "<input autocomplete=\"off\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Autofill band karne ka value?",
+              "options": [
+                "off",
+                "no",
+                "false",
+                "disable"
+              ],
+              "answer": 0,
+              "explain": "off."
+            },
+            {
+              "type": "fill",
+              "prompt": "Autofill allow karne ka value.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "on"
+              ],
+              "distractors": [
+                "yes",
+                "auto"
+              ],
+              "explain": "on."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

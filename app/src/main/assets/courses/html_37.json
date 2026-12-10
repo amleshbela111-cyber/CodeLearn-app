@@ -1,0 +1,497 @@
+{
+  "units": [
+    {
+      "title": "HTML Input Types: Full Values aur Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "in-t1",
+          "title": "input type=text: maxlength, minlength, size, dirname, autocomplete",
+          "concept": "plain text; maxlength user ko zyada type karne se rokta, minlength validation, size visible width, dirname RTL direction bhejta.",
+          "example": "<input type=\"text\" maxlength=\"20\" minlength=\"3\" size=\"25\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default input type kya hai?",
+              "options": [
+                "text",
+                "string",
+                "plain",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "Agar type na ho to text hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Visible width ka attribute.",
+              "template": "<input type=\"text\" ___=\"25\">",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "width",
+                "cols"
+              ],
+              "explain": "size."
+            },
+            {
+              "type": "choice",
+              "prompt": "minlength kya rokta hai?",
+              "options": [
+                "bahut chhota input",
+                "bahut bada input",
+                "space",
+                "numbers"
+              ],
+              "answer": 0,
+              "explain": "minlength chhota input rokta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ki maximum length.",
+              "template": "<input ___=\"20\">",
+              "answers": [
+                "maxlength"
+              ],
+              "distractors": [
+                "max",
+                "limit"
+              ],
+              "explain": "maxlength."
+            }
+          ]
+        },
+        {
+          "id": "in-t2",
+          "title": "input type=search: incremental search aur clear button",
+          "concept": "search type ka clear (x) button browser deta hai, Enter par search submit.",
+          "example": "<input type=\"search\" name=\"q\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Search input ka clear button kisne deta hai?",
+              "options": [
+                "Browser",
+                "CSS hi deta hai",
+                "JS hi deta hai",
+                "Server"
+              ],
+              "answer": 0,
+              "explain": "Browser deta hai, CSS se badal bhi sakte hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Search ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "search"
+              ],
+              "distractors": [
+                "find",
+                "query"
+              ],
+              "explain": "search."
+            }
+          ]
+        },
+        {
+          "id": "in-t3",
+          "title": "input type=tel: pattern aur autocomplete edge",
+          "concept": "tel phone number ke liye; keyboard numeric dikhta hai, pattern format check karta hai.",
+          "example": "<input type=\"tel\" pattern=\"[0-9]{10}\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mobile par numeric keyboard kis type se?",
+              "options": [
+                "tel",
+                "number",
+                "text",
+                "phone"
+              ],
+              "answer": 0,
+              "explain": "tel."
+            },
+            {
+              "type": "fill",
+              "prompt": "10 digits ka pattern.",
+              "template": "pattern=\"[0-9]___10}\"",
+              "answers": [
+                "{"
+              ],
+              "distractors": [
+                "(",
+                "["
+              ],
+              "explain": "{10} quantifier ka hissa."
+            }
+          ]
+        },
+        {
+          "id": "in-t4",
+          "title": "input type=url: pattern, placeholder edge",
+          "concept": "URL ke liye scheme (https://) zaroori validation mein.",
+          "example": "<input type=\"url\" placeholder=\"https://\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "URL input mein scheme check?",
+              "options": [
+                "haan, https:// zaroori",
+                "nahi",
+                "sirf http",
+                "sirf ftp"
+              ],
+              "answer": 0,
+              "explain": "Browser URL scheme check karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "URL ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "url"
+              ],
+              "distractors": [
+                "link",
+                "web"
+              ],
+              "explain": "url."
+            }
+          ]
+        },
+        {
+          "id": "in-t5",
+          "title": "input type=email: multiple aur pattern edge",
+          "concept": "email ek se zyada (comma se), multiple attribute.",
+          "example": "<input type=\"email\" multiple>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek se zyada email comma se?",
+              "options": [
+                "multiple",
+                "list",
+                "many",
+                "more"
+              ],
+              "answer": 0,
+              "explain": "multiple."
+            },
+            {
+              "type": "fill",
+              "prompt": "Email ke saath multiple attribute.",
+              "template": "<input type=\"email\" ___>",
+              "answers": [
+                "multiple"
+              ],
+              "distractors": [
+                "many",
+                "more"
+              ],
+              "explain": "multiple."
+            }
+          ]
+        },
+        {
+          "id": "in-n1",
+          "title": "input type=number: min, max, step, value edge",
+          "concept": "min/max range, step jump, decimal ke liye step=any ya 0.01.",
+          "example": "<input type=\"number\" min=\"0\" max=\"10\" step=\"0.5\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decimal numbers ka step kya lagaye?",
+              "options": [
+                "any ya 0.01",
+                "1 only",
+                "0 only",
+                "text"
+              ],
+              "answer": 0,
+              "explain": "step=any ya decimal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ka step default.",
+              "template": "step default: ___",
+              "answers": [
+                "1"
+              ],
+              "distractors": [
+                "0.1",
+                "10"
+              ],
+              "explain": "default 1."
+            }
+          ]
+        },
+        {
+          "id": "in-n2",
+          "title": "input type=range: min, max, step, value, oninput",
+          "concept": "slider; default value middle, oninput live update.",
+          "example": "<input type=\"range\" min=\"0\" max=\"100\" value=\"50\" oninput=\"v.value=this.value\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Slider ka live update event?",
+              "options": [
+                "input",
+                "change",
+                "move",
+                "slide"
+              ],
+              "answer": 0,
+              "explain": "input live update karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Slider ka default value.",
+              "template": "<input type=\"range\" ___=\"50\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "default",
+                "init"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "in-d1",
+          "title": "input type=date: min, max, step edge",
+          "concept": "date ka range (YYYY-MM-DD), step days.",
+          "example": "<input type=\"date\" min=\"2026-01-01\" max=\"2026-12-31\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Date format value?",
+              "options": [
+                "YYYY-MM-DD",
+                "DD/MM/YYYY",
+                "MM-DD-YY",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "ISO format YYYY-MM-DD."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date ka minimum attribute.",
+              "template": "<input type=\"date\" ___=\"2026-01-01\">",
+              "answers": [
+                "min"
+              ],
+              "distractors": [
+                "from",
+                "start"
+              ],
+              "explain": "min."
+            }
+          ]
+        },
+        {
+          "id": "in-d2",
+          "title": "input type=time, datetime-local, month, week edge",
+          "concept": "time HH:MM, month YYYY-MM, week YYYY-Www.",
+          "example": "<input type=\"month\" value=\"2026-12\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Month ka value format?",
+              "options": [
+                "YYYY-MM",
+                "MM/YYYY",
+                "DD-MM",
+                "YYYY/MM/DD"
+              ],
+              "answer": 0,
+              "explain": "YYYY-MM."
+            },
+            {
+              "type": "fill",
+              "prompt": "Time ka format value.",
+              "template": "<input type=\"time\" value=\"___\">",
+              "answers": [
+                "10:30"
+              ],
+              "distractors": [
+                "10.30",
+                "1030"
+              ],
+              "explain": "HH:MM."
+            }
+          ]
+        },
+        {
+          "id": "in-f1",
+          "title": "input type=file: accept, multiple, capture edge",
+          "concept": "accept MIME/extension filter, multiple ek se zyada, capture mobile camera.",
+          "example": "<input type=\"file\" accept=\"image/png,image/jpeg\" multiple>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf PNG/JPEG allow karne ka attribute?",
+              "options": [
+                "accept",
+                "type",
+                "filter",
+                "only"
+              ],
+              "answer": 0,
+              "explain": "accept."
+            },
+            {
+              "type": "fill",
+              "prompt": "Camera capture ka value.",
+              "template": "capture=\"___\"",
+              "answers": [
+                "environment"
+              ],
+              "distractors": [
+                "back",
+                "rear"
+              ],
+              "explain": "environment ya user."
+            }
+          ]
+        },
+        {
+          "id": "in-c1",
+          "title": "input type=checkbox: checked, indeterminate, value edge",
+          "concept": "checked default on, indeterminate JS se (mixed state), value form mein.",
+          "example": "<input type=\"checkbox\" value=\"yes\" checked>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default checked attribute?",
+              "options": [
+                "checked",
+                "on",
+                "selected",
+                "default"
+              ],
+              "answer": 0,
+              "explain": "checked."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form mein bheja gaya value.",
+              "template": "<input type=\"checkbox\" ___=\"yes\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "data",
+                "name"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "in-r1",
+          "title": "input type=radio: name grouping aur checked edge",
+          "concept": "same name = ek group, sirf ek checked.",
+          "example": "<input type=\"radio\" name=\"g\" value=\"a\" checked>\n<input type=\"radio\" name=\"g\" value=\"b\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Radio group banane ka attribute?",
+              "options": [
+                "name",
+                "group",
+                "id",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default selected radio.",
+              "template": "<input type=\"radio\" ___>",
+              "answers": [
+                "checked"
+              ],
+              "distractors": [
+                "on",
+                "selected"
+              ],
+              "explain": "checked."
+            }
+          ]
+        },
+        {
+          "id": "in-h1",
+          "title": "input type=hidden, image, button, reset, submit",
+          "concept": "hidden form mein bhejta par dikhta nahi, image submit button, button/reset/submit type.",
+          "example": "<input type=\"submit\" value=\"Go\">\n<input type=\"reset\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit karne wala input type?",
+              "options": [
+                "submit",
+                "send",
+                "go",
+                "post"
+              ],
+              "answer": 0,
+              "explain": "submit."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form ko reset karne wala type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "reset"
+              ],
+              "distractors": [
+                "clear",
+                "undo"
+              ],
+              "explain": "reset."
+            }
+          ]
+        },
+        {
+          "id": "in-h2",
+          "title": "input type=color: value edge",
+          "concept": "color value #rrggbb format mein.",
+          "example": "<input type=\"color\" value=\"#932c17\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Color value format?",
+              "options": [
+                "#rrggbb",
+                "rgb only",
+                "name only",
+                "hsl"
+              ],
+              "answer": 0,
+              "explain": "#rrggbb."
+            },
+            {
+              "type": "fill",
+              "prompt": "Color input ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "paint"
+              ],
+              "explain": "color."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

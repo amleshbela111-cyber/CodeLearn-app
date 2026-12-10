@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Scroll, Touch, Shape aur Scrollbar",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sc-1",
+          "title": "overscroll-behavior: auto, contain, none",
+          "concept": "scroll boundary ke baad effect.",
+          "example": "div { overscroll-behavior: contain; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll chain rokne wali value?",
+              "options": [
+                "contain",
+                "stop",
+                "lock",
+                "block"
+              ],
+              "answer": 0,
+              "explain": "contain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bounce band karna.",
+              "template": "body { overscroll-behavior: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off",
+                "stop"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "sc-2",
+          "title": "scroll-margin aur scroll-padding",
+          "concept": "anchor/snap offset.",
+          "example": "section { scroll-margin-top: 60px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Anchor jump par offset?",
+              "options": [
+                "scroll-margin",
+                "scroll-offset",
+                "anchor-gap",
+                "jump"
+              ],
+              "answer": 0,
+              "explain": "scroll-margin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scroll container ka padding.",
+              "template": "div { ___-padding: 10px; }",
+              "answers": [
+                "scroll"
+              ],
+              "distractors": [
+                "view",
+                "snap"
+              ],
+              "explain": "scroll-padding."
+            }
+          ]
+        },
+        {
+          "id": "sc-3",
+          "title": "scroll-snap-align: start, center, end",
+          "concept": "snap point ki position.",
+          "example": "li { scroll-snap-align: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Snap point center par?",
+              "options": [
+                "center",
+                "middle",
+                "mid",
+                "focus"
+              ],
+              "answer": 0,
+              "explain": "center."
+            },
+            {
+              "type": "fill",
+              "prompt": "Snap point start par.",
+              "template": "li { scroll-snap-align: ___; }",
+              "answers": [
+                "start"
+              ],
+              "distractors": [
+                "top",
+                "left"
+              ],
+              "explain": "start."
+            }
+          ]
+        },
+        {
+          "id": "sc-4",
+          "title": "touch-action values",
+          "concept": "touch gestures ka control.",
+          "example": "div { touch-action: pan-y; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf vertical scroll allow?",
+              "options": [
+                "pan-y",
+                "scroll-y",
+                "vertical",
+                "y-only"
+              ],
+              "answer": 0,
+              "explain": "pan-y."
+            },
+            {
+              "type": "fill",
+              "prompt": "Zoom gesture band.",
+              "template": "div { touch-action: ___; }",
+              "answers": [
+                "manipulation"
+              ],
+              "distractors": [
+                "none",
+                "zoom"
+              ],
+              "explain": "manipulation (double-tap zoom off) ya none."
+            }
+          ]
+        },
+        {
+          "id": "sc-5",
+          "title": "scrollbar-width aur scrollbar-color",
+          "concept": "scrollbar ka size aur rang.",
+          "example": "html { scrollbar-width: thin; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Patli scrollbar?",
+              "options": [
+                "thin",
+                "slim",
+                "small",
+                "tiny"
+              ],
+              "answer": 0,
+              "explain": "thin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scrollbar ka color property.",
+              "template": "html { ___: auto; }",
+              "answers": [
+                "scrollbar-color"
+              ],
+              "distractors": [
+                "scroll-color",
+                "bar-color"
+              ],
+              "explain": "scrollbar-color."
+            }
+          ]
+        },
+        {
+          "id": "sc-6",
+          "title": "shape-outside aur shape-margin",
+          "concept": "text ko shape ke around wrap.",
+          "example": "img { float: left; shape-outside: circle(50%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text circle ke around?",
+              "options": [
+                "shape-outside",
+                "wrap-shape",
+                "float-shape",
+                "outline"
+              ],
+              "answer": 0,
+              "explain": "shape-outside."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shape ke aas-paas margin.",
+              "template": "img { ___: 10px; }",
+              "answers": [
+                "shape-margin"
+              ],
+              "distractors": [
+                "margin-shape",
+                "shape-gap"
+              ],
+              "explain": "shape-margin."
+            }
+          ]
+        },
+        {
+          "id": "sc-7",
+          "title": "accent-color aur caret-shape",
+          "concept": "form controls ka rang.",
+          "example": "input { accent-color: teal; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Checkbox/radio ka rang?",
+              "options": [
+                "accent-color",
+                "color",
+                "theme",
+                "check-color"
+              ],
+              "answer": 0,
+              "explain": "accent-color."
+            },
+            {
+              "type": "fill",
+              "prompt": "Caret shape.",
+              "template": "input { caret-shape: ___; }",
+              "answers": [
+                "bar"
+              ],
+              "distractors": [
+                "line",
+                "block"
+              ],
+              "explain": "bar."
+            }
+          ]
+        },
+        {
+          "id": "sc-8",
+          "title": "font-display aur font-feature-settings",
+          "concept": "web font load aur OpenType features.",
+          "example": "@font-face { font-display: swap; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Font aane tak fallback dikhana?",
+              "options": [
+                "swap",
+                "auto",
+                "block",
+                "fallback"
+              ],
+              "answer": 0,
+              "explain": "swap."
+            },
+            {
+              "type": "fill",
+              "prompt": "OpenType feature on karna.",
+              "template": "p { font-feature-settings: ___ 1; }",
+              "answers": [
+                "\"liga\""
+              ],
+              "distractors": [
+                "liga",
+                "ligatures"
+              ],
+              "explain": "\"liga\" 1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

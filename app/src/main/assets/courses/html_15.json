@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "ARIA aur Forms Extra",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ar-3",
+          "title": "ARIA: checkbox aur aria-checked",
+          "concept": "custom checkbox ke liye role=checkbox aur aria-checked state.",
+          "example": "<div role=\"checkbox\" aria-checked=\"true\" tabindex=\"0\">Yes</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Custom checkbox ka role?",
+              "options": [
+                "checkbox",
+                "tick",
+                "box",
+                "check"
+              ],
+              "answer": 0,
+              "explain": "checkbox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Checked state ka attribute.",
+              "template": "<div ___=\"true\">",
+              "answers": [
+                "aria-checked"
+              ],
+              "distractors": [
+                "checked",
+                "state"
+              ],
+              "explain": "aria-checked."
+            }
+          ]
+        },
+        {
+          "id": "ar-4",
+          "title": "ARIA: aria-hidden aur aria-describedby",
+          "concept": "aria-hidden screen reader se chhupata hai, describedby extra description jodta hai.",
+          "example": "<span aria-hidden=\"true\">★</span>\n<input aria-describedby=\"h\">\n<small id=\"h\">Min 8 chars</small>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen reader se chhupane ke liye?",
+              "options": [
+                "aria-hidden",
+                "hidden",
+                "skip",
+                "ignore"
+              ],
+              "answer": 0,
+              "explain": "aria-hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Extra description ka attribute.",
+              "template": "<input ___=\"h\">",
+              "answers": [
+                "aria-describedby"
+              ],
+              "distractors": [
+                "describe",
+                "aria-desc"
+              ],
+              "explain": "aria-describedby."
+            }
+          ]
+        },
+        {
+          "id": "fm-3",
+          "title": "Form validation: pattern aur title",
+          "concept": "pattern regex se value check karta hai, title galat hone par hint dikhata hai.",
+          "example": "<input pattern=\"[0-9]{10}\" title=\"10 digits\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Regex se check ka attribute?",
+              "options": [
+                "pattern",
+                "regex",
+                "match",
+                "valid"
+              ],
+              "answer": 0,
+              "explain": "pattern."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pattern ke galat hone par hint.",
+              "template": "<input ___=\"10 digits\">",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "hint",
+                "tip"
+              ],
+              "explain": "title."
+            }
+          ]
+        },
+        {
+          "id": "fm-4",
+          "title": "Fieldset disabled aur form novalidate",
+          "concept": "disabled fieldset ke andar sab inputs band, novalidate validation band karta hai.",
+          "example": "<form novalidate>\n<fieldset disabled>\n<input>\n</fieldset>\n</form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Validation band karne ka attribute?",
+              "options": [
+                "novalidate",
+                "nocheck",
+                "skip",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "novalidate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Fieldset ko disable karne ka attribute.",
+              "template": "<fieldset ___>",
+              "answers": [
+                "disabled"
+              ],
+              "distractors": [
+                "off",
+                "hide"
+              ],
+              "explain": "disabled."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

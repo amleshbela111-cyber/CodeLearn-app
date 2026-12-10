@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "Input Attributes: Edge Cases aur Pattern",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ie-1",
+          "title": "pattern attribute ke examples",
+          "concept": "regex se input validate, sirf matching allowed.",
+          "example": "<input pattern=\"[0-9]{10}\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "10 digits ka pattern?",
+              "options": [
+                "[0-9]{10}",
+                "\\d10x2",
+                "10digits2",
+                "[10]2"
+              ],
+              "answer": 0,
+              "explain": "[0-9]{10}."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pattern attribute.",
+              "template": "<input ___=\"[A-Z]+\">",
+              "answers": [
+                "pattern"
+              ],
+              "distractors": [
+                "regex",
+                "match"
+              ],
+              "explain": "pattern."
+            }
+          ]
+        },
+        {
+          "id": "ie-2",
+          "title": "required aur pattern ka saath",
+          "concept": "required khali rokta; pattern format rokta.",
+          "example": "<input required pattern=\"[a-z]+\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khali na chhode aur sirf lowercase?",
+              "options": [
+                "required + pattern",
+                "only pattern",
+                "only required",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "dono saath."
+            },
+            {
+              "type": "fill",
+              "prompt": "Required attribute.",
+              "template": "<input ___>",
+              "answers": [
+                "required"
+              ],
+              "distractors": [
+                "mandatory",
+                "must"
+              ],
+              "explain": "required."
+            }
+          ]
+        },
+        {
+          "id": "ie-3",
+          "title": "min, max, step: number ke edge cases",
+          "concept": "step se value kaisi allow ho.",
+          "example": "<input type=\"number\" min=\"0\" max=\"10\" step=\"2\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf even numbers?",
+              "options": [
+                "step=\"2\"",
+                "step=\"1\"2",
+                "step=\"any\"2",
+                "step=\"odd\"2"
+              ],
+              "answer": 0,
+              "explain": "step=\"2\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Step any value allow.",
+              "template": "<input step=\"___\">",
+              "answers": [
+                "any"
+              ],
+              "distractors": [
+                "all",
+                "free"
+              ],
+              "explain": "step=\"any\"."
+            }
+          ]
+        },
+        {
+          "id": "ie-4",
+          "title": "maxlength aur minlength aur edge",
+          "concept": "length limit; user type karte waqt limit.",
+          "example": "<input maxlength=\"5\" minlength=\"2\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Length max 5 ka?",
+              "options": [
+                "maxlength=\"5\"",
+                "length=\"5\"2",
+                "max=\"5\"2",
+                "size=\"5\"2"
+              ],
+              "answer": 0,
+              "explain": "maxlength=\"5\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Minimum length attribute.",
+              "template": "<input ___=\"3\">",
+              "answers": [
+                "minlength"
+              ],
+              "distractors": [
+                "minlen",
+                "min"
+              ],
+              "explain": "minlength."
+            }
+          ]
+        },
+        {
+          "id": "ie-5",
+          "title": "size aur placeholder ka fark",
+          "concept": "visible width vs hint text.",
+          "example": "<input size=\"20\" placeholder=\"Naam\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Placeholder kya karta?",
+              "options": [
+                "hint dikhata hai",
+                "value set karta",
+                "required karta",
+                "disable karta"
+              ],
+              "answer": 0,
+              "explain": "hint text."
+            },
+            {
+              "type": "fill",
+              "prompt": "Visible character width attribute.",
+              "template": "<input ___=\"30\">",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "width",
+                "cols"
+              ],
+              "explain": "size."
+            }
+          ]
+        },
+        {
+          "id": "ie-6",
+          "title": "readonly aur disabled ka fark",
+          "concept": "readonly value bhejta, disabled nahi bhejta.",
+          "example": "<input readonly>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit mein value jaati hai?",
+              "options": [
+                "readonly mein haan, disabled mein nahi",
+                "dono mein nahi",
+                "dono mein haan",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "readonly submit hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Click/edit band karne wala attribute.",
+              "template": "<input ___>",
+              "answers": [
+                "disabled"
+              ],
+              "distractors": [
+                "lock",
+                "off"
+              ],
+              "explain": "disabled."
+            }
+          ]
+        },
+        {
+          "id": "ie-7",
+          "title": "autofocus aur novalidate",
+          "concept": "page load par focus, form validation band.",
+          "example": "<form novalidate>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser validation band?",
+              "options": [
+                "novalidate",
+                "nocheck",
+                "skipvalid",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "novalidate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page load par focus.",
+              "template": "<input ___>",
+              "answers": [
+                "autofocus"
+              ],
+              "distractors": [
+                "focus",
+                "start"
+              ],
+              "explain": "autofocus."
+            }
+          ]
+        },
+        {
+          "id": "ie-8",
+          "title": "multiple, accept, capture edge",
+          "concept": "ek se zyada file, file types, camera.",
+          "example": "<input type=\"file\" multiple accept=\"image/*\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf images accept?",
+              "options": [
+                "image/*",
+                "image",
+                "img/*2",
+                "picture"
+              ],
+              "answer": 0,
+              "explain": "image/*."
+            },
+            {
+              "type": "fill",
+              "prompt": "Camera capture attribute.",
+              "template": "<input type=\"file\" ___=\"environment\">",
+              "answers": [
+                "capture"
+              ],
+              "distractors": [
+                "camera",
+                "cam"
+              ],
+              "explain": "capture."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

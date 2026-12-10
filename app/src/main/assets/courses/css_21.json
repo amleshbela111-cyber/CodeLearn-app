@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "Scroll, Contain aur Text Wrap",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sc1",
+          "title": "scroll-padding aur scroll-margin",
+          "concept": "scroll-padding snap ke time kinaare ki jagah chhodta hai, scroll-margin element ke aas-paas.",
+          "example": "html {\n  scroll-padding-top: 60px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sticky header ke neeche snap rokne ke liye?",
+              "options": [
+                "scroll-padding-top",
+                "scroll-top",
+                "padding-scroll",
+                "offset"
+              ],
+              "answer": 0,
+              "explain": "scroll-padding-top."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ke aas-paas scroll margin.",
+              "template": "scroll-___: 20px;",
+              "answers": [
+                "margin"
+              ],
+              "distractors": [
+                "space",
+                "gap"
+              ],
+              "explain": "scroll-margin."
+            }
+          ]
+        },
+        {
+          "id": "sc2",
+          "title": "contain property",
+          "concept": "contain layout/paint ko element tak seemit karta hai, performance badhata hai.",
+          "example": "div {\n  contain: layout paint;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Performance ke liye containment property?",
+              "options": [
+                "contain",
+                "isolate",
+                "limit",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "contain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Paint ka containment value.",
+              "template": "contain: ___;",
+              "answers": [
+                "paint"
+              ],
+              "distractors": [
+                "draw",
+                "render"
+              ],
+              "explain": "paint."
+            }
+          ]
+        },
+        {
+          "id": "sc3",
+          "title": "text-wrap aur word-break",
+          "concept": "text-wrap: balance lines barabar karta hai, word-break lambe words todta hai.",
+          "example": "h1 {\n  text-wrap: balance;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lines barabar karne ke liye?",
+              "options": [
+                "text-wrap: balance",
+                "wrap-all",
+                "line-fit",
+                "even"
+              ],
+              "answer": 0,
+              "explain": "balance."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lambe word todne ki property.",
+              "template": "word-___: break-all;",
+              "answers": [
+                "break"
+              ],
+              "distractors": [
+                "wrap",
+                "split"
+              ],
+              "explain": "word-break."
+            }
+          ]
+        },
+        {
+          "id": "sc4",
+          "title": "@media: prefers-color-scheme aur hover",
+          "concept": "prefers-color-scheme user ki dark/light setting, hover device capability batata hai.",
+          "example": "@media (prefers-color-scheme: dark) {\n  body { background: #000; }\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dark mode check ke liye media feature?",
+              "options": [
+                "prefers-color-scheme",
+                "color",
+                "dark",
+                "theme"
+              ],
+              "answer": 0,
+              "explain": "prefers-color-scheme."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hover capable device ke liye.",
+              "template": "@media (___: hover) {}",
+              "answers": [
+                "hover"
+              ],
+              "distractors": [
+                "mouse",
+                "pointer"
+              ],
+              "explain": "hover."
+            }
+          ]
+        },
+        {
+          "id": "sc5",
+          "title": "@media: orientation aur resolution",
+          "concept": "orientation portrait/landscape batata hai, resolution screen density batata hai.",
+          "example": "@media (orientation: landscape) {\n  body { color: blue; }\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Landscape check ke liye?",
+              "options": [
+                "orientation: landscape",
+                "rotate",
+                "wide",
+                "flip"
+              ],
+              "answer": 0,
+              "explain": "orientation."
+            },
+            {
+              "type": "fill",
+              "prompt": "Screen density media feature.",
+              "template": "@media (min-___: 2dppx)",
+              "answers": [
+                "resolution"
+              ],
+              "distractors": [
+                "density",
+                "dpi"
+              ],
+              "explain": "resolution."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

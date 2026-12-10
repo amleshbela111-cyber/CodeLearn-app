@@ -1,0 +1,118 @@
+{
+  "units": [
+    {
+      "title": "Advanced Browser aur Modules",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-a8",
+          "title": "Symbol aur Generators",
+          "concept": "Symbol unique value hai. Generator function * se banta hai aur yield se value deta hai.",
+          "example": "const s = Symbol('id');\nfunction* gen() { yield 1; yield 2; }\nconsole.log([...gen()]);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Symbol kya banata hai?",
+              "options": [
+                "Unique value",
+                "String",
+                "Number",
+                "Array"
+              ],
+              "answer": 0,
+              "explain": "Har Symbol unique hota hai.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Generator function ka star.",
+              "template": "function___ gen() {}",
+              "answers": [
+                "*"
+              ],
+              "distractors": [
+                "+",
+                "&"
+              ],
+              "explain": "function* generator banata hai.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Generator ka sahi order.",
+              "lines": [
+                "function* g() {",
+                "  yield 1;",
+                "}"
+              ],
+              "explain": "Function, yield, close.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Generator mein value dene ka keyword?",
+              "expected": "yield",
+              "accepted": [
+                "yield"
+              ],
+              "explain": "yield generator se value deta hai.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-a9",
+          "title": "Events aur Storage",
+          "concept": "addEventListener se event sunte hain, localStorage browser mein data rakhta hai.",
+          "example": "btn.addEventListener('click', () => {\n  localStorage.setItem('k', 'v');\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Click sunne ka method?",
+              "options": [
+                "addEventListener",
+                "onFetch",
+                "listen",
+                "on"
+              ],
+              "answer": 0,
+              "explain": "addEventListener event sunta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "localStorage mein value rakhne ka method.",
+              "template": "localStorage.___('k','v')",
+              "answers": [
+                "setItem"
+              ],
+              "distractors": [
+                "set",
+                "put"
+              ],
+              "explain": "setItem() store karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Button click par alert.",
+              "lines": [
+                "btn.addEventListener('click', () => {",
+                "  alert('hi');",
+                "});"
+              ],
+              "explain": "Target, event, action."
+            },
+            {
+              "type": "type",
+              "prompt": "localStorage se 'k' padhne ka code.",
+              "expected": "localStorage.getItem('k')",
+              "accepted": [
+                "localStorage.getItem('k')"
+              ],
+              "explain": "getItem() value deta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

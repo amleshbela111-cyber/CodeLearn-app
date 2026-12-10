@@ -1,0 +1,179 @@
+{
+  "units": [
+    {
+      "title": "Itertools, Functools aur Decorators Extra",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ix-1",
+          "title": "itertools: takewhile aur dropwhile",
+          "concept": "takewhile jab tak condition true hai tab tak leta hai, dropwhile jab tak true hai tab tak chhodta hai.",
+          "example": "from itertools import takewhile\nprint(list(takewhile(lambda x: x < 3, [1,2,5,1])))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Condition true rehne tak lene wala?",
+              "options": [
+                "takewhile",
+                "dropwhile",
+                "filterfalse",
+                "islice"
+              ],
+              "answer": 0,
+              "explain": "takewhile."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehle items chhodne wala.",
+              "template": "itertools.___(lambda x: x<3, d)",
+              "answers": [
+                "dropwhile"
+              ],
+              "distractors": [
+                "skipwhile",
+                "dropif"
+              ],
+              "explain": "dropwhile."
+            }
+          ]
+        },
+        {
+          "id": "ix-2",
+          "title": "itertools: chain aur zip_longest",
+          "concept": "chain kai iterables ko ek karta hai, zip_longest chhoti list ko fillvalue se bharta hai.",
+          "example": "from itertools import chain, zip_longest\nprint(list(chain([1],[2])))\nprint(list(zip_longest([1,2],[3], fillvalue=0)))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do lists ko ek mein jodne ke liye?",
+              "options": [
+                "chain",
+                "zip",
+                "merge",
+                "join"
+              ],
+              "answer": 0,
+              "explain": "chain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chhoti list ko bharne ka argument.",
+              "template": "zip_longest(a, b, ___=0)",
+              "answers": [
+                "fillvalue"
+              ],
+              "distractors": [
+                "fill",
+                "default"
+              ],
+              "explain": "fillvalue."
+            }
+          ]
+        },
+        {
+          "id": "ix-3",
+          "title": "functools: reduce aur total_ordering",
+          "concept": "reduce list ko ek value mein kam karta hai, total_ordering baki comparisons khud banata hai.",
+          "example": "from functools import reduce\nprint(reduce(lambda a,b: a+b, [1,2,3]))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "List ko ek value mein kam karne wala?",
+              "options": [
+                "reduce",
+                "fold",
+                "collapse",
+                "sum"
+              ],
+              "answer": 0,
+              "explain": "reduce."
+            },
+            {
+              "type": "fill",
+              "prompt": "Comparisons auto banane ka decorator.",
+              "template": "@functools.___",
+              "answers": [
+                "total_ordering"
+              ],
+              "distractors": [
+                "ordering",
+                "compare"
+              ],
+              "explain": "total_ordering."
+            }
+          ]
+        },
+        {
+          "id": "ix-4",
+          "title": "Decorators with arguments",
+          "concept": "decorator ke andar function hota hai jo argument le. Pehle decorator call hota hai, phir function.",
+          "example": "def repeat(n):\n    def deco(f):\n        def w(*a):\n            for _ in range(n): f(*a)\n        return w\n    return deco",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decorator ko argument dene ke liye kya chahiye?",
+              "options": [
+                "Ek aur wrapper function",
+                "Class",
+                "Loop",
+                "Import"
+              ],
+              "answer": 0,
+              "explain": "Extra function layer.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decorator ke andar function ka naam.",
+              "template": "def deco(___):",
+              "answers": [
+                "f"
+              ],
+              "distractors": [
+                "fn",
+                "x2"
+              ],
+              "explain": "Function argument.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            }
+          ]
+        },
+        {
+          "id": "ix-5",
+          "title": "Class decorators aur @property setter",
+          "concept": "class par decorator lagta hai. @property.setter value set karne ka rasta deta hai.",
+          "example": "class A:\n    @property\n    def x(self): return self._x\n    @x.setter\n    def x(self, v): self._x = v",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value set karne ke liye property ka decorator?",
+              "options": [
+                "@x.setter",
+                "@set2",
+                "@write2",
+                "@change2"
+              ],
+              "answer": 0,
+              "explain": "@x.setter.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Getter ka decorator.",
+              "template": "___\ndef x(self):",
+              "answers": [
+                "@property"
+              ],
+              "distractors": [
+                "@getter2",
+                "@get2"
+              ],
+              "explain": "@property.",
+              "hint": "Decorator ek function leta hai, usme naya kaam jodta hai, aur wahi function wapas deta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

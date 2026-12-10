@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Array Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsr-1",
+          "title": "JS Array Methods 1",
+          "concept": "push — array ke end mein item jodta hai; pop — array ka last item hatata hai; shift — array ka pehla item hatata hai; unshift — array ke start mein item jodta hai; slice — array ka copy hissa deta hai; splice — array mein add/remove karta hai; concat — arrays jodta hai; join — array ko string banata hai",
+          "example": "arr.push(4)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array ke end mein item jodta hai' kaun sa array method hai?",
+              "options": [
+                "push",
+                "pop",
+                "shift",
+                "unshift"
+              ],
+              "answer": 0,
+              "explain": "push: array ke end mein item jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (array ka last item hatata hai).",
+              "template": "arr.___()",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "toSorted",
+                "with"
+              ],
+              "explain": "pop: array ka last item hatata hai."
+            }
+          ]
+        },
+        {
+          "id": "jsr-2",
+          "title": "JS Array Methods 2",
+          "concept": "reverse — array ulta karta hai; sort — array sort karta hai; indexOf — item ka index deta hai; includes — item hai ya nahi (true/false); find — pehla match item deta hai; findIndex — pehle match ka index deta hai; filter — matching items ka naya array; map — har item ko badal kar naya array",
+          "example": "arr.reverse()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array ulta karta hai' kaun sa array method hai?",
+              "options": [
+                "reverse",
+                "push",
+                "pop",
+                "shift"
+              ],
+              "answer": 0,
+              "explain": "reverse: array ulta karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (array sort karta hai).",
+              "template": "arr.___()",
+              "answers": [
+                "sort"
+              ],
+              "distractors": [
+                "toSorted",
+                "with"
+              ],
+              "explain": "sort: array sort karta hai."
+            }
+          ]
+        },
+        {
+          "id": "jsr-3",
+          "title": "JS Array Methods 3",
+          "concept": "reduce — ek value tak ghatata hai; forEach — har item par chalata hai (return nahi); every — sab items match?; some — kuch items match?; flat — nested array flat karta hai; fill — array ko value se bharta hai; at — index se item (negative bhi); toSorted — sort ki copy, original same",
+          "example": "arr.reduce((a, b) => a + b, 0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ek value tak ghatata hai' kaun sa array method hai?",
+              "options": [
+                "reduce",
+                "push",
+                "pop",
+                "shift"
+              ],
+              "answer": 0,
+              "explain": "reduce: ek value tak ghatata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (har item par chalata hai (return nahi)).",
+              "template": "arr.___(x => console.log(x))",
+              "answers": [
+                "forEach"
+              ],
+              "distractors": [
+                "toSorted",
+                "with"
+              ],
+              "explain": "forEach: har item par chalata hai (return nahi)."
+            }
+          ]
+        },
+        {
+          "id": "jsr-4",
+          "title": "JS Array Methods 4",
+          "concept": "toSorted — sort ki copy, original same; with — ek index badal kar copy",
+          "example": "arr.toSorted()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sort ki copy, original same' kaun sa array method hai?",
+              "options": [
+                "toSorted",
+                "push",
+                "pop",
+                "shift"
+              ],
+              "answer": 0,
+              "explain": "toSorted: sort ki copy, original same."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (ek index badal kar copy).",
+              "template": "arr.___(0, 9)",
+              "answers": [
+                "with"
+              ],
+              "distractors": [
+                "at",
+                "toSorted"
+              ],
+              "explain": "with: ek index badal kar copy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "Python Chhote Gap Fill: Django, Pandas, DSA, ML",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pygap-1",
+          "title": "Django: CreateView aur form_valid",
+          "concept": "Naya record banane ka ready view.",
+          "example": "class PostCreate(CreateView): model = Post; fields = ['title']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya record banane ka generic view?",
+              "options": [
+                "CreateView",
+                "AddView2",
+                "NewView2",
+                "MakeView2"
+              ],
+              "answer": 0,
+              "explain": "CreateView."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "class PostCreate(___): model = Post",
+              "answers": [
+                "CreateView"
+              ],
+              "distractors": [
+                "AddView2",
+                "NewView2"
+              ],
+              "explain": "CreateView."
+            }
+          ]
+        },
+        {
+          "id": "pygap-2",
+          "title": "Django: UpdateView aur DeleteView",
+          "concept": "Record badalna aur hatana.",
+          "example": "class PostUpdate(UpdateView): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Record edit karne ka view?",
+              "options": [
+                "UpdateView",
+                "EditView2",
+                "ChangeView2",
+                "ModifyView2"
+              ],
+              "answer": 0,
+              "explain": "UpdateView."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "class PostDelete(___): model = Post",
+              "answers": [
+                "DeleteView"
+              ],
+              "distractors": [
+                "RemoveView2",
+                "KillView2"
+              ],
+              "explain": "DeleteView."
+            }
+          ]
+        },
+        {
+          "id": "pygap-3",
+          "title": "Pandas: resample aur to_datetime (time series)",
+          "concept": "Date ke hisaab se group.",
+          "example": "df['d'] = pd.to_datetime(df['d']); df.set_index('d').resample('M').sum()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Monthly group karne ka method?",
+              "options": [
+                "resample",
+                "group_by2",
+                "monthly2",
+                "bin2"
+              ],
+              "answer": 0,
+              "explain": "resample()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.set_index('d').___('M').sum()",
+              "answers": [
+                "resample"
+              ],
+              "distractors": [
+                "group_by2",
+                "monthly2"
+              ],
+              "explain": "resample()."
+            }
+          ]
+        },
+        {
+          "id": "pygap-4",
+          "title": "DSA: Coin change (DP)",
+          "concept": "Kam se kam coins se amount.",
+          "example": "dp = [0] + [float('inf')] * amount",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Coin change ka approach?",
+              "options": [
+                "dynamic programming",
+                "greedy2 (kabhi galat)",
+                "brute only2",
+                "sorting2"
+              ],
+              "answer": 0,
+              "explain": "dynamic programming."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "dp = [0] + [float('___')] * amount",
+              "answers": [
+                "inf"
+              ],
+              "distractors": [
+                "max2",
+                "big2"
+              ],
+              "explain": "inf."
+            }
+          ]
+        },
+        {
+          "id": "pygap-5",
+          "title": "DSA: Knapsack (DP)",
+          "concept": "Weight limit mein best value.",
+          "example": "dp[w] = max(dp[w], dp[w - wt] + val)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Knapsack ka approach?",
+              "options": [
+                "dynamic programming",
+                "sorting2",
+                "hashing2",
+                "recursion only2"
+              ],
+              "answer": 0,
+              "explain": "dynamic programming."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "dp[w] = ___(dp[w], dp[w - wt] + val)",
+              "answers": [
+                "max"
+              ],
+              "distractors": [
+                "min2",
+                "sum2"
+              ],
+              "explain": "max."
+            }
+          ]
+        },
+        {
+          "id": "pygap-6",
+          "title": "ML: LinearRegression fit",
+          "concept": "Line fit karna.",
+          "example": "model = LinearRegression(); model.fit(X, y)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Line fit karne ka method?",
+              "options": [
+                "fit",
+                "train2",
+                "learn2",
+                "run2"
+              ],
+              "answer": 0,
+              "explain": "fit()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "model.___(X, y)",
+              "answers": [
+                "fit"
+              ],
+              "distractors": [
+                "train2",
+                "learn2"
+              ],
+              "explain": "fit()."
+            }
+          ]
+        },
+        {
+          "id": "pygap-7",
+          "title": "NumPy: Pandas se array (to_numpy)",
+          "concept": "DataFrame ko NumPy array.",
+          "example": "df.to_numpy()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "DataFrame ko numpy array banane ka method?",
+              "options": [
+                "to_numpy",
+                "numpy2",
+                "array2",
+                "values2"
+              ],
+              "answer": 0,
+              "explain": "to_numpy()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "df.___()",
+              "answers": [
+                "to_numpy"
+              ],
+              "distractors": [
+                "numpy2",
+                "array2"
+              ],
+              "explain": "to_numpy()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

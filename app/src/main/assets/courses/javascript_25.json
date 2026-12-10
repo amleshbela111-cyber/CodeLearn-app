@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Object aur JSON Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jso-1",
+          "title": "JS Object & JSON 1",
+          "concept": "Object.keys — keys ki array; Object.values — values ki array; Object.entries — [key, value] pairs; Object.assign — properties copy/merge; Object.freeze — object lock; Object.isFrozen — frozen hai?; Object.seal — naye properties nahi, edit ok; Object.create — prototype se object",
+          "example": "Object.Object.keys(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'keys ki array' kaun sa Object/JSON method hai?",
+              "options": [
+                "Object.keys",
+                "Object.values",
+                "Object.entries",
+                "Object.assign"
+              ],
+              "answer": 0,
+              "explain": "Object.keys: keys ki array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (values ki array).",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.values"
+              ],
+              "distractors": [
+                "JSON.stringify",
+                "JSON.parse"
+              ],
+              "explain": "Object.values: values ki array."
+            }
+          ]
+        },
+        {
+          "id": "jso-2",
+          "title": "JS Object & JSON 2",
+          "concept": "Object.getPrototypeOf — prototype dekhna; Object.defineProperty — ek property define; Object.getOwnPropertyNames — sab own property names; Object.fromEntries — entries se object; hasOwnProperty — own property hai?; Object.is — strict equal (NaN ke liye bhi); Object.groupBy — group karke object; structuredClone — deep copy",
+          "example": "Object.Object.getPrototypeOf(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'prototype dekhna' kaun sa Object/JSON method hai?",
+              "options": [
+                "Object.getPrototypeOf",
+                "Object.keys",
+                "Object.values",
+                "Object.entries"
+              ],
+              "answer": 0,
+              "explain": "Object.getPrototypeOf: prototype dekhna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (ek property define).",
+              "template": "Object.___(obj, \"x\", {value: 1})",
+              "answers": [
+                "Object.defineProperty"
+              ],
+              "distractors": [
+                "JSON.stringify",
+                "JSON.parse"
+              ],
+              "explain": "Object.defineProperty: ek property define."
+            }
+          ]
+        },
+        {
+          "id": "jso-3",
+          "title": "JS Object & JSON 3",
+          "concept": "JSON.stringify — object se JSON string; JSON.parse — JSON string se object",
+          "example": "JSON.JSON.stringify(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'object se JSON string' kaun sa Object/JSON method hai?",
+              "options": [
+                "JSON.stringify",
+                "Object.keys",
+                "Object.values",
+                "Object.entries"
+              ],
+              "answer": 0,
+              "explain": "JSON.stringify: object se JSON string."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (JSON string se object).",
+              "template": "JSON.___(text)",
+              "answers": [
+                "JSON.parse"
+              ],
+              "distractors": [
+                "structuredClone",
+                "JSON.stringify"
+              ],
+              "explain": "JSON.parse: JSON string se object."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

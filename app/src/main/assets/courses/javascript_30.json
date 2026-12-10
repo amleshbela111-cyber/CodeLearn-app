@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Reserved Words: Poori List",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "rw-1",
+          "title": "Reserved words 1",
+          "concept": "break — loop/switch se bahar; case — switch ka case; catch — error pakadna; class — class banana; const — constant; continue — loop agle round par; debugger — debugger rokta; default — switch ka default",
+          "example": "break ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'loop/switch se bahar' kaun sa keyword hai?",
+              "options": [
+                "break",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "break: loop/switch se bahar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (switch ka case)",
+              "answers": [
+                "case"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "case: switch ka case."
+            }
+          ]
+        },
+        {
+          "id": "rw-2",
+          "title": "Reserved words 2",
+          "concept": "delete — property hatana; do — do...while; else — if ka else; export — module se export; extends — class inheritance; false — boolean false; finally — try ke baad hamesha; for — loop",
+          "example": "delete ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'property hatana' kaun sa keyword hai?",
+              "options": [
+                "delete",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "delete: property hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (do...while)",
+              "answers": [
+                "do"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "do: do...while."
+            }
+          ]
+        },
+        {
+          "id": "rw-3",
+          "title": "Reserved words 3",
+          "concept": "function — function banana; if — condition; import — module import; in — key check ya for...in; instanceof — class ka instance hai?; new — object/instance banana; null — khali value; return — function se value",
+          "example": "function ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'function banana' kaun sa keyword hai?",
+              "options": [
+                "function",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "function: function banana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (condition)",
+              "answers": [
+                "if"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "if: condition."
+            }
+          ]
+        },
+        {
+          "id": "rw-4",
+          "title": "Reserved words 4",
+          "concept": "super — parent class; switch — multiple cases; this — current object; throw — error phekna; true — boolean true; try — error handling block; typeof — type batana; var — purana variable",
+          "example": "super ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'parent class' kaun sa keyword hai?",
+              "options": [
+                "super",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "super: parent class."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (multiple cases)",
+              "answers": [
+                "switch"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "switch: multiple cases."
+            }
+          ]
+        },
+        {
+          "id": "rw-5",
+          "title": "Reserved words 5",
+          "concept": "void — kuch return nahi; while — loop; with — purana scope (strict mode mein nahi); yield — generator pause; let — block variable; static — class static member; await — promise ka wait; async — async function",
+          "example": "void ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'kuch return nahi' kaun sa keyword hai?",
+              "options": [
+                "void",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "void: kuch return nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (loop)",
+              "answers": [
+                "while"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "while: loop."
+            }
+          ]
+        },
+        {
+          "id": "rw-6",
+          "title": "Reserved words 6",
+          "concept": "enum — future reserved; implements — future reserved (strict); package — future reserved (strict); protected — future reserved (strict); interface — future reserved (strict); private — future reserved (strict); public — future reserved (strict)",
+          "example": "enum ko variable name nahi bana sakte.",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'future reserved' kaun sa keyword hai?",
+              "options": [
+                "enum",
+                "myName2",
+                "data2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "enum: future reserved."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___ (future reserved (strict))",
+              "answers": [
+                "implements"
+              ],
+              "distractors": [
+                "xyz2",
+                "abc2"
+              ],
+              "explain": "implements: future reserved (strict)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

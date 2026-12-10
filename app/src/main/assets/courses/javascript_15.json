@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "jQuery aur Chart.js Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "jq-1",
+          "title": "jQuery selectors aur events",
+          "concept": "$('#id') id se, $('.c') class se element chunta hai. .on('click') event sunta hai.",
+          "example": "$('#btn').on('click', function() {\n  $(this).hide();\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Class ka jQuery selector?",
+              "options": [
+                "$('.c')",
+                "$('#c')",
+                "$(c)",
+                "$('c')"
+              ],
+              "answer": 0,
+              "explain": "Class ke liye dot."
+            },
+            {
+              "type": "fill",
+              "prompt": "Click event ka method.",
+              "template": "$('#b').___('click', fn)",
+              "answers": [
+                "on"
+              ],
+              "distractors": [
+                "click",
+                "bind"
+              ],
+              "explain": "on()."
+            }
+          ]
+        },
+        {
+          "id": "jq-2",
+          "title": "jQuery CSS aur AJAX",
+          "concept": "$.ajax server se data lata hai, .css() style badalta hai.",
+          "example": "$('p').css('color', 'red');\n$.get('/api', function(d) { console.log(d); });",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Style badalne ka jQuery method?",
+              "options": [
+                "css",
+                "style",
+                "color",
+                "setStyle"
+              ],
+              "answer": 0,
+              "explain": "css()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Simple GET request.",
+              "template": "$.___('/api', fn)",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "fetch",
+                "load"
+              ],
+              "explain": "$.get."
+            }
+          ]
+        },
+        {
+          "id": "ch-1",
+          "title": "Chart.js line aur bar",
+          "concept": "Chart.js mein type line ya bar hota hai, data labels aur datasets mein.",
+          "example": "new Chart(ctx, {\n  type: 'line',\n  data: { labels: ['a','b'], datasets: [{ data: [1,2] }] }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Line chart ka type?",
+              "options": [
+                "line",
+                "curve",
+                "graph",
+                "plot"
+              ],
+              "answer": 0,
+              "explain": "line."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart ka data key.",
+              "template": "{ ___: { labels: [] } }",
+              "answers": [
+                "data"
+              ],
+              "distractors": [
+                "values",
+                "set"
+              ],
+              "explain": "data."
+            }
+          ]
+        },
+        {
+          "id": "ch-2",
+          "title": "Chart.js options aur responsive",
+          "concept": "options mein responsive true chart ko screen ke hisaab se rakhta hai.",
+          "example": "new Chart(ctx, {\n  type: 'bar',\n  options: { responsive: true }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen ke saath resize hone wala option?",
+              "options": [
+                "responsive",
+                "flex",
+                "fluid",
+                "auto"
+              ],
+              "answer": 0,
+              "explain": "responsive."
+            },
+            {
+              "type": "fill",
+              "prompt": "Options ka key.",
+              "template": "{ ___: { responsive: true } }",
+              "answers": [
+                "options"
+              ],
+              "distractors": [
+                "config",
+                "setup"
+              ],
+              "explain": "options."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

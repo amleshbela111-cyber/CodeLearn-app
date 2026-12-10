@@ -11,9 +11,40 @@
           "concept": "C program main() se shuru hota hai. printf() text print karta hai. Newline ke liye \\n likhte hain. #include <stdio.h> se printf milta hai.",
           "example": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello, C!\\n\");\n    return 0;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "C program kahan se shuru hota hai?", "options": ["start()", "main()", "run()", "begin()"], "answer": 1, "explain": "C mein execution main() se shuru hota hai."},
-            {"type": "fill", "prompt": "Newline print karne ka escape.", "template": "printf(\"Hi___\");", "answers": ["\\n"], "distractors": ["\\t\\t", "/n"], "explain": "\\n ka matlab nayi line."},
-            {"type": "type", "prompt": "Bina dekhe likho: \"Namaste\" printf karo (newline ke saath).", "expected": "printf(\"Namaste\\n\");", "accepted": ["printf(\"Namaste\\n\");"], "explain": "printf(\"text\\n\");"}
+            {
+              "type": "choice",
+              "prompt": "C program kahan se shuru hota hai?",
+              "options": [
+                "start()",
+                "main()",
+                "run()",
+                "begin()"
+              ],
+              "answer": 1,
+              "explain": "C mein execution main() se shuru hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Newline print karne ka escape.",
+              "template": "printf(\"Hi___\");",
+              "answers": [
+                "\\n"
+              ],
+              "distractors": [
+                "\\t\\t",
+                "/n"
+              ],
+              "explain": "\\n ka matlab nayi line."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: \"Namaste\" printf karo (newline ke saath).",
+              "expected": "printf(\"Namaste\\n\");",
+              "accepted": [
+                "printf(\"Namaste\\n\");"
+              ],
+              "explain": "printf(\"text\\n\");"
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "C mein type pehle likhte hain: int, float, char. char ek single character store karta hai, single quotes mein.",
           "example": "int age = 20;\nfloat price = 99.5;\nchar grade = 'A';",
           "exercises": [
-            {"type": "choice", "prompt": "Ek single character store karne ka type?", "options": ["string", "char", "word", "text"], "answer": 1, "explain": "char single character ke liye hai, 'A' jaisa."},
-            {"type": "fill", "prompt": "Decimal number ke liye type.", "template": "___ temp = 36.6;", "answers": ["float"], "distractors": ["int", "char"], "explain": "Decimal ke liye float ya double."},
-            {"type": "type", "prompt": "Bina dekhe likho: int score 100 ke saath.", "expected": "int score = 100;", "accepted": ["int score = 100;"], "explain": "type naam = value;"}
+            {
+              "type": "choice",
+              "prompt": "Ek single character store karne ka type?",
+              "options": [
+                "string",
+                "char",
+                "word",
+                "text"
+              ],
+              "answer": 1,
+              "explain": "char single character ke liye hai, 'A' jaisa."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decimal number ke liye type.",
+              "template": "___ temp = 36.6;",
+              "answers": [
+                "float"
+              ],
+              "distractors": [
+                "int",
+                "char"
+              ],
+              "explain": "Decimal ke liye float ya double."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int score 100 ke saath.",
+              "expected": "int score = 100;",
+              "accepted": [
+                "int score = 100;"
+              ],
+              "explain": "type naam = value;"
+            }
           ]
         },
         {
@@ -33,9 +95,40 @@
           "concept": "if condition check karta hai. for loop counter ke saath code kai baar chalata hai.",
           "example": "for (int i = 0; i < 3; i++) {\n    if (i == 1) {\n        printf(\"Beech mein\\n\");\n    }\n}",
           "exercises": [
-            {"type": "choice", "prompt": "C mein 'barabar hai' check karne ka operator?", "options": ["=", "==", "=>", "!="], "answer": 1, "explain": "== comparison karta hai."},
-            {"type": "fill", "prompt": "1 se 3 tak loop.", "template": "for (int i = 1; i ___ 3; i++) { }", "answers": ["<="], "distractors": ["=>", "=="], "explain": "3 bhi shamil karne ke liye <= chahiye."},
-            {"type": "type", "prompt": "Bina dekhe likho: 0 se 4 tak (4 shamil nahi) loop, body khaali.", "expected": "for (int i = 0; i < 4; i++) { }", "accepted": ["for (int i = 0; i < 4; i++) {}"], "explain": "Shuru 0, i < 4, i++."}
+            {
+              "type": "choice",
+              "prompt": "C mein 'barabar hai' check karne ka operator?",
+              "options": [
+                "=",
+                "==",
+                "=>",
+                "!="
+              ],
+              "answer": 1,
+              "explain": "== comparison karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "1 se 3 tak loop.",
+              "template": "for (int i = 1; i ___ 3; i++) { }",
+              "answers": [
+                "<="
+              ],
+              "distractors": [
+                "=>",
+                "=="
+              ],
+              "explain": "3 bhi shamil karne ke liye <= chahiye."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: 0 se 4 tak (4 shamil nahi) loop, body khaali.",
+              "expected": "for (int i = 0; i < 4; i++) { }",
+              "accepted": [
+                "for (int i = 0; i < 4; i++) {}"
+              ],
+              "explain": "Shuru 0, i < 4, i++."
+            }
           ]
         }
       ]
@@ -50,9 +143,40 @@
           "concept": "Function ka return type, naam, parameters hote hain. Value wapas dene ke liye return. void ka matlab kuch return nahi.",
           "example": "int add(int a, int b) {\n    return a + b;\n}\n\nprintf(\"%d\\n\", add(2, 3));",
           "exercises": [
-            {"type": "choice", "prompt": "Kuch return na karne wale function ka type?", "options": ["null", "void", "none", "empty"], "answer": 1, "explain": "void ka matlab koi value nahi."},
-            {"type": "fill", "prompt": "Square return karne wala function.", "template": "int square(int n) {\n    ___ n * n;\n}", "answers": ["return"], "distractors": ["print", "give"], "explain": "return value wapas bhejta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: int triple(int n) jo n*3 return kare.", "expected": "int triple(int n) {\n    return n * 3;\n}", "accepted": ["int triple(int n) { return n * 3; }"], "explain": "return type, naam, parameter, return."}
+            {
+              "type": "choice",
+              "prompt": "Kuch return na karne wale function ka type?",
+              "options": [
+                "null",
+                "void",
+                "none",
+                "empty"
+              ],
+              "answer": 1,
+              "explain": "void ka matlab koi value nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Square return karne wala function.",
+              "template": "int square(int n) {\n    ___ n * n;\n}",
+              "answers": [
+                "return"
+              ],
+              "distractors": [
+                "print",
+                "give"
+              ],
+              "explain": "return value wapas bhejta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int triple(int n) jo n*3 return kare.",
+              "expected": "int triple(int n) {\n    return n * 3;\n}",
+              "accepted": [
+                "int triple(int n) { return n * 3; }"
+              ],
+              "explain": "return type, naam, parameter, return."
+            }
           ]
         },
         {
@@ -61,9 +185,41 @@
           "concept": "Array ek type ke kai values rakhta hai: int nums[3] = {1,2,3}; index 0 se shuru. String C mein char ka array hai jo '\\0' par khatam hoti hai.",
           "example": "int nums[3] = {1, 2, 3};\nprintf(\"%d\\n\", nums[0]);\n\nchar name[] = \"Ravi\";",
           "exercises": [
-            {"type": "choice", "prompt": "Array ka pehla index?", "options": ["1", "0", "-1", "first"], "answer": 1, "explain": "C arrays index 0 se shuru hote hain."},
-            {"type": "fill", "prompt": "Array ka teesra element (index 2) print karo.", "template": "printf(\"%d\", nums[___]);", "answers": ["2"], "distractors": ["3", "1"], "explain": "Index 0, 1, 2: teesra element index 2 par."},
-            {"type": "type", "prompt": "Bina dekhe likho: int array marks jisme 90, 80 hon.", "expected": "int marks[] = {90, 80};", "accepted": ["int marks[] = {90, 80};", "int marks[2] = {90, 80};"], "explain": "type naam[] = {values};"}
+            {
+              "type": "choice",
+              "prompt": "Array ka pehla index?",
+              "options": [
+                "1",
+                "0",
+                "-1",
+                "first"
+              ],
+              "answer": 1,
+              "explain": "C arrays index 0 se shuru hote hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array ka teesra element (index 2) print karo.",
+              "template": "printf(\"%d\", nums[___]);",
+              "answers": [
+                "2"
+              ],
+              "distractors": [
+                "3",
+                "1"
+              ],
+              "explain": "Index 0, 1, 2: teesra element index 2 par."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int array marks jisme 90, 80 hon.",
+              "expected": "int marks[] = {90, 80};",
+              "accepted": [
+                "int marks[] = {90, 80};",
+                "int marks[2] = {90, 80};"
+              ],
+              "explain": "type naam[] = {values};"
+            }
           ]
         }
       ]
@@ -78,9 +234,44 @@
           "concept": "Pointer kisi variable ka address store karta hai. & address leta hai, * us address ki value tak jaata hai.",
           "example": "int x = 5;\nint *p = &x;\nprintf(\"%d\\n\", *p);",
           "exercises": [
-            {"type": "choice", "prompt": "Variable ka address lene ka operator?", "options": ["*", "&", "%", "#"], "answer": 1, "explain": "& address deta hai."},
-            {"type": "fill", "prompt": "Pointer ke andar ki value tak jao.", "template": "printf(\"%d\", ___p);", "answers": ["*"], "distractors": ["&", "%"], "explain": "*p pointer ki value deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: int y = 7 aur uska pointer q.", "expected": "int y = 7;\nint *q = &y;", "accepted": ["int y = 7;\nint *q = &y;", "int y=7;int *q=&y;"], "explain": "pointer ke liye int *q = &y;"}
+            {
+              "type": "choice",
+              "prompt": "Variable ka address lene ka operator?",
+              "options": [
+                "*",
+                "&",
+                "%",
+                "#"
+              ],
+              "answer": 1,
+              "explain": "& address deta hai.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pointer ke andar ki value tak jao.",
+              "template": "printf(\"%d\", ___p);",
+              "answers": [
+                "*"
+              ],
+              "distractors": [
+                "&",
+                "%"
+              ],
+              "explain": "*p pointer ki value deta hai.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: int y = 7 aur uska pointer q.",
+              "expected": "int y = 7;\nint *q = &y;",
+              "accepted": [
+                "int y = 7;\nint *q = &y;",
+                "int y=7;int *q=&y;"
+              ],
+              "explain": "pointer ke liye int *q = &y;",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
           ]
         },
         {
@@ -89,9 +280,40 @@
           "concept": "struct ek naya type hai jo kai fields ko ek saath rakhta hai. malloc memory runtime par banata hai, aur free se wapas dete hain.",
           "example": "struct Student {\n    char name[20];\n    int age;\n};\n\nstruct Student *s = malloc(sizeof(struct Student));\nfree(s);",
           "exercises": [
-            {"type": "choice", "prompt": "Memory runtime par lene ka function?", "options": ["alloc()", "malloc()", "new()", "get()"], "answer": 1, "explain": "malloc() heap se memory deta hai."},
-            {"type": "fill", "prompt": "Heap memory wapas dene ka function.", "template": "___(s);", "answers": ["free"], "distractors": ["delete", "remove"], "explain": "free() malloc ki memory release karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: struct Point jiske int x aur int y ho.", "expected": "struct Point {\n    int x;\n    int y;\n};", "accepted": ["struct Point { int x; int y; };"], "explain": "struct naam { fields };"}
+            {
+              "type": "choice",
+              "prompt": "Memory runtime par lene ka function?",
+              "options": [
+                "alloc()",
+                "malloc()",
+                "new()",
+                "get()"
+              ],
+              "answer": 1,
+              "explain": "malloc() heap se memory deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Heap memory wapas dene ka function.",
+              "template": "___(s);",
+              "answers": [
+                "free"
+              ],
+              "distractors": [
+                "delete",
+                "remove"
+              ],
+              "explain": "free() malloc ki memory release karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: struct Point jiske int x aur int y ho.",
+              "expected": "struct Point {\n    int x;\n    int y;\n};",
+              "accepted": [
+                "struct Point { int x; int y; };"
+              ],
+              "explain": "struct naam { fields };"
+            }
           ]
         }
       ]

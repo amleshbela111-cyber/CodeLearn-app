@@ -11,9 +11,41 @@
           "concept": "<!DOCTYPE html> browser ko batata hai ki ye HTML5 page hai. Charset se characters sahi dikhte hain: <meta charset=\"UTF-8\"> hindi aur emoji ke liye zaroori hai. Charset head ke sabse upar hona chahiye.",
           "example": "<!DOCTYPE html>\n<html lang=\"hi\">\n<head>\n  <meta charset=\"UTF-8\">\n</head>",
           "exercises": [
-            {"type": "choice", "prompt": "HTML5 ka doctype?", "options": ["<!DOCTYPE html>", "<doctype>", "<!HTML5>", "<html5>"], "answer": 0, "explain": "<!DOCTYPE html> HTML5 ka standard hai."},
-            {"type": "fill", "prompt": "Characters sahi dikhane ke liye meta attribute.", "template": "<meta ___=\"UTF-8\">", "answers": ["charset"], "distractors": ["encoding", "lang2"], "explain": "charset encoding batata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: doctype declaration.", "expected": "<!DOCTYPE html>", "accepted": ["<!DOCTYPE html>", "<!doctype html>"], "explain": "<!DOCTYPE html>"}
+            {
+              "type": "choice",
+              "prompt": "HTML5 ka doctype?",
+              "options": [
+                "<!DOCTYPE html>",
+                "<doctype>",
+                "<!HTML5>",
+                "<html5>"
+              ],
+              "answer": 0,
+              "explain": "<!DOCTYPE html> HTML5 ka standard hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Characters sahi dikhane ke liye meta attribute.",
+              "template": "<meta ___=\"UTF-8\">",
+              "answers": [
+                "charset"
+              ],
+              "distractors": [
+                "encoding",
+                "lang"
+              ],
+              "explain": "charset encoding batata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: doctype declaration.",
+              "expected": "<!DOCTYPE html>",
+              "accepted": [
+                "<!DOCTYPE html>",
+                "<!doctype html>"
+              ],
+              "explain": "<!DOCTYPE html>"
+            }
           ]
         },
         {
@@ -22,9 +54,41 @@
           "concept": "head ke andar title (tab ka naam), base (sabhi relative links ka base URL), link (CSS ya icon), style (inline CSS). favicon link rel=\"icon\" se lagta hai. Ye tags page par directly nahi dikhte, bas setting batate hain.",
           "example": "<head>\n  <title>Mera Page</title>\n  <base href=\"https://example.com/\">\n  <link rel=\"icon\" href=\"icon.png\">\n  <style>p { color: red; }</style>\n</head>",
           "exercises": [
-            {"type": "choice", "prompt": "Sare relative links ka base URL kaun set karta hai?", "options": ["<link>", "<base>", "<head>", "<url>"], "answer": 1, "explain": "base sabhi relative links ka root deta hai."},
-            {"type": "fill", "prompt": "Favicon ke liye link ka rel value.", "template": "<link rel=\"___\" href=\"icon.png\">", "answers": ["icon"], "distractors": ["favicon2", "logo"], "explain": "rel=\"icon\" favicon deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: head ke andar style tag jisme p color blue ho.", "expected": "<style>p { color: blue; }</style>", "accepted": ["<style>p { color: blue; }</style>", "<style>p{color:blue;}</style>"], "explain": "<style>selector { property: value; }</style>"}
+            {
+              "type": "choice",
+              "prompt": "Sare relative links ka base URL kaun set karta hai?",
+              "options": [
+                "<link>",
+                "<base>",
+                "<head>",
+                "<url>"
+              ],
+              "answer": 1,
+              "explain": "base sabhi relative links ka root deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Favicon ke liye link ka rel value.",
+              "template": "<link rel=\"___\" href=\"icon.png\">",
+              "answers": [
+                "icon"
+              ],
+              "distractors": [
+                "favicon",
+                "logo"
+              ],
+              "explain": "rel=\"icon\" favicon deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: head ke andar style tag jisme p color blue ho.",
+              "expected": "<style>p { color: blue; }</style>",
+              "accepted": [
+                "<style>p { color: blue; }</style>",
+                "<style>p{color:blue;}</style>"
+              ],
+              "explain": "<style>selector { property: value; }</style>"
+            }
           ]
         },
         {
@@ -33,9 +97,40 @@
           "concept": "Kuch characters HTML mein seedhe nahi likhe ja sakte, unke liye entity hoti hai. &lt; (less than), &gt; (greater than), &amp; (&), &nbsp; (non-breaking space), &copy; (©). Numeric entities bhi hoti hain jaise &#169;.",
           "example": "<p>5 &lt; 10 &amp; 10 &gt; 5</p>\n<p>&copy; 2026 &nbsp; Mera Blog</p>",
           "exercises": [
-            {"type": "choice", "prompt": "'<' ko HTML mein kaise likhte hain?", "options": ["&lt;", "&less;", "&amp;lt", "\\<"], "answer": 0, "explain": "&lt; less-than ka entity hai."},
-            {"type": "fill", "prompt": "Copyright symbol © ka entity.", "template": "&___;", "answers": ["copy"], "distractors": ["c2", "right"], "explain": "&copy; © dikhata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: '&' ka entity.", "expected": "&amp;", "accepted": ["&amp;"], "explain": "&amp; ampersand hai."}
+            {
+              "type": "choice",
+              "prompt": "'<' ko HTML mein kaise likhte hain?",
+              "options": [
+                "&lt;",
+                "&less;",
+                "&amp;lt",
+                "\\<"
+              ],
+              "answer": 0,
+              "explain": "&lt; less-than ka entity hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Copyright symbol © ka entity.",
+              "template": "&___;",
+              "answers": [
+                "copy"
+              ],
+              "distractors": [
+                "c2",
+                "right"
+              ],
+              "explain": "&copy; © dikhata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: '&' ka entity.",
+              "expected": "&amp;",
+              "accepted": [
+                "&amp;"
+              ],
+              "explain": "&amp; ampersand hai."
+            }
           ]
         }
       ]
@@ -50,9 +145,41 @@
           "concept": "form action form data kahan bheje, method GET ya POST. novalidate browser validation band karta hai. input ke attributes: placeholder (hint), value (default), readonly (sirf padh sakte), disabled (band), maxlength, pattern, autofocus (page khulte hi focus), multiple (file ya email list), step aur min/max numbers ke liye.",
           "example": "<form action=\"/login\" method=\"post\" novalidate>\n  <input type=\"text\" placeholder=\"Naam\" autofocus>\n  <input type=\"number\" min=\"1\" max=\"10\" step=\"1\">\n  <input type=\"text\" readonly value=\"Fixed\">\n</form>",
           "exercises": [
-            {"type": "choice", "prompt": "Page khulte hi input par cursor lane ke liye?", "options": ["autofocus", "focus=true", "start", "select"], "answer": 0, "explain": "autofocus page load par focus deta hai."},
-            {"type": "fill", "prompt": "Input ko sirf padhne layak (edit na ho) banane ke liye.", "template": "<input ___>", "answers": ["readonly"], "distractors": ["noedit", "lock"], "explain": "readonly value badalne nahi deta."},
-            {"type": "type", "prompt": "Bina dekhe likho: number input jiska step 5 ho.", "expected": "<input type=\"number\" step=\"5\">", "accepted": ["<input type=\"number\" step=\"5\">", "<input type=\"number\" step=\"5\" />"], "explain": "step number ke jump ko batata hai."}
+            {
+              "type": "choice",
+              "prompt": "Page khulte hi input par cursor lane ke liye?",
+              "options": [
+                "autofocus",
+                "focus=true",
+                "start",
+                "select"
+              ],
+              "answer": 0,
+              "explain": "autofocus page load par focus deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input ko sirf padhne layak (edit na ho) banane ke liye.",
+              "template": "<input ___>",
+              "answers": [
+                "readonly"
+              ],
+              "distractors": [
+                "noedit",
+                "lock"
+              ],
+              "explain": "readonly value badalne nahi deta."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: number input jiska step 5 ho.",
+              "expected": "<input type=\"number\" step=\"5\">",
+              "accepted": [
+                "<input type=\"number\" step=\"5\">",
+                "<input type=\"number\" step=\"5\" />"
+              ],
+              "explain": "step number ke jump ko batata hai."
+            }
           ]
         },
         {
@@ -61,9 +188,40 @@
           "concept": "progress ek kaam ki progress dikhata hai, value aur max se. meter ek fixed range mein value dikhata hai, jaise disk space, aur min, max, low, high, optimum attributes hote hain. Dono ko JavaScript se update kar sakte hain.",
           "example": "<progress value=\"70\" max=\"100\">70%</progress>\n<meter min=\"0\" max=\"100\" value=\"80\" high=\"70\">80</meter>",
           "exercises": [
-            {"type": "choice", "prompt": "Kaam ki progress (upload jaisa) dikhane ke liye?", "options": ["<meter>", "<progress>", "<bar>", "<loading>"], "answer": 1, "explain": "progress kaam ki progress dikhata hai."},
-            {"type": "fill", "prompt": "Progress ki maximum value.", "template": "<progress value=\"30\" ___=\"100\">", "answers": ["max"], "distractors": ["total", "limit"], "explain": "max upper limit deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: progress jiska value 50 aur max 200 ho.", "expected": "<progress value=\"50\" max=\"200\"></progress>", "accepted": ["<progress value=\"50\" max=\"200\"></progress>"], "explain": "<progress value=\"x\" max=\"y\">"}
+            {
+              "type": "choice",
+              "prompt": "Kaam ki progress (upload jaisa) dikhane ke liye?",
+              "options": [
+                "<meter>",
+                "<progress>",
+                "<bar>",
+                "<loading>"
+              ],
+              "answer": 1,
+              "explain": "progress kaam ki progress dikhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Progress ki maximum value.",
+              "template": "<progress value=\"30\" ___=\"100\">",
+              "answers": [
+                "max"
+              ],
+              "distractors": [
+                "total",
+                "limit"
+              ],
+              "explain": "max upper limit deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: progress jiska value 50 aur max 200 ho.",
+              "expected": "<progress value=\"50\" max=\"200\"></progress>",
+              "accepted": [
+                "<progress value=\"50\" max=\"200\"></progress>"
+              ],
+              "explain": "<progress value=\"x\" max=\"y\">"
+            }
           ]
         },
         {
@@ -72,9 +230,41 @@
           "concept": "<track kind=\"captions\" src=\"cap.vtt\" srclang=\"hi\"> video ke subtitles deta hai, file .vtt format mein. Audio ke liye <audio controls> aur <source> se alag formats. YouTube video ko iframe mein embed karte hain, src mein embed URL hota hai.",
           "example": "<video controls>\n  <source src=\"clip.mp4\" type=\"video/mp4\">\n  <track kind=\"captions\" src=\"cap.vtt\" srclang=\"hi\" label=\"Hindi\">\n</video>\n<iframe src=\"https://www.youtube.com/embed/ID\"></iframe>",
           "exercises": [
-            {"type": "choice", "prompt": "Video ke subtitles ke liye tag?", "options": ["<subtitle>", "<track>", "<caption>", "<text>"], "answer": 1, "explain": "<track kind=\"captions\"> subtitles deta hai."},
-            {"type": "fill", "prompt": "Subtitles ki file ka format.", "template": "src=\"cap.___\"", "answers": ["vtt"], "distractors": ["srt2", "txt2"], "explain": "WebVTT format .vtt hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: audio tag jiske controls ho aur src song.mp3.", "expected": "<audio controls src=\"song.mp3\"></audio>", "accepted": ["<audio controls src=\"song.mp3\"></audio>", "<audio src=\"song.mp3\" controls></audio>"], "explain": "<audio controls src=\"file\"></audio>"}
+            {
+              "type": "choice",
+              "prompt": "Video ke subtitles ke liye tag?",
+              "options": [
+                "<subtitle>",
+                "<track>",
+                "<caption>",
+                "<text>"
+              ],
+              "answer": 1,
+              "explain": "<track kind=\"captions\"> subtitles deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Subtitles ki file ka format.",
+              "template": "src=\"cap.___\"",
+              "answers": [
+                "vtt"
+              ],
+              "distractors": [
+                "srt",
+                "txt"
+              ],
+              "explain": "WebVTT format .vtt hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: audio tag jiske controls ho aur src song.mp3.",
+              "expected": "<audio controls src=\"song.mp3\"></audio>",
+              "accepted": [
+                "<audio controls src=\"song.mp3\"></audio>",
+                "<audio src=\"song.mp3\" controls></audio>"
+              ],
+              "explain": "<audio controls src=\"file\"></audio>"
+            }
           ]
         }
       ]
@@ -89,9 +279,40 @@
           "concept": "Keyboard se navigation Tab key se hota hai. Sirf interactive elements (link, button, input) by default focus lete hain. tabindex=\"0\" non-interactive element ko Tab order mein laata hai. tabindex=\"-1\" focus laayega par Tab se nahi aayega. Positive tabindex (1, 2) avoid karo, ye order gadbad karta hai.",
           "example": "<div tabindex=\"0\">Focus ho sakta hai</div>\n<button>Ye bhi focus hota hai</button>",
           "exercises": [
-            {"type": "choice", "prompt": "Non-interactive element ko Tab order mein lane ke liye?", "options": ["tabindex=\"0\"", "tabindex=\"-1\"", "focus=true", "tab=\"on\""], "answer": 0, "explain": "tabindex=\"0\" element ko Tab order mein deta hai."},
-            {"type": "fill", "prompt": "Tab order se bahar par programmatically focus ke liye value.", "template": "tabindex=\"___\"", "answers": ["-1"], "distractors": ["0", "2"], "explain": "-1 Tab se skip karta hai par focus ho sakta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: div jo Tab se focus ho sakta ho.", "expected": "<div tabindex=\"0\"></div>", "accepted": ["<div tabindex=\"0\"></div>"], "explain": "<div tabindex=\"0\"></div>"}
+            {
+              "type": "choice",
+              "prompt": "Non-interactive element ko Tab order mein lane ke liye?",
+              "options": [
+                "tabindex=\"0\"",
+                "tabindex=\"-1\"",
+                "focus=true",
+                "tab=\"on\""
+              ],
+              "answer": 0,
+              "explain": "tabindex=\"0\" element ko Tab order mein deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tab order se bahar par programmatically focus ke liye value.",
+              "template": "tabindex=\"___\"",
+              "answers": [
+                "-1"
+              ],
+              "distractors": [
+                "0",
+                "2"
+              ],
+              "explain": "-1 Tab se skip karta hai par focus ho sakta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: div jo Tab se focus ho sakta ho.",
+              "expected": "<div tabindex=\"0\"></div>",
+              "accepted": [
+                "<div tabindex=\"0\"></div>"
+              ],
+              "explain": "<div tabindex=\"0\"></div>"
+            }
           ]
         },
         {
@@ -100,9 +321,40 @@
           "concept": "Landmarks (header, nav, main, footer, aside) screen reader ko page ke hisse batate hain. Skip link page ke sabse upar ek link hota hai jo sidha main content par le jaata hai, href=\"#main\" aur main ke id se. Ye keyboard users ke liye bahut kaam ka hai.",
           "example": "<a href=\"#main\" class=\"skip\">Seedha content par jao</a>\n<nav>...</nav>\n<main id=\"main\">...</main>",
           "exercises": [
-            {"type": "choice", "prompt": "Skip link kis cheez par point karta hai?", "options": ["header", "main content ke id par", "footer", "image"], "answer": 1, "explain": "href=\"#id\" us element par le jaata hai."},
-            {"type": "fill", "prompt": "Main content ka landmark tag.", "template": "<___ id=\"main\">", "answers": ["main"], "distractors": ["content", "body2"], "explain": "main page ka main landmark hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: skip link jo #main par le jaye, text 'Skip'.", "expected": "<a href=\"#main\">Skip</a>", "accepted": ["<a href=\"#main\">Skip</a>"], "explain": "<a href=\"#main\">Skip</a>"}
+            {
+              "type": "choice",
+              "prompt": "Skip link kis cheez par point karta hai?",
+              "options": [
+                "header",
+                "main content ke id par",
+                "footer",
+                "image"
+              ],
+              "answer": 1,
+              "explain": "href=\"#id\" us element par le jaata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Main content ka landmark tag.",
+              "template": "<___ id=\"main\">",
+              "answers": [
+                "main"
+              ],
+              "distractors": [
+                "content",
+                "body"
+              ],
+              "explain": "main page ka main landmark hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: skip link jo #main par le jaye, text 'Skip'.",
+              "expected": "<a href=\"#main\">Skip</a>",
+              "accepted": [
+                "<a href=\"#main\">Skip</a>"
+              ],
+              "explain": "<a href=\"#main\">Skip</a>"
+            }
           ]
         },
         {
@@ -111,9 +363,40 @@
           "concept": "Text aur background ke beech contrast kam hone par padhna mushkil hota hai. Normal text ke liye 4.5:1 contrast ratio chahiye (WCAG AA). Sirf rang se information mat do, icon ya text bhi do. Buttons aur links ka naam saaf hona chahiye, jaise 'Cart kholo' na ki sirf icon.",
           "example": "<button aria-label=\"Cart kholo\">\n  <svg aria-hidden=\"true\"></svg>\n</button>",
           "exercises": [
-            {"type": "choice", "prompt": "Normal text ke liye WCAG AA contrast ratio?", "options": ["2:1", "3:1", "4.5:1", "10:1"], "answer": 2, "explain": "WCAG AA normal text ke liye 4.5:1 maangta hai."},
-            {"type": "fill", "prompt": "Icon-only button ka accessible naam ke liye attribute.", "template": "<button aria-___=\"Save\">", "answers": ["label"], "distractors": ["name2", "title2"], "explain": "aria-label naam deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: button jiska aria-label 'Band karo' ho.", "expected": "<button aria-label=\"Band karo\"></button>", "accepted": ["<button aria-label=\"Band karo\"></button>"], "explain": "<button aria-label=\"text\"></button>"}
+            {
+              "type": "choice",
+              "prompt": "Normal text ke liye WCAG AA contrast ratio?",
+              "options": [
+                "2:1",
+                "3:1",
+                "4.5:1",
+                "10:1"
+              ],
+              "answer": 2,
+              "explain": "WCAG AA normal text ke liye 4.5:1 maangta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Icon-only button ka accessible naam ke liye attribute.",
+              "template": "<button aria-___=\"Save\">",
+              "answers": [
+                "label"
+              ],
+              "distractors": [
+                "name",
+                "title"
+              ],
+              "explain": "aria-label naam deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: button jiska aria-label 'Band karo' ho.",
+              "expected": "<button aria-label=\"Band karo\"></button>",
+              "accepted": [
+                "<button aria-label=\"Band karo\"></button>"
+              ],
+              "explain": "<button aria-label=\"text\"></button>"
+            }
           ]
         }
       ]

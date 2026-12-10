@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "ARIA Roles: Baaki Roles",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ar-1-html_43",
+          "title": "role=\"button\" aur role=\"link\"",
+          "concept": "div ko button/link banana; native element behtar hai.",
+          "example": "<div role=\"button\" tabindex=\"0\">Go</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Div ko button banane wala role?",
+              "options": [
+                "button",
+                "btn",
+                "click",
+                "press"
+              ],
+              "answer": 0,
+              "explain": "role=\"button\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Link role.",
+              "template": "<span role=\"___\">Home</span>",
+              "answers": [
+                "link"
+              ],
+              "distractors": [
+                "href",
+                "anchor"
+              ],
+              "explain": "link."
+            }
+          ]
+        },
+        {
+          "id": "ar-2-html_43",
+          "title": "role=\"img\" aur role=\"figure\"",
+          "concept": "image ya group of content.",
+          "example": "<div role=\"img\" aria-label=\"Logo\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decorative nahi, meaningful image role?",
+              "options": [
+                "img",
+                "picture",
+                "photo",
+                "pic"
+              ],
+              "answer": 0,
+              "explain": "role=\"img\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Figure group role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "figure"
+              ],
+              "distractors": [
+                "group",
+                "box"
+              ],
+              "explain": "figure."
+            }
+          ]
+        },
+        {
+          "id": "ar-3-html_43",
+          "title": "role=\"search\" aur role=\"region\"",
+          "concept": "search landmark aur named region.",
+          "example": "<div role=\"search\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Search area landmark?",
+              "options": [
+                "search",
+                "find",
+                "query",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "role=\"search\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Named region landmark.",
+              "template": "<section role=\"___\" aria-label=\"News\">",
+              "answers": [
+                "region"
+              ],
+              "distractors": [
+                "area",
+                "zone"
+              ],
+              "explain": "region."
+            }
+          ]
+        },
+        {
+          "id": "ar-4-html_43",
+          "title": "role=\"checkbox\" aur role=\"radio\"",
+          "concept": "custom checkbox aur radio.",
+          "example": "<div role=\"checkbox\" aria-checked=\"false\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Checkbox state attribute?",
+              "options": [
+                "aria-checked",
+                "checked",
+                "aria-select",
+                "state"
+              ],
+              "answer": 0,
+              "explain": "aria-checked."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radio group role.",
+              "template": "<div role=\"___group\">",
+              "answers": [
+                "radio"
+              ],
+              "distractors": [
+                "option",
+                "choice"
+              ],
+              "explain": "radio."
+            }
+          ]
+        },
+        {
+          "id": "ar-5",
+          "title": "role=\"combobox\" aur role=\"option\"",
+          "concept": "dropdown input aur options.",
+          "example": "<input role=\"combobox\" aria-expanded=\"false\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dropdown input role?",
+              "options": [
+                "combobox",
+                "select",
+                "dropdown",
+                "list"
+              ],
+              "answer": 0,
+              "explain": "combobox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Option role.",
+              "template": "<li role=\"___\">A</li>",
+              "answers": [
+                "option"
+              ],
+              "distractors": [
+                "item",
+                "choice"
+              ],
+              "explain": "option."
+            }
+          ]
+        },
+        {
+          "id": "ar-6",
+          "title": "role=\"progressbar\" aur role=\"separator\"",
+          "concept": "progress aur divider.",
+          "example": "<div role=\"progressbar\" aria-valuenow=\"40\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Progress role?",
+              "options": [
+                "progressbar",
+                "loading",
+                "bar",
+                "progress"
+              ],
+              "answer": 0,
+              "explain": "progressbar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Divider role.",
+              "template": "<hr role=\"___\">",
+              "answers": [
+                "separator"
+              ],
+              "distractors": [
+                "divider",
+                "line"
+              ],
+              "explain": "separator."
+            }
+          ]
+        },
+        {
+          "id": "ar-7",
+          "title": "role=\"tooltip\" aur role=\"status\"",
+          "concept": "hint aur live status.",
+          "example": "<div role=\"tooltip\" id=\"t\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hover hint role?",
+              "options": [
+                "tooltip",
+                "hint",
+                "popup",
+                "help"
+              ],
+              "answer": 0,
+              "explain": "tooltip."
+            },
+            {
+              "type": "fill",
+              "prompt": "Polite status update role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "status"
+              ],
+              "distractors": [
+                "alert",
+                "info"
+              ],
+              "explain": "status."
+            }
+          ]
+        },
+        {
+          "id": "ar-8",
+          "title": "role=\"application\" aur role=\"document\"",
+          "concept": "custom app widgets aur document content.",
+          "example": "<div role=\"application\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Full custom keyboard app?",
+              "options": [
+                "application",
+                "app",
+                "widget",
+                "custom"
+              ],
+              "answer": 0,
+              "explain": "application."
+            },
+            {
+              "type": "fill",
+              "prompt": "Document content role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "document"
+              ],
+              "distractors": [
+                "doc",
+                "page"
+              ],
+              "explain": "document."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

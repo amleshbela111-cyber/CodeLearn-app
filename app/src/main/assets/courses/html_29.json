@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML ARIA Attributes: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ar1",
+          "title": "ARIA states: aria-checked, aria-selected, aria-pressed",
+          "concept": "checked, selected, pressed states screen reader ko batate hain.",
+          "example": "<div role=\"option\" aria-selected=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Selected item ka state?",
+              "options": [
+                "aria-selected",
+                "selected",
+                "chosen",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "aria-selected."
+            },
+            {
+              "type": "fill",
+              "prompt": "Checkbox state.",
+              "template": "aria-___=\"mixed\"",
+              "answers": [
+                "checked"
+              ],
+              "distractors": [
+                "state",
+                "on"
+              ],
+              "explain": "aria-checked mixed bhi ho sakta."
+            }
+          ]
+        },
+        {
+          "id": "ar2",
+          "title": "ARIA: aria-expanded, aria-hidden, aria-busy",
+          "concept": "open/close, hidden content, loading.",
+          "example": "<div aria-busy=\"true\" aria-expanded=\"false\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Content hidden hai ya nahi (screen reader)?",
+              "options": [
+                "aria-hidden",
+                "hidden",
+                "off",
+                "skip"
+              ],
+              "answer": 0,
+              "explain": "aria-hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Loading state.",
+              "template": "aria-___=\"true\"",
+              "answers": [
+                "busy"
+              ],
+              "distractors": [
+                "loading",
+                "wait"
+              ],
+              "explain": "aria-busy."
+            }
+          ]
+        },
+        {
+          "id": "ar3",
+          "title": "ARIA: aria-label, aria-labelledby, aria-describedby, aria-details",
+          "concept": "naam, label ka reference, description, aur extra details.",
+          "example": "<input aria-labelledby=\"l\" aria-describedby=\"d\" aria-details=\"more\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Label element ka id se reference?",
+              "options": [
+                "aria-labelledby",
+                "aria-label",
+                "labelref",
+                "name"
+              ],
+              "answer": 0,
+              "explain": "aria-labelledby."
+            },
+            {
+              "type": "fill",
+              "prompt": "Extra details ka ID.",
+              "template": "aria-___=\"more\"",
+              "answers": [
+                "details"
+              ],
+              "distractors": [
+                "info",
+                "extra"
+              ],
+              "explain": "aria-details."
+            }
+          ]
+        },
+        {
+          "id": "ar4",
+          "title": "ARIA: aria-errormessage, aria-invalid aur aria-required",
+          "concept": "error text ka reference, invalid aur required state.",
+          "example": "<input aria-required=\"true\" aria-invalid=\"true\" aria-errormessage=\"err\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Error message ka reference attribute?",
+              "options": [
+                "aria-errormessage",
+                "error",
+                "msg",
+                "alert"
+              ],
+              "answer": 0,
+              "explain": "aria-errormessage."
+            },
+            {
+              "type": "fill",
+              "prompt": "Invalid state.",
+              "template": "aria-___=\"true\"",
+              "answers": [
+                "invalid"
+              ],
+              "distractors": [
+                "wrong",
+                "error"
+              ],
+              "explain": "aria-invalid."
+            }
+          ]
+        },
+        {
+          "id": "ar5",
+          "title": "ARIA: aria-autocomplete, aria-multiline, aria-readonly",
+          "concept": "autocomplete type, multi-line text, readonly.",
+          "example": "<input aria-autocomplete=\"list\" aria-readonly=\"true\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Autocomplete list ke liye value?",
+              "options": [
+                "list",
+                "both",
+                "none",
+                "auto"
+              ],
+              "answer": 0,
+              "explain": "list."
+            },
+            {
+              "type": "fill",
+              "prompt": "Multi-line text ka attribute.",
+              "template": "aria-___=\"true\"",
+              "answers": [
+                "multiline"
+              ],
+              "distractors": [
+                "lines",
+                "area"
+              ],
+              "explain": "aria-multiline."
+            }
+          ]
+        },
+        {
+          "id": "ar6",
+          "title": "ARIA: aria-orientation, aria-multiselectable",
+          "concept": "horizontal/vertical, multi-select allowed.",
+          "example": "<div role=\"listbox\" aria-multiselectable=\"true\" aria-orientation=\"vertical\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vertical orientation value?",
+              "options": [
+                "vertical",
+                "column",
+                "up",
+                "top"
+              ],
+              "answer": 0,
+              "explain": "vertical."
+            },
+            {
+              "type": "fill",
+              "prompt": "Multi-select allow.",
+              "template": "aria-multiselectable=\"___\"",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "yes",
+                "on"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "ar7",
+          "title": "ARIA: aria-setsize, aria-posinset, aria-level",
+          "concept": "list mein total items, current position, heading level.",
+          "example": "<div role=\"option\" aria-posinset=\"2\" aria-setsize=\"5\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Total items batane wala?",
+              "options": [
+                "aria-setsize",
+                "count",
+                "total",
+                "size"
+              ],
+              "answer": 0,
+              "explain": "aria-setsize."
+            },
+            {
+              "type": "fill",
+              "prompt": "Current position.",
+              "template": "aria-___=\"2\"",
+              "answers": [
+                "posinset"
+              ],
+              "distractors": [
+                "pos",
+                "index"
+              ],
+              "explain": "aria-posinset."
+            }
+          ]
+        },
+        {
+          "id": "ar8",
+          "title": "ARIA: aria-activedescendant aur aria-owns",
+          "concept": "focus kisi child par hai, owns DOM relation.",
+          "example": "<ul role=\"listbox\" aria-activedescendant=\"o2\"></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Focused child element ka reference?",
+              "options": [
+                "aria-activedescendant",
+                "focus",
+                "active",
+                "current"
+              ],
+              "answer": 0,
+              "explain": "aria-activedescendant."
+            },
+            {
+              "type": "fill",
+              "prompt": "DOM relation.",
+              "template": "aria-___=\"list1\"",
+              "answers": [
+                "owns"
+              ],
+              "distractors": [
+                "parent",
+                "child"
+              ],
+              "explain": "aria-owns."
+            }
+          ]
+        },
+        {
+          "id": "ar9",
+          "title": "ARIA: aria-keyshortcuts, aria-roledescription",
+          "concept": "keyboard shortcut, role ka custom naam.",
+          "example": "<button aria-keyshortcuts=\"Control+S\" aria-roledescription=\"save button\">Save</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Shortcut batane ka attribute?",
+              "options": [
+                "aria-keyshortcuts",
+                "keys",
+                "shortcut",
+                "hotkey"
+              ],
+              "answer": 0,
+              "explain": "aria-keyshortcuts."
+            },
+            {
+              "type": "fill",
+              "prompt": "Role ka custom naam.",
+              "template": "aria-___=\"card\"",
+              "answers": [
+                "roledescription"
+              ],
+              "distractors": [
+                "role",
+                "type"
+              ],
+              "explain": "aria-roledescription."
+            }
+          ]
+        },
+        {
+          "id": "ar10",
+          "title": "ARIA: aria-relevant aur aria-dropeffect",
+          "concept": "live region mein kya change dekhna hai.",
+          "example": "<div aria-live=\"polite\" aria-relevant=\"additions\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf naye items announce karne ke liye?",
+              "options": [
+                "additions",
+                "added",
+                "new",
+                "insert"
+              ],
+              "answer": 0,
+              "explain": "additions."
+            },
+            {
+              "type": "fill",
+              "prompt": "Aria-live politeness.",
+              "template": "aria-live=\"___\"",
+              "answers": [
+                "polite"
+              ],
+              "distractors": [
+                "loud",
+                "soft"
+              ],
+              "explain": "polite."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

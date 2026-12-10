@@ -1,0 +1,472 @@
+{
+  "units": [
+    {
+      "title": "Input Types: Har Type ka Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "it-1",
+          "title": "type=\"text\" detail",
+          "concept": "single line text; placeholder, maxlength, pattern.",
+          "example": "<input type=\"text\" maxlength=\"20\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Single line text type?",
+              "options": [
+                "text",
+                "string",
+                "line",
+                "str"
+              ],
+              "answer": 0,
+              "explain": "text."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default input type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "text"
+              ],
+              "distractors": [
+                "input",
+                "any"
+              ],
+              "explain": "text is default."
+            }
+          ]
+        },
+        {
+          "id": "it-2",
+          "title": "type=\"password\" detail",
+          "concept": "characters chhupata hai; autocomplete new/current-password.",
+          "example": "<input type=\"password\" autocomplete=\"new-password\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhupa hua text type?",
+              "options": [
+                "password",
+                "secret",
+                "hidden",
+                "pin"
+              ],
+              "answer": 0,
+              "explain": "password."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya password ke liye autocomplete.",
+              "template": "autocomplete=\"___-password\"",
+              "answers": [
+                "new"
+              ],
+              "distractors": [
+                "next",
+                "fresh"
+              ],
+              "explain": "new-password."
+            }
+          ]
+        },
+        {
+          "id": "it-3",
+          "title": "type=\"email\" detail",
+          "concept": "email format check; multiple se ek se zyada.",
+          "example": "<input type=\"email\" multiple>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Email type ke saath multiple kya?",
+              "options": [
+                "comma se kai emails",
+                "ek hi",
+                "number",
+                "file"
+              ],
+              "answer": 0,
+              "explain": "comma separated emails."
+            },
+            {
+              "type": "fill",
+              "prompt": "Email type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "email"
+              ],
+              "distractors": [
+                "mail",
+                "e-mail"
+              ],
+              "explain": "email."
+            }
+          ]
+        },
+        {
+          "id": "it-4",
+          "title": "type=\"url\" detail",
+          "concept": "URL format; http/https zaroori.",
+          "example": "<input type=\"url\" placeholder=\"https://\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "URL type?",
+              "options": [
+                "url",
+                "link",
+                "web",
+                "href"
+              ],
+              "answer": 0,
+              "explain": "url."
+            },
+            {
+              "type": "fill",
+              "prompt": "URL type ka placeholder.",
+              "template": "placeholder=\"https://___\"",
+              "answers": [
+                "example.com"
+              ],
+              "distractors": [
+                "site",
+                "web"
+              ],
+              "explain": "example.com."
+            }
+          ]
+        },
+        {
+          "id": "it-5",
+          "title": "type=\"tel\" detail",
+          "concept": "phone number; pattern aur inputmode.",
+          "example": "<input type=\"tel\" inputmode=\"tel\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Phone number type?",
+              "options": [
+                "tel",
+                "phone",
+                "mobile",
+                "number"
+              ],
+              "answer": 0,
+              "explain": "tel."
+            },
+            {
+              "type": "fill",
+              "prompt": "Phone ke liye mobile keyboard value.",
+              "template": "inputmode=\"___\"",
+              "answers": [
+                "tel"
+              ],
+              "distractors": [
+                "phone",
+                "number"
+              ],
+              "explain": "tel."
+            }
+          ]
+        },
+        {
+          "id": "it-6",
+          "title": "type=\"number\" detail",
+          "concept": "numeric; min max step; spinner.",
+          "example": "<input type=\"number\" min=\"1\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Number type ka spinner?",
+              "options": [
+                "haan, arrows",
+                "nahi",
+                "sirf text",
+                "sirf file"
+              ],
+              "answer": 0,
+              "explain": "arrows."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "number"
+              ],
+              "distractors": [
+                "num",
+                "int"
+              ],
+              "explain": "number."
+            }
+          ]
+        },
+        {
+          "id": "it-7",
+          "title": "type=\"range\" detail",
+          "concept": "slider; min max step value.",
+          "example": "<input type=\"range\" min=\"0\" max=\"100\" value=\"50\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Slider type?",
+              "options": [
+                "range",
+                "slider",
+                "bar",
+                "scale"
+              ],
+              "answer": 0,
+              "explain": "range."
+            },
+            {
+              "type": "fill",
+              "prompt": "Slider ki default value attribute.",
+              "template": "<input type=\"range\" ___=\"50\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "default",
+                "start"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "it-8",
+          "title": "type=\"date\" detail",
+          "concept": "date picker; min/max YYYY-MM-DD.",
+          "example": "<input type=\"date\" min=\"2026-01-01\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Date format?",
+              "options": [
+                "YYYY-MM-DD",
+                "DD-MM-YYYY",
+                "MM/DD2",
+                "DD/MM2"
+              ],
+              "answer": 0,
+              "explain": "YYYY-MM-DD."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "date"
+              ],
+              "distractors": [
+                "day",
+                "calendar"
+              ],
+              "explain": "date."
+            }
+          ]
+        },
+        {
+          "id": "it-9",
+          "title": "type=\"datetime-local\" aur month, week, time",
+          "concept": "date aur time combine; month YYYY-MM; week YYYY-Www.",
+          "example": "<input type=\"month\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf month picker?",
+              "options": [
+                "month",
+                "monthly",
+                "mon",
+                "calendar"
+              ],
+              "answer": 0,
+              "explain": "month."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date aur time ek saath (local).",
+              "template": "<input type=\"___-local\">",
+              "answers": [
+                "datetime"
+              ],
+              "distractors": [
+                "date",
+                "time"
+              ],
+              "explain": "datetime-local."
+            }
+          ]
+        },
+        {
+          "id": "it-10",
+          "title": "type=\"color\" detail",
+          "concept": "color picker; value hex mein.",
+          "example": "<input type=\"color\" value=\"#ff0000\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Color picker value format?",
+              "options": [
+                "#rrggbb",
+                "rgb",
+                "name",
+                "hsl"
+              ],
+              "answer": 0,
+              "explain": "#rrggbb hex."
+            },
+            {
+              "type": "fill",
+              "prompt": "Color type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "paint"
+              ],
+              "explain": "color."
+            }
+          ]
+        },
+        {
+          "id": "it-11",
+          "title": "type=\"checkbox\" aur type=\"radio\" detail",
+          "concept": "on/off; ek group mein ek chune.",
+          "example": "<input type=\"radio\" name=\"g\" value=\"a\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek group mein ek hi chune?",
+              "options": [
+                "radio",
+                "checkbox",
+                "select",
+                "toggle"
+              ],
+              "answer": 0,
+              "explain": "radio."
+            },
+            {
+              "type": "fill",
+              "prompt": "Multiple chunne ke liye.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "checkbox"
+              ],
+              "distractors": [
+                "check",
+                "multi"
+              ],
+              "explain": "checkbox."
+            }
+          ]
+        },
+        {
+          "id": "it-12",
+          "title": "type=\"file\" detail",
+          "concept": "file upload; multiple, accept, capture.",
+          "example": "<input type=\"file\" accept=\".pdf\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf PDF accept?",
+              "options": [
+                "accept=\".pdf\"",
+                "type=\"pdf\"2",
+                "pdf=\"yes\"2",
+                "file=\"pdf\"2"
+              ],
+              "answer": 0,
+              "explain": "accept=\".pdf\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "File type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "file"
+              ],
+              "distractors": [
+                "upload",
+                "attach"
+              ],
+              "explain": "file."
+            }
+          ]
+        },
+        {
+          "id": "it-13",
+          "title": "type=\"hidden\" aur type=\"image\"",
+          "concept": "hidden value bhejna; image button.",
+          "example": "<input type=\"image\" src=\"go.png\" alt=\"Go\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen par na dikhne wala value?",
+              "options": [
+                "hidden",
+                "none",
+                "secret",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image button type.",
+              "template": "<input type=\"___\" src=\"b.png\">",
+              "answers": [
+                "image"
+              ],
+              "distractors": [
+                "img",
+                "pic"
+              ],
+              "explain": "image."
+            }
+          ]
+        },
+        {
+          "id": "it-14",
+          "title": "type=\"submit\", reset aur button",
+          "concept": "form submit, reset, normal button.",
+          "example": "<input type=\"submit\" value=\"Send\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit karne wala type?",
+              "options": [
+                "submit",
+                "send",
+                "post",
+                "go"
+              ],
+              "answer": 0,
+              "explain": "submit."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form reset.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "reset"
+              ],
+              "distractors": [
+                "clear",
+                "undo"
+              ],
+              "explain": "reset."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

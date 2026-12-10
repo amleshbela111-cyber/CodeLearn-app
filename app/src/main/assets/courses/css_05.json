@@ -11,9 +11,41 @@
           "concept": "Lamba text box se bahar na jaye, iske liye teen cheezein chahiye: overflow: hidden, white-space: nowrap, aur text-overflow: ellipsis. Ellipsis ... dikhata hai jab text kat jaye. Ye sirf ek line ke text par kaam karta hai.",
           "example": ".title {\n  width: 150px;\n  overflow: hidden;\n  white-space: nowrap;\n  text-overflow: ellipsis;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Kata hua text ... dikhane ke liye?", "options": ["text-overflow: ellipsis", "text-cut: dots", "overflow: dots", "text-end: ..."], "answer": 0, "explain": "text-overflow: ellipsis ... lagata hai."},
-            {"type": "fill", "prompt": "Text ko ek line mein rakhne ke liye.", "template": "white-space: ___;", "answers": ["nowrap"], "distractors": ["oneline", "single"], "explain": "nowrap line break nahi karta."},
-            {"type": "type", "prompt": "Bina dekhe likho: .name ke liye text-overflow ellipsis.", "expected": ".name {\n  text-overflow: ellipsis;\n}", "accepted": [".name { text-overflow: ellipsis; }", ".name{text-overflow:ellipsis;}"], "explain": "text-overflow: ellipsis;"}
+            {
+              "type": "choice",
+              "prompt": "Kata hua text ... dikhane ke liye?",
+              "options": [
+                "text-overflow: ellipsis",
+                "text-cut: dots",
+                "overflow: dots",
+                "text-end: ..."
+              ],
+              "answer": 0,
+              "explain": "text-overflow: ellipsis ... lagata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ko ek line mein rakhne ke liye.",
+              "template": "white-space: ___;",
+              "answers": [
+                "nowrap"
+              ],
+              "distractors": [
+                "oneline",
+                "single"
+              ],
+              "explain": "nowrap line break nahi karta."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .name ke liye text-overflow ellipsis.",
+              "expected": ".name {\n  text-overflow: ellipsis;\n}",
+              "accepted": [
+                ".name { text-overflow: ellipsis; }",
+                ".name{text-overflow:ellipsis;}"
+              ],
+              "explain": "text-overflow: ellipsis;"
+            }
           ]
         },
         {
@@ -22,9 +54,41 @@
           "concept": "text-shadow: x y blur color text par parchhai deta hai. text-shadow: 1px 1px 2px #000 ka matlab 1px right, 1px neeche, 2px blur. Blur 0 ho to sharp shadow, badhe to dhundhla.",
           "example": "h1 {\n  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Text par parchhai ke liye property?", "options": ["text-shadow", "shadow-text", "font-shadow", "box-shadow"], "answer": 0, "explain": "text-shadow text ke liye hai, box-shadow box ke liye."},
-            {"type": "fill", "prompt": "Shadow ka pehla value horizontal offset (x).", "template": "text-shadow: ___ 2px 4px #000;", "answers": ["1px"], "distractors": ["red", "none2"], "explain": "pehla value x offset hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: h2 par text-shadow 0 0 5px white.", "expected": "h2 {\n  text-shadow: 0 0 5px white;\n}", "accepted": ["h2 { text-shadow: 0 0 5px white; }", "h2{text-shadow:0 0 5px white;}"], "explain": "text-shadow: x y blur color;"}
+            {
+              "type": "choice",
+              "prompt": "Text par parchhai ke liye property?",
+              "options": [
+                "text-shadow",
+                "shadow-text",
+                "font-shadow",
+                "box-shadow"
+              ],
+              "answer": 0,
+              "explain": "text-shadow text ke liye hai, box-shadow box ke liye."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shadow ka pehla value horizontal offset (x).",
+              "template": "text-shadow: ___ 2px 4px #000;",
+              "answers": [
+                "1px"
+              ],
+              "distractors": [
+                "red",
+                "none"
+              ],
+              "explain": "pehla value x offset hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: h2 par text-shadow 0 0 5px white.",
+              "expected": "h2 {\n  text-shadow: 0 0 5px white;\n}",
+              "accepted": [
+                "h2 { text-shadow: 0 0 5px white; }",
+                "h2{text-shadow:0 0 5px white;}"
+              ],
+              "explain": "text-shadow: x y blur color;"
+            }
           ]
         }
       ]
@@ -39,9 +103,44 @@
           "concept": "grid-template-areas layout ko naam ke area se banata hai. Har item grid-area: naam se apni jagah leta hai. Ek hi naam ko kai cells mein phaila sakte hain, jaise header ke liye poori row.",
           "example": ".page {\n  display: grid;\n  grid-template-areas:\n    \"header header\"\n    \"nav main\";\n}\n.header { grid-area: header; }\n.nav { grid-area: nav; }",
           "exercises": [
-            {"type": "choice", "prompt": "Item ko grid area mein bhejne ke liye property?", "options": ["area", "grid-area", "place", "cell"], "answer": 1, "explain": "grid-area item ko naam wale area mein rakhta hai."},
-            {"type": "fill", "prompt": "Grid ke areas define karne wali property.", "template": "grid-template-___: \"a b\";", "answers": ["areas"], "distractors": ["names", "zones"], "explain": "grid-template-areas naam wale areas deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: item jiska grid-area footer ho.", "expected": ".item {\n  grid-area: footer;\n}", "accepted": [".item { grid-area: footer; }", ".item{grid-area:footer;}"], "explain": ".class { grid-area: name; }"}
+            {
+              "type": "choice",
+              "prompt": "Item ko grid area mein bhejne ke liye property?",
+              "options": [
+                "area",
+                "grid-area",
+                "place",
+                "cell"
+              ],
+              "answer": 1,
+              "explain": "grid-area item ko naam wale area mein rakhta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid ke areas define karne wali property.",
+              "template": "grid-template-___: \"a b\";",
+              "answers": [
+                "areas"
+              ],
+              "distractors": [
+                "names",
+                "zones"
+              ],
+              "explain": "grid-template-areas naam wale areas deta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: item jiska grid-area footer ho.",
+              "expected": ".item {\n  grid-area: footer;\n}",
+              "accepted": [
+                ".item { grid-area: footer; }",
+                ".item{grid-area:footer;}"
+              ],
+              "explain": ".class { grid-area: name; }",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
           ]
         },
         {
@@ -50,9 +149,44 @@
           "concept": "place-items: center ek saath align-items aur justify-items dono set karta hai. justify-content grid ke poore tracks ko andar align karta hai. Grid mein align-items cross axis (upar-neeche) aur justify-items row axis par kaam karta hai.",
           "example": ".grid {\n  display: grid;\n  place-items: center;\n  justify-content: space-between;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Grid mein items ko dono taraf center karne ke liye ek line?", "options": ["align: center", "place-items: center", "middle: all", "center-grid"], "answer": 1, "explain": "place-items dono axis ko ek saath set karta hai."},
-            {"type": "fill", "prompt": "Grid tracks ke beech space barabar baantne ke liye.", "template": "justify-content: ___;", "answers": ["space-between"], "distractors": ["spread", "between2"], "explain": "space-between kinaron par aur beech mein space deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .grid par place-items start.", "expected": ".grid {\n  place-items: start;\n}", "accepted": [".grid { place-items: start; }", ".grid{place-items:start;}"], "explain": "place-items: start;"}
+            {
+              "type": "choice",
+              "prompt": "Grid mein items ko dono taraf center karne ke liye ek line?",
+              "options": [
+                "align: center",
+                "place-items: center",
+                "middle: all",
+                "center-grid"
+              ],
+              "answer": 1,
+              "explain": "place-items dono axis ko ek saath set karta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid tracks ke beech space barabar baantne ke liye.",
+              "template": "justify-content: ___;",
+              "answers": [
+                "space-between"
+              ],
+              "distractors": [
+                "spread",
+                "between"
+              ],
+              "explain": "space-between kinaron par aur beech mein space deta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .grid par place-items start.",
+              "expected": ".grid {\n  place-items: start;\n}",
+              "accepted": [
+                ".grid { place-items: start; }",
+                ".grid{place-items:start;}"
+              ],
+              "explain": "place-items: start;",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
           ]
         }
       ]
@@ -67,9 +201,41 @@
           "concept": "Timing function animation ki speed ka pattern hai. linear ek jaisi speed, ease-in dheere shuru, ease-out dheere khatam, ease-in-out dono. cubic-bezier(0.4, 0, 0.2, 1) apna curve banata hai. Ye transition aur animation dono mein kaam karta hai.",
           "example": ".btn {\n  transition: transform 0.3s ease-in-out;\n}\n.card {\n  transition: opacity 1s cubic-bezier(0.4, 0, 0.2, 1);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Shuru aur khatam dono dheere wali timing?", "options": ["linear", "ease-in-out", "fast", "instant"], "answer": 1, "explain": "ease-in-out dono taraf dheere karta hai."},
-            {"type": "fill", "prompt": "Ek jaisi speed ke liye timing function.", "template": "transition: opacity 1s ___;", "answers": ["linear"], "distractors": ["flat", "steady"], "explain": "linear ek jaisi speed deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .box par transition opacity 0.5s ease-out.", "expected": ".box {\n  transition: opacity 0.5s ease-out;\n}", "accepted": [".box { transition: opacity 0.5s ease-out; }", ".box{transition:opacity 0.5s ease-out;}"], "explain": "transition: property duration timing;"}
+            {
+              "type": "choice",
+              "prompt": "Shuru aur khatam dono dheere wali timing?",
+              "options": [
+                "linear",
+                "ease-in-out",
+                "fast",
+                "instant"
+              ],
+              "answer": 1,
+              "explain": "ease-in-out dono taraf dheere karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek jaisi speed ke liye timing function.",
+              "template": "transition: opacity 1s ___;",
+              "answers": [
+                "linear"
+              ],
+              "distractors": [
+                "flat",
+                "steady"
+              ],
+              "explain": "linear ek jaisi speed deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .box par transition opacity 0.5s ease-out.",
+              "expected": ".box {\n  transition: opacity 0.5s ease-out;\n}",
+              "accepted": [
+                ".box { transition: opacity 0.5s ease-out; }",
+                ".box{transition:opacity 0.5s ease-out;}"
+              ],
+              "explain": "transition: property duration timing;"
+            }
           ]
         },
         {
@@ -78,9 +244,41 @@
           "concept": "animation-delay animation ko thodi der baad shuru karta hai. animation-fill-mode: forwards animation khatam hone ke baad aakhri state par rehta hai. both shuru aur khatam dono states lagu karta hai. animation-direction: alternate aage-peeche chalata hai.",
           "example": ".box {\n  animation: fade 1s ease 0.5s forwards;\n}\n.pulse {\n  animation: pulse 2s infinite alternate;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Animation khatam hone ke baad aakhri state par rehne ke liye?", "options": ["animation-fill-mode: forwards", "animation-end: keep", "animation-stop: true", "animation-hold: 1"], "answer": 0, "explain": "forwards aakhri state ko rakhta hai."},
-            {"type": "fill", "prompt": "Animation ko 2 second baad shuru karne ke liye property.", "template": "animation-___: 2s;", "answers": ["delay"], "distractors": ["wait", "start"], "explain": "animation-delay shuru hone ka samay batata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .spin animation infinite aur alternate.", "expected": ".spin {\n  animation-iteration-count: infinite;\n  animation-direction: alternate;\n}", "accepted": [".spin { animation-iteration-count: infinite; animation-direction: alternate; }", ".spin{animation-iteration-count:infinite;animation-direction:alternate;}"], "explain": "iteration-count aur direction."}
+            {
+              "type": "choice",
+              "prompt": "Animation khatam hone ke baad aakhri state par rehne ke liye?",
+              "options": [
+                "animation-fill-mode: forwards",
+                "animation-end: keep",
+                "animation-stop: true",
+                "animation-hold: 1"
+              ],
+              "answer": 0,
+              "explain": "forwards aakhri state ko rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Animation ko 2 second baad shuru karne ke liye property.",
+              "template": "animation-___: 2s;",
+              "answers": [
+                "delay"
+              ],
+              "distractors": [
+                "wait",
+                "start"
+              ],
+              "explain": "animation-delay shuru hone ka samay batata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .spin animation infinite aur alternate.",
+              "expected": ".spin {\n  animation-iteration-count: infinite;\n  animation-direction: alternate;\n}",
+              "accepted": [
+                ".spin { animation-iteration-count: infinite; animation-direction: alternate; }",
+                ".spin{animation-iteration-count:infinite;animation-direction:alternate;}"
+              ],
+              "explain": "iteration-count aur direction."
+            }
           ]
         }
       ]

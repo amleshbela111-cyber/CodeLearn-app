@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "HTML Semantic aur Form Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "se1",
+          "title": "Semantic: header, footer, main aur section",
+          "concept": "header/footer page ya section ke top-bottom, main unique content, section thematic group.",
+          "example": "<header></header><main><section></section></main><footer></footer>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ka unique main content?",
+              "options": [
+                "main",
+                "content",
+                "body",
+                "center"
+              ],
+              "answer": 0,
+              "explain": "main."
+            },
+            {
+              "type": "fill",
+              "prompt": "Thematic group.",
+              "template": "<___>...</section>",
+              "answers": [
+                "section"
+              ],
+              "distractors": [
+                "group",
+                "div"
+              ],
+              "explain": "section."
+            }
+          ]
+        },
+        {
+          "id": "se2",
+          "title": "Semantic: article vs section vs div",
+          "concept": "article standalone, section grouping, div sirf styling ke liye (no meaning).",
+          "example": "<article>Post</article>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Meaning wala tag jo standalone ho?",
+              "options": [
+                "article",
+                "div",
+                "span",
+                "group"
+              ],
+              "answer": 0,
+              "explain": "article."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf styling ke liye tag.",
+              "template": "<___>x</div>",
+              "answers": [
+                "div"
+              ],
+              "distractors": [
+                "section",
+                "article"
+              ],
+              "explain": "div."
+            }
+          ]
+        },
+        {
+          "id": "se3",
+          "title": "Semantic: figure, figcaption aur details",
+          "concept": "figure image + caption, details expandable.",
+          "example": "<figure><img src=\"a.jpg\"><figcaption>Cap</figcaption></figure>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Caption ka tag?",
+              "options": [
+                "figcaption",
+                "caption",
+                "title",
+                "label"
+              ],
+              "answer": 0,
+              "explain": "figcaption."
+            },
+            {
+              "type": "fill",
+              "prompt": "Expandable tag.",
+              "template": "<___>...</details>",
+              "answers": [
+                "details"
+              ],
+              "distractors": [
+                "expand",
+                "toggle"
+              ],
+              "explain": "details."
+            }
+          ]
+        },
+        {
+          "id": "se4",
+          "title": "Semantic: time, mark, abbr, cite, dfn",
+          "concept": "time date/time, mark highlight, abbr short form, cite source, dfn definition term.",
+          "example": "<dfn>HTML</dfn> <mark>key</mark>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Highlight ka tag?",
+              "options": [
+                "mark",
+                "highlight",
+                "hl",
+                "em"
+              ],
+              "answer": 0,
+              "explain": "mark."
+            },
+            {
+              "type": "fill",
+              "prompt": "Definition term tag.",
+              "template": "<___>API</dfn>",
+              "answers": [
+                "dfn"
+              ],
+              "distractors": [
+                "def",
+                "term"
+              ],
+              "explain": "dfn."
+            }
+          ]
+        },
+        {
+          "id": "fd1",
+          "title": "form: formnovalidate, formenctype",
+          "concept": "button ke andar form ke attributes override karte hain.",
+          "example": "<button formnovalidate formenctype=\"multipart/form-data\">Up</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Is button par validation skip?",
+              "options": [
+                "formnovalidate",
+                "nocheck",
+                "skip",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "formnovalidate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is button ka enctype.",
+              "template": "<button ___=\"multipart/form-data\">",
+              "answers": [
+                "formenctype"
+              ],
+              "distractors": [
+                "enctype",
+                "type"
+              ],
+              "explain": "formenctype."
+            }
+          ]
+        },
+        {
+          "id": "fd2",
+          "title": "form: fieldset aur legend detail",
+          "concept": "fieldset disabled group, legend uska title.",
+          "example": "<fieldset disabled><legend>Info</legend></fieldset>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Group ko disable karne wala attribute?",
+              "options": [
+                "disabled",
+                "off",
+                "hide",
+                "lock"
+              ],
+              "answer": 0,
+              "explain": "disabled."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group ka title.",
+              "template": "<___>Info</legend>",
+              "answers": [
+                "legend"
+              ],
+              "distractors": [
+                "title",
+                "caption"
+              ],
+              "explain": "legend."
+            }
+          ]
+        },
+        {
+          "id": "fd3",
+          "title": "form: datalist aur output detail",
+          "concept": "output result show, datalist suggestions.",
+          "example": "<output name=\"r\" for=\"a b\"></output>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Result dikhane ka tag?",
+              "options": [
+                "output",
+                "result",
+                "display",
+                "show"
+              ],
+              "answer": 0,
+              "explain": "output."
+            },
+            {
+              "type": "fill",
+              "prompt": "Output ka source ids attribute.",
+              "template": "<output ___=\"a b\">",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "from",
+                "source"
+              ],
+              "explain": "for."
+            }
+          ]
+        },
+        {
+          "id": "fd4",
+          "title": "form: input list, required aur pattern together",
+          "concept": "list suggestions ke saath required aur pattern.",
+          "example": "<input list=\"c\" required pattern=\"[A-Z].*\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pattern regex ka attribute?",
+              "options": [
+                "pattern",
+                "regex",
+                "format",
+                "match"
+              ],
+              "answer": 0,
+              "explain": "pattern."
+            },
+            {
+              "type": "fill",
+              "prompt": "Required attribute.",
+              "template": "<input ___>",
+              "answers": [
+                "required"
+              ],
+              "distractors": [
+                "must",
+                "needed"
+              ],
+              "explain": "required."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

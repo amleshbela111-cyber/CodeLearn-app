@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Transform, Transition, Animation aur Shadow",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tr-1",
+          "title": "transform: rotate, skew aur units",
+          "concept": "angle units deg, rad, turn.",
+          "example": "div { transform: rotate(0.5turn); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek poora chakkar?",
+              "options": [
+                "1turn",
+                "360rad2",
+                "1deg2",
+                "1rad2"
+              ],
+              "answer": 0,
+              "explain": "1turn (360deg)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Skew horizontal.",
+              "template": "div { transform: ___x(10deg); }",
+              "answers": [
+                "skew"
+              ],
+              "distractors": [
+                "slant",
+                "tilt"
+              ],
+              "explain": "skew."
+            }
+          ]
+        },
+        {
+          "id": "tr-2",
+          "title": "transform-box aur transform-origin keywords",
+          "concept": "box ke hisaab se pivot.",
+          "example": "div { transform-origin: center bottom; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pivot neeche center?",
+              "options": [
+                "center bottom",
+                "bottom center",
+                "middle",
+                "end"
+              ],
+              "answer": 0,
+              "explain": "center bottom."
+            },
+            {
+              "type": "fill",
+              "prompt": "Transform box ki value.",
+              "template": "div { ___: fill-box; }",
+              "answers": [
+                "transform-box"
+              ],
+              "distractors": [
+                "box",
+                "pivot"
+              ],
+              "explain": "transform-box."
+            }
+          ]
+        },
+        {
+          "id": "tr-3",
+          "title": "transition-behavior aur transition-delay",
+          "concept": "delay aur display change.",
+          "example": "div { transition-delay: 0.5s; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Transition ke shuru hone se pehle wait?",
+              "options": [
+                "transition-delay",
+                "wait",
+                "pause",
+                "lag"
+              ],
+              "answer": 0,
+              "explain": "transition-delay."
+            },
+            {
+              "type": "fill",
+              "prompt": "Display none se transition allow.",
+              "template": "div { transition-behavior: ___; }",
+              "answers": [
+                "allow-discrete"
+              ],
+              "distractors": [
+                "allow",
+                "discrete"
+              ],
+              "explain": "allow-discrete."
+            }
+          ]
+        },
+        {
+          "id": "tr-4",
+          "title": "animation-name aur keyframes percent",
+          "concept": "keyframes ke steps.",
+          "example": "@keyframes x { 0% { opacity: 0; } 100% { opacity: 1; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keyframes ka start?",
+              "options": [
+                "0%",
+                "start",
+                "from",
+                "begin"
+              ],
+              "answer": 0,
+              "explain": "0% (ya from)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Keyframes ka end.",
+              "template": "@keyframes x { ___ { opacity: 1; } }",
+              "answers": [
+                "100%"
+              ],
+              "distractors": [
+                "end",
+                "last"
+              ],
+              "explain": "100%."
+            }
+          ]
+        },
+        {
+          "id": "tr-5",
+          "title": "animation: infinite, alternate-reverse, reverse",
+          "concept": "direction values.",
+          "example": "div { animation-direction: reverse; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ulta chalne wali?",
+              "options": [
+                "reverse",
+                "back",
+                "rewind",
+                "undo"
+              ],
+              "answer": 0,
+              "explain": "reverse."
+            },
+            {
+              "type": "fill",
+              "prompt": "Alternate ulta shuru se.",
+              "template": "div { animation-direction: ___; }",
+              "answers": [
+                "alternate-reverse"
+              ],
+              "distractors": [
+                "reverse-alt",
+                "bounce"
+              ],
+              "explain": "alternate-reverse."
+            }
+          ]
+        },
+        {
+          "id": "tr-6",
+          "title": "animation-timeline aur scroll-driven",
+          "concept": "scroll position se animation.",
+          "example": "div { animation-timeline: scroll(); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll se animation chalane wali property?",
+              "options": [
+                "animation-timeline",
+                "animation-scroll",
+                "scroll-anim",
+                "timeline"
+              ],
+              "answer": 0,
+              "explain": "animation-timeline."
+            },
+            {
+              "type": "fill",
+              "prompt": "View timeline function.",
+              "template": "div { animation-timeline: ___(); }",
+              "answers": [
+                "view"
+              ],
+              "distractors": [
+                "scroll",
+                "timer"
+              ],
+              "explain": "view()."
+            }
+          ]
+        },
+        {
+          "id": "tr-7",
+          "title": "box-shadow: inset aur spread",
+          "concept": "shadow andar ya bahar aur spread.",
+          "example": "div { box-shadow: inset 0 0 10px #000; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Andar wali shadow?",
+              "options": [
+                "inset",
+                "inner",
+                "in",
+                "internal"
+              ],
+              "answer": 0,
+              "explain": "inset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shadow ka spread radius.",
+              "template": "div { box-shadow: 0 0 0 4px ___; }",
+              "answers": [
+                "red"
+              ],
+              "distractors": [
+                "spread",
+                "size"
+              ],
+              "explain": "color ke saath (ye example mein red)."
+            }
+          ]
+        },
+        {
+          "id": "tr-8",
+          "title": "text-shadow multiple aur blur",
+          "concept": "ek se zyada shadows.",
+          "example": "h1 { text-shadow: 1px 1px red, 2px 2px blue; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multiple shadows ka separator?",
+              "options": [
+                "comma (,)",
+                "space",
+                "pipe",
+                "slash"
+              ],
+              "answer": 0,
+              "explain": "comma."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blur radius position.",
+              "template": "h1 { text-shadow: 0 0 ___ red; }",
+              "answers": [
+                "5px"
+              ],
+              "distractors": [
+                "none",
+                "zero"
+              ],
+              "explain": "blur ke liye value."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "HTML Tags Reference: Poora List",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "htr-1",
+          "title": "HTML Tags Reference 1",
+          "concept": "p — paragraph banata hai; a — link banata hai; img — image dikhata hai; ul — unordered list; ol — ordered list; li — list item; div — block container; span — inline container",
+          "example": "<p>text</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'paragraph banata hai' kaun sa HTML tag hai?",
+              "options": [
+                "p",
+                "a",
+                "img",
+                "ul"
+              ],
+              "answer": 0,
+              "explain": "p: paragraph banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (link banata hai).",
+              "template": "<___ href=\"#\">x</a>",
+              "answers": [
+                "a"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "a: link banata hai."
+            }
+          ]
+        },
+        {
+          "id": "htr-2",
+          "title": "HTML Tags Reference 2",
+          "concept": "h1 — sabse bada heading; h2 — dusra heading; table — table banata hai; tr — table row; td — table data cell; th — table header cell; form — form banata hai; input — input field",
+          "example": "<h1>Title</h1>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sabse bada heading' kaun sa HTML tag hai?",
+              "options": [
+                "h1",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "h1: sabse bada heading."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (dusra heading).",
+              "template": "<___>Sub</h2>",
+              "answers": [
+                "h2"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "h2: dusra heading."
+            }
+          ]
+        },
+        {
+          "id": "htr-3",
+          "title": "HTML Tags Reference 3",
+          "concept": "button — clickable button; select — dropdown; option — dropdown option; textarea — multi-line input; label — input ka label; header — page/section header; footer — page/section footer; nav — navigation links",
+          "example": "<button>Go</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'clickable button' kaun sa HTML tag hai?",
+              "options": [
+                "button",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "button: clickable button."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (dropdown).",
+              "template": "<___></select>",
+              "answers": [
+                "select"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "select: dropdown."
+            }
+          ]
+        },
+        {
+          "id": "htr-4",
+          "title": "HTML Tags Reference 4",
+          "concept": "main — main content; section — thematic section; article — independent article; aside — side content; figure — media with caption; figcaption — figure ka caption; video — video player; audio — audio player",
+          "example": "<main>x</main>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'main content' kaun sa HTML tag hai?",
+              "options": [
+                "main",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "main: main content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (thematic section).",
+              "template": "<___>x</section>",
+              "answers": [
+                "section"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "section: thematic section."
+            }
+          ]
+        },
+        {
+          "id": "htr-5",
+          "title": "HTML Tags Reference 5",
+          "concept": "canvas — drawing surface; svg — vector graphics; iframe — embedded page; script — JavaScript code; style — internal CSS; link — external resource link (CSS); meta — metadata; title — page ka title",
+          "example": "<canvas></canvas>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'drawing surface' kaun sa HTML tag hai?",
+              "options": [
+                "canvas",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "canvas: drawing surface."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (vector graphics).",
+              "template": "<___></svg>",
+              "answers": [
+                "svg"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "svg: vector graphics."
+            }
+          ]
+        },
+        {
+          "id": "htr-6",
+          "title": "HTML Tags Reference 6",
+          "concept": "base — base URL; br — line break; hr — horizontal rule (divider); strong — important text (bold); em — emphasis (italic); code — code text; pre — preformatted text; blockquote — block quotation",
+          "example": "<base href=\"/\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'base URL' kaun sa HTML tag hai?",
+              "options": [
+                "base",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "base: base URL."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (line break).",
+              "template": "x<___>y",
+              "answers": [
+                "br"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "br: line break."
+            }
+          ]
+        },
+        {
+          "id": "htr-7",
+          "title": "HTML Tags Reference 7",
+          "concept": "details — expandable section; summary — details ka heading; dialog — dialog box; template — hidden template; slot — web component slot; datalist — input suggestions list; progress — progress bar; meter — value gauge",
+          "example": "<details><summary>S</summary></details>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'expandable section' kaun sa HTML tag hai?",
+              "options": [
+                "details",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "details: expandable section."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (details ka heading).",
+              "template": "<details><___>S</summary></details>",
+              "answers": [
+                "summary"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "summary: details ka heading."
+            }
+          ]
+        },
+        {
+          "id": "htr-8",
+          "title": "HTML Tags Reference 8",
+          "concept": "time — date/time; address — contact address; sup — superscript; sub — subscript",
+          "example": "<time datetime=\"2026\">x</time>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'date/time' kaun sa HTML tag hai?",
+              "options": [
+                "time",
+                "p",
+                "a",
+                "img"
+              ],
+              "answer": 0,
+              "explain": "time: date/time."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (contact address).",
+              "template": "<___>x</address>",
+              "answers": [
+                "address"
+              ],
+              "distractors": [
+                "sup",
+                "sub"
+              ],
+              "explain": "address: contact address."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

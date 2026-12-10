@@ -1,0 +1,538 @@
+{
+  "units": [
+    {
+      "title": "Python Syllabus: Missing aur Detail",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pg-1",
+          "title": "Python Get Started: pehla program",
+          "concept": "python file .py mein likho, run karo.",
+          "example": "print('Hello, World!')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Python ka pehla program kya dikhata?",
+              "options": [
+                "print()",
+                "echo2",
+                "console.log2",
+                "say2"
+              ],
+              "answer": 0,
+              "explain": "print()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Python run karne ka command.",
+              "template": "___ hello.py",
+              "answers": [
+                "python"
+              ],
+              "distractors": [
+                "node2",
+                "run2"
+              ],
+              "explain": "python."
+            }
+          ]
+        },
+        {
+          "id": "pg-2",
+          "title": "Python Statements aur indentation",
+          "concept": "statement ek line; blocks indentation se.",
+          "example": "if True:\n    print('ok')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Blocks kis se banate?",
+              "options": [
+                "indentation (spaces)",
+                "{ }2",
+                "begin/end2",
+                "do2"
+              ],
+              "answer": 0,
+              "explain": "indentation."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek line mein do statements ka separator.",
+              "template": "x = 1___ y = 2",
+              "answers": [
+                ";"
+              ],
+              "distractors": [
+                ",2",
+                "."
+              ],
+              "explain": "; ya alag line."
+            }
+          ]
+        },
+        {
+          "id": "pg-3",
+          "title": "Python User Input: input() detail",
+          "concept": "input hamesha string return karta.",
+          "example": "age = int(input('Age? '))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "input() ka return type?",
+              "options": [
+                "str",
+                "int2",
+                "float2",
+                "list2"
+              ],
+              "answer": 0,
+              "explain": "str."
+            },
+            {
+              "type": "fill",
+              "prompt": "String ko int karna.",
+              "template": "age = ___(input())",
+              "answers": [
+                "int"
+              ],
+              "distractors": [
+                "str2",
+                "num2"
+              ],
+              "explain": "int()."
+            }
+          ]
+        },
+        {
+          "id": "pg-4",
+          "title": "Python Dates: datetime module",
+          "concept": "date aur time ke liye datetime.",
+          "example": "from datetime import datetime\nprint(datetime.now())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Abhi ka date-time?",
+              "options": [
+                "datetime.now()",
+                "datetime.today2",
+                "time.now2",
+                "date.get2"
+              ],
+              "answer": 0,
+              "explain": "datetime.now()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date format karne ka method.",
+              "template": "now.___('%d-%m-%Y')",
+              "answers": [
+                "strftime"
+              ],
+              "distractors": [
+                "format2",
+                "fmt2"
+              ],
+              "explain": "strftime()."
+            }
+          ]
+        },
+        {
+          "id": "pg-5",
+          "title": "Python Dates: strptime aur timedelta",
+          "concept": "string se date, aur date ka difference.",
+          "example": "from datetime import timedelta\nnow + timedelta(days=3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "String se datetime banane ka method?",
+              "options": [
+                "strptime",
+                "strtodate2",
+                "parse2",
+                "todate2"
+              ],
+              "answer": 0,
+              "explain": "datetime.strptime()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Do din ka difference ka class.",
+              "template": "from datetime import ___",
+              "answers": [
+                "timedelta"
+              ],
+              "distractors": [
+                "duration2",
+                "diff2"
+              ],
+              "explain": "timedelta."
+            }
+          ]
+        },
+        {
+          "id": "pg-6",
+          "title": "Python Virtual Environment (venv)",
+          "concept": "project ke liye alag packages.",
+          "example": "python -m venv env\nsource env/bin/activate",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Virtual environment banane ka command?",
+              "options": [
+                "python -m venv",
+                "pip venv2",
+                "env create2",
+                "venv new2"
+              ],
+              "answer": 0,
+              "explain": "python -m venv."
+            },
+            {
+              "type": "fill",
+              "prompt": "Environment activate karna (Linux/Mac).",
+              "template": "source env/bin/___",
+              "answers": [
+                "activate"
+              ],
+              "distractors": [
+                "start2",
+                "run2"
+              ],
+              "explain": "activate."
+            }
+          ]
+        },
+        {
+          "id": "pg-7",
+          "title": "Python SciPy: scientific computing intro",
+          "concept": "NumPy ke upar science functions.",
+          "example": "from scipy import stats",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Science/stats library?",
+              "options": [
+                "SciPy",
+                "Pandas2",
+                "Flask2",
+                "Turtle2"
+              ],
+              "answer": 0,
+              "explain": "SciPy."
+            },
+            {
+              "type": "fill",
+              "prompt": "SciPy mein statistics module.",
+              "template": "from scipy import ___",
+              "answers": [
+                "stats"
+              ],
+              "distractors": [
+                "stat2",
+                "math2"
+              ],
+              "explain": "stats."
+            }
+          ]
+        },
+        {
+          "id": "pg-8",
+          "title": "Python Playwright: browser automation intro",
+          "concept": "browser ko code se chalana.",
+          "example": "from playwright.sync_api import sync_playwright",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser automation library?",
+              "options": [
+                "Playwright",
+                "Selenium2 (alag)",
+                "Pandas2",
+                "Matplotlib2"
+              ],
+              "answer": 0,
+              "explain": "Playwright."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser launch method.",
+              "template": "browser = p.chromium.___()",
+              "answers": [
+                "launch"
+              ],
+              "distractors": [
+                "open2",
+                "start2"
+              ],
+              "explain": "launch()."
+            }
+          ]
+        },
+        {
+          "id": "pg-9",
+          "title": "Python Statements aur comments detail",
+          "concept": "multi-line statement aur docstring.",
+          "example": "\"\"\"docstring\"\"\"",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multi-line string/docstring ka quote?",
+              "options": [
+                "\"\"\"",
+                "'2",
+                "#2",
+                "//2"
+              ],
+              "answer": 0,
+              "explain": "\"\"\" (triple quotes)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Line continuation ke liye.",
+              "template": "total = 1 + \\ ___",
+              "answers": [
+                "2"
+              ],
+              "distractors": [
+                "+2",
+                "3"
+              ],
+              "explain": "baaki expression."
+            }
+          ]
+        },
+        {
+          "id": "pg-10",
+          "title": "Python File Handling: modes aur with",
+          "concept": "file kholne ke modes.",
+          "example": "with open('a.txt', 'r') as f:\n    print(f.read())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya file likhne ka mode?",
+              "options": [
+                "'w'",
+                "'r'2",
+                "'a'2",
+                "'x2'"
+              ],
+              "answer": 0,
+              "explain": "'w' (overwrite)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Append mode.",
+              "template": "open('a.txt', '___')",
+              "answers": [
+                "a"
+              ],
+              "distractors": [
+                "ap2",
+                "add2"
+              ],
+              "explain": "'a' append."
+            }
+          ]
+        },
+        {
+          "id": "pg-11",
+          "title": "Python Try...Except...Finally",
+          "concept": "errors handle karna.",
+          "example": "try:\n    1/0\nexcept ZeroDivisionError:\n    pass\nfinally:\n    print('done')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Error aane par block?",
+              "options": [
+                "except",
+                "catch2",
+                "error2",
+                "on2"
+              ],
+              "answer": 0,
+              "explain": "except."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hamesha chalne wala block.",
+              "template": "___:\n    print('x')",
+              "answers": [
+                "finally"
+              ],
+              "distractors": [
+                "always2",
+                "end2"
+              ],
+              "explain": "finally."
+            }
+          ]
+        },
+        {
+          "id": "pg-12",
+          "title": "Python Magic Methods: __str__, __len__, __eq__",
+          "concept": "object ke special methods.",
+          "example": "class A:\n    def __str__(self): return 'A'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "print(obj) par string?",
+              "options": [
+                "__str__",
+                "__repr__2 (alag)",
+                "__print__2",
+                "__show__2"
+              ],
+              "answer": 0,
+              "explain": "__str__."
+            },
+            {
+              "type": "fill",
+              "prompt": "Length ke liye method.",
+              "template": "def ___(self): ...",
+              "answers": [
+                "__len__"
+              ],
+              "distractors": [
+                "__length2",
+                "__size2"
+              ],
+              "explain": "__len__."
+            }
+          ]
+        },
+        {
+          "id": "pg-13",
+          "title": "Python Iterators aur range detail",
+          "concept": "range() iterator hai.",
+          "example": "for i in range(1, 10, 2): print(i)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "range(1,10,2) ka step?",
+              "options": [
+                "2",
+                "1",
+                "10",
+                "5"
+              ],
+              "answer": 0,
+              "explain": "step 2 hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iterator banane ka builtin.",
+              "template": "it = ___(lst)",
+              "answers": [
+                "iter"
+              ],
+              "distractors": [
+                "iterator2",
+                "make2"
+              ],
+              "explain": "iter()."
+            }
+          ]
+        },
+        {
+          "id": "pg-14",
+          "title": "Python Arrays: list vs array module",
+          "concept": "Python mein array alag module hai.",
+          "example": "import array\na = array.array('i', [1,2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Typed array ka module?",
+              "options": [
+                "array",
+                "arrays2",
+                "typed2",
+                "num2"
+              ],
+              "answer": 0,
+              "explain": "array module."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array type code int ke liye.",
+              "template": "array.array('___', [1])",
+              "answers": [
+                "i"
+              ],
+              "distractors": [
+                "int2",
+                "n2"
+              ],
+              "explain": "'i'."
+            }
+          ]
+        },
+        {
+          "id": "pg-15",
+          "title": "Python RegEx: re module detail",
+          "concept": "patterns se text dhoondhna.",
+          "example": "import re\nre.findall(r'\\d+', 'a1b22')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Digits dhoondhne ka pattern?",
+              "options": [
+                "\\d+",
+                "\\w2",
+                "\\s2",
+                "\\D2"
+              ],
+              "answer": 0,
+              "explain": "\\d+."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehla match dhoondhna.",
+              "template": "re.___(r'a', 'cat')",
+              "answers": [
+                "search"
+              ],
+              "distractors": [
+                "find2",
+                "first2"
+              ],
+              "explain": "search()."
+            }
+          ]
+        },
+        {
+          "id": "pg-16",
+          "title": "Python JSON module: loads, dumps",
+          "concept": "JSON string aur dict.",
+          "example": "import json\njson.dumps({'a':1})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dict ko JSON string?",
+              "options": [
+                "json.dumps",
+                "json.loads2",
+                "json.parse2",
+                "json.str2"
+              ],
+              "answer": 0,
+              "explain": "json.dumps."
+            },
+            {
+              "type": "fill",
+              "prompt": "JSON string ko dict.",
+              "template": "d = json.___(s)",
+              "answers": [
+                "loads"
+              ],
+              "distractors": [
+                "parse2",
+                "read2"
+              ],
+              "explain": "json.loads()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

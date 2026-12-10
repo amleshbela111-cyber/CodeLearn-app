@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Text, Font aur Background",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tx-1",
+          "title": "font-family generic families",
+          "concept": "serif, sans-serif, monospace, cursive, fantasy, system-ui.",
+          "example": "p { font-family: system-ui, sans-serif; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Code ke liye generic family?",
+              "options": [
+                "monospace",
+                "code",
+                "mono",
+                "fixed"
+              ],
+              "answer": 0,
+              "explain": "monospace."
+            },
+            {
+              "type": "fill",
+              "prompt": "Fallback generic family.",
+              "template": "p { font-family: Arial, ___; }",
+              "answers": [
+                "sans-serif"
+              ],
+              "distractors": [
+                "fallback",
+                "default"
+              ],
+              "explain": "sans-serif."
+            }
+          ]
+        },
+        {
+          "id": "tx-2",
+          "title": "font-size keywords: small, medium, large, xx-large",
+          "concept": "keyword sizes.",
+          "example": "h1 { font-size: x-large; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse chhota keyword?",
+              "options": [
+                "xx-small",
+                "small",
+                "tiny",
+                "min"
+              ],
+              "answer": 0,
+              "explain": "xx-small."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bada keyword.",
+              "template": "h1 { font-size: ___; }",
+              "answers": [
+                "xx-large"
+              ],
+              "distractors": [
+                "huge",
+                "max"
+              ],
+              "explain": "xx-large."
+            }
+          ]
+        },
+        {
+          "id": "tx-3",
+          "title": "font-weight numeric values aur keywords",
+          "concept": "100 se 900 tak.",
+          "example": "p { font-weight: 300; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Normal ka number?",
+              "options": [
+                "400",
+                "500",
+                "300",
+                "600"
+              ],
+              "answer": 0,
+              "explain": "400."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bold ka number.",
+              "template": "p { font-weight: ___; }",
+              "answers": [
+                "700"
+              ],
+              "distractors": [
+                "800",
+                "900"
+              ],
+              "explain": "700 (bold)."
+            }
+          ]
+        },
+        {
+          "id": "tx-4",
+          "title": "font-style: normal, italic, oblique aur angle",
+          "concept": "slant.",
+          "example": "p { font-style: oblique 10deg; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Angle wala style?",
+              "options": [
+                "oblique",
+                "italic",
+                "slant",
+                "tilt"
+              ],
+              "answer": 0,
+              "explain": "oblique."
+            },
+            {
+              "type": "fill",
+              "prompt": "Normal value.",
+              "template": "p { font-style: ___; }",
+              "answers": [
+                "normal"
+              ],
+              "distractors": [
+                "none",
+                "plain"
+              ],
+              "explain": "normal."
+            }
+          ]
+        },
+        {
+          "id": "tx-5",
+          "title": "text-align-last aur text-indent",
+          "concept": "last line ka alignment aur first line indent.",
+          "example": "p { text-align-last: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Last line center?",
+              "options": [
+                "text-align-last",
+                "last-align",
+                "align-end",
+                "end"
+              ],
+              "answer": 0,
+              "explain": "text-align-last."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehli line indent.",
+              "template": "p { text-indent: ___; }",
+              "answers": [
+                "2em"
+              ],
+              "distractors": [
+                "2px2",
+                "none"
+              ],
+              "explain": "2em."
+            }
+          ]
+        },
+        {
+          "id": "tx-6",
+          "title": "background-clip aur background-origin values",
+          "concept": "kahan se background shuru aur kahan tak.",
+          "example": "div { background-clip: text; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ke andar background?",
+              "options": [
+                "text",
+                "content",
+                "box",
+                "all"
+              ],
+              "answer": 0,
+              "explain": "text."
+            },
+            {
+              "type": "fill",
+              "prompt": "Origin padding box.",
+              "template": "div { background-origin: ___; }",
+              "answers": [
+                "padding-box"
+              ],
+              "distractors": [
+                "padding",
+                "inner"
+              ],
+              "explain": "padding-box."
+            }
+          ]
+        },
+        {
+          "id": "tx-7",
+          "title": "background-attachment: scroll, local aur fixed",
+          "concept": "scroll ke saath background.",
+          "example": "div { background-attachment: local; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll ke saath inside chalne wali?",
+              "options": [
+                "local",
+                "scroll",
+                "inside",
+                "sticky"
+              ],
+              "answer": 0,
+              "explain": "local."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default attachment.",
+              "template": "div { background-attachment: ___; }",
+              "answers": [
+                "scroll"
+              ],
+              "distractors": [
+                "fixed",
+                "static"
+              ],
+              "explain": "scroll."
+            }
+          ]
+        },
+        {
+          "id": "tx-8",
+          "title": "border-collapse aur border-spacing",
+          "concept": "table ki borders.",
+          "example": "table { border-collapse: separate; border-spacing: 4px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cells ke beech gap?",
+              "options": [
+                "border-spacing",
+                "cell-gap",
+                "spacing",
+                "padding"
+              ],
+              "answer": 0,
+              "explain": "border-spacing."
+            },
+            {
+              "type": "fill",
+              "prompt": "Borders milane ke liye.",
+              "template": "table { border-collapse: ___; }",
+              "answers": [
+                "collapse"
+              ],
+              "distractors": [
+                "merge",
+                "join"
+              ],
+              "explain": "collapse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

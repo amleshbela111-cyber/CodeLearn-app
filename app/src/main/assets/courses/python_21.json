@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "Itertools aur Functools Patterns",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pp1",
+          "title": "itertools: starmap aur filterfalse",
+          "concept": "starmap function ko tuples ke args se chalata hai, filterfalse condition false wale items deta hai.",
+          "example": "from itertools import starmap\nprint(list(starmap(pow, [(2,3)])))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tuple ke args se function chalane ke liye?",
+              "options": [
+                "starmap",
+                "map",
+                "apply",
+                "call"
+              ],
+              "answer": 0,
+              "explain": "starmap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Condition false wale items.",
+              "template": "itertools.___(lambda x: x>1, [1,2])",
+              "answers": [
+                "filterfalse"
+              ],
+              "distractors": [
+                "filternot",
+                "rejectq"
+              ],
+              "explain": "filterfalse."
+            }
+          ]
+        },
+        {
+          "id": "pp2",
+          "title": "itertools: tee aur pairwise",
+          "concept": "tee ek iterator ki kai copies deta hai, pairwise adjacent pairs deta hai.",
+          "example": "from itertools import pairwise\nprint(list(pairwise([1,2,3])))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Adjacent pairs ke liye?",
+              "options": [
+                "pairwise",
+                "adjacent",
+                "pairs",
+                "window"
+              ],
+              "answer": 0,
+              "explain": "pairwise."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iterator ki copies.",
+              "template": "itertools.___(it, 2)",
+              "answers": [
+                "tee"
+              ],
+              "distractors": [
+                "copy",
+                "clone"
+              ],
+              "explain": "tee."
+            }
+          ]
+        },
+        {
+          "id": "pp3",
+          "title": "functools: cached_property aur singledispatch",
+          "concept": "cached_property ek baar compute karke value save karta hai, singledispatch type ke hisaab se function chunta hai.",
+          "example": "from functools import cached_property",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek baar compute karke save karne wala?",
+              "options": [
+                "cached_property",
+                "cache",
+                "memo",
+                "lazy"
+              ],
+              "answer": 0,
+              "explain": "cached_property."
+            },
+            {
+              "type": "fill",
+              "prompt": "Type ke hisaab se dispatch decorator.",
+              "template": "@functools.___",
+              "answers": [
+                "singledispatch"
+              ],
+              "distractors": [
+                "dispatch",
+                "typed"
+              ],
+              "explain": "singledispatch."
+            }
+          ]
+        },
+        {
+          "id": "pp4",
+          "title": "functools: cmp_to_key aur partialmethod",
+          "concept": "cmp_to_key purane comparison function ko key mein badalta hai.",
+          "example": "from functools import cmp_to_key\nsorted([3,1], key=cmp_to_key(lambda a,b: a-b))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Comparison function ko key mein badalne wala?",
+              "options": [
+                "cmp_to_key",
+                "key",
+                "compare",
+                "sortkey"
+              ],
+              "answer": 0,
+              "explain": "cmp_to_key."
+            },
+            {
+              "type": "fill",
+              "prompt": "Class method ke liye partial.",
+              "template": "functools.___",
+              "answers": [
+                "partialmethod"
+              ],
+              "distractors": [
+                "partialclass",
+                "method"
+              ],
+              "explain": "partialmethod."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

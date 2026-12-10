@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Remaining Tags aur Global Attributes",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "h21-1",
+          "title": "Inline text tags: b, i, u, s, small",
+          "concept": "b bold karta hai, i italic, u underline, s strikethrough, small chhota text.",
+          "example": "<p><b>Bold</b> <i>Italic</i> <u>Under</u> <s>Cut</s> <small>Small</small></p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Strikethrough tag?",
+              "options": [
+                "s",
+                "strike",
+                "del",
+                "cut"
+              ],
+              "answer": 0,
+              "explain": "s tag."
+            },
+            {
+              "type": "fill",
+              "prompt": "Italic ke liye tag.",
+              "template": "<___>text</i>",
+              "answers": [
+                "i"
+              ],
+              "distractors": [
+                "it",
+                "em"
+              ],
+              "explain": "i tag."
+            }
+          ]
+        },
+        {
+          "id": "h21-2",
+          "title": "Strong, em, mark aur cite",
+          "concept": "strong important text, em emphasis, cite kisi kaam ka title.",
+          "example": "<p><strong>Warning</strong> <em>now</em> <cite>Book</cite></p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Important text ke liye semantic tag?",
+              "options": [
+                "strong",
+                "bold",
+                "b2",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "strong."
+            },
+            {
+              "type": "fill",
+              "prompt": "Kisi kaam ka title/citation.",
+              "template": "<___>Book</cite>",
+              "answers": [
+                "cite"
+              ],
+              "distractors": [
+                "ref",
+                "source"
+              ],
+              "explain": "cite."
+            }
+          ]
+        },
+        {
+          "id": "h21-3",
+          "title": "Sub, sup, del aur ins",
+          "concept": "sub neeche, sup upar, del hataya hua text, ins jodha hua text.",
+          "example": "<p>H<sub>2</sub>O and x<sup>2</sup></p>\n<p><del>Old</del> <ins>New</ins></p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Upar likhne ka tag?",
+              "options": [
+                "sup",
+                "top",
+                "up",
+                "high"
+              ],
+              "answer": 0,
+              "explain": "sup."
+            },
+            {
+              "type": "fill",
+              "prompt": "Jodha hua text tag.",
+              "template": "<___>New</ins>",
+              "answers": [
+                "ins"
+              ],
+              "distractors": [
+                "add",
+                "new"
+              ],
+              "explain": "ins."
+            }
+          ]
+        },
+        {
+          "id": "h21-4",
+          "title": "Kbd, samp, var aur dfn",
+          "concept": "kbd keyboard key, samp sample output, var variable, dfn definition.",
+          "example": "<kbd>Ctrl</kbd> + <kbd>C</kbd>\n<samp>Done</samp>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keyboard key dikhane ka tag?",
+              "options": [
+                "kbd",
+                "key",
+                "press",
+                "btn"
+              ],
+              "answer": 0,
+              "explain": "kbd."
+            },
+            {
+              "type": "fill",
+              "prompt": "Variable ke liye tag.",
+              "template": "<___>x</var>",
+              "answers": [
+                "var"
+              ],
+              "distractors": [
+                "variable",
+                "v2"
+              ],
+              "explain": "var."
+            }
+          ]
+        },
+        {
+          "id": "h21-5",
+          "title": "Abbr, address aur hr",
+          "concept": "abbr short form, address contact info, hr horizontal line/thematic break.",
+          "example": "<abbr title=\"HyperText\">HTML</abbr>\n<hr>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Short form ka tooltip ke saath tag?",
+              "options": [
+                "abbr",
+                "short",
+                "acronym",
+                "sf"
+              ],
+              "answer": 0,
+              "explain": "abbr."
+            },
+            {
+              "type": "fill",
+              "prompt": "Horizontal line tag.",
+              "template": "<___>",
+              "answers": [
+                "hr"
+              ],
+              "distractors": [
+                "line",
+                "br"
+              ],
+              "explain": "hr."
+            }
+          ]
+        },
+        {
+          "id": "h21-6",
+          "title": "Article, aside aur search",
+          "concept": "article ek standalone content, aside side content, search search form ka section.",
+          "example": "<article>News</article>\n<aside>Related</aside>\n<search><input></search>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Standalone content ka tag?",
+              "options": [
+                "article",
+                "post",
+                "card",
+                "item"
+              ],
+              "answer": 0,
+              "explain": "article."
+            },
+            {
+              "type": "fill",
+              "prompt": "Side content tag.",
+              "template": "<___>Related</aside>",
+              "answers": [
+                "aside"
+              ],
+              "distractors": [
+                "side",
+                "sidebar"
+              ],
+              "explain": "aside."
+            }
+          ]
+        },
+        {
+          "id": "h21-7",
+          "title": "Embed, object aur param",
+          "concept": "embed/object external content (PDF, flash-type) embed karte hain, param object ke options.",
+          "example": "<object data=\"a.pdf\" type=\"application/pdf\"></object>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pdf embed karne ke liye tag?",
+              "options": [
+                "object",
+                "pdf",
+                "file",
+                "doc"
+              ],
+              "answer": 0,
+              "explain": "object."
+            },
+            {
+              "type": "fill",
+              "prompt": "Embed ka file attribute.",
+              "template": "<embed ___=\"a.pdf\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "data",
+                "file"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "h21-8",
+          "title": "Map aur area (image map)",
+          "concept": "map image ke hisso ko clickable banata hai, area har hisse ka region hai.",
+          "example": "<img usemap=\"#m\" src=\"a.png\">\n<map name=\"m\"><area shape=\"rect\" coords=\"0,0,50,50\" href=\"x.html\"></map>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ke clickable hisse ke liye?",
+              "options": [
+                "map + area",
+                "list",
+                "grid",
+                "zone"
+              ],
+              "answer": 0,
+              "explain": "map + area."
+            },
+            {
+              "type": "fill",
+              "prompt": "Map ka naam attribute.",
+              "template": "<map ___=\"m\">",
+              "answers": [
+                "name"
+              ],
+              "distractors": [
+                "id",
+                "key"
+              ],
+              "explain": "name."
+            }
+          ]
+        },
+        {
+          "id": "h21-9",
+          "title": "Slot aur template ka mel",
+          "concept": "slot shadow DOM mein content ki jagah hai, template ka content chhupa hota hai.",
+          "example": "<template><slot name=\"title\"></slot></template>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Web component mein jagah dene wala tag?",
+              "options": [
+                "slot",
+                "place",
+                "hole",
+                "space"
+              ],
+              "answer": 0,
+              "explain": "slot."
+            },
+            {
+              "type": "fill",
+              "prompt": "Slot ka naam attribute.",
+              "template": "<slot ___=\"title\">",
+              "answers": [
+                "name"
+              ],
+              "distractors": [
+                "id",
+                "key"
+              ],
+              "explain": "name."
+            }
+          ]
+        },
+        {
+          "id": "h21-10",
+          "title": "Global attributes: accesskey, dir, translate, inert",
+          "concept": "accesskey shortcut key, dir text direction, translate=no translate na ho, inert element ko interaction se rokta hai.",
+          "example": "<button accesskey=\"s\">Save</button>\n<p translate=\"no\">Brand</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Shortcut key attribute?",
+              "options": [
+                "accesskey",
+                "shortcut",
+                "key",
+                "hotkey"
+              ],
+              "answer": 0,
+              "explain": "accesskey."
+            },
+            {
+              "type": "fill",
+              "prompt": "Translate band karne ka value.",
+              "template": "<p translate=\"___\">",
+              "answers": [
+                "no"
+              ],
+              "distractors": [
+                "off",
+                "false"
+              ],
+              "explain": "no."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

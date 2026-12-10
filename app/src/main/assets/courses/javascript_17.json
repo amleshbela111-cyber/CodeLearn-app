@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "Proxy, Reflect aur Typed Arrays Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pr-1-javascript_17",
+          "title": "Proxy: get trap",
+          "concept": "get trap property read hone par chalta hai.",
+          "example": "const p = new Proxy({}, { get: (t,k) => 'hi ' + String(k) });\nconsole.log(p.x);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Property read par chalne wala trap?",
+              "options": [
+                "get",
+                "read",
+                "fetch",
+                "access"
+              ],
+              "answer": 0,
+              "explain": "get trap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Trap ka object key.",
+              "template": "new Proxy(t, { ___: fn })",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "read",
+                "on"
+              ],
+              "explain": "get."
+            }
+          ]
+        },
+        {
+          "id": "pr-2-javascript_17",
+          "title": "Proxy: set aur deleteProperty",
+          "concept": "set trap value set hone par chalta hai, deleteProperty delete par.",
+          "example": "const p = new Proxy({}, {\n  set(t,k,v){ t[k]=v; return true; },\n  deleteProperty(t,k){ delete t[k]; return true; }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Delete par chalne wala trap?",
+              "options": [
+                "deleteProperty",
+                "remove",
+                "del",
+                "erase"
+              ],
+              "answer": 0,
+              "explain": "deleteProperty."
+            },
+            {
+              "type": "fill",
+              "prompt": "Set trap ka return value.",
+              "template": "set(...) { ___ true; }",
+              "answers": [
+                "return"
+              ],
+              "distractors": [
+                "give",
+                "send"
+              ],
+              "explain": "return true."
+            }
+          ]
+        },
+        {
+          "id": "pr-3-javascript_17",
+          "title": "Reflect API",
+          "concept": "Reflect.get aur Reflect.set default operations karte hain, Proxy ke andar use hote hain.",
+          "example": "const o = {a:1};\nconsole.log(Reflect.get(o, 'a'));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default property read ke liye?",
+              "options": [
+                "Reflect.get",
+                "Reflect.read",
+                "Object.read2",
+                "Get.reflect"
+              ],
+              "answer": 0,
+              "explain": "Reflect.get."
+            },
+            {
+              "type": "fill",
+              "prompt": "Reflect se property set.",
+              "template": "Reflect.___(o, 'a', 2)",
+              "answers": [
+                "set"
+              ],
+              "distractors": [
+                "put",
+                "write"
+              ],
+              "explain": "Reflect.set."
+            }
+          ]
+        },
+        {
+          "id": "ta-1-javascript_17",
+          "title": "Typed array: Int16Array aur Float32Array",
+          "concept": "Typed arrays fixed type ke numbers rakhte hain: Int16 (16-bit), Float32 (decimal).",
+          "example": "const f = new Float32Array(2);\nf[0] = 1.5;\nconsole.log(f[0]);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decimal numbers ke liye typed array?",
+              "options": [
+                "Float32Array",
+                "Int8Array",
+                "Uint8Array",
+                "Array"
+              ],
+              "answer": 0,
+              "explain": "Float32Array."
+            },
+            {
+              "type": "fill",
+              "prompt": "16-bit integers ka typed array.",
+              "template": "new ___(4)",
+              "answers": [
+                "Int16Array"
+              ],
+              "distractors": [
+                "Int8Array2",
+                "Int32"
+              ],
+              "explain": "Int16Array."
+            }
+          ]
+        },
+        {
+          "id": "ta-2-javascript_17",
+          "title": "Typed array: set aur subarray",
+          "concept": "set() bahut saara data ek saath bharta hai, subarray hissa deta hai.",
+          "example": "const a = new Uint8Array(4);\na.set([1,2], 1);\nconsole.log(a.subarray(0,2));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bahut saara data ek saath bharne ka method?",
+              "options": [
+                "set",
+                "fill",
+                "push",
+                "add"
+              ],
+              "answer": 0,
+              "explain": "set()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hissa lene ka method.",
+              "template": "a.___(0, 2)",
+              "answers": [
+                "subarray"
+              ],
+              "distractors": [
+                "slice",
+                "part"
+              ],
+              "explain": "subarray."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

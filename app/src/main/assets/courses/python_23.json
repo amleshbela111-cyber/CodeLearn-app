@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Dataclasses, Typing aur Pathlib",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dc1",
+          "title": "Dataclass: field aur default_factory",
+          "concept": "field() list jaise mutable default ke liye default_factory deta hai.",
+          "example": "from dataclasses import dataclass, field\n@dataclass\nclass A:\n    items: list = field(default_factory=list)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mutable default ke liye?",
+              "options": [
+                "default_factory",
+                "default",
+                "init",
+                "new"
+              ],
+              "answer": 0,
+              "explain": "default_factory."
+            },
+            {
+              "type": "fill",
+              "prompt": "Field function import.",
+              "template": "from dataclasses import ___",
+              "answers": [
+                "field"
+              ],
+              "distractors": [
+                "fields",
+                "attr"
+              ],
+              "explain": "field."
+            }
+          ]
+        },
+        {
+          "id": "dc2",
+          "title": "Dataclass: frozen aur __post_init__",
+          "concept": "frozen=True object ko badalne nahi deta, __post_init__ init ke baad chalta hai.",
+          "example": "@dataclass(frozen=True)\nclass P:\n    x: int",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object ko immutable banane ka option?",
+              "options": [
+                "frozen=True",
+                "lock",
+                "const",
+                "readonly"
+              ],
+              "answer": 0,
+              "explain": "frozen=True."
+            },
+            {
+              "type": "fill",
+              "prompt": "Init ke baad chalne wala method.",
+              "template": "def ___(self):",
+              "answers": [
+                "__post_init__"
+              ],
+              "distractors": [
+                "__init2__",
+                "__after2__"
+              ],
+              "explain": "__post_init__."
+            }
+          ]
+        },
+        {
+          "id": "ty1",
+          "title": "typing: List, Dict aur Optional",
+          "concept": "type hints batate hain, Optional None bhi allow karta hai.",
+          "example": "from typing import Optional, List\ndef f(x: Optional[int]) -> List[int]: ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value None ho sakti ho?",
+              "options": [
+                "Optional",
+                "Maybe",
+                "Nullable",
+                "Any"
+              ],
+              "answer": 0,
+              "explain": "Optional."
+            },
+            {
+              "type": "fill",
+              "prompt": "List type hint ke liye.",
+              "template": "x: ___[int]",
+              "answers": [
+                "List"
+              ],
+              "distractors": [
+                "Array",
+                "Items"
+              ],
+              "explain": "List."
+            }
+          ]
+        },
+        {
+          "id": "ty2",
+          "title": "typing: Union aur TypedDict",
+          "concept": "Union do types mein se ek, TypedDict dict ki keys ka type.",
+          "example": "from typing import Union\ndef f(x: Union[int, str]): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do types mein se ek?",
+              "options": [
+                "Union",
+                "Either",
+                "Or",
+                "Multi"
+              ],
+              "answer": 0,
+              "explain": "Union."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dictionary ke keys ke type ke liye.",
+              "template": "class D(___): x: int",
+              "answers": [
+                "TypedDict"
+              ],
+              "distractors": [
+                "Dict",
+                "Map"
+              ],
+              "explain": "TypedDict."
+            }
+          ]
+        },
+        {
+          "id": "pl1",
+          "title": "pathlib: Path aur joinpath",
+          "concept": "Path file path ko object banata hai, / se join karta hai.",
+          "example": "from pathlib import Path\np = Path('data') / 'a.txt'\nprint(p.name)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Path join karne ka operator?",
+              "options": [
+                "/",
+                "+",
+                "&",
+                "|"
+              ],
+              "answer": 0,
+              "explain": "/."
+            },
+            {
+              "type": "fill",
+              "prompt": "Path ka naam property.",
+              "template": "p.___",
+              "answers": [
+                "name"
+              ],
+              "distractors": [
+                "file",
+                "title"
+              ],
+              "explain": "name."
+            }
+          ]
+        },
+        {
+          "id": "pl2",
+          "title": "pathlib: exists, read_text aur write_text",
+          "concept": "exists check karta hai, read_text text padhta hai, write_text likhta hai.",
+          "example": "from pathlib import Path\nPath('a.txt').write_text('hi')\nprint(Path('a.txt').read_text())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File likhne ka method?",
+              "options": [
+                "write_text",
+                "save",
+                "put",
+                "dump"
+              ],
+              "answer": 0,
+              "explain": "write_text."
+            },
+            {
+              "type": "fill",
+              "prompt": "File exist check.",
+              "template": "Path('a').___()",
+              "answers": [
+                "exists"
+              ],
+              "distractors": [
+                "check",
+                "isfile"
+              ],
+              "explain": "exists."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

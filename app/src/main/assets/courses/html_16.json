@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "ARIA Patterns aur Form Properties",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ap1",
+          "title": "ARIA: tablist aur tab",
+          "concept": "tabs ke liye role tablist aur tab, selected tab par aria-selected true.",
+          "example": "<div role=\"tablist\">\n  <button role=\"tab\" aria-selected=\"true\">Home</button>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tabs ka container role?",
+              "options": [
+                "tablist",
+                "tabs",
+                "menu",
+                "list"
+              ],
+              "answer": 0,
+              "explain": "tablist."
+            },
+            {
+              "type": "fill",
+              "prompt": "Selected tab ka attribute.",
+              "template": "<button ___=\"true\">",
+              "answers": [
+                "aria-selected"
+              ],
+              "distractors": [
+                "selected",
+                "active"
+              ],
+              "explain": "aria-selected."
+            }
+          ]
+        },
+        {
+          "id": "ap2",
+          "title": "ARIA: dialog aur modal",
+          "concept": "dialog role popup ko batata hai, aria-modal background ko block karta hai.",
+          "example": "<div role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"t\">\n  <h2 id=\"t\">Hi</h2>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Popup ka role?",
+              "options": [
+                "dialog",
+                "popup",
+                "box",
+                "modal"
+              ],
+              "answer": 0,
+              "explain": "dialog."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dialog ka naam dene wala attribute.",
+              "template": "<div ___=\"t\">",
+              "answers": [
+                "aria-labelledby"
+              ],
+              "distractors": [
+                "labelledby",
+                "aria-title"
+              ],
+              "explain": "aria-labelledby."
+            }
+          ]
+        },
+        {
+          "id": "ap3",
+          "title": "ARIA: progressbar aur valuenow",
+          "concept": "progress bar ka current value aria-valuenow mein.",
+          "example": "<div role=\"progressbar\" aria-valuenow=\"40\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Current value ka attribute?",
+              "options": [
+                "aria-valuenow",
+                "aria-value",
+                "valuenow",
+                "aria-current"
+              ],
+              "answer": 0,
+              "explain": "aria-valuenow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Progress bar ka role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "progressbar"
+              ],
+              "distractors": [
+                "progress",
+                "bar"
+              ],
+              "explain": "progressbar."
+            }
+          ]
+        },
+        {
+          "id": "ap4",
+          "title": "Form: autofocus aur placeholder",
+          "concept": "autofocus page load par input par focus karta hai, placeholder hint dikhata hai.",
+          "example": "<input autofocus placeholder=\"Naam\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Load par focus karne ka attribute?",
+              "options": [
+                "autofocus",
+                "focus",
+                "start",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "autofocus."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hint text ka attribute.",
+              "template": "<input ___=\"Email\">",
+              "answers": [
+                "placeholder"
+              ],
+              "distractors": [
+                "hint",
+                "label"
+              ],
+              "explain": "placeholder."
+            }
+          ]
+        },
+        {
+          "id": "ap5",
+          "title": "Form: readonly aur multiple",
+          "concept": "readonly value dikhata hai par badalne nahi deta, multiple ek se zyada value dene deta hai.",
+          "example": "<input type=\"file\" multiple>\n<input readonly value=\"x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value badalne se rokne ke liye?",
+              "options": [
+                "readonly",
+                "lock",
+                "disabled",
+                "fixed"
+              ],
+              "answer": 0,
+              "explain": "readonly."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek se zyada file chunne ke liye.",
+              "template": "<input type=\"file\" ___>",
+              "answers": [
+                "multiple"
+              ],
+              "distractors": [
+                "many",
+                "more"
+              ],
+              "explain": "multiple."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

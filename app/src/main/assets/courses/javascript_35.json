@@ -1,0 +1,1130 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Array Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsa-1",
+          "title": "Array: push",
+          "concept": "push — end mein item jodta hai (length badalti).",
+          "example": "const a=[1]; a.push(2); // [1,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end mein item jodta hai (length badalti)' kaun sa method karta hai?",
+              "options": [
+                "push",
+                "pop",
+                "shift"
+              ],
+              "answer": 0,
+              "explain": "push: end mein item jodta hai (length badalti)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(3)",
+              "answers": [
+                "push"
+              ],
+              "distractors": [
+                "zzpus",
+                "qqpus"
+              ],
+              "explain": "push method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-2",
+          "title": "Array: pop",
+          "concept": "pop — last item hatakar return karta hai.",
+          "example": "const a=[1,2]; a.pop(); // 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'last item hatakar return karta hai' kaun sa method karta hai?",
+              "options": [
+                "pop",
+                "shift",
+                "slice"
+              ],
+              "answer": 0,
+              "explain": "pop: last item hatakar return karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "zzpop",
+                "qqpop"
+              ],
+              "explain": "pop method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-3",
+          "title": "Array: shift",
+          "concept": "shift — pehla item hatakar return.",
+          "example": "const a=[1,2]; a.shift(); // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla item hatakar return' kaun sa method karta hai?",
+              "options": [
+                "shift",
+                "pop",
+                "unshift"
+              ],
+              "answer": 0,
+              "explain": "shift: pehla item hatakar return."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "shift"
+              ],
+              "distractors": [
+                "zzshi",
+                "qqshi"
+              ],
+              "explain": "shift method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-4",
+          "title": "Array: unshift",
+          "concept": "unshift — start mein item jodta hai.",
+          "example": "a.unshift(0);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start mein item jodta hai' kaun sa method karta hai?",
+              "options": [
+                "unshift",
+                "push",
+                "splice"
+              ],
+              "answer": 0,
+              "explain": "unshift: start mein item jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0)",
+              "answers": [
+                "unshift"
+              ],
+              "distractors": [
+                "zzuns",
+                "qquns"
+              ],
+              "explain": "unshift method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-5",
+          "title": "Array: slice",
+          "concept": "slice — copy ka hissa (original same).",
+          "example": "[1,2,3].slice(0,2) // [1,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'copy ka hissa (original same)' kaun sa method karta hai?",
+              "options": [
+                "slice",
+                "splice",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "slice: copy ka hissa (original same)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0, 2)",
+              "answers": [
+                "slice"
+              ],
+              "distractors": [
+                "zzsli",
+                "qqsli"
+              ],
+              "explain": "slice method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-6",
+          "title": "Array: splice",
+          "concept": "splice — original mein add/remove karta hai.",
+          "example": "a.splice(1, 1); // element 1 hatao",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'original mein add/remove karta hai' kaun sa method karta hai?",
+              "options": [
+                "splice",
+                "slice",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "splice: original mein add/remove karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(1, 1)",
+              "answers": [
+                "splice"
+              ],
+              "distractors": [
+                "zzspl",
+                "qqspl"
+              ],
+              "explain": "splice method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-7",
+          "title": "Array: concat",
+          "concept": "concat — arrays ko jodkar naya array.",
+          "example": "[1].concat([2]) // [1,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'arrays ko jodkar naya array' kaun sa method karta hai?",
+              "options": [
+                "concat",
+                "push",
+                "join"
+              ],
+              "answer": 0,
+              "explain": "concat: arrays ko jodkar naya array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___([2])",
+              "answers": [
+                "concat"
+              ],
+              "distractors": [
+                "zzcon",
+                "qqcon"
+              ],
+              "explain": "concat method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-8",
+          "title": "Array: join",
+          "concept": "join — elements ko string mein jodta hai.",
+          "example": "[1,2].join('-') // '1-2'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'elements ko string mein jodta hai' kaun sa method karta hai?",
+              "options": [
+                "join",
+                "split",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "join: elements ko string mein jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___('-')",
+              "answers": [
+                "join"
+              ],
+              "distractors": [
+                "zzjoi",
+                "qqjoi"
+              ],
+              "explain": "join method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-9",
+          "title": "Array: reverse",
+          "concept": "reverse — array ko ulta karta hai (in place).",
+          "example": "[1,2].reverse() // [2,1]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array ko ulta karta hai (in place)' kaun sa method karta hai?",
+              "options": [
+                "reverse",
+                "sort",
+                "flat"
+              ],
+              "answer": 0,
+              "explain": "reverse: array ko ulta karta hai (in place)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "reverse"
+              ],
+              "distractors": [
+                "zzrev",
+                "qqrev"
+              ],
+              "explain": "reverse method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-10",
+          "title": "Array: sort",
+          "concept": "sort — array sort karta hai (default string order).",
+          "example": "[3,1].sort() // [1,3]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array sort karta hai (default string order)' kaun sa method karta hai?",
+              "options": [
+                "sort",
+                "reverse",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "sort: array sort karta hai (default string order)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___((x, y) => x - y)",
+              "answers": [
+                "sort"
+              ],
+              "distractors": [
+                "zzsor",
+                "qqsor"
+              ],
+              "explain": "sort method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-11",
+          "title": "Array: indexOf",
+          "concept": "indexOf — pehla index ya -1.",
+          "example": "[5,6].indexOf(6) // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla index ya -1' kaun sa method karta hai?",
+              "options": [
+                "indexOf",
+                "includes",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "indexOf: pehla index ya -1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(6)",
+              "answers": [
+                "indexOf"
+              ],
+              "distractors": [
+                "zzind",
+                "qqind"
+              ],
+              "explain": "indexOf method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-12",
+          "title": "Array: lastIndexOf",
+          "concept": "lastIndexOf — aakhri index ya -1.",
+          "example": "[1,2,1].lastIndexOf(1) // 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'aakhri index ya -1' kaun sa method karta hai?",
+              "options": [
+                "lastIndexOf",
+                "indexOf",
+                "findLast"
+              ],
+              "answer": 0,
+              "explain": "lastIndexOf: aakhri index ya -1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(1)",
+              "answers": [
+                "lastIndexOf"
+              ],
+              "distractors": [
+                "zzlas",
+                "qqlas"
+              ],
+              "explain": "lastIndexOf method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-13",
+          "title": "Array: includes",
+          "concept": "includes — value hai? true/false.",
+          "example": "[1,2].includes(2) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'value hai? true/false' kaun sa method karta hai?",
+              "options": [
+                "includes",
+                "indexOf",
+                "some"
+              ],
+              "answer": 0,
+              "explain": "includes: value hai? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(2)",
+              "answers": [
+                "includes"
+              ],
+              "distractors": [
+                "zzinc",
+                "qqinc"
+              ],
+              "explain": "includes method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-14",
+          "title": "Array: find",
+          "concept": "find — pehla matching element.",
+          "example": "[1,5].find(x => x > 2) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla matching element' kaun sa method karta hai?",
+              "options": [
+                "find",
+                "filter",
+                "findIndex"
+              ],
+              "answer": 0,
+              "explain": "find: pehla matching element."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 2)",
+              "answers": [
+                "find"
+              ],
+              "distractors": [
+                "zzfin",
+                "qqfin"
+              ],
+              "explain": "find method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-15",
+          "title": "Array: findIndex",
+          "concept": "findIndex — pehle match ka index.",
+          "example": "[1,5].findIndex(x => x > 2) // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehle match ka index' kaun sa method karta hai?",
+              "options": [
+                "findIndex",
+                "find",
+                "indexOf"
+              ],
+              "answer": 0,
+              "explain": "findIndex: pehle match ka index."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 2)",
+              "answers": [
+                "findIndex"
+              ],
+              "distractors": [
+                "zzfin",
+                "qqfin"
+              ],
+              "explain": "findIndex method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-16",
+          "title": "Array: findLast",
+          "concept": "findLast — aakhri matching element.",
+          "example": "[1,5,7].findLast(x => x > 2) // 7",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'aakhri matching element' kaun sa method karta hai?",
+              "options": [
+                "findLast",
+                "find",
+                "filter"
+              ],
+              "answer": 0,
+              "explain": "findLast: aakhri matching element."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 2)",
+              "answers": [
+                "findLast"
+              ],
+              "distractors": [
+                "zzfin",
+                "qqfin"
+              ],
+              "explain": "findLast method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-17",
+          "title": "Array: filter",
+          "concept": "filter — matching elements ka naya array.",
+          "example": "[1,5].filter(x => x > 2) // [5]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'matching elements ka naya array' kaun sa method karta hai?",
+              "options": [
+                "filter",
+                "map",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "filter: matching elements ka naya array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 2)",
+              "answers": [
+                "filter"
+              ],
+              "distractors": [
+                "zzfil",
+                "qqfil"
+              ],
+              "explain": "filter method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-18",
+          "title": "Array: map",
+          "concept": "map — har element badal kar naya array.",
+          "example": "[1,2].map(x => x*2) // [2,4]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'har element badal kar naya array' kaun sa method karta hai?",
+              "options": [
+                "map",
+                "filter",
+                "forEach"
+              ],
+              "answer": 0,
+              "explain": "map: har element badal kar naya array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x * 2)",
+              "answers": [
+                "map"
+              ],
+              "distractors": [
+                "zzmap",
+                "qqmap"
+              ],
+              "explain": "map method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-19",
+          "title": "Array: forEach",
+          "concept": "forEach — har element par chalata hai, return nahi.",
+          "example": "[1].forEach(x => console.log(x))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'har element par chalata hai, return nahi' kaun sa method karta hai?",
+              "options": [
+                "forEach",
+                "map",
+                "filter"
+              ],
+              "answer": 0,
+              "explain": "forEach: har element par chalata hai, return nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => console.log(x))",
+              "answers": [
+                "forEach"
+              ],
+              "distractors": [
+                "zzfor",
+                "qqfor"
+              ],
+              "explain": "forEach method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-20",
+          "title": "Array: reduce",
+          "concept": "reduce — ek final value tak ghatata hai.",
+          "example": "[1,2,3].reduce((s,x) => s+x, 0) // 6",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ek final value tak ghatata hai' kaun sa method karta hai?",
+              "options": [
+                "reduce",
+                "map",
+                "filter"
+              ],
+              "answer": 0,
+              "explain": "reduce: ek final value tak ghatata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___((s, x) => s + x, 0)",
+              "answers": [
+                "reduce"
+              ],
+              "distractors": [
+                "zzred",
+                "qqred"
+              ],
+              "explain": "reduce method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-21",
+          "title": "Array: reduceRight",
+          "concept": "reduceRight — right se reduce.",
+          "example": "[1,2].reduceRight((s,x)=>s+x) // 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'right se reduce' kaun sa method karta hai?",
+              "options": [
+                "reduceRight",
+                "reduce",
+                "flat"
+              ],
+              "answer": 0,
+              "explain": "reduceRight: right se reduce."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___((s, x) => s + x)",
+              "answers": [
+                "reduceRight"
+              ],
+              "distractors": [
+                "zzred",
+                "qqred"
+              ],
+              "explain": "reduceRight method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-22",
+          "title": "Array: every",
+          "concept": "every — sab match? (true/false).",
+          "example": "[2,4].every(x => x%2===0) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab match? (true/false)' kaun sa method karta hai?",
+              "options": [
+                "every",
+                "some",
+                "includes"
+              ],
+              "answer": 0,
+              "explain": "every: sab match? (true/false)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 0)",
+              "answers": [
+                "every"
+              ],
+              "distractors": [
+                "zzeve",
+                "qqeve"
+              ],
+              "explain": "every method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-23",
+          "title": "Array: some",
+          "concept": "some — kuch match? (true/false).",
+          "example": "[1,4].some(x => x > 3) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'kuch match? (true/false)' kaun sa method karta hai?",
+              "options": [
+                "some",
+                "every",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "some: kuch match? (true/false)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => x > 3)",
+              "answers": [
+                "some"
+              ],
+              "distractors": [
+                "zzsom",
+                "qqsom"
+              ],
+              "explain": "some method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-24",
+          "title": "Array: flat",
+          "concept": "flat — nested arrays flatten.",
+          "example": "[1,[2,3]].flat() // [1,2,3]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'nested arrays flatten' kaun sa method karta hai?",
+              "options": [
+                "flat",
+                "concat",
+                "map"
+              ],
+              "answer": 0,
+              "explain": "flat: nested arrays flatten."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "flat"
+              ],
+              "distractors": [
+                "zzfla",
+                "qqfla"
+              ],
+              "explain": "flat method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-25",
+          "title": "Array: flatMap",
+          "concept": "flatMap — map karke ek level flat.",
+          "example": "[1,2].flatMap(x => [x,x]) // [1,1,2,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'map karke ek level flat' kaun sa method karta hai?",
+              "options": [
+                "flatMap",
+                "map",
+                "flat"
+              ],
+              "answer": 0,
+              "explain": "flatMap: map karke ek level flat."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(x => [x, x])",
+              "answers": [
+                "flatMap"
+              ],
+              "distractors": [
+                "zzfla",
+                "qqfla"
+              ],
+              "explain": "flatMap method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-26",
+          "title": "Array: fill",
+          "concept": "fill — sab elements ko ek value se bharta.",
+          "example": "new Array(3).fill(0) // [0,0,0]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab elements ko ek value se bharta' kaun sa method karta hai?",
+              "options": [
+                "fill",
+                "push",
+                "map"
+              ],
+              "answer": 0,
+              "explain": "fill: sab elements ko ek value se bharta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0)",
+              "answers": [
+                "fill"
+              ],
+              "distractors": [
+                "zzfil",
+                "qqfil"
+              ],
+              "explain": "fill method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-27",
+          "title": "Array: at",
+          "concept": "at — index se element (negative bhi).",
+          "example": "[1,2,3].at(-1) // 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index se element (negative bhi)' kaun sa method karta hai?",
+              "options": [
+                "at",
+                "slice",
+                "pop"
+              ],
+              "answer": 0,
+              "explain": "at: index se element (negative bhi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(-1)",
+              "answers": [
+                "at"
+              ],
+              "distractors": [
+                "zzat",
+                "qqat"
+              ],
+              "explain": "at method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-28",
+          "title": "Array: copyWithin",
+          "concept": "copyWithin — array ke andar hissa copy karna.",
+          "example": "[1,2,3].copyWithin(0,1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array ke andar hissa copy karna' kaun sa method karta hai?",
+              "options": [
+                "copyWithin",
+                "slice",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "copyWithin: array ke andar hissa copy karna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0, 1)",
+              "answers": [
+                "copyWithin"
+              ],
+              "distractors": [
+                "zzcop",
+                "qqcop"
+              ],
+              "explain": "copyWithin method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-29",
+          "title": "Array: entries",
+          "concept": "entries — [index, value] iterator.",
+          "example": "[...['a'].entries()]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'[index, value] iterator' kaun sa method karta hai?",
+              "options": [
+                "entries",
+                "keys",
+                "values"
+              ],
+              "answer": 0,
+              "explain": "entries: [index, value] iterator."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "entries"
+              ],
+              "distractors": [
+                "zzent",
+                "qqent"
+              ],
+              "explain": "entries method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-30",
+          "title": "Array: keys",
+          "concept": "keys — index iterator.",
+          "example": "[...['a'].keys()] // [0]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index iterator' kaun sa method karta hai?",
+              "options": [
+                "keys",
+                "values",
+                "entries"
+              ],
+              "answer": 0,
+              "explain": "keys: index iterator."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "keys"
+              ],
+              "distractors": [
+                "zzkey",
+                "qqkey"
+              ],
+              "explain": "keys method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-31",
+          "title": "Array: values",
+          "concept": "values — value iterator.",
+          "example": "[...['a'].values()] // ['a']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'value iterator' kaun sa method karta hai?",
+              "options": [
+                "values",
+                "keys",
+                "entries"
+              ],
+              "answer": 0,
+              "explain": "values: value iterator."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "values"
+              ],
+              "distractors": [
+                "zzval",
+                "qqval"
+              ],
+              "explain": "values method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-32",
+          "title": "Array: toSorted",
+          "concept": "toSorted — sorted copy (original same).",
+          "example": "[2,1].toSorted() // [1,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sorted copy (original same)' kaun sa method karta hai?",
+              "options": [
+                "toSorted",
+                "sort",
+                "reverse"
+              ],
+              "answer": 0,
+              "explain": "toSorted: sorted copy (original same)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "toSorted"
+              ],
+              "distractors": [
+                "zztoS",
+                "qqtoS"
+              ],
+              "explain": "toSorted method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-33",
+          "title": "Array: toReversed",
+          "concept": "toReversed — reversed copy.",
+          "example": "[1,2].toReversed() // [2,1]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'reversed copy' kaun sa method karta hai?",
+              "options": [
+                "toReversed",
+                "reverse",
+                "sort"
+              ],
+              "answer": 0,
+              "explain": "toReversed: reversed copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___()",
+              "answers": [
+                "toReversed"
+              ],
+              "distractors": [
+                "zztoR",
+                "qqtoR"
+              ],
+              "explain": "toReversed method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-34",
+          "title": "Array: toSpliced",
+          "concept": "toSpliced — splice ki copy.",
+          "example": "[1,2].toSpliced(0,1) // [2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'splice ki copy' kaun sa method karta hai?",
+              "options": [
+                "toSpliced",
+                "splice",
+                "slice"
+              ],
+              "answer": 0,
+              "explain": "toSpliced: splice ki copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0, 1)",
+              "answers": [
+                "toSpliced"
+              ],
+              "distractors": [
+                "zztoS",
+                "qqtoS"
+              ],
+              "explain": "toSpliced method."
+            }
+          ]
+        },
+        {
+          "id": "jsa-35",
+          "title": "Array: with",
+          "concept": "with — ek index badalkar copy.",
+          "example": "[1,2].with(0, 9) // [9,2]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ek index badalkar copy' kaun sa method karta hai?",
+              "options": [
+                "with",
+                "fill",
+                "splice"
+              ],
+              "answer": 0,
+              "explain": "with: ek index badalkar copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a.___(0, 9)",
+              "answers": [
+                "with"
+              ],
+              "distractors": [
+                "zzwit",
+                "qqwit"
+              ],
+              "explain": "with method."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

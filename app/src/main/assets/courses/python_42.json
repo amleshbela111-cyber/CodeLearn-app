@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Python Databases: Aur Operations",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pydb-1",
+          "title": "MySQL: INSERT aur SELECT",
+          "concept": "MySQL mein data daalna aur padhna.",
+          "example": "cur.execute('SELECT * FROM users')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data padhne ka SQL?",
+              "options": [
+                "SELECT",
+                "GET2",
+                "READ2",
+                "FETCH2"
+              ],
+              "answer": 0,
+              "explain": "SELECT."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "cur.execute('___ * FROM users')",
+              "answers": [
+                "SELECT"
+              ],
+              "distractors": [
+                "GET2",
+                "READ2"
+              ],
+              "explain": "SELECT."
+            }
+          ]
+        },
+        {
+          "id": "pydb-2",
+          "title": "MySQL: commit aur rollback",
+          "concept": "Changes save ya undo.",
+          "example": "conn.rollback()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Changes undo karne ka method?",
+              "options": [
+                "rollback",
+                "undo2",
+                "revert2",
+                "cancel2"
+              ],
+              "answer": 0,
+              "explain": "rollback()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "conn.___()",
+              "answers": [
+                "rollback"
+              ],
+              "distractors": [
+                "undo2",
+                "revert2"
+              ],
+              "explain": "rollback."
+            }
+          ]
+        },
+        {
+          "id": "pydb-3",
+          "title": "MongoDB: find aur find_one",
+          "concept": "Documents padhna.",
+          "example": "db.users.find_one({'a':1})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek document lene ka method?",
+              "options": [
+                "find_one",
+                "get2",
+                "first2",
+                "one2"
+              ],
+              "answer": 0,
+              "explain": "find_one()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "db.users.___({'a': 1})",
+              "answers": [
+                "find_one"
+              ],
+              "distractors": [
+                "get2",
+                "first2"
+              ],
+              "explain": "find_one."
+            }
+          ]
+        },
+        {
+          "id": "pydb-4",
+          "title": "MongoDB: update_one aur delete_many",
+          "concept": "Documents badalna aur hatana.",
+          "example": "db.users.delete_many({})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab documents hatane ka method?",
+              "options": [
+                "delete_many",
+                "remove_all2",
+                "drop2",
+                "clear2"
+              ],
+              "answer": 0,
+              "explain": "delete_many()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "db.users.___({})",
+              "answers": [
+                "delete_many"
+              ],
+              "distractors": [
+                "remove_all2",
+                "clear2"
+              ],
+              "explain": "delete_many."
+            }
+          ]
+        },
+        {
+          "id": "pydb-5",
+          "title": "MongoDB: sort aur limit",
+          "concept": "Result ko order aur size.",
+          "example": "db.users.find().sort('a', -1).limit(5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Result limit karne ka method?",
+              "options": [
+                "limit",
+                "top2",
+                "take2",
+                "max2"
+              ],
+              "answer": 0,
+              "explain": "limit()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "db.users.find().___(5)",
+              "answers": [
+                "limit"
+              ],
+              "distractors": [
+                "top2",
+                "take2"
+              ],
+              "explain": "limit."
+            }
+          ]
+        },
+        {
+          "id": "pydb-6",
+          "title": "SQLite: fetchall",
+          "concept": "Sab rows lena.",
+          "example": "rows = cur.fetchall()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab rows list mein lene ka method?",
+              "options": [
+                "fetchall",
+                "getall2",
+                "allrows2",
+                "readall2"
+              ],
+              "answer": 0,
+              "explain": "fetchall()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "rows = cur.___()",
+              "answers": [
+                "fetchall"
+              ],
+              "distractors": [
+                "getall2",
+                "readall2"
+              ],
+              "explain": "fetchall."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

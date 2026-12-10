@@ -1,0 +1,507 @@
+{
+  "units": [
+    {
+      "title": "CSS Border aur Column Properties (Baaki)",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "bp-1",
+          "title": "animation-duration",
+          "concept": "Animation kitni der chale.",
+          "example": "div { animation-duration: 2s; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Duration ki unit?",
+              "options": [
+                "s ya ms",
+                "px",
+                "deg",
+                "em"
+              ],
+              "answer": 0,
+              "explain": "s ya ms."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { animation-___: 2s; }",
+              "answers": [
+                "animation-duration"
+              ],
+              "distractors": [
+                "animation-time",
+                "duration"
+              ],
+              "explain": "animation-duration."
+            }
+          ]
+        },
+        {
+          "id": "bp-2",
+          "title": "background-position-x aur -y",
+          "concept": "sirf horizontal ya vertical position.",
+          "example": "div { background-position-x: 10px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "X axis position property?",
+              "options": [
+                "background-position-x",
+                "bg-x",
+                "pos-x",
+                "left"
+              ],
+              "answer": 0,
+              "explain": "background-position-x.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { background-position-___: 0; }",
+              "answers": [
+                "x"
+              ],
+              "distractors": [
+                "left",
+                "h2"
+              ],
+              "explain": "x axis.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "bp-3",
+          "title": "border-block-color, border-block-style, border-block-width",
+          "concept": "block direction ke border.",
+          "example": "div { border-block-color: red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Block border color property?",
+              "options": [
+                "border-block-color",
+                "border-y-color",
+                "block-color",
+                "border-top"
+              ],
+              "answer": 0,
+              "explain": "border-block-color."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-block-___: solid; }",
+              "answers": [
+                "style"
+              ],
+              "distractors": [
+                "type",
+                "look"
+              ],
+              "explain": "border-block-style."
+            }
+          ]
+        },
+        {
+          "id": "bp-4",
+          "title": "border-block-end aur border-block-start",
+          "concept": "block ke end/start border.",
+          "example": "div { border-block-end: 1px solid; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Block end border shorthand?",
+              "options": [
+                "border-block-end",
+                "border-bottom",
+                "border-end",
+                "border-last"
+              ],
+              "answer": 0,
+              "explain": "border-block-end."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-block-___: 1px solid; }",
+              "answers": [
+                "end"
+              ],
+              "distractors": [
+                "bottom",
+                "last"
+              ],
+              "explain": "end."
+            }
+          ]
+        },
+        {
+          "id": "bp-5",
+          "title": "border-bottom-color, border-bottom-style, border-bottom-width",
+          "concept": "bottom border ke parts.",
+          "example": "div { border-bottom-width: 3px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bottom border ki width?",
+              "options": [
+                "border-bottom-width",
+                "border-width-bottom",
+                "bottom-w",
+                "border-b"
+              ],
+              "answer": 0,
+              "explain": "border-bottom-width."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-bottom-___: red; }",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "paint"
+              ],
+              "explain": "color."
+            }
+          ]
+        },
+        {
+          "id": "bp-6",
+          "title": "border-bottom-left-radius aur bottom-right-radius",
+          "concept": "corner radius alag.",
+          "example": "div { border-bottom-left-radius: 10px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bottom-left corner radius?",
+              "options": [
+                "border-bottom-left-radius",
+                "border-left-bottom",
+                "radius-bl",
+                "corner-bl"
+              ],
+              "answer": 0,
+              "explain": "border-bottom-left-radius."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-bottom-right-___: 10px; }",
+              "answers": [
+                "radius"
+              ],
+              "distractors": [
+                "round",
+                "corner"
+              ],
+              "explain": "radius."
+            }
+          ]
+        },
+        {
+          "id": "bp-7",
+          "title": "border-end-end-radius aur border-end-start-radius",
+          "concept": "logical corner radius.",
+          "example": "div { border-end-end-radius: 8px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Logical end-end corner?",
+              "options": [
+                "border-end-end-radius",
+                "border-bottom-right-radius",
+                "end-radius",
+                "corner-end"
+              ],
+              "answer": 0,
+              "explain": "border-end-end-radius."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-end-start-___: 8px; }",
+              "answers": [
+                "radius"
+              ],
+              "distractors": [
+                "round",
+                "corner"
+              ],
+              "explain": "radius."
+            }
+          ]
+        },
+        {
+          "id": "bp-8",
+          "title": "border-start-end-radius aur border-start-start-radius",
+          "concept": "logical start corners.",
+          "example": "div { border-start-start-radius: 6px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Logical start-start corner?",
+              "options": [
+                "border-start-start-radius",
+                "border-top-left-radius",
+                "start-radius",
+                "corner-start"
+              ],
+              "answer": 0,
+              "explain": "border-start-start-radius."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-start-end-___: 6px; }",
+              "answers": [
+                "radius"
+              ],
+              "distractors": [
+                "round",
+                "corner"
+              ],
+              "explain": "radius."
+            }
+          ]
+        },
+        {
+          "id": "bp-9",
+          "title": "border-top-right-radius",
+          "concept": "top right corner.",
+          "example": "div { border-top-right-radius: 12px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Top-right corner property?",
+              "options": [
+                "border-top-right-radius",
+                "border-right-top",
+                "radius-tr",
+                "corner-tr"
+              ],
+              "answer": 0,
+              "explain": "border-top-right-radius."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-top-right-___: 12px; }",
+              "answers": [
+                "radius"
+              ],
+              "distractors": [
+                "round",
+                "corner"
+              ],
+              "explain": "radius."
+            }
+          ]
+        },
+        {
+          "id": "bp-10",
+          "title": "border-inline-color, border-inline-style, border-inline-width",
+          "concept": "inline direction ke border.",
+          "example": "div { border-inline-style: dashed; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline border style?",
+              "options": [
+                "border-inline-style",
+                "border-x-style",
+                "inline-style",
+                "border-left-style"
+              ],
+              "answer": 0,
+              "explain": "border-inline-style."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-inline-___: 2px; }",
+              "answers": [
+                "width"
+              ],
+              "distractors": [
+                "size",
+                "thick"
+              ],
+              "explain": "width."
+            }
+          ]
+        },
+        {
+          "id": "bp-11",
+          "title": "border-inline-end aur border-inline-start",
+          "concept": "inline ke start/end border shorthand.",
+          "example": "div { border-inline-start: 2px solid red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline start border shorthand?",
+              "options": [
+                "border-inline-start",
+                "border-left",
+                "start-border",
+                "border-inline"
+              ],
+              "answer": 0,
+              "explain": "border-inline-start."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-inline-___: 1px solid; }",
+              "answers": [
+                "end"
+              ],
+              "distractors": [
+                "right",
+                "last"
+              ],
+              "explain": "end."
+            }
+          ]
+        },
+        {
+          "id": "bp-12",
+          "title": "border-image-outset, border-image-repeat, border-image-source, border-image-width",
+          "concept": "border image ke parts.",
+          "example": "div { border-image-source: url(b.png); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Border image ka image source property?",
+              "options": [
+                "border-image-source",
+                "border-image-url",
+                "image-src",
+                "border-src"
+              ],
+              "answer": 0,
+              "explain": "border-image-source."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-image-___: round; }",
+              "answers": [
+                "repeat"
+              ],
+              "distractors": [
+                "tile",
+                "fill"
+              ],
+              "explain": "repeat."
+            }
+          ]
+        },
+        {
+          "id": "bp-13",
+          "title": "column-rule-color, column-rule-style, column-rule-width aur column-width",
+          "concept": "columns ke beech line aur column ki width.",
+          "example": "div { column-rule-style: solid; column-width: 200px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Columns ke beech line ka style?",
+              "options": [
+                "column-rule-style",
+                "column-line-style",
+                "rule-style",
+                "border-column"
+              ],
+              "answer": 0,
+              "explain": "column-rule-style."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { column-___: 200px; }",
+              "answers": [
+                "width"
+              ],
+              "distractors": [
+                "size",
+                "span"
+              ],
+              "explain": "width."
+            }
+          ]
+        },
+        {
+          "id": "bp-14",
+          "title": "empty-cells aur caption-side",
+          "concept": "table cells aur caption position.",
+          "example": "table { empty-cells: hide; caption-side: bottom; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khali cell chhupane ki value?",
+              "options": [
+                "hide",
+                "none",
+                "off",
+                "blank"
+              ],
+              "answer": 0,
+              "explain": "hide."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "table { caption-___: top; }",
+              "answers": [
+                "side"
+              ],
+              "distractors": [
+                "position",
+                "place"
+              ],
+              "explain": "side."
+            }
+          ]
+        },
+        {
+          "id": "bp-15",
+          "title": "break-before, page-break-after, page-break-before, page-break-inside",
+          "concept": "page/column break.",
+          "example": "h2 { break-before: page; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element se pehle break?",
+              "options": [
+                "break-before",
+                "page-break-start",
+                "before",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "break-before (naya name)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { page-break-___: avoid; }",
+              "answers": [
+                "inside"
+              ],
+              "distractors": [
+                "within",
+                "during"
+              ],
+              "explain": "inside (purana)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

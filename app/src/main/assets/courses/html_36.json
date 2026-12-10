@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "HTML Media Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ms2",
+          "title": "media: track kind values",
+          "concept": "captions, subtitles, descriptions, chapters, metadata.",
+          "example": "<track kind=\"descriptions\" src=\"d.vtt\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen reader ke liye audio description?",
+              "options": [
+                "descriptions",
+                "narration",
+                "voice",
+                "audio"
+              ],
+              "answer": 0,
+              "explain": "descriptions."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chapter markers ke liye kind.",
+              "template": "<track kind=\"___\">",
+              "answers": [
+                "chapters"
+              ],
+              "distractors": [
+                "sections",
+                "parts"
+              ],
+              "explain": "chapters."
+            }
+          ]
+        },
+        {
+          "id": "ms3",
+          "title": "media: video events aur muted edge",
+          "concept": "loadedmetadata, play, pause, ended events.",
+          "example": "<video onplay=\"x()\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Video play hone par event?",
+              "options": [
+                "play",
+                "started",
+                "begin",
+                "go"
+              ],
+              "answer": 0,
+              "explain": "play."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video khatam hone par event.",
+              "template": "<video on___=\"x()\">",
+              "answers": [
+                "ended"
+              ],
+              "distractors": [
+                "finish",
+                "done"
+              ],
+              "explain": "ended."
+            }
+          ]
+        },
+        {
+          "id": "ms4",
+          "title": "media: controlslist aur disablePictureInPicture",
+          "concept": "controlslist controls chhupane ke liye, PiP band.",
+          "example": "<video controlslist=\"nodownload\" disablePictureInPicture></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Download button chhupane ka value?",
+              "options": [
+                "nodownload",
+                "nodl",
+                "nosave",
+                "hide"
+              ],
+              "answer": 0,
+              "explain": "nodownload."
+            },
+            {
+              "type": "fill",
+              "prompt": "PiP band karne ka attribute.",
+              "template": "<video ___>",
+              "answers": [
+                "disablePictureInPicture"
+              ],
+              "distractors": [
+                "noPip",
+                "pipOff"
+              ],
+              "explain": "disablePictureInPicture."
+            }
+          ]
+        },
+        {
+          "id": "ms5",
+          "title": "audio: loop, muted, preload edge",
+          "concept": "audio ke liye bhi same attributes.",
+          "example": "<audio loop muted preload=\"auto\"></audio>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Audio repeat ke liye?",
+              "options": [
+                "loop",
+                "repeat",
+                "again",
+                "cycle"
+              ],
+              "answer": 0,
+              "explain": "loop."
+            },
+            {
+              "type": "fill",
+              "prompt": "Audio preload full.",
+              "template": "preload=\"___\"",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "full",
+                "all"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "ms6",
+          "title": "iframe: credentialless aur csp",
+          "concept": "credentialless bina cookies ke load, csp iframe ka policy.",
+          "example": "<iframe src=\"x\" credentialless></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cookies ke bina load karne ka attribute?",
+              "options": [
+                "credentialless",
+                "nocookie",
+                "anon",
+                "private"
+              ],
+              "answer": 0,
+              "explain": "credentialless."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iframe ka csp attribute.",
+              "template": "<iframe ___=\"default-src 'self'\">",
+              "answers": [
+                "csp"
+              ],
+              "distractors": [
+                "policy",
+                "security"
+              ],
+              "explain": "csp."
+            }
+          ]
+        },
+        {
+          "id": "ms7",
+          "title": "embed: type aur src edge",
+          "concept": "embed external plugin aur type MIME.",
+          "example": "<embed src=\"f.pdf\" type=\"application/pdf\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Embed ka type MIME?",
+              "options": [
+                "type",
+                "mime",
+                "format",
+                "kind"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Embed src.",
+              "template": "<embed ___=\"f.pdf\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "data",
+                "url"
+              ],
+              "explain": "src."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

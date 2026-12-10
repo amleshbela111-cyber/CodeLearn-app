@@ -1,0 +1,278 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: display, position, float, visibility, overflow",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dv-1",
+          "title": "display: flow-root, contents, list-item, table values",
+          "concept": "block formatting context, children ko box na dena, list marker.",
+          "example": "div { display: flow-root; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Float ko contain karne wali value?",
+              "options": [
+                "flow-root",
+                "contain",
+                "clear",
+                "root"
+              ],
+              "answer": 0,
+              "explain": "flow-root."
+            },
+            {
+              "type": "fill",
+              "prompt": "Box na banane wali value.",
+              "template": "div { display: ___; }",
+              "answers": [
+                "contents"
+              ],
+              "distractors": [
+                "none",
+                "hidden"
+              ],
+              "explain": "contents."
+            }
+          ]
+        },
+        {
+          "id": "dv-2",
+          "title": "display: table, table-cell, table-row values",
+          "concept": "div ko table ki tarah dikhana.",
+          "example": "div { display: table-cell; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Div ko table cell banane wali value?",
+              "options": [
+                "table-cell",
+                "cell",
+                "td",
+                "grid-cell"
+              ],
+              "answer": 0,
+              "explain": "table-cell."
+            },
+            {
+              "type": "fill",
+              "prompt": "Table row value.",
+              "template": "div { display: table-___; }",
+              "answers": [
+                "row"
+              ],
+              "distractors": [
+                "tr",
+                "line"
+              ],
+              "explain": "table-row."
+            }
+          ]
+        },
+        {
+          "id": "dv-3",
+          "title": "display: inline-flex, inline-grid aur run-in",
+          "concept": "inline element jo flex/grid ho.",
+          "example": "span { display: inline-flex; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline lekin flex?",
+              "options": [
+                "inline-flex",
+                "flex-inline",
+                "iflex",
+                "flex"
+              ],
+              "answer": 0,
+              "explain": "inline-flex.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Inline grid value.",
+              "template": "span { display: inline-___; }",
+              "answers": [
+                "grid"
+              ],
+              "distractors": [
+                "table",
+                "block"
+              ],
+              "explain": "inline-grid.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "dv-4",
+          "title": "position: sticky values aur offsets",
+          "concept": "sticky ko kis jagah rukna.",
+          "example": "th { position: sticky; top: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sticky ke liye zaroori offset?",
+              "options": [
+                "top (ya bottom/left/right)",
+                "width",
+                "margin",
+                "z2"
+              ],
+              "answer": 0,
+              "explain": "top.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Header sticky top par.",
+              "template": "th { position: ___; top: 0; }",
+              "answers": [
+                "sticky"
+              ],
+              "distractors": [
+                "fixed",
+                "stuck"
+              ],
+              "explain": "sticky.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "dv-5",
+          "title": "float values aur inline-start/end",
+          "concept": "float left right, logical values.",
+          "example": "img { float: inline-start; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Language direction ke hisaab se left/right?",
+              "options": [
+                "inline-start",
+                "left",
+                "start",
+                "auto"
+              ],
+              "answer": 0,
+              "explain": "inline-start."
+            },
+            {
+              "type": "fill",
+              "prompt": "Float band karna.",
+              "template": "img { float: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off",
+                "clear"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "dv-6",
+          "title": "clear: left, right, both, inline-start",
+          "concept": "float ke neeche se hatna.",
+          "example": "footer { clear: both; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dono floats ke neeche?",
+              "options": [
+                "both",
+                "all",
+                "left",
+                "end"
+              ],
+              "answer": 0,
+              "explain": "both."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf left float ke neeche.",
+              "template": "p { clear: ___; }",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "start",
+                "top"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "dv-7",
+          "title": "visibility: visible, hidden, collapse",
+          "concept": "table row collapse aur hidden.",
+          "example": "tr { visibility: collapse; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table row ko chhupana with layout?",
+              "options": [
+                "collapse",
+                "hidden",
+                "none",
+                "remove"
+              ],
+              "answer": 0,
+              "explain": "collapse (table rows ke liye)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default visibility.",
+              "template": "div { visibility: ___; }",
+              "answers": [
+                "visible"
+              ],
+              "distractors": [
+                "show",
+                "on"
+              ],
+              "explain": "visible."
+            }
+          ]
+        },
+        {
+          "id": "dv-8",
+          "title": "overflow-x, overflow-y, overflow: clip aur scroll",
+          "concept": "horizontal/vertical alag control.",
+          "example": "div { overflow-y: scroll; overflow-x: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf vertical scroll?",
+              "options": [
+                "overflow-y: scroll",
+                "overflow-x: scroll2",
+                "scroll-y",
+                "overflow: y2"
+              ],
+              "answer": 0,
+              "explain": "overflow-y."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bahar cut bina scroll ke.",
+              "template": "div { overflow: ___; }",
+              "answers": [
+                "clip"
+              ],
+              "distractors": [
+                "cut",
+                "hide"
+              ],
+              "explain": "clip."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

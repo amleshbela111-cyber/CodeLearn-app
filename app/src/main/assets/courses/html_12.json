@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics 2: HTML Colors, Styles, Editors",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "html-h1-html_12",
+          "title": "HTML colors",
+          "concept": "Colors names, hex (#ff0000) aur rgb() HTML attributes mein bhi chalte hain.",
+          "example": "<p style=\"color:#ff0000\">Red</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hex color kis se shuru hota hai?",
+              "options": [
+                "#",
+                "$",
+                "@",
+                "&"
+              ],
+              "answer": 0,
+              "explain": "#."
+            },
+            {
+              "type": "fill",
+              "prompt": "RGB function.",
+              "template": "style=\"color: ___(0,0,255)\"",
+              "answers": [
+                "rgb"
+              ],
+              "distractors": [
+                "hsl",
+                "color"
+              ],
+              "explain": "rgb."
+            }
+          ]
+        },
+        {
+          "id": "html-h2-html_12",
+          "title": "HTML styles aur editors",
+          "concept": "style attribute element ko seedha style deta hai. Editor code likhne ka app hai (VS Code).",
+          "example": "<h1 style=\"color:blue\">Hi</h1>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline style kaunsa attribute?",
+              "options": [
+                "style",
+                "css",
+                "class",
+                "look"
+              ],
+              "answer": 0,
+              "explain": "style."
+            },
+            {
+              "type": "fill",
+              "prompt": "Editor ka example.",
+              "template": "___ Code",
+              "answers": [
+                "VS"
+              ],
+              "distractors": [
+                "Word",
+                "Paint"
+              ],
+              "explain": "VS Code editor."
+            }
+          ]
+        },
+        {
+          "id": "html-h3-html_12",
+          "title": "HTML Project aur Semantics ka mel",
+          "concept": "Project mein sab tags ek saath: header, nav, main, footer.",
+          "example": "<header>H</header>\n<main>M</main>\n<footer>F</footer>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ka bottom section kaunsa tag?",
+              "options": [
+                "footer",
+                "bottom",
+                "end",
+                "last"
+              ],
+              "answer": 0,
+              "explain": "footer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Main content tag.",
+              "template": "<___>...</main>",
+              "answers": [
+                "main"
+              ],
+              "distractors": [
+                "body",
+                "content"
+              ],
+              "explain": "main."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

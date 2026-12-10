@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Third-party Libraries: Intro",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-t1",
+          "title": "NumPy ka intro",
+          "concept": "NumPy array par fast math karta hai.",
+          "example": "import numpy as np\na = np.array([1,2,3])\nprint(a.sum())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "NumPy ka import alias?",
+              "options": [
+                "np",
+                "npy",
+                "num",
+                "py"
+              ],
+              "answer": 0,
+              "explain": "np."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array banane ka function.",
+              "template": "np.___([1,2])",
+              "answers": [
+                "array"
+              ],
+              "distractors": [
+                "list",
+                "make"
+              ],
+              "explain": "np.array."
+            }
+          ]
+        },
+        {
+          "id": "py-t2",
+          "title": "Pandas DataFrame ka intro",
+          "concept": "Pandas table jaisa data (DataFrame) sambhalta hai.",
+          "example": "import pandas as pd\ndf = pd.DataFrame({'a':[1,2]})\nprint(df.head())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table jaisa data kaunsa structure?",
+              "options": [
+                "DataFrame",
+                "Tuple",
+                "Set",
+                "Range"
+              ],
+              "answer": 0,
+              "explain": "DataFrame."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pandas ka alias.",
+              "template": "import pandas as ___",
+              "answers": [
+                "pd"
+              ],
+              "distractors": [
+                "p",
+                "pandas"
+              ],
+              "explain": "pd."
+            }
+          ]
+        },
+        {
+          "id": "py-t3",
+          "title": "Matplotlib se chart ka intro",
+          "concept": "Matplotlib se graph/chart banate hain.",
+          "example": "import matplotlib.pyplot as plt\nplt.plot([1,2,3])\nplt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Graph dikhane ka function?",
+              "options": [
+                "plt.show()",
+                "plt.print()",
+                "plt.open()",
+                "plt.view()"
+              ],
+              "answer": 0,
+              "explain": "plt.show()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Line chart ka function.",
+              "template": "plt.___([1,2])",
+              "answers": [
+                "plot"
+              ],
+              "distractors": [
+                "line",
+                "draw"
+              ],
+              "explain": "plt.plot."
+            }
+          ]
+        },
+        {
+          "id": "py-t4",
+          "title": "Django ka intro",
+          "concept": "Django web framework hai, models aur views se website banata hai.",
+          "example": "# django-admin startproject mysite",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Django kis cheez ka framework hai?",
+              "options": [
+                "Web apps",
+                "Games",
+                "Video",
+                "Sound"
+              ],
+              "answer": 0,
+              "explain": "Web apps."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya Django project banane ka command.",
+              "template": "django-admin ___ mysite",
+              "answers": [
+                "startproject"
+              ],
+              "distractors": [
+                "newproject",
+                "create"
+              ],
+              "explain": "startproject."
+            }
+          ]
+        },
+        {
+          "id": "py-t5",
+          "title": "SQLite aur MySQL/MongoDB ka intro",
+          "concept": "sqlite3 built-in database hai. MySQL aur MongoDB alag servers hain.",
+          "example": "import sqlite3\nconn = sqlite3.connect('a.db')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Built-in database module?",
+              "options": [
+                "sqlite3",
+                "mysql",
+                "mongo",
+                "pg"
+              ],
+              "answer": 0,
+              "explain": "sqlite3 Python ke saath aata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Database se connect karne ka function.",
+              "template": "sqlite3.___('a.db')",
+              "answers": [
+                "connect"
+              ],
+              "distractors": [
+                "open",
+                "link"
+              ],
+              "explain": "connect."
+            }
+          ]
+        },
+        {
+          "id": "py-t6",
+          "title": "Machine Learning ka intro: linear regression",
+          "concept": "Linear regression data par line fit karta hai. scikit-learn se ye aasan hai.",
+          "example": "from sklearn.linear_model import LinearRegression",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Linear regression kis type ka kaam?",
+              "options": [
+                "Prediction",
+                "Sorting",
+                "Printing",
+                "Drawing"
+              ],
+              "answer": 0,
+              "explain": "Prediction."
+            },
+            {
+              "type": "fill",
+              "prompt": "scikit-learn ka import module.",
+              "template": "from sklearn.___ import LinearRegression",
+              "answers": [
+                "linear_model"
+              ],
+              "distractors": [
+                "linear",
+                "model"
+              ],
+              "explain": "linear_model."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

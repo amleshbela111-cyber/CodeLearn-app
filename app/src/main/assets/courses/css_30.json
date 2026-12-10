@@ -1,0 +1,439 @@
+{
+  "units": [
+    {
+      "title": "CSS Missing Interactions, Layout aur Optimization",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cx-1",
+          "title": "Combinators: child (>), adjacent (+), general sibling (~), descendant",
+          "concept": "relationship ke hisaab se select.",
+          "example": "ul > li { } h2 + p { } h2 ~ p { }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf direct child?",
+              "options": [
+                "> (child)",
+                "space",
+                "~2",
+                "+2"
+              ],
+              "answer": 0,
+              "explain": "child >."
+            },
+            {
+              "type": "fill",
+              "prompt": "Next sibling ek hi.",
+              "template": "h2 ___ p { color: red; }",
+              "answers": [
+                "+"
+              ],
+              "distractors": [
+                "~2",
+                ">2"
+              ],
+              "explain": "adjacent sibling +."
+            }
+          ]
+        },
+        {
+          "id": "cx-2",
+          "title": "Structural pseudo-classes: first-child, last-child, only-child, empty",
+          "concept": "position ke hisaab se.",
+          "example": "li:first-child { font-weight: bold; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehla child?",
+              "options": [
+                ":first-child",
+                ":start2",
+                ":top2",
+                ":head2"
+              ],
+              "answer": 0,
+              "explain": ":first-child."
+            },
+            {
+              "type": "fill",
+              "prompt": "Khali element.",
+              "template": "p:___ { display: none; }",
+              "answers": [
+                "empty"
+              ],
+              "distractors": [
+                "blank",
+                "none"
+              ],
+              "explain": ":empty."
+            }
+          ]
+        },
+        {
+          "id": "cx-3",
+          "title": "Interactive pseudo-classes: hover, active, focus, focus-within, focus-visible",
+          "concept": "user action par style.",
+          "example": "input:focus-within { border-color: teal; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child par focus hone par parent style?",
+              "options": [
+                ":focus-within",
+                ":focus-all2",
+                ":child-focus2",
+                ":active2"
+              ],
+              "answer": 0,
+              "explain": ":focus-within."
+            },
+            {
+              "type": "fill",
+              "prompt": "Click ke waqt style.",
+              "template": "button:___ { transform: scale(0.98); }",
+              "answers": [
+                "active"
+              ],
+              "distractors": [
+                "click",
+                "press"
+              ],
+              "explain": ":active."
+            }
+          ]
+        },
+        {
+          "id": "cx-4",
+          "title": "Opacity aur rgba ka fark",
+          "concept": "element ka opacity child par bhi asar; rgba sirf background.",
+          "example": "div { opacity: 0.5; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child bhi transparent hota?",
+              "options": [
+                "opacity haan, rgba nahi",
+                "rgba haan, opacity nahi",
+                "dono nahi",
+                "dono haan"
+              ],
+              "answer": 0,
+              "explain": "opacity child par bhi asar karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Opacity property.",
+              "template": "div { ___: 0.7; }",
+              "answers": [
+                "opacity"
+              ],
+              "distractors": [
+                "alpha",
+                "transparency"
+              ],
+              "explain": "opacity."
+            }
+          ]
+        },
+        {
+          "id": "cx-5",
+          "title": "Inheritance: kaun si property inherit hoti hai",
+          "concept": "text properties inherit, box properties nahi.",
+          "example": "body { color: navy; } p { }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Color inherit hota hai?",
+              "options": [
+                "haan",
+                "nahi",
+                "sirf margin",
+                "sirf border"
+              ],
+              "answer": 0,
+              "explain": "color inherit hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent ki value force karna.",
+              "template": "div { border: ___; }",
+              "answers": [
+                "inherit"
+              ],
+              "distractors": [
+                "parent",
+                "copy"
+              ],
+              "explain": "inherit."
+            }
+          ]
+        },
+        {
+          "id": "cx-6",
+          "title": "Nested counters aur counter-reset",
+          "concept": "numbering ke counters.",
+          "example": "ol { counter-reset: item; } li::before { counter-increment: item; content: counter(item); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Counter banane ki property?",
+              "options": [
+                "counter-reset",
+                "counter-set",
+                "count",
+                "num"
+              ],
+              "answer": 0,
+              "explain": "counter-reset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Counter value dikhane ka function.",
+              "template": "content: ___(item);",
+              "answers": [
+                "counter"
+              ],
+              "distractors": [
+                "count",
+                "num"
+              ],
+              "explain": "counter()."
+            }
+          ]
+        },
+        {
+          "id": "cx-7",
+          "title": "Masking PNG aur SVG",
+          "concept": "image par mask; SVG file ka mask.",
+          "example": "div { mask-image: url(mask.svg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mask ke liye image property?",
+              "options": [
+                "mask-image",
+                "mask-src",
+                "clip",
+                "alpha-img"
+              ],
+              "answer": 0,
+              "explain": "mask-image."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mask ka size.",
+              "template": "div { mask-size: ___; }",
+              "answers": [
+                "cover"
+              ],
+              "distractors": [
+                "full",
+                "auto2x"
+              ],
+              "explain": "cover."
+            }
+          ]
+        },
+        {
+          "id": "cx-8",
+          "title": "3D carousel: rotateY aur translateZ",
+          "concept": "circular slides ko 3D mein rakhna.",
+          "example": "div { transform: rotateY(60deg) translateZ(200px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Slide ko center se aage/peeche?",
+              "options": [
+                "translateZ",
+                "translateX",
+                "moveZ",
+                "zoom"
+              ],
+              "answer": 0,
+              "explain": "translateZ."
+            },
+            {
+              "type": "fill",
+              "prompt": "Slide ko ghumane ka function.",
+              "template": "div { transform: ___(60deg); }",
+              "answers": [
+                "rotateY"
+              ],
+              "distractors": [
+                "spinY",
+                "turnY"
+              ],
+              "explain": "rotateY."
+            }
+          ]
+        },
+        {
+          "id": "cx-9",
+          "title": "Advanced dropdown aur navbar: hover menus",
+          "concept": "nested dropdown hover par.",
+          "example": "nav li:hover > ul { display: block; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child list dikhane ka trigger?",
+              "options": [
+                ":hover",
+                ":click2",
+                ":open2",
+                ":focus2"
+              ],
+              "answer": 0,
+              "explain": ":hover."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dropdown menu ko chhupane ki default.",
+              "template": "ul { ___: none; }",
+              "answers": [
+                "display"
+              ],
+              "distractors": [
+                "visible",
+                "hide"
+              ],
+              "explain": "display: none."
+            }
+          ]
+        },
+        {
+          "id": "cx-10",
+          "title": "Website layout: header, nav, main, footer aur sticky footer",
+          "concept": "page ka structure aur footer niche.",
+          "example": "body { min-height: 100vh; display: flex; flex-direction: column; } main { flex: 1; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Footer ko niche rakhne ka main trick?",
+              "options": [
+                "flex: 1 on main",
+                "footer fixed",
+                "body height",
+                "margin auto"
+              ],
+              "answer": 0,
+              "explain": "main par flex: 1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Body ko column banana.",
+              "template": "body { display: flex; flex-direction: ___; }",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "vertical",
+                "down"
+              ],
+              "explain": "column."
+            }
+          ]
+        },
+        {
+          "id": "cx-11",
+          "title": "CSS optimization: shorthand aur minify",
+          "concept": "chhoti CSS, kam repeat.",
+          "example": "margin: 0 auto;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota likhne ka tareeka?",
+              "options": [
+                "shorthand",
+                "har side alag",
+                "copy-paste",
+                "inline sab"
+              ],
+              "answer": 0,
+              "explain": "shorthand."
+            },
+            {
+              "type": "fill",
+              "prompt": "Padding shorthand 4 values mein.",
+              "template": "padding: 1px 2px 3px ___;",
+              "answers": [
+                "4px"
+              ],
+              "distractors": [
+                "5px2",
+                "0px2"
+              ],
+              "explain": "4px (top, right, bottom, left)."
+            }
+          ]
+        },
+        {
+          "id": "cx-12",
+          "title": "CSS user interface: cursor, resize, caret-color",
+          "concept": "user ke interactions.",
+          "example": "textarea { resize: vertical; } button { cursor: pointer; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hand cursor?",
+              "options": [
+                "pointer",
+                "hand",
+                "click",
+                "link"
+              ],
+              "answer": 0,
+              "explain": "pointer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Textarea sirf vertical resize.",
+              "template": "textarea { resize: ___; }",
+              "answers": [
+                "vertical"
+              ],
+              "distractors": [
+                "height",
+                "down"
+              ],
+              "explain": "vertical."
+            }
+          ]
+        },
+        {
+          "id": "cx-13",
+          "title": "Google Icons aur Font Awesome class use",
+          "concept": "icon font ke class.",
+          "example": "<span class=\"material-icons\">home</span>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Google icon class?",
+              "options": [
+                "material-icons",
+                "google-icon",
+                "gicon",
+                "icons"
+              ],
+              "answer": 0,
+              "explain": "material-icons."
+            },
+            {
+              "type": "fill",
+              "prompt": "Font Awesome icon prefix.",
+              "template": "<i class=\"___ fa-home\"></i>",
+              "answers": [
+                "fa-solid"
+              ],
+              "distractors": [
+                "fa",
+                "icon"
+              ],
+              "explain": "fa-solid."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

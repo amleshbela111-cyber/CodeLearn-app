@@ -11,6 +11,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -24,28 +27,28 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 // ---- Colorful light palette ----
-val BG_TOP = Color(0xFFFFF8F6)
-val BG_BOTTOM = Color(0xFFFFF0EE)
-val CARD = Color(0xFFFFFFFF)
-val CARD_EDGE = Color(0xFFDFC0B9)
-val INK = Color(0xFF241916)
-val MUTED = Color(0xFF58423D)
-val CYAN = Color(0xFF006A63)
-val VIOLET = Color(0xFF932C17)
-val PINK = Color(0xFFB4432C)
-val GOLD = Color(0xFFB45309)
-val GREEN = Color(0xFF16A34A)
-val RED = Color(0xFFBA1A1A)
-val ORANGE = Color(0xFFB45309)
-val BLUE = Color(0xFF005869)
-val LOCK = Color(0xFFDFC0B9)
-val CODE_BG = Color(0xFFFFF0EE)
-val GREEN_BG = Color(0xFFDCFCE7)
-val RED_BG = Color(0xFFFFDAD6)
-val ORANGE_BG = Color(0xFFFEF3C7)
+var BG_TOP by mutableStateOf(Color(0xFFFFF8F6))
+var BG_BOTTOM by mutableStateOf(Color(0xFFFFF0EE))
+var CARD by mutableStateOf(Color(0xFFFFFFFF))
+var CARD_EDGE by mutableStateOf(Color(0xFFDFC0B9))
+var INK by mutableStateOf(Color(0xFF241916))
+var MUTED by mutableStateOf(Color(0xFF58423D))
+var CYAN by mutableStateOf(Color(0xFF006A63))
+var VIOLET by mutableStateOf(Color(0xFF932C17))
+var PINK by mutableStateOf(Color(0xFFB4432C))
+var GOLD by mutableStateOf(Color(0xFFB45309))
+var GREEN by mutableStateOf(Color(0xFF16A34A))
+var RED by mutableStateOf(Color(0xFFBA1A1A))
+var ORANGE by mutableStateOf(Color(0xFFB45309))
+var BLUE by mutableStateOf(Color(0xFF005869))
+var LOCK by mutableStateOf(Color(0xFFDFC0B9))
+var CODE_BG by mutableStateOf(Color(0xFFFFF0EE))
+var GREEN_BG by mutableStateOf(Color(0xFFDCFCE7))
+var RED_BG by mutableStateOf(Color(0xFFFFDAD6))
+var ORANGE_BG by mutableStateOf(Color(0xFFFEF3C7))
 
-val BG_BRUSH = Brush.verticalGradient(listOf(BG_TOP, BG_BOTTOM))
-val ACCENT_BRUSH = Brush.horizontalGradient(listOf(CYAN, VIOLET))
+val BG_BRUSH: Brush get() = Brush.verticalGradient(listOf(BG_TOP, BG_BOTTOM))
+val ACCENT_BRUSH: Brush get() = Brush.horizontalGradient(listOf(CYAN, VIOLET))
 
 /** Level ka rang (Beginner / Intermediate / Advanced). */
 fun levelColor(level: String): Color = when (level) {
@@ -310,7 +313,20 @@ fun CodeBlock(code: String, modifier: Modifier = Modifier) {
     }
 }
 
-val P_SURFACE_HIGH = Color(0xFFFCE9E5)
-val P_GOLD_TEXT = Color(0xFF78350F)
-val P_TEAL_TEXT = Color(0xFF00504B)
-val P_ERROR_TEXT = Color(0xFFBA1A1A)
+var P_SURFACE_HIGH by mutableStateOf(Color(0xFFFCE9E5))
+var P_GOLD_TEXT by mutableStateOf(Color(0xFF78350F))
+var P_TEAL_TEXT by mutableStateOf(Color(0xFF00504B))
+var P_ERROR_TEXT by mutableStateOf(Color(0xFFBA1A1A))
+
+
+/** Theme presets: primary, secondary aur background rang badalte hain. */
+fun applyTheme(name: String) {
+    when (name) {
+        "ocean" -> { VIOLET = Color(0xFF0B5C8A); CYAN = Color(0xFF0E7C86); BG_TOP = Color(0xFFF2F9FC); BG_BOTTOM = Color(0xFFE4F1F8) }
+        "forest" -> { VIOLET = Color(0xFF2E6B3A); CYAN = Color(0xFF3A7D44); BG_TOP = Color(0xFFF6FBF5); BG_BOTTOM = Color(0xFFEAF5EC) }
+        "lavender" -> { VIOLET = Color(0xFF5B3FA0); CYAN = Color(0xFF7A4FC2); BG_TOP = Color(0xFFF9F7FD); BG_BOTTOM = Color(0xFFEFEAF8) }
+        else -> { VIOLET = Color(0xFF932C17); CYAN = Color(0xFF006A63); BG_TOP = Color(0xFFFFF8F6); BG_BOTTOM = Color(0xFFFFF0EE) }
+    }
+}
+
+val THEMES = listOf("warm" to "Warm", "ocean" to "Ocean", "forest" to "Forest", "lavender" to "Lavender")

@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Canvas Methods: Poore",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cv-1-javascript_32",
+          "title": "Canvas methods 1",
+          "concept": "beginPath — naya path shuru; moveTo — path ka start point; lineTo — path mein line; arc — circle ka arc; stroke — outline draw; fill — path bharna; closePath — path band karna; strokeRect — rectangle ka outline",
+          "example": "ctx.beginPath()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'naya path shuru' kaun sa canvas method hai?",
+              "options": [
+                "beginPath",
+                "moveTo",
+                "lineTo",
+                "arc"
+              ],
+              "answer": 0,
+              "explain": "beginPath: naya path shuru."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "ctx.___(10, 10)",
+              "answers": [
+                "moveTo"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "moveTo: path ka start point."
+            }
+          ]
+        },
+        {
+          "id": "cv-2-javascript_32",
+          "title": "Canvas methods 2",
+          "concept": "clearRect — area saaf karna; fillText — text bharna; strokeText — text ka outline; createLinearGradient — linear gradient banana; createRadialGradient — radial gradient banana; save — state save karna; restore — state wapas; translate — origin move",
+          "example": "ctx.clearRect(0, 0, 100, 100)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'area saaf karna' kaun sa canvas method hai?",
+              "options": [
+                "clearRect",
+                "beginPath",
+                "moveTo",
+                "lineTo"
+              ],
+              "answer": 0,
+              "explain": "clearRect: area saaf karna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "ctx.___(\"Hi\", 10, 20)",
+              "answers": [
+                "fillText"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "fillText: text bharna."
+            }
+          ]
+        },
+        {
+          "id": "cv-3-javascript_32",
+          "title": "Canvas methods 3",
+          "concept": "rotate — canvas ghumana; scale — canvas scale; drawImage — image draw karna; quadraticCurveTo — curve (1 control point)",
+          "example": "ctx.rotate(Math.PI / 4)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'canvas ghumana' kaun sa canvas method hai?",
+              "options": [
+                "rotate",
+                "beginPath",
+                "moveTo",
+                "lineTo"
+              ],
+              "answer": 0,
+              "explain": "rotate: canvas ghumana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "ctx.___(2, 2)",
+              "answers": [
+                "scale"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "scale: canvas scale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

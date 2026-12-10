@@ -10,10 +10,51 @@
           "concept": "console.log() output dikhata hai. let se variable banate hain. Har statement ke end mein ; lagana achha practice hai.",
           "example": "let name = \"Asha\";\nconsole.log(name);",
           "exercises": [
-            {"type": "choice", "prompt": "Browser console mein 'Hi' dikhane ka sahi code?", "options": ["print(\"Hi\")", "console.log(\"Hi\")", "echo(\"Hi\")", "write \"Hi\""], "answer": 1, "explain": "JavaScript mein output console.log() se hota hai."},
-            {"type": "fill", "prompt": "count naam ka variable 0 par banao.", "template": "___ count = 0;", "answers": ["let"], "distractors": ["print", "var2"], "explain": "let se naya variable banta hai."},
-            {"type": "order", "prompt": "Sahi order mein lagao: variable banao, phir log karo.", "lines": ["console.log(x);", "let x = 5;"], "explain": "Pehle declare, phir use."},
-            {"type": "type", "prompt": "Bina dekhe likho: \"Hello\" ko console.log karo.", "expected": "console.log(\"Hello\");", "accepted": ["console.log(\"Hello\");", "console.log(\"Hello\")", "console.log('Hello');"], "explain": "console.log ke andar text quotes mein."}
+            {
+              "type": "choice",
+              "prompt": "Browser console mein 'Hi' dikhane ka sahi code?",
+              "options": [
+                "print(\"Hi\")",
+                "console.log(\"Hi\")",
+                "echo(\"Hi\")",
+                "write \"Hi\""
+              ],
+              "answer": 1,
+              "explain": "JavaScript mein output console.log() se hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "count naam ka variable 0 par banao.",
+              "template": "___ count = 0;",
+              "answers": [
+                "let"
+              ],
+              "distractors": [
+                "print",
+                "var"
+              ],
+              "explain": "let se naya variable banta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order mein lagao: variable banao, phir log karo.",
+              "lines": [
+                "console.log(x);",
+                "let x = 5;"
+              ],
+              "explain": "Pehle declare, phir use."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: \"Hello\" ko console.log karo.",
+              "expected": "console.log(\"Hello\");",
+              "accepted": [
+                "console.log(\"Hello\");",
+                "console.log(\"Hello\")",
+                "console.log('Hello');"
+              ],
+              "explain": "console.log ke andar text quotes mein."
+            }
           ]
         },
         {
@@ -22,9 +63,42 @@
           "concept": "Function ek reusable block hai. function naam(input) { ... return output; } likhte hain. return value wapas deta hai.",
           "example": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(2, 3));",
           "exercises": [
-            {"type": "choice", "prompt": "Function kya wapas karta hai?", "options": ["return keyword se value", "sirf console", "kuch nahi kabhi", "variable ka naam"], "answer": 0, "explain": "return se value function ke bahar aati hai."},
-            {"type": "fill", "prompt": "square naam ka function banao jo n ka square de.", "template": "function square(n) {\n  ___ n * n;\n}", "answers": ["return"], "distractors": ["print", "console"], "explain": "Value dene ke liye return."},
-            {"type": "type", "prompt": "Bina dekhe likho: function double jo n ko 2 se multiply kare aur return kare.", "expected": "function double(n) {\n  return n * 2;\n}", "accepted": ["function double(n){return n*2;}", "function double(n) { return n * 2; }", "function double(n){return n*2}"], "explain": "function keyword, parameter, aur return."}
+            {
+              "type": "choice",
+              "prompt": "Function kya wapas karta hai?",
+              "options": [
+                "return keyword se value",
+                "sirf console",
+                "kuch nahi kabhi",
+                "variable ka naam"
+              ],
+              "answer": 0,
+              "explain": "return se value function ke bahar aati hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "square naam ka function banao jo n ka square de.",
+              "template": "function square(n) {\n  ___ n * n;\n}",
+              "answers": [
+                "return"
+              ],
+              "distractors": [
+                "print",
+                "console"
+              ],
+              "explain": "Value dene ke liye return."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: function double jo n ko 2 se multiply kare aur return kare.",
+              "expected": "function double(n) {\n  return n * 2;\n}",
+              "accepted": [
+                "function double(n){return n*2;}",
+                "function double(n) { return n * 2; }",
+                "function double(n){return n*2}"
+              ],
+              "explain": "function keyword, parameter, aur return."
+            }
           ]
         }
       ]
@@ -38,9 +112,42 @@
           "concept": "=== check karta hai value aur type dono barabar hain ya nahi. Condition ko () mein aur code ko {} mein likhte hain.",
           "example": "let n = 0;\nif (n === 0) {\n  console.log(\"Zero\");\n}",
           "exercises": [
-            {"type": "choice", "prompt": "'Barabar hai' check karne ka sahi operator?", "options": ["=", "==", "===", "=>"], "answer": 2, "explain": "=== strict comparison karta hai (value + type)."},
-            {"type": "fill", "prompt": "Agar age 18 ya usse bada ho to print.", "template": "if (age ___ 18) {\n  console.log(\"Adult\");\n}", "answers": [">="], "distractors": ["=>", "<"], "explain": "18 ya usse zyada ke liye >= use hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: agar x 5 ke barabar ho to \"Yes\" log karo.", "expected": "if (x === 5) {\n  console.log(\"Yes\");\n}", "accepted": ["if(x===5){console.log(\"Yes\");}", "if (x === 5) { console.log(\"Yes\"); }", "if(x===5){console.log('Yes');}"], "explain": "=== aur () {} zaroori hain."}
+            {
+              "type": "choice",
+              "prompt": "'Barabar hai' check karne ka sahi operator?",
+              "options": [
+                "=",
+                "==",
+                "===",
+                "=>"
+              ],
+              "answer": 2,
+              "explain": "=== strict comparison karta hai (value + type)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Agar age 18 ya usse bada ho to print.",
+              "template": "if (age ___ 18) {\n  console.log(\"Adult\");\n}",
+              "answers": [
+                ">="
+              ],
+              "distractors": [
+                "=>",
+                "<"
+              ],
+              "explain": "18 ya usse zyada ke liye >= use hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: agar x 5 ke barabar ho to \"Yes\" log karo.",
+              "expected": "if (x === 5) {\n  console.log(\"Yes\");\n}",
+              "accepted": [
+                "if(x===5){console.log(\"Yes\");}",
+                "if (x === 5) { console.log(\"Yes\"); }",
+                "if(x===5){console.log('Yes');}"
+              ],
+              "explain": "=== aur () {} zaroori hain."
+            }
           ]
         },
         {
@@ -49,9 +156,41 @@
           "concept": "for (let i = 0; i < 3; i++) mein teen parts hain: shuru, condition, aur har round ke baad badhna.",
           "example": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "i++ ka matlab?", "options": ["i ko 2 karo", "i ko 1 se badhao", "i ko delete karo", "i ko string banao"], "answer": 1, "explain": "++ value ko 1 se badhata hai."},
-            {"type": "fill", "prompt": "1 se 5 tak print karne ka loop.", "template": "for (let i = 1; i ___ 5; i++) {\n  console.log(i);\n}", "answers": ["<="], "distractors": ["=>", "++"], "explain": "5 bhi shamil karne ke liye <= chahiye."},
-            {"type": "type", "prompt": "Bina dekhe likho: 0 se 2 tak i ko console.log karo.", "expected": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}", "accepted": ["for(let i=0;i<3;i++){console.log(i);}", "for (let i = 0; i < 3; i++) { console.log(i); }"], "explain": "Shuru 0, condition i < 3, i++."}
+            {
+              "type": "choice",
+              "prompt": "i++ ka matlab?",
+              "options": [
+                "i ko 2 karo",
+                "i ko 1 se badhao",
+                "i ko delete karo",
+                "i ko string banao"
+              ],
+              "answer": 1,
+              "explain": "++ value ko 1 se badhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "1 se 5 tak print karne ka loop.",
+              "template": "for (let i = 1; i ___ 5; i++) {\n  console.log(i);\n}",
+              "answers": [
+                "<="
+              ],
+              "distractors": [
+                "=>",
+                "++"
+              ],
+              "explain": "5 bhi shamil karne ke liye <= chahiye."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: 0 se 2 tak i ko console.log karo.",
+              "expected": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
+              "accepted": [
+                "for(let i=0;i<3;i++){console.log(i);}",
+                "for (let i = 0; i < 3; i++) { console.log(i); }"
+              ],
+              "explain": "Shuru 0, condition i < 3, i++."
+            }
           ]
         }
       ]
@@ -66,9 +205,41 @@
           "concept": "Array mein kai values hoti hain. map() har item ko badalta hai aur nayi array deta hai. filter() sirf sahi items rakhta hai.",
           "example": "const nums = [1, 2, 3, 4];\nconst doubled = nums.map(n => n * 2);\nconst evens = nums.filter(n => n % 2 === 0);\nconsole.log(doubled, evens);",
           "exercises": [
-            {"type": "choice", "prompt": "Array ka pehla item kis index par hota hai?", "options": ["1", "0", "-1", "first"], "answer": 1, "explain": "JavaScript arrays index 0 se shuru hote hain."},
-            {"type": "fill", "prompt": "Har number ka square banane ke liye method.", "template": "const sq = nums.___(n => n * n);", "answers": ["map"], "distractors": ["filter", "push"], "explain": "map() har item ko transform karke nayi array deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: nums se sirf 5 se bade numbers nikaalo (big naam ki array).", "expected": "const big = nums.filter(n => n > 5);", "accepted": ["const big = nums.filter(n => n > 5);", "const big = nums.filter((n) => n > 5);"], "explain": "filter() condition true wale items rakhta hai."}
+            {
+              "type": "choice",
+              "prompt": "Array ka pehla item kis index par hota hai?",
+              "options": [
+                "1",
+                "0",
+                "-1",
+                "first"
+              ],
+              "answer": 1,
+              "explain": "JavaScript arrays index 0 se shuru hote hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har number ka square banane ke liye method.",
+              "template": "const sq = nums.___(n => n * n);",
+              "answers": [
+                "map"
+              ],
+              "distractors": [
+                "filter",
+                "push"
+              ],
+              "explain": "map() har item ko transform karke nayi array deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: nums se sirf 5 se bade numbers nikaalo (big naam ki array).",
+              "expected": "const big = nums.filter(n => n > 5);",
+              "accepted": [
+                "const big = nums.filter(n => n > 5);",
+                "const big = nums.filter((n) => n > 5);"
+              ],
+              "explain": "filter() condition true wale items rakhta hai."
+            }
           ]
         },
         {
@@ -77,9 +248,41 @@
           "concept": "Object key-value pairs ka group hai. Value ko dot (user.name) ya bracket (user['name']) se nikalte hain.",
           "example": "const user = { name: \"Ravi\", age: 20 };\nconsole.log(user.name);\nuser.age = 21;",
           "exercises": [
-            {"type": "choice", "prompt": "Object mein key ki value kaise padhte hain?", "options": ["user->name", "user.name", "user::name", "user name"], "answer": 1, "explain": "Dot notation se key ki value milti hai."},
-            {"type": "fill", "prompt": "Object ka 'city' property 'Delhi' set karo.", "template": "user.___ = \"Delhi\";", "answers": ["city"], "distractors": ["Delhi", "set"], "explain": "Nayi key bhi dot se set ho jaati hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: object car jisme brand \"Tata\" ho.", "expected": "const car = { brand: \"Tata\" };", "accepted": ["const car = { brand: \"Tata\" };", "const car = {brand: 'Tata'};"], "explain": "const naam = { key: value };"}
+            {
+              "type": "choice",
+              "prompt": "Object mein key ki value kaise padhte hain?",
+              "options": [
+                "user->name",
+                "user.name",
+                "user::name",
+                "user name"
+              ],
+              "answer": 1,
+              "explain": "Dot notation se key ki value milti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Object ka 'city' property 'Delhi' set karo.",
+              "template": "user.___ = \"Delhi\";",
+              "answers": [
+                "city"
+              ],
+              "distractors": [
+                "Delhi",
+                "set"
+              ],
+              "explain": "Nayi key bhi dot se set ho jaati hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: object car jisme brand \"Tata\" ho.",
+              "expected": "const car = { brand: \"Tata\" };",
+              "accepted": [
+                "const car = { brand: \"Tata\" };",
+                "const car = {brand: 'Tata'};"
+              ],
+              "explain": "const naam = { key: value };"
+            }
           ]
         }
       ]
@@ -94,20 +297,89 @@
           "concept": "Arrow function chhota likhne ka tarika hai: (a, b) => a + b. Closure mein function bahar ke variable ko yaad rakhta hai.",
           "example": "const makeCounter = () => {\n  let count = 0;\n  return () => ++count;\n};\nconst c = makeCounter();\nconsole.log(c(), c());",
           "exercises": [
-            {"type": "choice", "prompt": "(a, b) => a + b kya karta hai?", "options": ["a aur b ko print karta hai", "a + b return karta hai", "error deta hai", "object banata hai"], "answer": 1, "explain": "Arrow function ka body wali value return hoti hai."},
-            {"type": "fill", "prompt": "Arrow function ka sahi symbol.", "template": "const add = (a, b) ___ a + b;", "answers": ["=>"], "distractors": ["->", "=="], "explain": "Arrow function mein => use hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: double naam ka arrow function jo n*2 return kare.", "expected": "const double = n => n * 2;", "accepted": ["const double = n => n * 2;", "const double = (n) => n * 2;"], "explain": "const naam = parameter => expression;"}
+            {
+              "type": "choice",
+              "prompt": "(a, b) => a + b kya karta hai?",
+              "options": [
+                "a aur b ko print karta hai",
+                "a + b return karta hai",
+                "error deta hai",
+                "object banata hai"
+              ],
+              "answer": 1,
+              "explain": "Arrow function ka body wali value return hoti hai.",
+              "hint": "Andar wala function bahar ke variable ko yaad rakhta hai, bhale bahar ka function khatam ho gaya ho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Arrow function ka sahi symbol.",
+              "template": "const add = (a, b) ___ a + b;",
+              "answers": [
+                "=>"
+              ],
+              "distractors": [
+                "->",
+                "=="
+              ],
+              "explain": "Arrow function mein => use hota hai.",
+              "hint": "Andar wala function bahar ke variable ko yaad rakhta hai, bhale bahar ka function khatam ho gaya ho."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: double naam ka arrow function jo n*2 return kare.",
+              "expected": "const double = n => n * 2;",
+              "accepted": [
+                "const double = n => n * 2;",
+                "const double = (n) => n * 2;"
+              ],
+              "explain": "const naam = parameter => expression;",
+              "hint": "Andar wala function bahar ke variable ko yaad rakhta hai, bhale bahar ka function khatam ho gaya ho."
+            }
           ]
         },
         {
           "id": "js-8",
           "title": "Async aur await",
-  "concept": "Kuch kaam time lete hain (network). async function mein await se hum result ka wait karte hain, bina program ko rokne ke.",
+          "concept": "Kuch kaam time lete hain (network). async function mein await se hum result ka wait karte hain, bina program ko rokne ke.",
           "example": "async function getData() {\n  const res = await fetch(\"/api\");\n  return res.json();\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Promise ka result wait karne ke liye keyword?", "options": ["wait", "await", "pause", "hold"], "answer": 1, "explain": "await promise ke poora hone ka intezaar karta hai."},
-            {"type": "fill", "prompt": "Async function banane ka keyword.", "template": "___ function load() {}", "answers": ["async"], "distractors": ["sync", "defer"], "explain": "await sirf async function ke andar chalta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: async function run jo await se wait(1000) call kare.", "expected": "async function run() {\n  await wait(1000);\n}", "accepted": ["async function run() { await wait(1000); }"], "explain": "async function naam() { await ... }"}
+            {
+              "type": "choice",
+              "prompt": "Promise ka result wait karne ke liye keyword?",
+              "options": [
+                "wait",
+                "await",
+                "pause",
+                "hold"
+              ],
+              "answer": 1,
+              "explain": "await promise ke poora hone ka intezaar karta hai.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Async function banane ka keyword.",
+              "template": "___ function load() {}",
+              "answers": [
+                "async"
+              ],
+              "distractors": [
+                "sync",
+                "defer"
+              ],
+              "explain": "await sirf async function ke andar chalta hai.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: async function run jo await se wait(1000) call kare.",
+              "expected": "async function run() {\n  await wait(1000);\n}",
+              "accepted": [
+                "async function run() { await wait(1000); }"
+              ],
+              "explain": "async function naam() { await ... }",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
           ]
         },
         {
@@ -116,9 +388,40 @@
           "concept": "class object ka blueprint hai. constructor object banate waqt chalta hai, aur this se object ki values refer karte hain.",
           "example": "class Dog {\n  constructor(name) {\n    this.name = name;\n  }\n  bark() {\n    return this.name + \" bhaunka\";\n  }\n}\nconst d = new Dog(\"Tommy\");",
           "exercises": [
-            {"type": "choice", "prompt": "Object banane ka keyword?", "options": ["make", "new", "create", "object"], "answer": 1, "explain": "new class se object banata hai."},
-            {"type": "fill", "prompt": "Constructor ka naam.", "template": "class Cat {\n  ___(name) {\n    this.name = name;\n  }\n}", "answers": ["constructor"], "distractors": ["init", "start"], "explain": "constructor object banate waqt chalta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: class Box jiska constructor value le aur this.value mein rakhe.", "expected": "class Box {\n  constructor(value) {\n    this.value = value;\n  }\n}", "accepted": ["class Box { constructor(value) { this.value = value; } }"], "explain": "class naam { constructor(x) { this.x = x; } }"}
+            {
+              "type": "choice",
+              "prompt": "Object banane ka keyword?",
+              "options": [
+                "make",
+                "new",
+                "create",
+                "object"
+              ],
+              "answer": 1,
+              "explain": "new class se object banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Constructor ka naam.",
+              "template": "class Cat {\n  ___(name) {\n    this.name = name;\n  }\n}",
+              "answers": [
+                "constructor"
+              ],
+              "distractors": [
+                "init",
+                "start"
+              ],
+              "explain": "constructor object banate waqt chalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: class Box jiska constructor value le aur this.value mein rakhe.",
+              "expected": "class Box {\n  constructor(value) {\n    this.value = value;\n  }\n}",
+              "accepted": [
+                "class Box { constructor(value) { this.value = value; } }"
+              ],
+              "explain": "class naam { constructor(x) { this.x = x; } }"
+            }
           ]
         }
       ]

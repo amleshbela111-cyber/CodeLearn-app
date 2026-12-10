@@ -1,0 +1,344 @@
+{
+  "units": [
+    {
+      "title": "CSS Grid Areas, 3D Transform aur Math Reference",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "rv-1",
+          "title": "grid-template-areas: named areas",
+          "concept": "layout ko naam dekar banana.",
+          "example": ".wrap { display: grid; grid-template-areas: \"head head\" \"nav main\"; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do columns mein header span?",
+              "options": [
+                "\"head head\"",
+                "\"head\"2",
+                "\"h h\"2",
+                "span"
+              ],
+              "answer": 0,
+              "explain": "\"head head\" dono column.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Area ko item par naam dena.",
+              "template": "header { grid-area: ___; }",
+              "answers": [
+                "head"
+              ],
+              "distractors": [
+                "top",
+                "hd"
+              ],
+              "explain": "grid-area ka naam.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "rv-2",
+          "title": "grid-template-areas: dot aur gaps",
+          "concept": "khali cell ke liye dot.",
+          "example": "grid-template-areas: \"a . b\";",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khali cell ka symbol?",
+              "options": [
+                ".",
+                "-2",
+                "_2",
+                "x2"
+              ],
+              "answer": 0,
+              "explain": ".",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Areas ka property.",
+              "template": "div { ___: \"a b\"; }",
+              "answers": [
+                "grid-template-areas"
+              ],
+              "distractors": [
+                "grid-areas",
+                "areas"
+              ],
+              "explain": "grid-template-areas.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "rv-3",
+          "title": "transform 3D: translate3d, rotate3d, scale3d",
+          "concept": "3 axis par move/rotate/scale.",
+          "example": "div { transform: translate3d(10px, 0, 20px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Z axis par move?",
+              "options": [
+                "translate3d",
+                "translateZ",
+                "move3d2",
+                "shift"
+              ],
+              "answer": 0,
+              "explain": "translate3d (ya translateZ)."
+            },
+            {
+              "type": "fill",
+              "prompt": "3D scale.",
+              "template": "div { transform: ___(1, 1, 2); }",
+              "answers": [
+                "scale3d"
+              ],
+              "distractors": [
+                "scale2d2",
+                "zoom3d2"
+              ],
+              "explain": "scale3d."
+            }
+          ]
+        },
+        {
+          "id": "rv-4",
+          "title": "transform: perspective aur matrix",
+          "concept": "3D depth aur raw matrix.",
+          "example": "div { transform: perspective(500px) rotateX(20deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Depth banane wala function?",
+              "options": [
+                "perspective()",
+                "depth()2",
+                "view()2",
+                "camera()2"
+              ],
+              "answer": 0,
+              "explain": "perspective()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Matrix function 2D.",
+              "template": "div { transform: ___(1, 0, 0, 1, 0, 0); }",
+              "answers": [
+                "matrix"
+              ],
+              "distractors": [
+                "mat",
+                "matrix2d2"
+              ],
+              "explain": "matrix()."
+            }
+          ]
+        },
+        {
+          "id": "rv-5",
+          "title": "backface-visibility aur transform-style",
+          "concept": "flip ke peeche ka side.",
+          "example": "div { backface-visibility: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Peeche ka side chhupane?",
+              "options": [
+                "backface-visibility: hidden",
+                "back: none2",
+                "hide-back",
+                "face"
+              ],
+              "answer": 0,
+              "explain": "backface-visibility: hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "3D children ke liye.",
+              "template": "div { transform-style: ___; }",
+              "answers": [
+                "preserve-3d"
+              ],
+              "distractors": [
+                "3d2",
+                "flat"
+              ],
+              "explain": "preserve-3d."
+            }
+          ]
+        },
+        {
+          "id": "rv-6",
+          "title": "filter: contrast, invert, sepia, saturate, hue-rotate",
+          "concept": "color effects ke functions.",
+          "example": "img { filter: sepia(50%) saturate(150%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Colors ulte karne wala?",
+              "options": [
+                "invert",
+                "reverse",
+                "negative",
+                "flip"
+              ],
+              "answer": 0,
+              "explain": "invert."
+            },
+            {
+              "type": "fill",
+              "prompt": "Color ka rang ghumana.",
+              "template": "img { filter: ___(90deg); }",
+              "answers": [
+                "hue-rotate"
+              ],
+              "distractors": [
+                "rotate",
+                "color-turn"
+              ],
+              "explain": "hue-rotate."
+            }
+          ]
+        },
+        {
+          "id": "rv-7",
+          "title": "filter: drop-shadow aur brightness",
+          "concept": "shape follow karne wala shadow.",
+          "example": "img { filter: drop-shadow(2px 4px 6px black); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Shape ke hisaab se shadow?",
+              "options": [
+                "drop-shadow",
+                "box-shadow",
+                "shadow",
+                "glow"
+              ],
+              "answer": 0,
+              "explain": "drop-shadow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Roshni badhane ka filter.",
+              "template": "img { filter: ___(1.2); }",
+              "answers": [
+                "brightness"
+              ],
+              "distractors": [
+                "light",
+                "bright"
+              ],
+              "explain": "brightness."
+            }
+          ]
+        },
+        {
+          "id": "rv-8",
+          "title": "clip-path shapes: polygon, circle, ellipse, inset",
+          "concept": "shape cut karna.",
+          "example": "div { clip-path: polygon(0 0, 100% 0, 50% 100%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Triangle banane wala?",
+              "options": [
+                "polygon",
+                "triangle",
+                "shape",
+                "path"
+              ],
+              "answer": 0,
+              "explain": "polygon."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rounded rectangle cut.",
+              "template": "div { clip-path: ___(10px round 20px); }",
+              "answers": [
+                "inset"
+              ],
+              "distractors": [
+                "rect",
+                "box"
+              ],
+              "explain": "inset."
+            }
+          ]
+        },
+        {
+          "id": "rv-9",
+          "title": "Math: sign(), abs(), pow(), sqrt(), hypot()",
+          "concept": "calc ke andar math.",
+          "example": "div { width: abs(-20px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Negative ko positive karne wala?",
+              "options": [
+                "abs()",
+                "sign()2",
+                "neg()2",
+                "flip()2"
+              ],
+              "answer": 0,
+              "explain": "abs()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Square root.",
+              "template": "div { width: ___(16px * 16px); }",
+              "answers": [
+                "sqrt"
+              ],
+              "distractors": [
+                "root",
+                "square"
+              ],
+              "explain": "sqrt()."
+            }
+          ]
+        },
+        {
+          "id": "rv-10",
+          "title": "Math: exp(), log(), sin(), cos(), tan(), atan2()",
+          "concept": "trig aur logarithm functions.",
+          "example": "div { rotate: calc(atan2(1, 1) * 1rad); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Trigonometric sine?",
+              "options": [
+                "sin()",
+                "sine",
+                "trig",
+                "arc"
+              ],
+              "answer": 0,
+              "explain": "sin()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Natural log.",
+              "template": "div { ___(10); }",
+              "answers": [
+                "log"
+              ],
+              "distractors": [
+                "ln",
+                "nat"
+              ],
+              "explain": "log()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

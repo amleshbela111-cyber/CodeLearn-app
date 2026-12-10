@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Element Attributes: a, img, link, meta",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ea1",
+          "title": "a: href, target, rel",
+          "concept": "href link ka destination, target kahan khule, rel relation batata hai.",
+          "example": "<a href=\"x.html\" target=\"_blank\" rel=\"noopener noreferrer\">X</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Link ka destination?",
+              "options": [
+                "href",
+                "src",
+                "link",
+                "to"
+              ],
+              "answer": 0,
+              "explain": "href."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naye tab ka value.",
+              "template": "target=\"___\"",
+              "answers": [
+                "_blank"
+              ],
+              "distractors": [
+                "new",
+                "tab"
+              ],
+              "explain": "_blank."
+            }
+          ]
+        },
+        {
+          "id": "ea2",
+          "title": "a: download, hreflang, type aur ping",
+          "concept": "download file save karta hai, hreflang language, type MIME, ping click par tracking URL bhejta hai.",
+          "example": "<a href=\"a.pdf\" download=\"doc.pdf\" type=\"application/pdf\">PDF</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Save filename dene wala attribute?",
+              "options": [
+                "download",
+                "save",
+                "name",
+                "file"
+              ],
+              "answer": 0,
+              "explain": "download."
+            },
+            {
+              "type": "fill",
+              "prompt": "Link ka MIME type attribute.",
+              "template": "<a ___=\"application/pdf\">",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "mime",
+                "format"
+              ],
+              "explain": "type."
+            }
+          ]
+        },
+        {
+          "id": "ea3",
+          "title": "a: referrerpolicy aur hreflang edge case",
+          "concept": "referrerpolicy referrer kitna bheje, ye control karta hai.",
+          "example": "<a href=\"x\" referrerpolicy=\"no-referrer\">X</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Referrer na bhejne ka value?",
+              "options": [
+                "no-referrer",
+                "none",
+                "off",
+                "hide"
+              ],
+              "answer": 0,
+              "explain": "no-referrer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Referrer policy attribute.",
+              "template": "<a ___=\"strict-origin\">",
+              "answers": [
+                "referrerpolicy"
+              ],
+              "distractors": [
+                "policy",
+                "referrer"
+              ],
+              "explain": "referrerpolicy."
+            }
+          ]
+        },
+        {
+          "id": "im1-html_25",
+          "title": "img: alt edge cases",
+          "concept": "alt=\"\" decorative image ke liye, alt missing accessibility error hai.",
+          "example": "<img src=\"deco.png\" alt=\"\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decorative image ke liye alt?",
+              "options": [
+                "alt=\"\" (empty)",
+                "alt=\"image\"",
+                "no alt",
+                "alt=\" \""
+              ],
+              "answer": 0,
+              "explain": "Empty alt decorative batata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka source attribute.",
+              "template": "<img ___=\"a.jpg\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "link",
+                "path"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "im2-html_25",
+          "title": "img: loading, decoding aur fetchpriority",
+          "concept": "loading=\"lazy\" late load, fetchpriority importance batata hai.",
+          "example": "<img src=\"hero.jpg\" fetchpriority=\"high\" loading=\"eager\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Important image ke liye priority?",
+              "options": [
+                "high",
+                "top",
+                "urgent",
+                "max"
+              ],
+              "answer": 0,
+              "explain": "high."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lazy load value.",
+              "template": "loading=\"___\"",
+              "answers": [
+                "lazy"
+              ],
+              "distractors": [
+                "late",
+                "defer"
+              ],
+              "explain": "lazy."
+            }
+          ]
+        },
+        {
+          "id": "im3",
+          "title": "img: ismap aur usemap",
+          "concept": "ismap server-side image map, usemap client-side map.",
+          "example": "<img src=\"m.png\" usemap=\"#m\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Client-side map ka attribute?",
+              "options": [
+                "usemap",
+                "map",
+                "area",
+                "shape"
+              ],
+              "answer": 0,
+              "explain": "usemap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Usemap ka prefix.",
+              "template": "usemap=\"___m\"",
+              "answers": [
+                "#"
+              ],
+              "distractors": [
+                "@",
+                "$"
+              ],
+              "explain": "# ID ke liye."
+            }
+          ]
+        },
+        {
+          "id": "ln1-html_25",
+          "title": "link: rel, media aur sizes",
+          "concept": "rel relation batata hai, media kis screen par, sizes icon size.",
+          "example": "<link rel=\"icon\" sizes=\"32x32\" href=\"i.png\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Icon ka size attribute?",
+              "options": [
+                "sizes",
+                "size",
+                "dim",
+                "px"
+              ],
+              "answer": 0,
+              "explain": "sizes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Stylesheet ka media attribute.",
+              "template": "<link rel=\"stylesheet\" ___=\"print\">",
+              "answers": [
+                "media"
+              ],
+              "distractors": [
+                "screen",
+                "view"
+              ],
+              "explain": "media."
+            }
+          ]
+        },
+        {
+          "id": "ln2-html_25",
+          "title": "link: as, crossorigin aur integrity (preload)",
+          "concept": "preload mein as resource type, integrity hash check.",
+          "example": "<link rel=\"preload\" as=\"font\" crossorigin href=\"f.woff2\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Preload ka type batane wala attribute?",
+              "options": [
+                "as",
+                "type",
+                "kind",
+                "load"
+              ],
+              "answer": 0,
+              "explain": "as."
+            },
+            {
+              "type": "fill",
+              "prompt": "Subresource integrity attribute.",
+              "template": "<script ___=\"sha384-x\">",
+              "answers": [
+                "integrity"
+              ],
+              "distractors": [
+                "hash",
+                "check"
+              ],
+              "explain": "integrity."
+            }
+          ]
+        },
+        {
+          "id": "mt1",
+          "title": "meta: name, content, charset aur http-equiv",
+          "concept": "meta name=description, charset encoding, http-equiv HTTP header ka copy.",
+          "example": "<meta charset=\"UTF-8\">\n<meta name=\"description\" content=\"CodeLearn\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Character encoding ka meta?",
+              "options": [
+                "charset",
+                "encoding",
+                "utf",
+                "lang"
+              ],
+              "answer": 0,
+              "explain": "charset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Description ka meta name.",
+              "template": "<meta name=\"___\">",
+              "answers": [
+                "description"
+              ],
+              "distractors": [
+                "desc",
+                "about"
+              ],
+              "explain": "description."
+            }
+          ]
+        },
+        {
+          "id": "mt2",
+          "title": "meta: viewport aur refresh",
+          "concept": "viewport mobile scale, refresh page reload karta hai.",
+          "example": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mobile width set karne ka value?",
+              "options": [
+                "width=device-width",
+                "width=100",
+                "screen",
+                "fit"
+              ],
+              "answer": 0,
+              "explain": "device-width."
+            },
+            {
+              "type": "fill",
+              "prompt": "Auto refresh ka http-equiv.",
+              "template": "<meta http-equiv=\"___\">",
+              "answers": [
+                "refresh"
+              ],
+              "distractors": [
+                "reload",
+                "auto"
+              ],
+              "explain": "refresh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

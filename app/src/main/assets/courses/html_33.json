@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Global, Link aur Meta Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "gl1",
+          "title": "Global: is aur itemid",
+          "concept": "is custom element ka naam, itemid microdata ka unique id.",
+          "example": "<button is=\"fancy-btn\">Go</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Built-in element ko custom banane ka attribute?",
+              "options": [
+                "is",
+                "extends",
+                "custom",
+                "type"
+              ],
+              "answer": 0,
+              "explain": "is."
+            },
+            {
+              "type": "fill",
+              "prompt": "Microdata ka unique id.",
+              "template": "<div ___=\"urn:x\">",
+              "answers": [
+                "itemid"
+              ],
+              "distractors": [
+                "id",
+                "key"
+              ],
+              "explain": "itemid."
+            }
+          ]
+        },
+        {
+          "id": "gl2",
+          "title": "Global: itemref aur itemprop edge",
+          "concept": "itemref microdata property ko doosre element se jodta hai.",
+          "example": "<div itemscope itemref=\"extra\"></div>\n<p id=\"extra\" itemprop=\"age\">20</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Doosre element se property jodne ke liye?",
+              "options": [
+                "itemref",
+                "ref",
+                "link",
+                "join"
+              ],
+              "answer": 0,
+              "explain": "itemref."
+            },
+            {
+              "type": "fill",
+              "prompt": "Microdata scope banane wala attribute.",
+              "template": "<div ___>",
+              "answers": [
+                "itemscope"
+              ],
+              "distractors": [
+                "scope",
+                "micro"
+              ],
+              "explain": "itemscope."
+            }
+          ]
+        },
+        {
+          "id": "gl3",
+          "title": "Global: autocorrect aur writingsuggestions edge",
+          "concept": "autocorrect spelling fix, writingsuggestions suggestions band.",
+          "example": "<textarea autocorrect=\"off\"></textarea>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Spelling auto-fix band karne ka value?",
+              "options": [
+                "off",
+                "no",
+                "false",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "off."
+            },
+            {
+              "type": "fill",
+              "prompt": "Writing suggestions band.",
+              "template": "writingsuggestions=\"___\"",
+              "answers": [
+                "false"
+              ],
+              "distractors": [
+                "off",
+                "no"
+              ],
+              "explain": "false."
+            }
+          ]
+        },
+        {
+          "id": "ll1",
+          "title": "link: sizes, imagesrcset aur fetchpriority",
+          "concept": "preload link ke saath imagesrcset, fetchpriority importance.",
+          "example": "<link rel=\"preload\" as=\"image\" imagesrcset=\"a.jpg 1x\" fetchpriority=\"high\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Preload ke saath image srcset?",
+              "options": [
+                "imagesrcset",
+                "srcset",
+                "images",
+                "sources"
+              ],
+              "answer": 0,
+              "explain": "imagesrcset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Priority ka attribute.",
+              "template": "<link ___=\"high\">",
+              "answers": [
+                "fetchpriority"
+              ],
+              "distractors": [
+                "priority",
+                "urgent"
+              ],
+              "explain": "fetchpriority."
+            }
+          ]
+        },
+        {
+          "id": "ll2",
+          "title": "link: rel values: alternate, canonical, prev/next",
+          "concept": "alternate alternate version, canonical main URL, prev/next pagination.",
+          "example": "<link rel=\"canonical\" href=\"https://x/page\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Main URL batane wala rel?",
+              "options": [
+                "canonical",
+                "main",
+                "primary",
+                "origin"
+              ],
+              "answer": 0,
+              "explain": "canonical."
+            },
+            {
+              "type": "fill",
+              "prompt": "Alternate version rel.",
+              "template": "<link rel=\"___\">",
+              "answers": [
+                "alternate"
+              ],
+              "distractors": [
+                "version",
+                "other"
+              ],
+              "explain": "alternate."
+            }
+          ]
+        },
+        {
+          "id": "ll3",
+          "title": "link: manifest, prefetch aur dns-prefetch",
+          "concept": "manifest PWA, prefetch next page, dns-prefetch DNS pehle resolve.",
+          "example": "<link rel=\"manifest\" href=\"m.json\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "PWA manifest ka rel?",
+              "options": [
+                "manifest",
+                "app",
+                "pwa",
+                "web"
+              ],
+              "answer": 0,
+              "explain": "manifest."
+            },
+            {
+              "type": "fill",
+              "prompt": "Agle page ka pehle se load.",
+              "template": "<link rel=\"___\">",
+              "answers": [
+                "prefetch"
+              ],
+              "distractors": [
+                "next",
+                "fetch"
+              ],
+              "explain": "prefetch."
+            }
+          ]
+        },
+        {
+          "id": "me1",
+          "title": "meta: theme-color aur color-scheme",
+          "concept": "theme-color browser UI ka rang, color-scheme light/dark.",
+          "example": "<meta name=\"theme-color\" content=\"#932C17\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser UI rang ka meta?",
+              "options": [
+                "theme-color",
+                "color",
+                "ui-color",
+                "brand"
+              ],
+              "answer": 0,
+              "explain": "theme-color."
+            },
+            {
+              "type": "fill",
+              "prompt": "Light dark dono ka meta.",
+              "template": "<meta name=\"color-scheme\" content=\"light ___\">",
+              "answers": [
+                "dark"
+              ],
+              "distractors": [
+                "both",
+                "auto"
+              ],
+              "explain": "light dark."
+            }
+          ]
+        },
+        {
+          "id": "me2",
+          "title": "meta: robots, keywords aur author",
+          "concept": "robots search engine indexing, keywords aur author legacy/extra info.",
+          "example": "<meta name=\"robots\" content=\"noindex\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Search se hide karne ka robots value?",
+              "options": [
+                "noindex",
+                "hide",
+                "block",
+                "no-index"
+              ],
+              "answer": 0,
+              "explain": "noindex."
+            },
+            {
+              "type": "fill",
+              "prompt": "Author ka meta name.",
+              "template": "<meta name=\"___\">",
+              "answers": [
+                "author"
+              ],
+              "distractors": [
+                "by",
+                "creator"
+              ],
+              "explain": "author."
+            }
+          ]
+        },
+        {
+          "id": "me3",
+          "title": "meta: http-equiv content-security-policy, x-ua-compatible",
+          "concept": "CSP header meta mein, x-ua-compatible old IE mode.",
+          "example": "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSP ka http-equiv value?",
+              "options": [
+                "Content-Security-Policy",
+                "csp",
+                "security",
+                "policy"
+              ],
+              "answer": 0,
+              "explain": "Content-Security-Policy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Old IE compatibility.",
+              "template": "<meta http-equiv=\"___\" content=\"IE=edge\">",
+              "answers": [
+                "X-UA-Compatible"
+              ],
+              "distractors": [
+                "UA",
+                "compat"
+              ],
+              "explain": "X-UA-Compatible."
+            }
+          ]
+        },
+        {
+          "id": "me4",
+          "title": "meta: og:image, og:url, twitter:card",
+          "concept": "social share preview ke meta.",
+          "example": "<meta property=\"og:image\" content=\"img.jpg\">\n<meta name=\"twitter:card\" content=\"summary\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Share image ka og property?",
+              "options": [
+                "og:image",
+                "og-img",
+                "share",
+                "thumb"
+              ],
+              "answer": 0,
+              "explain": "og:image."
+            },
+            {
+              "type": "fill",
+              "prompt": "Twitter card attribute name.",
+              "template": "<meta name=\"___:card\">",
+              "answers": [
+                "twitter"
+              ],
+              "distractors": [
+                "x2",
+                "social"
+              ],
+              "explain": "twitter:card."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

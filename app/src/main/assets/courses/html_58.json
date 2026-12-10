@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Remaining Tags: Interactive aur Text",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "htag3-1",
+          "title": "tag: <iframe>",
+          "concept": "Dusri site embed.",
+          "example": "<iframe src=\"https://x.com\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Embed frame tag?",
+              "options": [
+                "iframe",
+                "frame2",
+                "embed2",
+                "inline2"
+              ],
+              "answer": 0,
+              "explain": "iframe."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ src=\"https://x.com\"></iframe>",
+              "answers": [
+                "iframe"
+              ],
+              "distractors": [
+                "frame2",
+                "embed2"
+              ],
+              "explain": "iframe."
+            }
+          ]
+        },
+        {
+          "id": "htag3-2",
+          "title": "tag: <base>",
+          "concept": "Default URL aur target.",
+          "example": "<base href=\"/\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Relative link ka base tag?",
+              "options": [
+                "base",
+                "root2",
+                "home2",
+                "origin2"
+              ],
+              "answer": 0,
+              "explain": "base."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___ href=\"/\">",
+              "answers": [
+                "base"
+              ],
+              "distractors": [
+                "root2",
+                "home2"
+              ],
+              "explain": "base."
+            }
+          ]
+        },
+        {
+          "id": "htag3-3",
+          "title": "tag: <noscript>",
+          "concept": "JS band hone par content.",
+          "example": "<noscript>Enable JS</noscript>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "JavaScript off par dikhne wala tag?",
+              "options": [
+                "noscript",
+                "nojs2",
+                "fallback2",
+                "alt2"
+              ],
+              "answer": 0,
+              "explain": "noscript."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Enable JS</noscript>",
+              "answers": [
+                "noscript"
+              ],
+              "distractors": [
+                "nojs2",
+                "fallback2"
+              ],
+              "explain": "noscript."
+            }
+          ]
+        },
+        {
+          "id": "htag3-4",
+          "title": "tag: <kbd>",
+          "concept": "Keyboard key.",
+          "example": "<kbd>Ctrl</kbd>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keyboard key tag?",
+              "options": [
+                "kbd",
+                "key2",
+                "press2",
+                "button2"
+              ],
+              "answer": 0,
+              "explain": "kbd."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Ctrl</kbd>",
+              "answers": [
+                "kbd"
+              ],
+              "distractors": [
+                "key2",
+                "press2"
+              ],
+              "explain": "kbd."
+            }
+          ]
+        },
+        {
+          "id": "htag3-5",
+          "title": "tag: <samp>",
+          "concept": "Program ka output.",
+          "example": "<samp>Done</samp>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Program output tag?",
+              "options": [
+                "samp",
+                "out2",
+                "print2",
+                "result2"
+              ],
+              "answer": 0,
+              "explain": "samp."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Done</samp>",
+              "answers": [
+                "samp"
+              ],
+              "distractors": [
+                "out2",
+                "print2"
+              ],
+              "explain": "samp."
+            }
+          ]
+        },
+        {
+          "id": "htag3-6",
+          "title": "tag: <var>",
+          "concept": "Variable ka naam.",
+          "example": "<var>x</var>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Variable tag?",
+              "options": [
+                "var",
+                "variable2",
+                "name2",
+                "value2"
+              ],
+              "answer": 0,
+              "explain": "var."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>x</var>",
+              "answers": [
+                "var"
+              ],
+              "distractors": [
+                "variable2",
+                "name2"
+              ],
+              "explain": "var."
+            }
+          ]
+        },
+        {
+          "id": "htag3-7",
+          "title": "tag: <cite>",
+          "concept": "Kisi kaam ka title.",
+          "example": "<cite>Book</cite>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Citation tag?",
+              "options": [
+                "cite",
+                "quote2",
+                "ref2",
+                "source2"
+              ],
+              "answer": 0,
+              "explain": "cite."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Book</cite>",
+              "answers": [
+                "cite"
+              ],
+              "distractors": [
+                "quote2",
+                "ref2"
+              ],
+              "explain": "cite."
+            }
+          ]
+        },
+        {
+          "id": "htag3-8",
+          "title": "tag: <q>",
+          "concept": "Inline quote.",
+          "example": "<q>Hello</q>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota inline quote tag?",
+              "options": [
+                "q",
+                "quote2",
+                "qt2",
+                "say2"
+              ],
+              "answer": 0,
+              "explain": "q."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Hello</q>",
+              "answers": [
+                "q"
+              ],
+              "distractors": [
+                "quote2",
+                "qt2"
+              ],
+              "explain": "q."
+            }
+          ]
+        },
+        {
+          "id": "htag3-9",
+          "title": "tag: <blockquote>",
+          "concept": "Bada quote block.",
+          "example": "<blockquote>Text</blockquote>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Block quote tag?",
+              "options": [
+                "blockquote",
+                "bq2",
+                "quote2",
+                "block2"
+              ],
+              "answer": 0,
+              "explain": "blockquote."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Text</blockquote>",
+              "answers": [
+                "blockquote"
+              ],
+              "distractors": [
+                "bq2",
+                "quote2"
+              ],
+              "explain": "blockquote."
+            }
+          ]
+        },
+        {
+          "id": "htag3-10",
+          "title": "tag: <small>",
+          "concept": "Chhota text.",
+          "example": "<small>Note</small>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota text tag?",
+              "options": [
+                "small",
+                "mini2",
+                "tiny2",
+                "less2"
+              ],
+              "answer": 0,
+              "explain": "small."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<___>Note</small>",
+              "answers": [
+                "small"
+              ],
+              "distractors": [
+                "mini2",
+                "tiny2"
+              ],
+              "explain": "small."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

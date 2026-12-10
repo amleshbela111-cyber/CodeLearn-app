@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Complete: Datalist, Picture, Dialog aur ARIA",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "h20-1",
+          "title": "Datalist aur list attribute",
+          "concept": "input ka list attribute datalist ki id se jodta hai.",
+          "example": "<input list=\"fruits\">\n<datalist id=\"fruits\">\n  <option value=\"Apple\">\n</datalist>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input ko datalist se kaise jodte hain?",
+              "options": [
+                "list attribute",
+                "data attribute",
+                "link attribute",
+                "ref"
+              ],
+              "answer": 0,
+              "explain": "list=\"id\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Datalist ki option ka value.",
+              "template": "<option ___=\"Mango\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "name",
+                "text"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "h20-2",
+          "title": "Picture: source aur type",
+          "concept": "picture mein kai source hote hain, type browser ko format batata hai.",
+          "example": "<picture>\n  <source type=\"image/webp\" srcset=\"a.webp\">\n  <img src=\"a.jpg\" alt=\"\">\n</picture>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image format batane ka attribute?",
+              "options": [
+                "type",
+                "format",
+                "ext",
+                "mime"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Picture ke andar fallback img ka attribute.",
+              "template": "<img ___=\"a.jpg\" alt=\"\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "link",
+                "path"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "h20-3",
+          "title": "Picture: media attribute",
+          "concept": "source media query ke hisaab se image badalta hai.",
+          "example": "<picture>\n  <source media=\"(min-width: 800px)\" srcset=\"big.jpg\">\n  <img src=\"small.jpg\" alt=\"\">\n</picture>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen size ke hisaab se source?",
+              "options": [
+                "media",
+                "screen",
+                "size",
+                "width"
+              ],
+              "answer": 0,
+              "explain": "media."
+            },
+            {
+              "type": "fill",
+              "prompt": "Source ka srcset ka naam.",
+              "template": "<source ___=\"big.jpg\">",
+              "answers": [
+                "srcset"
+              ],
+              "distractors": [
+                "src",
+                "set"
+              ],
+              "explain": "srcset."
+            }
+          ]
+        },
+        {
+          "id": "h20-4",
+          "title": "Dialog: open attribute aur showModal",
+          "concept": "dialog element open attribute se dikhta hai, JS mein showModal() modal banata hai.",
+          "example": "<dialog id=\"d\">Hi</dialog>\n<script>document.getElementById('d').showModal();</script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Modal dialog kholne ka method?",
+              "options": [
+                "showModal()",
+                "open2()",
+                "show2()",
+                "display2()"
+              ],
+              "answer": 0,
+              "explain": "showModal()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dialog ko band karne ka method.",
+              "template": "dialog.___()",
+              "answers": [
+                "close"
+              ],
+              "distractors": [
+                "hide",
+                "shut"
+              ],
+              "explain": "close()."
+            }
+          ]
+        },
+        {
+          "id": "h20-5",
+          "title": "Details aur summary: open",
+          "concept": "details summary click par khulta hai, open attribute default open rakhta hai.",
+          "example": "<details open>\n  <summary>More</summary>\n  <p>Text</p>\n</details>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default khula rakhne ka attribute?",
+              "options": [
+                "open",
+                "expanded",
+                "show",
+                "visible"
+              ],
+              "answer": 0,
+              "explain": "open."
+            },
+            {
+              "type": "fill",
+              "prompt": "Click par title dikhane wala tag.",
+              "template": "<___>More</summary>",
+              "answers": [
+                "summary"
+              ],
+              "distractors": [
+                "title",
+                "head"
+              ],
+              "explain": "summary."
+            }
+          ]
+        },
+        {
+          "id": "h20-6",
+          "title": "ARIA: menubar aur menuitemcheckbox",
+          "concept": "menubar menu ka bar hai, menuitemcheckbox checkbox wala menu item.",
+          "example": "<div role=\"menubar\">\n  <div role=\"menuitemcheckbox\" aria-checked=\"true\">Wrap</div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Menu ka bar role?",
+              "options": [
+                "menubar",
+                "bar",
+                "nav",
+                "toolbar"
+              ],
+              "answer": 0,
+              "explain": "menubar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Checkbox wala menu item.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "menuitemcheckbox"
+              ],
+              "distractors": [
+                "checkbox",
+                "check"
+              ],
+              "explain": "menuitemcheckbox."
+            }
+          ]
+        },
+        {
+          "id": "h20-7",
+          "title": "ARIA: meter aur scrollbar",
+          "concept": "meter ek known range ki value hai, scrollbar scroll position dikhata hai.",
+          "example": "<div role=\"meter\" aria-valuenow=\"60\" aria-valuemin=\"0\" aria-valuemax=\"100\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Known range ki value ka role?",
+              "options": [
+                "meter",
+                "progressbar",
+                "gauge",
+                "level"
+              ],
+              "answer": 0,
+              "explain": "meter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scroll position ka role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "scrollbar"
+              ],
+              "distractors": [
+                "scroll",
+                "slider"
+              ],
+              "explain": "scrollbar."
+            }
+          ]
+        },
+        {
+          "id": "h20-8",
+          "title": "ARIA: alertdialog aur log",
+          "concept": "alertdialog zaroori confirmation dialog hai, log chat jaisi live list hai.",
+          "example": "<div role=\"alertdialog\" aria-modal=\"true\"></div>\n<div role=\"log\" aria-live=\"polite\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Confirmation dialog ka role?",
+              "options": [
+                "alertdialog",
+                "confirm",
+                "warnDialog",
+                "dialog"
+              ],
+              "answer": 0,
+              "explain": "alertdialog."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chat jaisi live list.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "log"
+              ],
+              "distractors": [
+                "chat",
+                "feed"
+              ],
+              "explain": "log."
+            }
+          ]
+        },
+        {
+          "id": "h20-9",
+          "title": "ARIA: feed aur marquee",
+          "concept": "feed scroll karne wala article list hai, marquee scroll hone wala text hai.",
+          "example": "<div role=\"feed\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Infinite list ka role?",
+              "options": [
+                "feed",
+                "stream",
+                "list",
+                "timeline"
+              ],
+              "answer": 0,
+              "explain": "feed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Scrolling text ka role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "marquee"
+              ],
+              "distractors": [
+                "scroll",
+                "ticker"
+              ],
+              "explain": "marquee."
+            }
+          ]
+        },
+        {
+          "id": "h20-10",
+          "title": "ARIA: math aur note",
+          "concept": "math equations ka role, note ek side note hai.",
+          "example": "<div role=\"math\">x^2</div>\n<div role=\"note\">Tip</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Equation ka role?",
+              "options": [
+                "math",
+                "formula",
+                "eq",
+                "calc"
+              ],
+              "answer": 0,
+              "explain": "math."
+            },
+            {
+              "type": "fill",
+              "prompt": "Side note ka role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "note"
+              ],
+              "distractors": [
+                "hint",
+                "tip"
+              ],
+              "explain": "note."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

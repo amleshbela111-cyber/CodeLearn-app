@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "JavaScript DOM Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsdom-1",
+          "title": "JS DOM Methods 1",
+          "concept": "getElementById — id se element; getElementsByClassName — class se list; getElementsByTagName — tag se list; querySelector — pehla CSS selector match; querySelectorAll — sab CSS selector matches; createElement — naya element; createTextNode — naya text node; appendChild — last child jodta",
+          "example": "document.getElementById(\"app\")",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'id se element' kaun sa DOM method hai?",
+              "options": [
+                "getElementById",
+                "getElementsByClassName",
+                "getElementsByTagName",
+                "querySelector"
+              ],
+              "answer": 0,
+              "explain": "getElementById: id se element."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (class se list).",
+              "template": "document.___(\"item\")",
+              "answers": [
+                "getElementsByClassName"
+              ],
+              "distractors": [
+                "textContent",
+                "style.setProperty"
+              ],
+              "explain": "getElementsByClassName: class se list."
+            }
+          ]
+        },
+        {
+          "id": "jsdom-2",
+          "title": "JS DOM Methods 2",
+          "concept": "removeChild — child hatata; replaceChild — child badalta; insertBefore — pehle insert; append — kai nodes end mein; prepend — kai nodes start mein; remove — khud ko hatana; setAttribute — attribute set; getAttribute — attribute read",
+          "example": "parent.removeChild(child)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'child hatata' kaun sa DOM method hai?",
+              "options": [
+                "removeChild",
+                "getElementById",
+                "getElementsByClassName",
+                "getElementsByTagName"
+              ],
+              "answer": 0,
+              "explain": "removeChild: child hatata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (child badalta).",
+              "template": "parent.___(newC, oldC)",
+              "answers": [
+                "replaceChild"
+              ],
+              "distractors": [
+                "textContent",
+                "style.setProperty"
+              ],
+              "explain": "replaceChild: child badalta."
+            }
+          ]
+        },
+        {
+          "id": "jsdom-3",
+          "title": "JS DOM Methods 3",
+          "concept": "removeAttribute — attribute hatana; classList.add — class jodna; classList.toggle — class on/off; addEventListener — event listener lagana; removeEventListener — event listener hatana; closest — upar wala matching ancestor; contains — child hai?; innerHTML — HTML content",
+          "example": "el.removeAttribute(\"id\")",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'attribute hatana' kaun sa DOM method hai?",
+              "options": [
+                "removeAttribute",
+                "getElementById",
+                "getElementsByClassName",
+                "getElementsByTagName"
+              ],
+              "answer": 0,
+              "explain": "removeAttribute: attribute hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (class jodna).",
+              "template": "el.classList.___(\"on\")",
+              "answers": [
+                "classList.add"
+              ],
+              "distractors": [
+                "textContent",
+                "style.setProperty"
+              ],
+              "explain": "classList.add: class jodna."
+            }
+          ]
+        },
+        {
+          "id": "jsdom-4",
+          "title": "JS DOM Methods 4",
+          "concept": "textContent — sirf text content; style.setProperty — CSS property set",
+          "example": "el.textContent = \"x\"",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sirf text content' kaun sa DOM method hai?",
+              "options": [
+                "textContent",
+                "getElementById",
+                "getElementsByClassName",
+                "getElementsByTagName"
+              ],
+              "answer": 0,
+              "explain": "textContent: sirf text content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (CSS property set).",
+              "template": "el.style.___(\"color\", \"red\")",
+              "answers": [
+                "style.setProperty"
+              ],
+              "distractors": [
+                "innerHTML",
+                "textContent"
+              ],
+              "explain": "style.setProperty: CSS property set."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

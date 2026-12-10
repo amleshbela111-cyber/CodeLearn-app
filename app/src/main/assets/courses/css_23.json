@@ -1,0 +1,307 @@
+{
+  "units": [
+    {
+      "title": "CSS Text aur Font Values",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "ct-1",
+          "title": "text-align: left, right, center, justify",
+          "concept": "line ka alignment.",
+          "example": "p { text-align: justify; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dono kinaron ko barabar karne wali value?",
+              "options": [
+                "justify",
+                "both",
+                "full",
+                "even"
+              ],
+              "answer": 0,
+              "explain": "justify."
+            },
+            {
+              "type": "fill",
+              "prompt": "Center alignment.",
+              "template": "h1 { text-align: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center."
+            }
+          ]
+        },
+        {
+          "id": "ct-2",
+          "title": "text-transform: uppercase, lowercase, capitalize",
+          "concept": "letters ka case badalna.",
+          "example": "h2 { text-transform: capitalize; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har word ka pehla letter capital?",
+              "options": [
+                "capitalize",
+                "upper",
+                "title",
+                "cap"
+              ],
+              "answer": 0,
+              "explain": "capitalize."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sab capital.",
+              "template": "p { text-transform: ___; }",
+              "answers": [
+                "uppercase"
+              ],
+              "distractors": [
+                "caps",
+                "big"
+              ],
+              "explain": "uppercase."
+            }
+          ]
+        },
+        {
+          "id": "ct-3",
+          "title": "text-decoration-style aur thickness",
+          "concept": "underline ka style: solid, dashed, dotted, wavy, double.",
+          "example": "a { text-decoration: underline wavy red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lehrati underline?",
+              "options": [
+                "wavy",
+                "zigzag",
+                "curly",
+                "snake"
+              ],
+              "answer": 0,
+              "explain": "wavy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dotted underline.",
+              "template": "a { text-decoration-style: ___; }",
+              "answers": [
+                "dotted"
+              ],
+              "distractors": [
+                "dots",
+                "point"
+              ],
+              "explain": "dotted."
+            }
+          ]
+        },
+        {
+          "id": "ct-4",
+          "title": "line-height aur unitless value",
+          "concept": "line ki height; unitless number sabse achha.",
+          "example": "p { line-height: 1.6; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Achha unitless line-height?",
+              "options": [
+                "1.6",
+                "16px2",
+                "1.6em2",
+                "16pt2"
+              ],
+              "answer": 0,
+              "explain": "1.6 (unitless)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Line height property.",
+              "template": "p { ___: 1.5; }",
+              "answers": [
+                "line-height"
+              ],
+              "distractors": [
+                "lineheight",
+                "leading"
+              ],
+              "explain": "line-height."
+            }
+          ]
+        },
+        {
+          "id": "ct-5",
+          "title": "letter-spacing aur word-spacing",
+          "concept": "letters aur words ke beech gap.",
+          "example": "h1 { letter-spacing: 0.05em; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Letters ke beech gap?",
+              "options": [
+                "letter-spacing",
+                "word-spacing",
+                "spacing",
+                "kern"
+              ],
+              "answer": 0,
+              "explain": "letter-spacing."
+            },
+            {
+              "type": "fill",
+              "prompt": "Words ke beech gap.",
+              "template": "p { ___: 4px; }",
+              "answers": [
+                "word-spacing"
+              ],
+              "distractors": [
+                "space",
+                "gap"
+              ],
+              "explain": "word-spacing."
+            }
+          ]
+        },
+        {
+          "id": "ct-6",
+          "title": "white-space: normal, nowrap, pre, pre-wrap",
+          "concept": "spaces aur line breaks handle karna.",
+          "example": "p { white-space: nowrap; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Line break na ho?",
+              "options": [
+                "nowrap",
+                "nobreak",
+                "none",
+                "single"
+              ],
+              "answer": 0,
+              "explain": "nowrap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Spaces aur line breaks jaise code mein.",
+              "template": "pre { white-space: ___; }",
+              "answers": [
+                "pre"
+              ],
+              "distractors": [
+                "code",
+                "raw"
+              ],
+              "explain": "pre."
+            }
+          ]
+        },
+        {
+          "id": "ct-7",
+          "title": "text-overflow: clip aur ellipsis",
+          "concept": "overflow text ka cut dikhana.",
+          "example": "p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "... dikhane wali value?",
+              "options": [
+                "ellipsis",
+                "dots",
+                "more",
+                "cut"
+              ],
+              "answer": 0,
+              "explain": "ellipsis."
+            },
+            {
+              "type": "fill",
+              "prompt": "Overflow text ko kaatne wali value.",
+              "template": "p { text-overflow: ___; }",
+              "answers": [
+                "clip"
+              ],
+              "distractors": [
+                "cut",
+                "hide"
+              ],
+              "explain": "clip."
+            }
+          ]
+        },
+        {
+          "id": "ct-8",
+          "title": "font-weight aur font-style",
+          "concept": "bold, normal, italic, oblique, 100-900.",
+          "example": "p { font-weight: 700; font-style: italic; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bold ka numeric value?",
+              "options": [
+                "700",
+                "bold",
+                "900x2",
+                "800px2"
+              ],
+              "answer": 0,
+              "explain": "700."
+            },
+            {
+              "type": "fill",
+              "prompt": "Italic style.",
+              "template": "p { font-style: ___; }",
+              "answers": [
+                "italic"
+              ],
+              "distractors": [
+                "slant",
+                "tilt"
+              ],
+              "explain": "italic."
+            }
+          ]
+        },
+        {
+          "id": "ct-9",
+          "title": "font-variant: small-caps aur text-shadow",
+          "concept": "chhote capital letters aur text ki shadow.",
+          "example": "h2 { text-shadow: 2px 2px 4px #000; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhote capital letters?",
+              "options": [
+                "small-caps",
+                "caps",
+                "smallcap",
+                "mini"
+              ],
+              "answer": 0,
+              "explain": "small-caps."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text shadow property.",
+              "template": "h2 { ___: 1px 1px #333; }",
+              "answers": [
+                "text-shadow"
+              ],
+              "distractors": [
+                "shadow",
+                "box-shadow"
+              ],
+              "explain": "text-shadow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

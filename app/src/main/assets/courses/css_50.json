@@ -1,0 +1,810 @@
+{
+  "units": [
+    {
+      "title": "CSS Property Values: Har Property Alag",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "cval-1",
+          "title": "css: display values",
+          "concept": "Element ka display type.",
+          "example": "div { display: flex; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Flex layout value?",
+              "options": [
+                "flex",
+                "flexbox2",
+                "row2",
+                "box2"
+              ],
+              "answer": 0,
+              "explain": "flex."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { display: ___; }",
+              "answers": [
+                "flex"
+              ],
+              "distractors": [
+                "flexbox2",
+                "row2"
+              ],
+              "explain": "flex."
+            }
+          ]
+        },
+        {
+          "id": "cval-2",
+          "title": "css: position values",
+          "concept": "Element ki position type.",
+          "example": "div { position: relative; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Parent ke relative offset value?",
+              "options": [
+                "relative",
+                "parent2",
+                "nested2",
+                "offset2"
+              ],
+              "answer": 0,
+              "explain": "relative.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { position: ___; }",
+              "answers": [
+                "relative"
+              ],
+              "distractors": [
+                "parent2",
+                "nested2"
+              ],
+              "explain": "relative.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "cval-3",
+          "title": "css: float values",
+          "concept": "Text ke side mein element.",
+          "example": "img { float: left; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Left float value?",
+              "options": [
+                "left",
+                "start2",
+                "west2",
+                "side2"
+              ],
+              "answer": 0,
+              "explain": "left."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { float: ___; }",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "start2",
+                "side2"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "cval-4",
+          "title": "css: overflow values",
+          "concept": "Bahar ke content ka behavior.",
+          "example": "div { overflow: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scrollbar sirf zarurat par?",
+              "options": [
+                "auto",
+                "scroll2",
+                "visible2",
+                "show2"
+              ],
+              "answer": 0,
+              "explain": "auto."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { overflow: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "cut2",
+                "none2"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "cval-5",
+          "title": "css: text-align values",
+          "concept": "Text ka alignment.",
+          "example": "p { text-align: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Center alignment value?",
+              "options": [
+                "center",
+                "middle2",
+                "mid2",
+                "central2"
+              ],
+              "answer": 0,
+              "explain": "center."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { text-align: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle2",
+                "mid2"
+              ],
+              "explain": "center."
+            }
+          ]
+        },
+        {
+          "id": "cval-6",
+          "title": "css: font-weight values",
+          "concept": "Text ka mota pan.",
+          "example": "p { font-weight: bold; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bold ka numeric value?",
+              "options": [
+                "700",
+                "bold2",
+                "900x2",
+                "800px2"
+              ],
+              "answer": 0,
+              "explain": "700."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-weight: ___; }",
+              "answers": [
+                "bold"
+              ],
+              "distractors": [
+                "heavy2",
+                "thick2"
+              ],
+              "explain": "bold."
+            }
+          ]
+        },
+        {
+          "id": "cval-7",
+          "title": "css: border-style values",
+          "concept": "Border ka style.",
+          "example": "div { border-style: solid; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Solid border value?",
+              "options": [
+                "solid",
+                "line2",
+                "plain2",
+                "full2"
+              ],
+              "answer": 0,
+              "explain": "solid."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { border-style: ___; }",
+              "answers": [
+                "solid"
+              ],
+              "distractors": [
+                "line2",
+                "plain2"
+              ],
+              "explain": "solid."
+            }
+          ]
+        },
+        {
+          "id": "cval-8",
+          "title": "css: cursor values",
+          "concept": "Mouse pointer ka shape.",
+          "example": "button { cursor: pointer; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hand cursor value?",
+              "options": [
+                "pointer",
+                "hand2",
+                "click2",
+                "link2"
+              ],
+              "answer": 0,
+              "explain": "pointer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "button { cursor: ___; }",
+              "answers": [
+                "pointer"
+              ],
+              "distractors": [
+                "hand2",
+                "click2"
+              ],
+              "explain": "pointer."
+            }
+          ]
+        },
+        {
+          "id": "cval-9",
+          "title": "css: flex-direction values",
+          "concept": "Flex items ki direction.",
+          "example": "div { flex-direction: column; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vertical flex value?",
+              "options": [
+                "column",
+                "vertical2",
+                "down2",
+                "stack2"
+              ],
+              "answer": 0,
+              "explain": "column.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { flex-direction: ___; }",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "vertical2",
+                "down2"
+              ],
+              "explain": "column.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "cval-10",
+          "title": "css: justify-content values",
+          "concept": "Main axis alignment.",
+          "example": "div { justify-content: space-between; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ke beech barabar gap?",
+              "options": [
+                "space-between",
+                "between2",
+                "spread2",
+                "even2"
+              ],
+              "answer": 0,
+              "explain": "space-between."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { justify-content: ___; }",
+              "answers": [
+                "space-between"
+              ],
+              "distractors": [
+                "between2",
+                "spread2"
+              ],
+              "explain": "space-between."
+            }
+          ]
+        },
+        {
+          "id": "cval-11",
+          "title": "css: text-decoration values",
+          "concept": "Text ki line.",
+          "example": "a { text-decoration: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Link ki underline hatana?",
+              "options": [
+                "none",
+                "off2",
+                "remove2",
+                "clear2"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a { text-decoration: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off2",
+                "clear2"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "cval-12",
+          "title": "css: visibility values",
+          "concept": "Element dikhe ya nahi.",
+          "example": "div { visibility: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Jagah leke chhupana?",
+              "options": [
+                "hidden",
+                "none2",
+                "off2",
+                "invisible2"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { visibility: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none2",
+                "off2"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "cval-13",
+          "title": "css: white-space values",
+          "concept": "Spaces aur line break.",
+          "example": "p { white-space: nowrap; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Line na tode?",
+              "options": [
+                "nowrap",
+                "nobreak2",
+                "single2",
+                "none2"
+              ],
+              "answer": 0,
+              "explain": "nowrap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { white-space: ___; }",
+              "answers": [
+                "nowrap"
+              ],
+              "distractors": [
+                "nobreak2",
+                "single2"
+              ],
+              "explain": "nowrap."
+            }
+          ]
+        },
+        {
+          "id": "cval-14",
+          "title": "css: box-sizing values",
+          "concept": "Width mein padding shamil?",
+          "example": "* { box-sizing: border-box; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Padding width mein shamil?",
+              "options": [
+                "border-box",
+                "content-box",
+                "padding2",
+                "full2"
+              ],
+              "answer": 0,
+              "explain": "border-box."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "* { box-sizing: ___; }",
+              "answers": [
+                "border-box"
+              ],
+              "distractors": [
+                "content-box2",
+                "padding2"
+              ],
+              "explain": "border-box."
+            }
+          ]
+        },
+        {
+          "id": "cval-15",
+          "title": "css: list-style-type values",
+          "concept": "List marker ka type.",
+          "example": "ul { list-style-type: square; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Square bullet?",
+              "options": [
+                "square",
+                "box2",
+                "block2",
+                "sq2"
+              ],
+              "answer": 0,
+              "explain": "square."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "ul { list-style-type: ___; }",
+              "answers": [
+                "square"
+              ],
+              "distractors": [
+                "box2",
+                "block2"
+              ],
+              "explain": "square."
+            }
+          ]
+        },
+        {
+          "id": "cval-16",
+          "title": "css: object-fit values",
+          "concept": "Image box mein fit.",
+          "example": "img { object-fit: cover; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Crop karke bhare?",
+              "options": [
+                "cover",
+                "crop2",
+                "fill2",
+                "fit2"
+              ],
+              "answer": 0,
+              "explain": "cover."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { object-fit: ___; }",
+              "answers": [
+                "cover"
+              ],
+              "distractors": [
+                "crop2",
+                "fit2"
+              ],
+              "explain": "cover."
+            }
+          ]
+        },
+        {
+          "id": "cval-17",
+          "title": "css: transition-timing values",
+          "concept": "Transition speed curve.",
+          "example": "a { transition-timing-function: ease-in; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dheere shuru value?",
+              "options": [
+                "ease-in",
+                "slow2",
+                "start2",
+                "soft2"
+              ],
+              "answer": 0,
+              "explain": "ease-in."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a { transition-timing-function: ___; }",
+              "answers": [
+                "ease-in"
+              ],
+              "distractors": [
+                "slow2",
+                "start2"
+              ],
+              "explain": "ease-in."
+            }
+          ]
+        },
+        {
+          "id": "cval-18",
+          "title": "css: animation-fill-mode values",
+          "concept": "Animation ke baad state.",
+          "example": "div { animation-fill-mode: forwards; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "End state rakhna?",
+              "options": [
+                "forwards",
+                "keep2",
+                "stay2",
+                "hold2"
+              ],
+              "answer": 0,
+              "explain": "forwards."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { animation-fill-mode: ___; }",
+              "answers": [
+                "forwards"
+              ],
+              "distractors": [
+                "keep2",
+                "hold2"
+              ],
+              "explain": "forwards."
+            }
+          ]
+        },
+        {
+          "id": "cval-19",
+          "title": "css: grid-auto-flow values",
+          "concept": "Auto placement direction.",
+          "example": "div { grid-auto-flow: column; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column mein bharna?",
+              "options": [
+                "column",
+                "col2",
+                "vertical2",
+                "down2"
+              ],
+              "answer": 0,
+              "explain": "column.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { grid-auto-flow: ___; }",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "col2",
+                "down2"
+              ],
+              "explain": "column.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cval-20",
+          "title": "css: position sticky",
+          "concept": "Scroll par chipakna.",
+          "example": "nav { position: sticky; top: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll par chipakne wali position?",
+              "options": [
+                "sticky",
+                "fixed2",
+                "pinned2",
+                "stuck2"
+              ],
+              "answer": 0,
+              "explain": "sticky.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "nav { position: ___; }",
+              "answers": [
+                "sticky"
+              ],
+              "distractors": [
+                "fixed2",
+                "pinned2"
+              ],
+              "explain": "sticky.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "cval-21",
+          "title": "css: resize values",
+          "concept": "User box resize.",
+          "example": "textarea { resize: vertical; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf height badhane?",
+              "options": [
+                "vertical",
+                "height2",
+                "down2",
+                "y2"
+              ],
+              "answer": 0,
+              "explain": "vertical."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "textarea { resize: ___; }",
+              "answers": [
+                "vertical"
+              ],
+              "distractors": [
+                "height2",
+                "down2"
+              ],
+              "explain": "vertical."
+            }
+          ]
+        },
+        {
+          "id": "cval-22",
+          "title": "css: clear values",
+          "concept": "Float ke neeche hatna.",
+          "example": "footer { clear: both; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dono floats ke neeche?",
+              "options": [
+                "both",
+                "all2",
+                "left-right2",
+                "end2"
+              ],
+              "answer": 0,
+              "explain": "both."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "footer { clear: ___; }",
+              "answers": [
+                "both"
+              ],
+              "distractors": [
+                "all2",
+                "end2"
+              ],
+              "explain": "both."
+            }
+          ]
+        },
+        {
+          "id": "cval-23",
+          "title": "css: vertical-align values",
+          "concept": "Inline element ka vertical align.",
+          "example": "img { vertical-align: middle; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ke beech center?",
+              "options": [
+                "middle",
+                "center2",
+                "mid2",
+                "inline2"
+              ],
+              "answer": 0,
+              "explain": "middle."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "img { vertical-align: ___; }",
+              "answers": [
+                "middle"
+              ],
+              "distractors": [
+                "center2",
+                "mid2"
+              ],
+              "explain": "middle."
+            }
+          ]
+        },
+        {
+          "id": "cval-24",
+          "title": "css: user-select values",
+          "concept": "Text select allow/band.",
+          "example": "div { user-select: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Select band?",
+              "options": [
+                "none",
+                "off2",
+                "block2",
+                "no2"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { user-select: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off2",
+                "block2"
+              ],
+              "explain": "none."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

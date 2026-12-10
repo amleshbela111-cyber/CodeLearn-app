@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Python List Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pyl-1",
+          "title": "list method 1",
+          "concept": "append — end mein item; extend — kai items end mein; insert — index par item; remove — pehla matching value hatana; pop — index se (default last) hatana; clear — sab items hatana; index — value ka index; count — value kitni baar",
+          "example": "lst.append(4)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end mein item' kaun sa Python list method hai?",
+              "options": [
+                "append",
+                "extend",
+                "insert",
+                "remove"
+              ],
+              "answer": 0,
+              "explain": "append: end mein item."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___([4, 5])",
+              "answers": [
+                "extend"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "extend: kai items end mein."
+            }
+          ]
+        },
+        {
+          "id": "pyl-2",
+          "title": "list method 2",
+          "concept": "sort — list sort karna (in place); reverse — list ulta (in place); copy — shallow copy; sorted — sorted naya list; min — sabse chhota; max — sabse bada; len — length; del — index ya slice hatana",
+          "example": "lst.sort()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'list sort karna (in place)' kaun sa Python list method hai?",
+              "options": [
+                "sort",
+                "append",
+                "extend",
+                "insert"
+              ],
+              "answer": 0,
+              "explain": "sort: list sort karna (in place)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "lst.___()",
+              "answers": [
+                "reverse"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "reverse: list ulta (in place)."
+            }
+          ]
+        },
+        {
+          "id": "pyl-3",
+          "title": "list method 3",
+          "concept": "slice — hissa (lst[1:3]); in — value hai?; list comprehension — naya list shart ke saath; sum — total",
+          "example": "lst[1:3]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'hissa (lst[1:3])' kaun sa Python list method hai?",
+              "options": [
+                "slice",
+                "append",
+                "extend",
+                "insert"
+              ],
+              "answer": 0,
+              "explain": "slice: hissa (lst[1:3])."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "3 ___ lst",
+              "answers": [
+                "in"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "in: value hai?."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

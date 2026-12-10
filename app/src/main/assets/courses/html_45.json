@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "HTTP Status Codes aur Web Basics",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "hs-1",
+          "title": "HTTP 1xx: Informational",
+          "concept": "request continue hai.",
+          "example": "100 Continue",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "100 ka matlab?",
+              "options": [
+                "Continue",
+                "OK",
+                "Created",
+                "Missing"
+              ],
+              "answer": 0,
+              "explain": "100 Continue."
+            },
+            {
+              "type": "fill",
+              "prompt": "101 ka matlab switch.",
+              "template": "101 ___ Protocols",
+              "answers": [
+                "Switching"
+              ],
+              "distractors": [
+                "Changing",
+                "Moving"
+              ],
+              "explain": "Switching Protocols."
+            }
+          ]
+        },
+        {
+          "id": "hs-2",
+          "title": "HTTP 2xx: Success",
+          "concept": "request safal.",
+          "example": "200 OK",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Success ka code?",
+              "options": [
+                "200",
+                "300",
+                "404",
+                "500"
+              ],
+              "answer": 0,
+              "explain": "200 OK."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya resource bana.",
+              "template": "201 ___",
+              "answers": [
+                "Created"
+              ],
+              "distractors": [
+                "Made",
+                "Added"
+              ],
+              "explain": "201 Created."
+            }
+          ]
+        },
+        {
+          "id": "hs-3",
+          "title": "HTTP 204 aur 206",
+          "concept": "bina body ya partial content.",
+          "example": "204 No Content",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Body khali success?",
+              "options": [
+                "204",
+                "201",
+                "206",
+                "302"
+              ],
+              "answer": 0,
+              "explain": "204 No Content."
+            },
+            {
+              "type": "fill",
+              "prompt": "Partial content.",
+              "template": "206 ___ Content",
+              "answers": [
+                "Partial"
+              ],
+              "distractors": [
+                "Half",
+                "Some"
+              ],
+              "explain": "Partial."
+            }
+          ]
+        },
+        {
+          "id": "hs-4",
+          "title": "HTTP 3xx: Redirection",
+          "concept": "URL badla hai.",
+          "example": "301 Moved Permanently",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Permanent redirect?",
+              "options": [
+                "301",
+                "302",
+                "304",
+                "307x"
+              ],
+              "answer": 0,
+              "explain": "301 Moved Permanently."
+            },
+            {
+              "type": "fill",
+              "prompt": "Temporary redirect.",
+              "template": "302 ___ Found",
+              "answers": [
+                "Found"
+              ],
+              "distractors": [
+                "Temp",
+                "Moved"
+              ],
+              "explain": "302 Found."
+            }
+          ]
+        },
+        {
+          "id": "hs-5",
+          "title": "HTTP 304 aur 307/308",
+          "concept": "cache aur method-preserving redirect.",
+          "example": "304 Not Modified",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cache valid, body nahi?",
+              "options": [
+                "304",
+                "301",
+                "307",
+                "400"
+              ],
+              "answer": 0,
+              "explain": "304 Not Modified."
+            },
+            {
+              "type": "fill",
+              "prompt": "Permanent redirect with same method.",
+              "template": "308 ___ Redirect",
+              "answers": [
+                "Permanent"
+              ],
+              "distractors": [
+                "Forever",
+                "Final"
+              ],
+              "explain": "308 Permanent Redirect."
+            }
+          ]
+        },
+        {
+          "id": "hs-6",
+          "title": "HTTP 4xx: Client errors",
+          "concept": "galat request.",
+          "example": "400 Bad Request",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page nahi mila?",
+              "options": [
+                "404",
+                "400",
+                "401",
+                "500"
+              ],
+              "answer": 0,
+              "explain": "404 Not Found."
+            },
+            {
+              "type": "fill",
+              "prompt": "Login chahiye.",
+              "template": "401 ___",
+              "answers": [
+                "Unauthorized"
+              ],
+              "distractors": [
+                "Login",
+                "Denied"
+              ],
+              "explain": "401 Unauthorized."
+            }
+          ]
+        },
+        {
+          "id": "hs-7",
+          "title": "HTTP 403, 405, 408, 429",
+          "concept": "access, method, timeout, rate limit.",
+          "example": "429 Too Many Requests",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rate limit?",
+              "options": [
+                "429",
+                "403",
+                "408",
+                "418"
+              ],
+              "answer": 0,
+              "explain": "429."
+            },
+            {
+              "type": "fill",
+              "prompt": "Access forbidden.",
+              "template": "403 ___",
+              "answers": [
+                "Forbidden"
+              ],
+              "distractors": [
+                "Denied",
+                "Blocked"
+              ],
+              "explain": "403 Forbidden."
+            }
+          ]
+        },
+        {
+          "id": "hs-8",
+          "title": "HTTP 5xx: Server errors",
+          "concept": "server ki galti.",
+          "example": "500 Internal Server Error",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Generic server error?",
+              "options": [
+                "500",
+                "400",
+                "503",
+                "200"
+              ],
+              "answer": 0,
+              "explain": "500."
+            },
+            {
+              "type": "fill",
+              "prompt": "Service temporarily unavailable.",
+              "template": "503 Service ___",
+              "answers": [
+                "Unavailable"
+              ],
+              "distractors": [
+                "Down",
+                "Busy"
+              ],
+              "explain": "503 Service Unavailable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

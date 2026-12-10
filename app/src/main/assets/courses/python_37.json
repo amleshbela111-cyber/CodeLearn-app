@@ -1,0 +1,307 @@
+{
+  "units": [
+    {
+      "title": "Python Django, ML, Pandas, NumPy, Matplotlib: Aur Gehrai",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dj-12",
+          "title": "Django: middleware aur request cycle",
+          "concept": "request ke beech ka layer.",
+          "example": "MIDDLEWARE = ['django.middleware.common.CommonMiddleware']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Request/response ke beech ka hook?",
+              "options": [
+                "middleware",
+                "signal2",
+                "hook2",
+                "filter2"
+              ],
+              "answer": 0,
+              "explain": "middleware."
+            },
+            {
+              "type": "fill",
+              "prompt": "Settings ki list ka naam.",
+              "template": "___ = [ ... ]",
+              "answers": [
+                "MIDDLEWARE"
+              ],
+              "distractors": [
+                "MIDDLEWARES2",
+                "MW2"
+              ],
+              "explain": "MIDDLEWARE."
+            }
+          ]
+        },
+        {
+          "id": "dj-13",
+          "title": "Django: forms validation aur clean",
+          "concept": "form data check.",
+          "example": "def clean_title(self): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Field validation method ka naam pattern?",
+              "options": [
+                "clean_<field>",
+                "validate_<field>2",
+                "check_<field>2",
+                "field_clean2"
+              ],
+              "answer": 0,
+              "explain": "clean_<fieldname>."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form valid hai ya nahi.",
+              "template": "form.___()",
+              "answers": [
+                "is_valid"
+              ],
+              "distractors": [
+                "valid2",
+                "check2"
+              ],
+              "explain": "is_valid()."
+            }
+          ]
+        },
+        {
+          "id": "dj-14",
+          "title": "Django REST: serializers aur API",
+          "concept": "JSON API banana.",
+          "example": "class PostSerializer(serializers.ModelSerializer): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Model ko JSON banane wala class?",
+              "options": [
+                "ModelSerializer",
+                "JSONModel2",
+                "ApiModel2",
+                "Encoder2"
+              ],
+              "answer": 0,
+              "explain": "ModelSerializer."
+            },
+            {
+              "type": "fill",
+              "prompt": "REST API ka framework.",
+              "template": "import ___",
+              "answers": [
+                "rest_framework"
+              ],
+              "distractors": [
+                "drf2",
+                "restapi2"
+              ],
+              "explain": "rest_framework."
+            }
+          ]
+        },
+        {
+          "id": "pd-12",
+          "title": "Pandas: groupby agg aur transform",
+          "concept": "group summary.",
+          "example": "df.groupby('a').agg({'b': 'mean'})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multiple aggregations ka method?",
+              "options": [
+                "agg",
+                "sum2 only",
+                "total2",
+                "merge2"
+              ],
+              "answer": 0,
+              "explain": "agg()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group ke andar value ko same shape mein.",
+              "template": "df.groupby('a')['b'].___(sum)",
+              "answers": [
+                "transform"
+              ],
+              "distractors": [
+                "map2",
+                "fill2"
+              ],
+              "explain": "transform()."
+            }
+          ]
+        },
+        {
+          "id": "pd-13",
+          "title": "Pandas: datetime index aur resample",
+          "concept": "time series groups.",
+          "example": "df.resample('D').mean()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Time ke hisaab se group?",
+              "options": [
+                "resample",
+                "group_time2",
+                "bin2",
+                "window2"
+              ],
+              "answer": 0,
+              "explain": "resample()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date part nikalna.",
+              "template": "df['d'].dt.___",
+              "answers": [
+                "year"
+              ],
+              "distractors": [
+                "yr2",
+                "date2"
+              ],
+              "explain": "dt.year."
+            }
+          ]
+        },
+        {
+          "id": "ml-7",
+          "title": "ML: regression metrics (MSE, R2)",
+          "concept": "regression ki accuracy.",
+          "example": "from sklearn.metrics import mean_squared_error, r2_score",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Regression ke liye R-squared?",
+              "options": [
+                "r2_score",
+                "accuracy_score2",
+                "f1_score2",
+                "auc2"
+              ],
+              "answer": 0,
+              "explain": "r2_score."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mean squared error.",
+              "template": "___(y_test, pred)",
+              "answers": [
+                "mean_squared_error"
+              ],
+              "distractors": [
+                "mse2",
+                "error2"
+              ],
+              "explain": "mean_squared_error()."
+            }
+          ]
+        },
+        {
+          "id": "ml-8",
+          "title": "ML: cross-validation",
+          "concept": "data ke alag hisse par test.",
+          "example": "from sklearn.model_selection import cross_val_score",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cross validation score function?",
+              "options": [
+                "cross_val_score",
+                "cv_score2",
+                "kfold_test2",
+                "validate2"
+              ],
+              "answer": 0,
+              "explain": "cross_val_score."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number of folds argument.",
+              "template": "cross_val_score(model, X, y, ___=5)",
+              "answers": [
+                "cv"
+              ],
+              "distractors": [
+                "folds2",
+                "k2"
+              ],
+              "explain": "cv=."
+            }
+          ]
+        },
+        {
+          "id": "np-9",
+          "title": "NumPy: sorting aur unique aur histogram",
+          "concept": "array ka order.",
+          "example": "np.sort(a); np.unique(a)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Array sort function?",
+              "options": [
+                "np.sort",
+                "np.order2",
+                "np.arrange2",
+                "np.sorted2"
+              ],
+              "answer": 0,
+              "explain": "np.sort."
+            },
+            {
+              "type": "fill",
+              "prompt": "Unique values.",
+              "template": "np.___(a)",
+              "answers": [
+                "unique"
+              ],
+              "distractors": [
+                "uniq2",
+                "distinct2"
+              ],
+              "explain": "unique()."
+            }
+          ]
+        },
+        {
+          "id": "mp-6",
+          "title": "Matplotlib: styles aur annotations",
+          "concept": "chart ka look aur note.",
+          "example": "plt.style.use('ggplot'); plt.annotate('max', xy=(2, 5))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Built-in chart style set karna?",
+              "options": [
+                "plt.style.use",
+                "plt.theme2",
+                "plt.look2",
+                "plt.skin2"
+              ],
+              "answer": 0,
+              "explain": "plt.style.use()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart par note likhna.",
+              "template": "plt.___('max', xy=(2,5))",
+              "answers": [
+                "annotate"
+              ],
+              "distractors": [
+                "note2",
+                "label2"
+              ],
+              "explain": "annotate()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

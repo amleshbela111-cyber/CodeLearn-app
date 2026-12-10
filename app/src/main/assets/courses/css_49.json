@@ -1,0 +1,346 @@
+{
+  "units": [
+    {
+      "title": "CSS Misc Properties (Baaki)",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "br-1",
+          "title": "hyphenate-character aur unicode-bidi",
+          "concept": "hyphen ka character aur bidi control.",
+          "example": "p { hyphenate-character: '-'; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hyphen ka character set?",
+              "options": [
+                "hyphenate-character",
+                "hyphen-char",
+                "hyphen-symbol",
+                "hy"
+              ],
+              "answer": 0,
+              "explain": "hyphenate-character."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { unicode-bidi: ___; }",
+              "answers": [
+                "embed"
+              ],
+              "distractors": [
+                "bidi",
+                "isolate"
+              ],
+              "explain": "embed (ya isolate)."
+            }
+          ]
+        },
+        {
+          "id": "br-2",
+          "title": "font-language-override aur font-variant-alternates",
+          "concept": "font ke language aur alternate glyphs.",
+          "example": "p { font-language-override: 'TRK'; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Language override property?",
+              "options": [
+                "font-language-override",
+                "lang-font",
+                "font-lang",
+                "language"
+              ],
+              "answer": 0,
+              "explain": "font-language-override."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-variant-___: historical-forms; }",
+              "answers": [
+                "alternates"
+              ],
+              "distractors": [
+                "alt",
+                "alts"
+              ],
+              "explain": "alternates."
+            }
+          ]
+        },
+        {
+          "id": "br-3",
+          "title": "font-variant-east-asian, font-variant-ligatures, font-variant-position",
+          "concept": "Asian text, ligatures aur superscript-style.",
+          "example": "p { font-variant-ligatures: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ligatures band karna?",
+              "options": [
+                "font-variant-ligatures: none",
+                "ligature: off2",
+                "no-ligature",
+                "font-ligature"
+              ],
+              "answer": 0,
+              "explain": "font-variant-ligatures: none.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { font-variant-___: sub; }",
+              "answers": [
+                "position"
+              ],
+              "distractors": [
+                "place",
+                "pos"
+              ],
+              "explain": "position.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "br-4",
+          "title": "overflow-anchor aur scroll anchoring",
+          "concept": "scroll position ko same rakhna.",
+          "example": "div { overflow-anchor: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll anchoring band?",
+              "options": [
+                "none",
+                "off",
+                "auto",
+                "stop"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { overflow-___: auto; }",
+              "answers": [
+                "anchor"
+              ],
+              "distractors": [
+                "fix",
+                "lock"
+              ],
+              "explain": "anchor."
+            }
+          ]
+        },
+        {
+          "id": "br-5",
+          "title": "offset-path, offset-distance, offset-rotate, offset-anchor, offset-position",
+          "concept": "element ko path par move karna.",
+          "example": "div { offset-path: circle(50px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Path define karne wali property?",
+              "options": [
+                "offset-path",
+                "motion-path",
+                "path",
+                "route"
+              ],
+              "answer": 0,
+              "explain": "offset-path.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { offset-___: 50%; }",
+              "answers": [
+                "distance"
+              ],
+              "distractors": [
+                "move",
+                "step"
+              ],
+              "explain": "offset-distance.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "br-6",
+          "title": "offset-rotate aur offset-anchor",
+          "concept": "path par rotation aur anchor point.",
+          "example": "div { offset-rotate: auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Path ke saath direction ghumana?",
+              "options": [
+                "offset-rotate",
+                "rotate-path",
+                "spin",
+                "turn"
+              ],
+              "answer": 0,
+              "explain": "offset-rotate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { offset-___: center; }",
+              "answers": [
+                "anchor"
+              ],
+              "distractors": [
+                "pivot",
+                "origin"
+              ],
+              "explain": "anchor."
+            }
+          ]
+        },
+        {
+          "id": "br-7",
+          "title": "offset-position",
+          "concept": "element ka starting position.",
+          "example": "div { offset-position: top left; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Starting position of path?",
+              "options": [
+                "offset-position",
+                "start-pos",
+                "origin-pos",
+                "pos"
+              ],
+              "answer": 0,
+              "explain": "offset-position.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { offset-___: center; }",
+              "answers": [
+                "position"
+              ],
+              "distractors": [
+                "place",
+                "start"
+              ],
+              "explain": "position.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "br-8",
+          "title": "mask-clip, mask-composite, mask-origin, mask-type",
+          "concept": "mask ke clip, origin, composite aur type.",
+          "example": "div { mask-clip: border-box; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mask kahan tak clip?",
+              "options": [
+                "mask-clip",
+                "mask-area",
+                "clip-mask",
+                "mask-box"
+              ],
+              "answer": 0,
+              "explain": "mask-clip."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { mask-___: add; }",
+              "answers": [
+                "composite"
+              ],
+              "distractors": [
+                "combine",
+                "merge"
+              ],
+              "explain": "composite."
+            }
+          ]
+        },
+        {
+          "id": "br-9",
+          "title": "mask-type aur mask-origin",
+          "concept": "alpha ya luminance mask aur origin.",
+          "example": "div { mask-type: alpha; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Alpha mask type?",
+              "options": [
+                "alpha",
+                "luminance",
+                "gray",
+                "color"
+              ],
+              "answer": 0,
+              "explain": "alpha."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { mask-___: content-box; }",
+              "answers": [
+                "origin"
+              ],
+              "distractors": [
+                "start",
+                "base"
+              ],
+              "explain": "origin."
+            }
+          ]
+        },
+        {
+          "id": "br-10",
+          "title": "box-reflect aur tab-size values",
+          "concept": "element ka reflection aur tab width.",
+          "example": "div { box-reflect: below 2px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Neeche reflection?",
+              "options": [
+                "below",
+                "bottom",
+                "under",
+                "down"
+              ],
+              "answer": 0,
+              "explain": "below."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "pre { tab-___: 8; }",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "width",
+                "space"
+              ],
+              "explain": "size."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

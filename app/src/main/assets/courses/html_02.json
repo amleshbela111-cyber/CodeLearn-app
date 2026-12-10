@@ -11,10 +11,52 @@
           "concept": "<input> ka type browser ko batata hai kaun sa keyboard aur check karna hai. type=\"email\" @ check karta hai, \"number\" sirf numbers, \"date\" calendar, \"checkbox\" haan/na, \"radio\" ek group mein se ek chunna. Radio buttons ka group same name attribute se banta hai. checked attribute pehle se chuna hua rakhta hai.",
           "example": "<input type=\"email\" placeholder=\"you@mail.com\">\n<input type=\"number\" min=\"1\" max=\"10\">\n<input type=\"checkbox\" checked> Newsletter\n<input type=\"radio\" name=\"plan\" value=\"free\"> Free\n<input type=\"radio\" name=\"plan\" value=\"pro\"> Pro",
           "exercises": [
-            {"type": "choice", "prompt": "Email check karne wala input type?", "options": ["text", "mail", "email", "address"], "answer": 2, "explain": "type=\"email\" email format check karta hai."},
-            {"type": "fill", "prompt": "Ek group mein se ek chunne ke liye input type.", "template": "<input type=\"___\" name=\"plan\">", "answers": ["radio"], "distractors": ["check", "one"], "explain": "radio ek group mein se ek select karta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: label, phir input.", "lines": ["<label>", "  Naam", "  <input type=\"text\">", "</label>"], "explain": "Label input ko wrap karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: number input jiska min 1 ho.", "expected": "<input type=\"number\" min=\"1\">", "accepted": ["<input type=\"number\" min=\"1\">", "<input type=\"number\" min=\"1\" />"], "explain": "<input type=\"number\" min=\"1\">"}
+            {
+              "type": "choice",
+              "prompt": "Email check karne wala input type?",
+              "options": [
+                "text",
+                "mail",
+                "email",
+                "address"
+              ],
+              "answer": 2,
+              "explain": "type=\"email\" email format check karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek group mein se ek chunne ke liye input type.",
+              "template": "<input type=\"___\" name=\"plan\">",
+              "answers": [
+                "radio"
+              ],
+              "distractors": [
+                "check",
+                "one"
+              ],
+              "explain": "radio ek group mein se ek select karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: label, phir input.",
+              "lines": [
+                "<label>",
+                "  Naam",
+                "  <input type=\"text\">",
+                "</label>"
+              ],
+              "explain": "Label input ko wrap karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: number input jiska min 1 ho.",
+              "expected": "<input type=\"number\" min=\"1\">",
+              "accepted": [
+                "<input type=\"number\" min=\"1\">",
+                "<input type=\"number\" min=\"1\" />"
+              ],
+              "explain": "<input type=\"number\" min=\"1\">"
+            }
           ]
         },
         {
@@ -23,10 +65,51 @@
           "concept": "<select> dropdown hai, jiske andar <option value=\"x\">. <textarea> lamba multi-line text. <fieldset> aur <legend> related fields ko group karte hain. label ko for=\"id\" se input ke saath jodte hain, taaki label par click karne se input focus ho.",
           "example": "<label for=\"city\">Shahar</label>\n<select id=\"city\">\n  <option value=\"del\">Delhi</option>\n  <option value=\"mum\">Mumbai</option>\n</select>\n<textarea rows=\"4\"></textarea>",
           "exercises": [
-            {"type": "choice", "prompt": "Dropdown ke options kis tag ke andar?", "options": ["<option>", "<list>", "<item>", "<choice>"], "answer": 0, "explain": "<select> ke andar <option> hote hain."},
-            {"type": "fill", "prompt": "Label ko input se jodne ke liye attribute.", "template": "<label ___=\"email\">Email</label>", "answers": ["for"], "distractors": ["link", "to"], "explain": "for id se match karke jodta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: label, phir select, phir options.", "lines": ["<label for=\"c\">City</label>", "<select id=\"c\">", "<option>Delhi</option>", "</select>"], "explain": "Label pehle, select ke andar options."},
-            {"type": "type", "prompt": "Bina dekhe likho: textarea jiske rows 5 hon.", "expected": "<textarea rows=\"5\"></textarea>", "accepted": ["<textarea rows=\"5\"></textarea>"], "explain": "<textarea rows=\"5\"></textarea>"}
+            {
+              "type": "choice",
+              "prompt": "Dropdown ke options kis tag ke andar?",
+              "options": [
+                "<option>",
+                "<list>",
+                "<item>",
+                "<choice>"
+              ],
+              "answer": 0,
+              "explain": "<select> ke andar <option> hote hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Label ko input se jodne ke liye attribute.",
+              "template": "<label ___=\"email\">Email</label>",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "link",
+                "to"
+              ],
+              "explain": "for id se match karke jodta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: label, phir select, phir options.",
+              "lines": [
+                "<label for=\"c\">City</label>",
+                "<select id=\"c\">",
+                "<option>Delhi</option>",
+                "</select>"
+              ],
+              "explain": "Label pehle, select ke andar options."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: textarea jiske rows 5 hon.",
+              "expected": "<textarea rows=\"5\"></textarea>",
+              "accepted": [
+                "<textarea rows=\"5\"></textarea>"
+              ],
+              "explain": "<textarea rows=\"5\"></textarea>"
+            }
           ]
         },
         {
@@ -35,10 +118,51 @@
           "concept": "required attribute khaali chhodne se rokta hai. minlength aur maxlength text ki length seemit karte hain. pattern regex se format check karta hai. button ka default type submit hai, isliye type=\"button\" lagana zaroori hai agar wo form submit na kare. form action URL aur method (GET ya POST) batata hai.",
           "example": "<form action=\"/save\" method=\"post\">\n  <input type=\"text\" required minlength=\"3\">\n  <button type=\"submit\">Save</button>\n  <button type=\"button\">Cancel</button>\n</form>",
           "exercises": [
-            {"type": "choice", "prompt": "Khaali chhodne par form rokne wala attribute?", "options": ["needed", "required", "must", "block"], "answer": 1, "explain": "required field ko zaroori banata hai."},
-            {"type": "fill", "prompt": "Form data bhejne ka method (POST ke liye).", "template": "<form method=\"___\">", "answers": ["post"], "distractors": ["send", "put2"], "explain": "POST data body mein bhejta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: form, input, submit button.", "lines": ["<form>", "  <input type=\"text\" required>", "  <button type=\"submit\">Go</button>", "</form>"], "explain": "Form ke andar input aur button."},
-            {"type": "type", "prompt": "Bina dekhe likho: button jo form submit na kare (type button).", "expected": "<button type=\"button\">Click</button>", "accepted": ["<button type=\"button\">Click</button>"], "explain": "type=\"button\" form submit nahi karta."}
+            {
+              "type": "choice",
+              "prompt": "Khaali chhodne par form rokne wala attribute?",
+              "options": [
+                "needed",
+                "required",
+                "must",
+                "block"
+              ],
+              "answer": 1,
+              "explain": "required field ko zaroori banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form data bhejne ka method (POST ke liye).",
+              "template": "<form method=\"___\">",
+              "answers": [
+                "post"
+              ],
+              "distractors": [
+                "send",
+                "put"
+              ],
+              "explain": "POST data body mein bhejta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: form, input, submit button.",
+              "lines": [
+                "<form>",
+                "  <input type=\"text\" required>",
+                "  <button type=\"submit\">Go</button>",
+                "</form>"
+              ],
+              "explain": "Form ke andar input aur button."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: button jo form submit na kare (type button).",
+              "expected": "<button type=\"button\">Click</button>",
+              "accepted": [
+                "<button type=\"button\">Click</button>"
+              ],
+              "explain": "type=\"button\" form submit nahi karta."
+            }
           ]
         }
       ]
@@ -53,10 +177,50 @@
           "concept": "Semantic tags batate hain ki hissa kya hai: header (upar), nav (menu), main (mukhya content), section (hissa), article (apna content), aside (side ki jaankari), footer (neeche). Ye screen reader aur search engine dono ko samajh aate hain, aur div se zyada saaf hote hain.",
           "example": "<header>Logo</header>\n<nav>Menu</nav>\n<main>\n  <article>Post</article>\n  <aside>Related</aside>\n</main>\n<footer>(c) 2026</footer>",
           "exercises": [
-            {"type": "choice", "prompt": "Menu links ke liye semantic tag?", "options": ["<menu>", "<nav>", "<links>", "<div>"], "answer": 1, "explain": "nav navigation ke liye hai."},
-            {"type": "fill", "prompt": "Page ka mukhya content ke liye tag.", "template": "<___>Content</main>", "answers": ["main"], "distractors": ["body2", "content"], "explain": "main page ka main content hai."},
-            {"type": "order", "prompt": "Sahi order lagao: header, main, footer.", "lines": ["<header>Top</header>", "<main>Mid</main>", "<footer>End</footer>"], "explain": "Layout ka natural order."},
-            {"type": "type", "prompt": "Bina dekhe likho: footer tag jisme \"Thanks\" ho.", "expected": "<footer>Thanks</footer>", "accepted": ["<footer>Thanks</footer>"], "explain": "<footer>text</footer>"}
+            {
+              "type": "choice",
+              "prompt": "Menu links ke liye semantic tag?",
+              "options": [
+                "<menu>",
+                "<nav>",
+                "<links>",
+                "<div>"
+              ],
+              "answer": 1,
+              "explain": "nav navigation ke liye hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page ka mukhya content ke liye tag.",
+              "template": "<___>Content</main>",
+              "answers": [
+                "main"
+              ],
+              "distractors": [
+                "body",
+                "content"
+              ],
+              "explain": "main page ka main content hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: header, main, footer.",
+              "lines": [
+                "<header>Top</header>",
+                "<main>Mid</main>",
+                "<footer>End</footer>"
+              ],
+              "explain": "Layout ka natural order."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: footer tag jisme \"Thanks\" ho.",
+              "expected": "<footer>Thanks</footer>",
+              "accepted": [
+                "<footer>Thanks</footer>"
+              ],
+              "explain": "<footer>text</footer>"
+            }
           ]
         },
         {
@@ -65,10 +229,50 @@
           "concept": "<video> aur <audio> media chalate hain. controls attribute play button dikhata hai. autoplay muted ke saath hi browser allow karta hai. <source> se alag formats de sakte hain. <iframe> dusri website ko page ke andar dikhata hai, jaise YouTube video.",
           "example": "<video controls width=\"300\">\n  <source src=\"clip.mp4\" type=\"video/mp4\">\n</video>\n<audio src=\"song.mp3\" controls></audio>\n<iframe src=\"https://example.com\" width=\"400\" height=\"200\"></iframe>",
           "exercises": [
-            {"type": "choice", "prompt": "Video ka play button dikhane ke liye?", "options": ["play", "controls", "show", "player"], "answer": 1, "explain": "controls play/pause button dikhata hai."},
-            {"type": "fill", "prompt": "Video ke liye alag formats dene wala tag.", "template": "<video><___ src=\"a.webm\"></video>", "answers": ["source"], "distractors": ["format", "file"], "explain": "<source> se kai file types de sakte hain."},
-            {"type": "order", "prompt": "Sahi order lagao: video tag, source, close.", "lines": ["<video controls>", "  <source src=\"a.mp4\">", "</video>"], "explain": "Source video ke andar."},
-            {"type": "type", "prompt": "Bina dekhe likho: audio tag jiska src music.mp3 aur controls ho.", "expected": "<audio src=\"music.mp3\" controls></audio>", "accepted": ["<audio src=\"music.mp3\" controls></audio>"], "explain": "<audio src=\"file\" controls></audio>"}
+            {
+              "type": "choice",
+              "prompt": "Video ka play button dikhane ke liye?",
+              "options": [
+                "play",
+                "controls",
+                "show",
+                "player"
+              ],
+              "answer": 1,
+              "explain": "controls play/pause button dikhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video ke liye alag formats dene wala tag.",
+              "template": "<video><___ src=\"a.webm\"></video>",
+              "answers": [
+                "source"
+              ],
+              "distractors": [
+                "format",
+                "file"
+              ],
+              "explain": "<source> se kai file types de sakte hain."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: video tag, source, close.",
+              "lines": [
+                "<video controls>",
+                "  <source src=\"a.mp4\">",
+                "</video>"
+              ],
+              "explain": "Source video ke andar."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: audio tag jiska src music.mp3 aur controls ho.",
+              "expected": "<audio src=\"music.mp3\" controls></audio>",
+              "accepted": [
+                "<audio src=\"music.mp3\" controls></audio>"
+              ],
+              "explain": "<audio src=\"file\" controls></audio>"
+            }
           ]
         },
         {
@@ -77,10 +281,50 @@
           "concept": "Mobile par page sahi size mein dikhe, isliye head mein <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> lagate hain. data-* attributes apna custom data rakhte hain: data-id=\"5\". JavaScript aur CSS dono unhe padh sakte hain, jaise element.dataset.id.",
           "example": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<div data-id=\"5\" data-name=\"Ravi\"></div>",
           "exercises": [
-            {"type": "choice", "prompt": "Mobile par sahi width ke liye meta tag ka name?", "options": ["size", "viewport", "screen", "mobile"], "answer": 1, "explain": "viewport meta tag mobile layout ko sahi karta hai."},
-            {"type": "fill", "prompt": "Custom data attribute ka prefix.", "template": "<div ___-id=\"3\"></div>", "answers": ["data"], "distractors": ["custom", "x"], "explain": "data-* custom attribute hai."},
-            {"type": "order", "prompt": "Sahi order lagao: meta viewport head ke andar.", "lines": ["<head>", "  <meta name=\"viewport\" content=\"width=device-width\">", "</head>"], "explain": "Meta head mein hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: div jiska data-role admin ho.", "expected": "<div data-role=\"admin\"></div>", "accepted": ["<div data-role=\"admin\"></div>"], "explain": "<div data-role=\"value\"></div>"}
+            {
+              "type": "choice",
+              "prompt": "Mobile par sahi width ke liye meta tag ka name?",
+              "options": [
+                "size",
+                "viewport",
+                "screen",
+                "mobile"
+              ],
+              "answer": 1,
+              "explain": "viewport meta tag mobile layout ko sahi karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom data attribute ka prefix.",
+              "template": "<div ___-id=\"3\"></div>",
+              "answers": [
+                "data"
+              ],
+              "distractors": [
+                "custom",
+                "x"
+              ],
+              "explain": "data-* custom attribute hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: meta viewport head ke andar.",
+              "lines": [
+                "<head>",
+                "  <meta name=\"viewport\" content=\"width=device-width\">",
+                "</head>"
+              ],
+              "explain": "Meta head mein hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: div jiska data-role admin ho.",
+              "expected": "<div data-role=\"admin\"></div>",
+              "accepted": [
+                "<div data-role=\"admin\"></div>"
+              ],
+              "explain": "<div data-role=\"value\"></div>"
+            }
           ]
         }
       ]

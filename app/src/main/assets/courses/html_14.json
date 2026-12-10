@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "ARIA Roles aur Forms Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ar-1",
+          "title": "ARIA role button aur navigation",
+          "concept": "role div ko button ki tarah batata hai, nav role navigation hai.",
+          "example": "<div role=\"button\" tabindex=\"0\">Go</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Div ko button banane wala role?",
+              "options": [
+                "button",
+                "click",
+                "action",
+                "press"
+              ],
+              "answer": 0,
+              "explain": "role=button."
+            },
+            {
+              "type": "fill",
+              "prompt": "Navigation role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "navigation"
+              ],
+              "distractors": [
+                "nav",
+                "menu"
+              ],
+              "explain": "navigation."
+            }
+          ]
+        },
+        {
+          "id": "ar-2",
+          "title": "ARIA live aur label",
+          "concept": "aria-live screen reader ko update batata hai, aria-label accessible naam deta hai.",
+          "example": "<div aria-live=\"polite\">Saved</div>\n<button aria-label=\"Close\">X</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Update ko polite batane ke liye?",
+              "options": [
+                "aria-live",
+                "aria-update",
+                "live",
+                "notify"
+              ],
+              "answer": 0,
+              "explain": "aria-live."
+            },
+            {
+              "type": "fill",
+              "prompt": "Button ka accessible naam.",
+              "template": "<button ___=\"Close\">",
+              "answers": [
+                "aria-label"
+              ],
+              "distractors": [
+                "label",
+                "title"
+              ],
+              "explain": "aria-label."
+            }
+          ]
+        },
+        {
+          "id": "fm-1",
+          "title": "Input attributes: required, pattern, min/max",
+          "concept": "required khali nahi chhodne deta, pattern regex se check karta hai, min/max range deta hai.",
+          "example": "<input type=\"number\" min=\"1\" max=\"5\" required>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khali field na chhodne ke liye?",
+              "options": [
+                "required",
+                "notempty",
+                "must",
+                "force"
+              ],
+              "answer": 0,
+              "explain": "required."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ki minimum value.",
+              "template": "<input type=\"number\" ___=\"1\">",
+              "answers": [
+                "min"
+              ],
+              "distractors": [
+                "low",
+                "least"
+              ],
+              "explain": "min."
+            }
+          ]
+        },
+        {
+          "id": "fm-2",
+          "title": "Datalist aur autocomplete",
+          "concept": "datalist suggestions deta hai, autocomplete browser ko fill karne deta hai.",
+          "example": "<input list=\"c\">\n<datalist id=\"c\"><option value=\"Delhi\"></datalist>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Suggestions dene wala tag?",
+              "options": [
+                "datalist",
+                "options",
+                "suggest",
+                "list"
+              ],
+              "answer": 0,
+              "explain": "datalist."
+            },
+            {
+              "type": "fill",
+              "prompt": "Autocomplete off karne ki value.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "off"
+              ],
+              "distractors": [
+                "no",
+                "false"
+              ],
+              "explain": "off."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

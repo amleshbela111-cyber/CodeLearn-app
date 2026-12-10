@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "CSS Property Value Lists: Baaki",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "vl-1",
+          "title": "writing-mode aur direction values",
+          "concept": "horizontal ya vertical text; ltr/rtl.",
+          "example": "div { writing-mode: vertical-rl; direction: rtl; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Vertical text right-to-left?",
+              "options": [
+                "vertical-rl",
+                "vertical-lr",
+                "rl",
+                "vert"
+              ],
+              "answer": 0,
+              "explain": "vertical-rl."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text direction right-to-left.",
+              "template": "div { direction: ___; }",
+              "answers": [
+                "rtl"
+              ],
+              "distractors": [
+                "right",
+                "back"
+              ],
+              "explain": "rtl."
+            }
+          ]
+        },
+        {
+          "id": "vl-2",
+          "title": "overflow-wrap aur word-break values",
+          "concept": "lambe words ko todna.",
+          "example": "p { overflow-wrap: break-word; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lambe word ko todne ki value?",
+              "options": [
+                "break-word",
+                "wrap",
+                "cut",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "break-word."
+            },
+            {
+              "type": "fill",
+              "prompt": "Word-break ka all value.",
+              "template": "p { word-break: ___; }",
+              "answers": [
+                "break-all"
+              ],
+              "distractors": [
+                "cut-all",
+                "split"
+              ],
+              "explain": "break-all."
+            }
+          ]
+        },
+        {
+          "id": "vl-3",
+          "title": "mix-blend-mode aur background-blend-mode",
+          "concept": "layers ko mix karna.",
+          "example": "img { mix-blend-mode: multiply; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Multiply blend?",
+              "options": [
+                "multiply",
+                "merge",
+                "add",
+                "blend"
+              ],
+              "answer": 0,
+              "explain": "multiply."
+            },
+            {
+              "type": "fill",
+              "prompt": "Background layers blend.",
+              "template": "div { background-blend-mode: ___; }",
+              "answers": [
+                "screen"
+              ],
+              "distractors": [
+                "mix",
+                "join"
+              ],
+              "explain": "screen."
+            }
+          ]
+        },
+        {
+          "id": "vl-4",
+          "title": "isolation aur stacking",
+          "concept": "blend context alag rakhna.",
+          "example": "div { isolation: isolate; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya stacking context banane wali value?",
+              "options": [
+                "isolate",
+                "isolated",
+                "new",
+                "alone"
+              ],
+              "answer": 0,
+              "explain": "isolate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default value.",
+              "template": "div { isolation: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "normal",
+                "none"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "vl-5",
+          "title": "appearance: none aur custom controls",
+          "concept": "native style hatana.",
+          "example": "select { appearance: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Native style hatane wali value?",
+              "options": [
+                "none",
+                "hide",
+                "off",
+                "plain"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default appearance.",
+              "template": "select { appearance: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "normal",
+                "native"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "vl-6",
+          "title": "object-fit values: fill, contain, cover, none, scale-down",
+          "concept": "image box mein.",
+          "example": "img { object-fit: scale-down; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota ho to chhota, bada ho to contain?",
+              "options": [
+                "scale-down",
+                "shrink",
+                "fit",
+                "min"
+              ],
+              "answer": 0,
+              "explain": "scale-down."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image bina scale ke.",
+              "template": "img { object-fit: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "original",
+                "actual"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "vl-7",
+          "title": "text-decoration-line values",
+          "concept": "underline, overline, line-through.",
+          "example": "p { text-decoration-line: line-through; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Strikethrough?",
+              "options": [
+                "line-through",
+                "strike",
+                "cross",
+                "delete"
+              ],
+              "answer": 0,
+              "explain": "line-through."
+            },
+            {
+              "type": "fill",
+              "prompt": "Upar ki line.",
+              "template": "p { text-decoration-line: ___; }",
+              "answers": [
+                "overline"
+              ],
+              "distractors": [
+                "top",
+                "above"
+              ],
+              "explain": "overline."
+            }
+          ]
+        },
+        {
+          "id": "vl-8",
+          "title": "font-variant-numeric aur font-stretch",
+          "concept": "numbers ka style aur font width.",
+          "example": "p { font-variant-numeric: tabular-nums; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Numbers ki width same?",
+              "options": [
+                "tabular-nums",
+                "lining",
+                "same",
+                "fixed"
+              ],
+              "answer": 0,
+              "explain": "tabular-nums."
+            },
+            {
+              "type": "fill",
+              "prompt": "Condensed font width.",
+              "template": "p { font-stretch: ___; }",
+              "answers": [
+                "condensed"
+              ],
+              "distractors": [
+                "narrow",
+                "thin"
+              ],
+              "explain": "condensed."
+            }
+          ]
+        },
+        {
+          "id": "vl-9",
+          "title": "transition-property values",
+          "concept": "kaunsi property animate ho.",
+          "example": "div { transition-property: opacity, transform; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab properties?",
+              "options": [
+                "all",
+                "any",
+                "every",
+                "full"
+              ],
+              "answer": 0,
+              "explain": "all."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf opacity.",
+              "template": "div { transition-property: ___; }",
+              "answers": [
+                "opacity"
+              ],
+              "distractors": [
+                "alpha",
+                "fade"
+              ],
+              "explain": "opacity."
+            }
+          ]
+        },
+        {
+          "id": "vl-10",
+          "title": "animation-timing-function: steps aur step-start/step-end",
+          "concept": "jump-jump animation.",
+          "example": "div { animation-timing-function: steps(4, end); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek step par start?",
+              "options": [
+                "step-start",
+                "step-begin",
+                "start",
+                "first"
+              ],
+              "answer": 0,
+              "explain": "step-start."
+            },
+            {
+              "type": "fill",
+              "prompt": "Steps ka function.",
+              "template": "div { animation-timing-function: ___(4); }",
+              "answers": [
+                "steps"
+              ],
+              "distractors": [
+                "step",
+                "jump"
+              ],
+              "explain": "steps()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

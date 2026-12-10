@@ -1,0 +1,406 @@
+{
+  "units": [
+    {
+      "title": "HTML Input, Media aur ARIA Attributes",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "x1",
+          "title": "Input: placeholder aur pattern detail",
+          "concept": "placeholder example dikhata hai, pattern regex se format check karta hai.",
+          "example": "<input placeholder=\"abc@x.com\" pattern=\"[a-z]+@[a-z]+\\.com\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Format check ke liye?",
+              "options": [
+                "pattern",
+                "regex",
+                "format",
+                "check"
+              ],
+              "answer": 0,
+              "explain": "pattern."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hint ka attribute.",
+              "template": "<input ___=\"Email\">",
+              "answers": [
+                "placeholder"
+              ],
+              "distractors": [
+                "hint",
+                "label"
+              ],
+              "explain": "placeholder."
+            }
+          ]
+        },
+        {
+          "id": "x2",
+          "title": "Input: maxlength, minlength aur size",
+          "concept": "maxlength/minlength text ki length limit karte hain, size visible width.",
+          "example": "<input maxlength=\"10\" minlength=\"3\" size=\"20\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Maximum length attribute?",
+              "options": [
+                "maxlength",
+                "max",
+                "limit",
+                "length"
+              ],
+              "answer": 0,
+              "explain": "maxlength."
+            },
+            {
+              "type": "fill",
+              "prompt": "Visible width ka attribute.",
+              "template": "<input ___=\"20\">",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "width",
+                "cols"
+              ],
+              "explain": "size."
+            }
+          ]
+        },
+        {
+          "id": "x3",
+          "title": "Input: step, multiple aur accept",
+          "concept": "step number ka jump, accept file type, multiple ek se zyada.",
+          "example": "<input type=\"number\" step=\"0.5\">\n<input type=\"file\" accept=\"image/*\" multiple>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File type limit ka attribute?",
+              "options": [
+                "accept",
+                "type",
+                "filter",
+                "only"
+              ],
+              "answer": 0,
+              "explain": "accept."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ka jump.",
+              "template": "<input type=\"number\" ___=\"0.5\">",
+              "answers": [
+                "step"
+              ],
+              "distractors": [
+                "jump",
+                "inc"
+              ],
+              "explain": "step."
+            }
+          ]
+        },
+        {
+          "id": "x4",
+          "title": "Input: list, autocomplete aur form attribute",
+          "concept": "list datalist se jodta, form input ko kisi aur form se jodta.",
+          "example": "<input list=\"c\" autocomplete=\"off\" form=\"f\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input ko dusre form se jodne ka attribute?",
+              "options": [
+                "form",
+                "owner",
+                "target",
+                "link"
+              ],
+              "answer": 0,
+              "explain": "form."
+            },
+            {
+              "type": "fill",
+              "prompt": "Autocomplete band karne ka value.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "off"
+              ],
+              "distractors": [
+                "no",
+                "false"
+              ],
+              "explain": "off."
+            }
+          ]
+        },
+        {
+          "id": "x5",
+          "title": "Form: action, method aur enctype",
+          "concept": "action server URL, method GET/POST, enctype file upload ke liye.",
+          "example": "<form action=\"/up\" method=\"post\" enctype=\"multipart/form-data\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File upload form ke liye enctype?",
+              "options": [
+                "multipart/form-data",
+                "text/plain2",
+                "json",
+                "binary"
+              ],
+              "answer": 0,
+              "explain": "multipart/form-data."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form ka method.",
+              "template": "<form ___=\"post\">",
+              "answers": [
+                "method"
+              ],
+              "distractors": [
+                "send",
+                "type"
+              ],
+              "explain": "method."
+            }
+          ]
+        },
+        {
+          "id": "x6",
+          "title": "Form: novalidate aur target",
+          "concept": "novalidate browser validation band karta hai, target response kahan khule.",
+          "example": "<form novalidate target=\"_blank\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser validation band karne ka attribute?",
+              "options": [
+                "novalidate",
+                "nocheck",
+                "skipcheck",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "novalidate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Response naye tab mein.",
+              "template": "<form target=\"___\">",
+              "answers": [
+                "_blank"
+              ],
+              "distractors": [
+                "new",
+                "tab"
+              ],
+              "explain": "_blank."
+            }
+          ]
+        },
+        {
+          "id": "x7",
+          "title": "Media: loop aur playsinline",
+          "concept": "loop repeat karta hai, playsinline mobile par inline play karta hai.",
+          "example": "<video playsinline loop src=\"a.mp4\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mobile par inline play ka attribute?",
+              "options": [
+                "playsinline",
+                "inline",
+                "mobile",
+                "fullscreen"
+              ],
+              "answer": 0,
+              "explain": "playsinline."
+            },
+            {
+              "type": "fill",
+              "prompt": "Repeat ka attribute.",
+              "template": "<video ___>",
+              "answers": [
+                "loop"
+              ],
+              "distractors": [
+                "repeat",
+                "again"
+              ],
+              "explain": "loop."
+            }
+          ]
+        },
+        {
+          "id": "x8",
+          "title": "Media: crossorigin aur width/height",
+          "concept": "crossorigin cross-site resources ke liye, width/height video size.",
+          "example": "<video width=\"320\" height=\"240\" crossorigin=\"anonymous\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cross-site resource ke liye attribute?",
+              "options": [
+                "crossorigin",
+                "origin",
+                "cors",
+                "cross"
+              ],
+              "answer": 0,
+              "explain": "crossorigin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video ka width attribute.",
+              "template": "<video ___=\"320\">",
+              "answers": [
+                "width"
+              ],
+              "distractors": [
+                "size",
+                "w2"
+              ],
+              "explain": "width."
+            }
+          ]
+        },
+        {
+          "id": "x9",
+          "title": "Global: autocapitalize aur enterkeyhint",
+          "concept": "autocapitalize keyboard par capital letters control karta hai, enterkeyhint Enter key ka label.",
+          "example": "<input autocapitalize=\"words\" enterkeyhint=\"search\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Enter key ka label attribute?",
+              "options": [
+                "enterkeyhint",
+                "enterlabel",
+                "key",
+                "action"
+              ],
+              "answer": 0,
+              "explain": "enterkeyhint."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har word capital karne ka value.",
+              "template": "autocapitalize=\"___\"",
+              "answers": [
+                "words"
+              ],
+              "distractors": [
+                "title",
+                "caps"
+              ],
+              "explain": "words."
+            }
+          ]
+        },
+        {
+          "id": "x10",
+          "title": "ARIA attributes: aria-required, aria-invalid, aria-disabled",
+          "concept": "required, invalid aur disabled state batate hain.",
+          "example": "<input aria-required=\"true\" aria-invalid=\"true\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Invalid input ka aria attribute?",
+              "options": [
+                "aria-invalid",
+                "invalid",
+                "error",
+                "wrong"
+              ],
+              "answer": 0,
+              "explain": "aria-invalid."
+            },
+            {
+              "type": "fill",
+              "prompt": "Disabled state.",
+              "template": "<div ___=\"true\">",
+              "answers": [
+                "aria-disabled"
+              ],
+              "distractors": [
+                "disabled",
+                "off"
+              ],
+              "explain": "aria-disabled."
+            }
+          ]
+        },
+        {
+          "id": "x11",
+          "title": "ARIA attributes: aria-haspopup, aria-sort, aria-level",
+          "concept": "popup batata hai, sort direction, aur heading level.",
+          "example": "<th aria-sort=\"ascending\">Name</th>\n<button aria-haspopup=\"true\">Menu</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table sort direction ka attribute?",
+              "options": [
+                "aria-sort",
+                "sort",
+                "order",
+                "asc"
+              ],
+              "answer": 0,
+              "explain": "aria-sort."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup hai ya nahi.",
+              "template": "<button ___=\"true\">",
+              "answers": [
+                "aria-haspopup"
+              ],
+              "distractors": [
+                "popup",
+                "menu"
+              ],
+              "explain": "aria-haspopup."
+            }
+          ]
+        },
+        {
+          "id": "x12",
+          "title": "ARIA attributes: aria-owns, aria-colcount, aria-rowindex",
+          "concept": "DOM mein parent-child ka alag structure, grid ki total columns, aur row ka index.",
+          "example": "<div role=\"grid\" aria-colcount=\"5\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Grid ki total columns ka attribute?",
+              "options": [
+                "aria-colcount",
+                "colcount",
+                "columns",
+                "cols"
+              ],
+              "answer": 0,
+              "explain": "aria-colcount."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ka DOM child owner attribute.",
+              "template": "<div ___=\"list1\">",
+              "answers": [
+                "aria-owns"
+              ],
+              "distractors": [
+                "owns",
+                "parent"
+              ],
+              "explain": "aria-owns."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

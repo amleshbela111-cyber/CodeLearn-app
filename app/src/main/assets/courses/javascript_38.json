@@ -1,0 +1,842 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Math aur Number Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsm-1-javascript_38",
+          "title": "Math/Number method: Math.abs",
+          "concept": "Math.abs — absolute value.",
+          "example": "Math.abs(-5) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'absolute value' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.abs",
+                "Math.sign",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Math.abs: absolute value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(-5)",
+              "answers": [
+                "Math.abs"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.abs."
+            }
+          ]
+        },
+        {
+          "id": "jsm-2-javascript_38",
+          "title": "Math/Number method: Math.ceil",
+          "concept": "Math.ceil — upar round.",
+          "example": "Math.ceil(4.1) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'upar round' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.ceil",
+                "Math.floor",
+                "Math.round"
+              ],
+              "answer": 0,
+              "explain": "Math.ceil: upar round."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(4.1)",
+              "answers": [
+                "Math.ceil"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.ceil."
+            }
+          ]
+        },
+        {
+          "id": "jsm-3-javascript_38",
+          "title": "Math/Number method: Math.floor",
+          "concept": "Math.floor — neeche round.",
+          "example": "Math.floor(4.9) // 4",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'neeche round' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.floor",
+                "Math.ceil",
+                "Math.trunc"
+              ],
+              "answer": 0,
+              "explain": "Math.floor: neeche round."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(4.9)",
+              "answers": [
+                "Math.floor"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.floor."
+            }
+          ]
+        },
+        {
+          "id": "jsm-4-javascript_38",
+          "title": "Math/Number method: Math.round",
+          "concept": "Math.round — nearest integer.",
+          "example": "Math.round(4.5) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'nearest integer' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.round",
+                "Math.ceil",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Math.round: nearest integer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(4.5)",
+              "answers": [
+                "Math.round"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.round."
+            }
+          ]
+        },
+        {
+          "id": "jsm-5",
+          "title": "Math/Number method: Math.trunc",
+          "concept": "Math.trunc — decimal hatakar integer.",
+          "example": "Math.trunc(-4.9) // -4",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'decimal hatakar integer' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.trunc",
+                "Math.floor",
+                "Math.round"
+              ],
+              "answer": 0,
+              "explain": "Math.trunc: decimal hatakar integer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(-4.9)",
+              "answers": [
+                "Math.trunc"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.trunc."
+            }
+          ]
+        },
+        {
+          "id": "jsm-6",
+          "title": "Math/Number method: Math.sign",
+          "concept": "Math.sign — -1, 0, 1 batata.",
+          "example": "Math.sign(-9) // -1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'-1, 0, 1 batata' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.sign",
+                "Math.abs",
+                "Math.max"
+              ],
+              "answer": 0,
+              "explain": "Math.sign: -1, 0, 1 batata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(-9)",
+              "answers": [
+                "Math.sign"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.sign."
+            }
+          ]
+        },
+        {
+          "id": "jsm-7",
+          "title": "Math/Number method: Math.max",
+          "concept": "Math.max — sabse bada.",
+          "example": "Math.max(1, 5) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sabse bada' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.max",
+                "Math.min",
+                "Math.abs"
+              ],
+              "answer": 0,
+              "explain": "Math.max: sabse bada."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(1, 5)",
+              "answers": [
+                "Math.max"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.max."
+            }
+          ]
+        },
+        {
+          "id": "jsm-8",
+          "title": "Math/Number method: Math.min",
+          "concept": "Math.min — sabse chhota.",
+          "example": "Math.min(1, 5) // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sabse chhota' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.min",
+                "Math.max",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Math.min: sabse chhota."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(1, 5)",
+              "answers": [
+                "Math.min"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.min."
+            }
+          ]
+        },
+        {
+          "id": "jsm-9",
+          "title": "Math/Number method: Math.pow",
+          "concept": "Math.pow — power.",
+          "example": "Math.pow(2, 3) // 8",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'power' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.pow",
+                "Math.sqrt",
+                "Math.exp"
+              ],
+              "answer": 0,
+              "explain": "Math.pow: power."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(2, 3)",
+              "answers": [
+                "Math.pow"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.pow."
+            }
+          ]
+        },
+        {
+          "id": "jsm-10",
+          "title": "Math/Number method: Math.sqrt",
+          "concept": "Math.sqrt — square root.",
+          "example": "Math.sqrt(16) // 4",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'square root' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.sqrt",
+                "Math.cbrt",
+                "Math.pow"
+              ],
+              "answer": 0,
+              "explain": "Math.sqrt: square root."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(16)",
+              "answers": [
+                "Math.sqrt"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.sqrt."
+            }
+          ]
+        },
+        {
+          "id": "jsm-11",
+          "title": "Math/Number method: Math.cbrt",
+          "concept": "Math.cbrt — cube root.",
+          "example": "Math.cbrt(27) // 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'cube root' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.cbrt",
+                "Math.sqrt",
+                "Math.pow"
+              ],
+              "answer": 0,
+              "explain": "Math.cbrt: cube root."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(27)",
+              "answers": [
+                "Math.cbrt"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.cbrt."
+            }
+          ]
+        },
+        {
+          "id": "jsm-12",
+          "title": "Math/Number method: Math.random",
+          "concept": "Math.random — 0 se 1 ke beech random.",
+          "example": "Math.random()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'0 se 1 ke beech random' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.random",
+                "Math.floor",
+                "Math.round"
+              ],
+              "answer": 0,
+              "explain": "Math.random: 0 se 1 ke beech random."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___()",
+              "answers": [
+                "Math.random"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.random."
+            }
+          ]
+        },
+        {
+          "id": "jsm-13",
+          "title": "Math/Number method: Math.log",
+          "concept": "Math.log — natural log.",
+          "example": "Math.log(Math.E) // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'natural log' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.log",
+                "Math.log10",
+                "Math.log2"
+              ],
+              "answer": 0,
+              "explain": "Math.log: natural log."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(Math.E)",
+              "answers": [
+                "Math.log"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.log."
+            }
+          ]
+        },
+        {
+          "id": "jsm-14",
+          "title": "Math/Number method: Math.log10",
+          "concept": "Math.log10 — base 10 log.",
+          "example": "Math.log10(100) // 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'base 10 log' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.log10",
+                "Math.log",
+                "Math.log2"
+              ],
+              "answer": 0,
+              "explain": "Math.log10: base 10 log."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(100)",
+              "answers": [
+                "Math.log10"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.log10."
+            }
+          ]
+        },
+        {
+          "id": "jsm-15",
+          "title": "Math/Number method: Math.hypot",
+          "concept": "Math.hypot — hypotenuse.",
+          "example": "Math.hypot(3, 4) // 5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'hypotenuse' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.hypot",
+                "Math.sqrt",
+                "Math.pow"
+              ],
+              "answer": 0,
+              "explain": "Math.hypot: hypotenuse."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(3, 4)",
+              "answers": [
+                "Math.hypot"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.hypot."
+            }
+          ]
+        },
+        {
+          "id": "jsm-16",
+          "title": "Math/Number method: Math.sin",
+          "concept": "Math.sin — sine.",
+          "example": "Math.sin(0) // 0",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sine' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.sin",
+                "Math.cos",
+                "Math.tan"
+              ],
+              "answer": 0,
+              "explain": "Math.sin: sine."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(0)",
+              "answers": [
+                "Math.sin"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.sin."
+            }
+          ]
+        },
+        {
+          "id": "jsm-17",
+          "title": "Math/Number method: Math.PI",
+          "concept": "Math.PI — pi ka value.",
+          "example": "Math.PI // 3.14159...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pi ka value' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Math.PI",
+                "Math.E",
+                "Math.LN2"
+              ],
+              "answer": 0,
+              "explain": "Math.PI: pi ka value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___",
+              "answers": [
+                "Math.PI"
+              ],
+              "distractors": [
+                "zzMat",
+                "qqMat"
+              ],
+              "explain": "Math.PI."
+            }
+          ]
+        },
+        {
+          "id": "jsm-18",
+          "title": "Math/Number method: Number.isInteger",
+          "concept": "Number.isInteger — integer hai?.",
+          "example": "Number.isInteger(5) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'integer hai?' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.isInteger",
+                "Number.isFinite",
+                "Number.isSafeInteger"
+              ],
+              "answer": 0,
+              "explain": "Number.isInteger: integer hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___(5)",
+              "answers": [
+                "Number.isInteger"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.isInteger."
+            }
+          ]
+        },
+        {
+          "id": "jsm-19",
+          "title": "Math/Number method: Number.isNaN",
+          "concept": "Number.isNaN — NaN hai?.",
+          "example": "Number.isNaN(NaN) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'NaN hai?' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.isNaN",
+                "isNaN",
+                "Number.isFinite"
+              ],
+              "answer": 0,
+              "explain": "Number.isNaN: NaN hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___(NaN)",
+              "answers": [
+                "Number.isNaN"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.isNaN."
+            }
+          ]
+        },
+        {
+          "id": "jsm-20",
+          "title": "Math/Number method: Number.isFinite",
+          "concept": "Number.isFinite — finite hai?.",
+          "example": "Number.isFinite(5) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'finite hai?' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.isFinite",
+                "Number.isInteger",
+                "isFinite"
+              ],
+              "answer": 0,
+              "explain": "Number.isFinite: finite hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___(5)",
+              "answers": [
+                "Number.isFinite"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.isFinite."
+            }
+          ]
+        },
+        {
+          "id": "jsm-21",
+          "title": "Math/Number method: Number.parseFloat",
+          "concept": "Number.parseFloat — string se float.",
+          "example": "Number.parseFloat('3.5') // 3.5",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'string se float' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.parseFloat",
+                "Number.parseInt",
+                "Number"
+              ],
+              "answer": 0,
+              "explain": "Number.parseFloat: string se float."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___('3.5')",
+              "answers": [
+                "Number.parseFloat"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.parseFloat."
+            }
+          ]
+        },
+        {
+          "id": "jsm-22",
+          "title": "Math/Number method: Number.parseInt",
+          "concept": "Number.parseInt — string se integer.",
+          "example": "Number.parseInt('42px') // 42",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'string se integer' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.parseInt",
+                "Number.parseFloat",
+                "parseFloat"
+              ],
+              "answer": 0,
+              "explain": "Number.parseInt: string se integer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___('42px')",
+              "answers": [
+                "Number.parseInt"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.parseInt."
+            }
+          ]
+        },
+        {
+          "id": "jsm-23",
+          "title": "Math/Number method: toFixed",
+          "concept": "toFixed — decimal digits fix karna (string).",
+          "example": "(3.14159).toFixed(2) // '3.14'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'decimal digits fix karna (string)' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "toFixed",
+                "toPrecision",
+                "toString"
+              ],
+              "answer": 0,
+              "explain": "toFixed: decimal digits fix karna (string)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "n.___(2)",
+              "answers": [
+                "toFixed"
+              ],
+              "distractors": [
+                "zztoF",
+                "qqtoF"
+              ],
+              "explain": "toFixed."
+            }
+          ]
+        },
+        {
+          "id": "jsm-24",
+          "title": "Math/Number method: toPrecision",
+          "concept": "toPrecision — total significant digits.",
+          "example": "(3.14159).toPrecision(3) // '3.14'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'total significant digits' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "toPrecision",
+                "toFixed",
+                "toExponential"
+              ],
+              "answer": 0,
+              "explain": "toPrecision: total significant digits."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "n.___(3)",
+              "answers": [
+                "toPrecision"
+              ],
+              "distractors": [
+                "zztoP",
+                "qqtoP"
+              ],
+              "explain": "toPrecision."
+            }
+          ]
+        },
+        {
+          "id": "jsm-25",
+          "title": "Math/Number method: toString",
+          "concept": "toString — radix ke saath string.",
+          "example": "(255).toString(16) // 'ff'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'radix ke saath string' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "toString",
+                "toFixed",
+                "String"
+              ],
+              "answer": 0,
+              "explain": "toString: radix ke saath string."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "n.___(16)",
+              "answers": [
+                "toString"
+              ],
+              "distractors": [
+                "zztoS",
+                "qqtoS"
+              ],
+              "explain": "toString."
+            }
+          ]
+        },
+        {
+          "id": "jsm-26",
+          "title": "Math/Number method: Number.MAX_SAFE_INTEGER",
+          "concept": "Number.MAX_SAFE_INTEGER — safe max integer.",
+          "example": "Number.MAX_SAFE_INTEGER",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'safe max integer' kaun sa Math/Number method method karta hai?",
+              "options": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.MAX_VALUE",
+                "Infinity"
+              ],
+              "answer": 0,
+              "explain": "Number.MAX_SAFE_INTEGER: safe max integer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Number.___",
+              "answers": [
+                "Number.MAX_SAFE_INTEGER"
+              ],
+              "distractors": [
+                "zzNum",
+                "qqNum"
+              ],
+              "explain": "Number.MAX_SAFE_INTEGER."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

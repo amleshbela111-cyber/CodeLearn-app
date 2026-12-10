@@ -1,0 +1,241 @@
+{
+  "units": [
+    {
+      "title": "CSS Transform, Transition aur Animation Values",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ta-1",
+          "title": "transform: translate, rotate, scale, skew",
+          "concept": "element ko move, ghumana, bada/chhota karna.",
+          "example": "div { transform: translate(10px, 5px) rotate(45deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ghumane wala function?",
+              "options": [
+                "rotate()",
+                "turn()2",
+                "spin()2",
+                "round()2"
+              ],
+              "answer": 0,
+              "explain": "rotate()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Size badhane wala function.",
+              "template": "div { transform: ___(1.2); }",
+              "answers": [
+                "scale"
+              ],
+              "distractors": [
+                "zoom",
+                "size"
+              ],
+              "explain": "scale."
+            }
+          ]
+        },
+        {
+          "id": "ta-2",
+          "title": "transform-origin aur transform order",
+          "concept": "pivot point; function ka order matter karta hai.",
+          "example": "div { transform-origin: top left; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ghumne ka center badlne wali property?",
+              "options": [
+                "transform-origin",
+                "origin",
+                "pivot",
+                "center"
+              ],
+              "answer": 0,
+              "explain": "transform-origin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Center pivot value.",
+              "template": "div { transform-origin: ___; }",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "center."
+            }
+          ]
+        },
+        {
+          "id": "ta-3",
+          "title": "transition: property, duration, timing, delay",
+          "concept": "badlav smooth kaise ho.",
+          "example": "a { transition: color 0.3s ease 0s; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Transition duration unit?",
+              "options": [
+                "s ya ms",
+                "px",
+                "deg",
+                "em"
+              ],
+              "answer": 0,
+              "explain": "s ya ms."
+            },
+            {
+              "type": "fill",
+              "prompt": "Transition ka timing function ease-in-out.",
+              "template": "a { transition-timing-function: ___; }",
+              "answers": [
+                "ease-in-out"
+              ],
+              "distractors": [
+                "smooth",
+                "slow"
+              ],
+              "explain": "ease-in-out."
+            }
+          ]
+        },
+        {
+          "id": "ta-4",
+          "title": "timing functions: linear, ease, steps, cubic-bezier",
+          "concept": "speed curve.",
+          "example": "div { transition-timing-function: steps(4); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Seedha same speed?",
+              "options": [
+                "linear",
+                "ease",
+                "steps",
+                "bounce"
+              ],
+              "answer": 0,
+              "explain": "linear."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom curve function.",
+              "template": "div { transition-timing-function: ___(0.1, 0.7, 1, 0.1); }",
+              "answers": [
+                "cubic-bezier"
+              ],
+              "distractors": [
+                "bezier",
+                "curve"
+              ],
+              "explain": "cubic-bezier."
+            }
+          ]
+        },
+        {
+          "id": "ta-5",
+          "title": "animation-iteration-count aur animation-direction",
+          "concept": "kitni baar aur kis direction mein.",
+          "example": "div { animation-iteration-count: infinite; animation-direction: alternate; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hamesha chalne wala count?",
+              "options": [
+                "infinite",
+                "forever",
+                "always",
+                "loop"
+              ],
+              "answer": 0,
+              "explain": "infinite."
+            },
+            {
+              "type": "fill",
+              "prompt": "Aage-peeche chalne wali direction.",
+              "template": "div { animation-direction: ___; }",
+              "answers": [
+                "alternate"
+              ],
+              "distractors": [
+                "reverse-back",
+                "bounce"
+              ],
+              "explain": "alternate."
+            }
+          ]
+        },
+        {
+          "id": "ta-6",
+          "title": "animation-fill-mode: none, forwards, backwards, both",
+          "concept": "animation ke baad ya pehle style.",
+          "example": "div { animation-fill-mode: forwards; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Animation ke end state ko rakhne wali value?",
+              "options": [
+                "forwards",
+                "keep",
+                "stay",
+                "hold"
+              ],
+              "answer": 0,
+              "explain": "forwards."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dono taraf fill karne wali value.",
+              "template": "div { animation-fill-mode: ___; }",
+              "answers": [
+                "both"
+              ],
+              "distractors": [
+                "all",
+                "full"
+              ],
+              "explain": "both."
+            }
+          ]
+        },
+        {
+          "id": "ta-7",
+          "title": "animation-play-state aur animation shorthand",
+          "concept": "pause/run aur shorthand order.",
+          "example": "div:hover { animation-play-state: paused; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Animation rokne wali value?",
+              "options": [
+                "paused",
+                "stop",
+                "pause",
+                "off"
+              ],
+              "answer": 0,
+              "explain": "paused."
+            },
+            {
+              "type": "fill",
+              "prompt": "Animation chalu rakhne wali value.",
+              "template": "div { animation-play-state: ___; }",
+              "answers": [
+                "running"
+              ],
+              "distractors": [
+                "play",
+                "on"
+              ],
+              "explain": "running."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

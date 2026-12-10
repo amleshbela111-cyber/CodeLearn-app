@@ -1,0 +1,775 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Remaining: Set, Map, fetch, Storage, Promise",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsr-1-javascript_41",
+          "title": "Set: add",
+          "concept": "Set mein value jodna.",
+          "example": "const s = new Set(); s.add(1);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Set mein value add karne ka method?",
+              "options": [
+                "add",
+                "push2",
+                "put2",
+                "insert2"
+              ],
+              "answer": 0,
+              "explain": "add."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "const s = new Set(); s.___(1);",
+              "answers": [
+                "add"
+              ],
+              "distractors": [
+                "push2",
+                "put2"
+              ],
+              "explain": "add."
+            }
+          ]
+        },
+        {
+          "id": "jsr-2-javascript_41",
+          "title": "Set: has",
+          "concept": "Value set mein hai ya nahi.",
+          "example": "s.has(1) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Check karne ka method?",
+              "options": [
+                "has",
+                "includes2",
+                "contains2",
+                "find2"
+              ],
+              "answer": 0,
+              "explain": "has."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(1)",
+              "answers": [
+                "has"
+              ],
+              "distractors": [
+                "includes2",
+                "contains2"
+              ],
+              "explain": "has."
+            }
+          ]
+        },
+        {
+          "id": "jsr-3-javascript_41",
+          "title": "Set: delete",
+          "concept": "Set se value hatana.",
+          "example": "s.delete(1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value hatane ka method?",
+              "options": [
+                "delete",
+                "remove2",
+                "pop2",
+                "drop2"
+              ],
+              "answer": 0,
+              "explain": "delete."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(1)",
+              "answers": [
+                "delete"
+              ],
+              "distractors": [
+                "remove2",
+                "pop2"
+              ],
+              "explain": "delete."
+            }
+          ]
+        },
+        {
+          "id": "jsr-4-javascript_41",
+          "title": "Set: size",
+          "concept": "Set mein kitne items.",
+          "example": "s.size",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ki ginti property?",
+              "options": [
+                "size",
+                "length2",
+                "count2",
+                "total2"
+              ],
+              "answer": 0,
+              "explain": "size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "length2",
+                "count2"
+              ],
+              "explain": "size."
+            }
+          ]
+        },
+        {
+          "id": "jsr-5",
+          "title": "Map: set",
+          "concept": "Map mein key-value rakhna.",
+          "example": "const m = new Map(); m.set('a', 1);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Key-value set method?",
+              "options": [
+                "set",
+                "put2",
+                "add2",
+                "store2"
+              ],
+              "answer": 0,
+              "explain": "set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "m.___('a', 1);",
+              "answers": [
+                "set"
+              ],
+              "distractors": [
+                "put2",
+                "add2"
+              ],
+              "explain": "set."
+            }
+          ]
+        },
+        {
+          "id": "jsr-6",
+          "title": "Map: get",
+          "concept": "Map se value lena.",
+          "example": "m.get('a') // 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Value lene ka method?",
+              "options": [
+                "get",
+                "fetch2",
+                "read2",
+                "pull2"
+              ],
+              "answer": 0,
+              "explain": "get."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "m.___('a')",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "fetch2",
+                "read2"
+              ],
+              "explain": "get."
+            }
+          ]
+        },
+        {
+          "id": "jsr-7",
+          "title": "Map: has",
+          "concept": "Key hai ya nahi.",
+          "example": "m.has('a')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Key check method?",
+              "options": [
+                "has",
+                "includes2",
+                "key2",
+                "exists2"
+              ],
+              "answer": 0,
+              "explain": "has."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "m.___('a')",
+              "answers": [
+                "has"
+              ],
+              "distractors": [
+                "includes2",
+                "exists2"
+              ],
+              "explain": "has."
+            }
+          ]
+        },
+        {
+          "id": "jsr-8",
+          "title": "Map: delete",
+          "concept": "Map se key hatana.",
+          "example": "m.delete('a')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Key-value hatane ka method?",
+              "options": [
+                "delete",
+                "remove2",
+                "pop2",
+                "clear2"
+              ],
+              "answer": 0,
+              "explain": "delete."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "m.___('a')",
+              "answers": [
+                "delete"
+              ],
+              "distractors": [
+                "remove2",
+                "pop2"
+              ],
+              "explain": "delete."
+            }
+          ]
+        },
+        {
+          "id": "jsr-9",
+          "title": "Map: size",
+          "concept": "Map ke items ki ginti.",
+          "example": "m.size",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Map size property?",
+              "options": [
+                "size",
+                "length2",
+                "count2",
+                "total2"
+              ],
+              "answer": 0,
+              "explain": "size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "m.___",
+              "answers": [
+                "size"
+              ],
+              "distractors": [
+                "length2",
+                "count2"
+              ],
+              "explain": "size."
+            }
+          ]
+        },
+        {
+          "id": "jsr-10",
+          "title": "fetch: basic",
+          "concept": "Server se data lena.",
+          "example": "const r = await fetch('/api');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Network request function?",
+              "options": [
+                "fetch",
+                "get2",
+                "request2",
+                "load2"
+              ],
+              "answer": 0,
+              "explain": "fetch."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "const r = await ___('/api');",
+              "answers": [
+                "fetch"
+              ],
+              "distractors": [
+                "get2",
+                "request2"
+              ],
+              "explain": "fetch."
+            }
+          ]
+        },
+        {
+          "id": "jsr-11",
+          "title": "fetch: json",
+          "concept": "Response ko JSON mein badalna.",
+          "example": "const d = await r.json();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Response JSON method?",
+              "options": [
+                "json",
+                "parse2",
+                "data2",
+                "object2"
+              ],
+              "answer": 0,
+              "explain": "json."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "const d = await r.___();",
+              "answers": [
+                "json"
+              ],
+              "distractors": [
+                "parse2",
+                "data2"
+              ],
+              "explain": "json."
+            }
+          ]
+        },
+        {
+          "id": "jsr-12",
+          "title": "fetch: POST",
+          "concept": "Data bhejna.",
+          "example": "fetch(url, { method: 'POST' })",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data bhejne ka method value?",
+              "options": [
+                "POST",
+                "PUT2",
+                "SEND2",
+                "PUSH2"
+              ],
+              "answer": 0,
+              "explain": "POST."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "fetch(url, { method: '___' })",
+              "answers": [
+                "POST"
+              ],
+              "distractors": [
+                "PUT2",
+                "SEND2"
+              ],
+              "explain": "POST."
+            }
+          ]
+        },
+        {
+          "id": "jsr-13",
+          "title": "fetch: headers",
+          "concept": "Request header dena.",
+          "example": "fetch(url, { headers: { 'Content-Type': 'application/json' } })",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Request header option?",
+              "options": [
+                "headers",
+                "head2",
+                "meta2",
+                "info2"
+              ],
+              "answer": 0,
+              "explain": "headers."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "fetch(url, { ___: {} })",
+              "answers": [
+                "headers"
+              ],
+              "distractors": [
+                "head2",
+                "meta2"
+              ],
+              "explain": "headers."
+            }
+          ]
+        },
+        {
+          "id": "jsr-14",
+          "title": "localStorage: setItem",
+          "concept": "Browser mein data save.",
+          "example": "localStorage.setItem('k', 'v');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data save method?",
+              "options": [
+                "setItem",
+                "save2",
+                "put2",
+                "store2"
+              ],
+              "answer": 0,
+              "explain": "setItem."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "localStorage.___('k', 'v');",
+              "answers": [
+                "setItem"
+              ],
+              "distractors": [
+                "save2",
+                "store2"
+              ],
+              "explain": "setItem."
+            }
+          ]
+        },
+        {
+          "id": "jsr-15",
+          "title": "localStorage: getItem",
+          "concept": "Saved data wapas lena.",
+          "example": "localStorage.getItem('k')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data read method?",
+              "options": [
+                "getItem",
+                "read2",
+                "load2",
+                "fetch2"
+              ],
+              "answer": 0,
+              "explain": "getItem."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "localStorage.___('k')",
+              "answers": [
+                "getItem"
+              ],
+              "distractors": [
+                "read2",
+                "load2"
+              ],
+              "explain": "getItem."
+            }
+          ]
+        },
+        {
+          "id": "jsr-16",
+          "title": "localStorage: removeItem",
+          "concept": "Saved data hatana.",
+          "example": "localStorage.removeItem('k')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek key hatane ka method?",
+              "options": [
+                "removeItem",
+                "delete2",
+                "clear2",
+                "drop2"
+              ],
+              "answer": 0,
+              "explain": "removeItem."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "localStorage.___('k')",
+              "answers": [
+                "removeItem"
+              ],
+              "distractors": [
+                "delete2",
+                "drop2"
+              ],
+              "explain": "removeItem."
+            }
+          ]
+        },
+        {
+          "id": "jsr-17",
+          "title": "sessionStorage",
+          "concept": "Tab band hone tak data.",
+          "example": "sessionStorage.setItem('k','v')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab ke liye temporary storage?",
+              "options": [
+                "sessionStorage",
+                "tabStore2",
+                "tempStorage2",
+                "cache2"
+              ],
+              "answer": 0,
+              "explain": "sessionStorage."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___.setItem('k','v')",
+              "answers": [
+                "sessionStorage"
+              ],
+              "distractors": [
+                "tabStore2",
+                "cache2"
+              ],
+              "explain": "sessionStorage."
+            }
+          ]
+        },
+        {
+          "id": "jsr-18",
+          "title": "Intl: NumberFormat",
+          "concept": "Number ko locale mein dikhana.",
+          "example": "new Intl.NumberFormat('en-IN').format(100000)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Number formatting class?",
+              "options": [
+                "NumberFormat",
+                "NumFormat2",
+                "Format2",
+                "NumberStyle2"
+              ],
+              "answer": 0,
+              "explain": "NumberFormat."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "new Intl.___('en-IN')",
+              "answers": [
+                "NumberFormat"
+              ],
+              "distractors": [
+                "NumFormat2",
+                "Format2"
+              ],
+              "explain": "NumberFormat."
+            }
+          ]
+        },
+        {
+          "id": "jsr-19",
+          "title": "window: innerWidth",
+          "concept": "Browser window ki width.",
+          "example": "window.innerWidth",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Window ki width property?",
+              "options": [
+                "innerWidth",
+                "width2",
+                "screenWidth2",
+                "viewWidth2"
+              ],
+              "answer": 0,
+              "explain": "innerWidth."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "window.___",
+              "answers": [
+                "innerWidth"
+              ],
+              "distractors": [
+                "width2",
+                "viewWidth2"
+              ],
+              "explain": "innerWidth."
+            }
+          ]
+        },
+        {
+          "id": "jsr-20",
+          "title": "navigator: language",
+          "concept": "User ki bhasha.",
+          "example": "navigator.language",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser language property?",
+              "options": [
+                "language",
+                "lang2",
+                "locale2",
+                "tongue2"
+              ],
+              "answer": 0,
+              "explain": "language."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "navigator.___",
+              "answers": [
+                "language"
+              ],
+              "distractors": [
+                "lang2",
+                "locale2"
+              ],
+              "explain": "language."
+            }
+          ]
+        },
+        {
+          "id": "jsr-21",
+          "title": "Promise: all",
+          "concept": "Sab promises ka result.",
+          "example": "await Promise.all([p1, p2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab ka ek saath result?",
+              "options": [
+                "all",
+                "any2",
+                "race2",
+                "each2"
+              ],
+              "answer": 0,
+              "explain": "all.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "await Promise.___([p1, p2])",
+              "answers": [
+                "all"
+              ],
+              "distractors": [
+                "any2",
+                "race2"
+              ],
+              "explain": "all.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "jsr-22",
+          "title": "Promise: allSettled",
+          "concept": "Har promise ka status.",
+          "example": "Promise.allSettled([p1, p2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chahe fail ho, sab ka status?",
+              "options": [
+                "allSettled",
+                "settled2",
+                "done2",
+                "final2"
+              ],
+              "answer": 0,
+              "explain": "allSettled.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Promise.___([p1, p2])",
+              "answers": [
+                "allSettled"
+              ],
+              "distractors": [
+                "settled2",
+                "done2"
+              ],
+              "explain": "allSettled.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "jsr-23",
+          "title": "Promise: race",
+          "concept": "Sabse pehle wala result.",
+          "example": "Promise.race([p1, p2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Jo pehle khatam, wahi result?",
+              "options": [
+                "race",
+                "first2",
+                "fast2",
+                "win2"
+              ],
+              "answer": 0,
+              "explain": "race.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Promise.___([p1, p2])",
+              "answers": [
+                "race"
+              ],
+              "distractors": [
+                "first2",
+                "win2"
+              ],
+              "explain": "race.",
+              "hint": "Promise ek future value hai. .then() success par, .catch() error par chalta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

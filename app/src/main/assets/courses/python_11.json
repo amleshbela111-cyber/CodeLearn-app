@@ -1,0 +1,345 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics: Basics se Advanced",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "py-g1-python_11",
+          "title": "Tuples",
+          "concept": "Tuple immutable list hai, () mein likhte hain. Badal nahi sakte.",
+          "example": "t = (1, 2, 3)\nprint(t[0])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tuple ko kaise badalte hain?",
+              "options": [
+                "Badal sakte hain",
+                "Nahi badal sakte (immutable)",
+                "Sirf add kar sakte",
+                "Sort kar sakte"
+              ],
+              "answer": 1,
+              "explain": "Tuple immutable hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tuple banane ke brackets.",
+              "template": "t = ___1, 2___",
+              "answers": [
+                "(",
+                ")"
+              ],
+              "distractors": [
+                "[",
+                "]"
+              ],
+              "explain": "Tuple ()"
+            }
+          ]
+        },
+        {
+          "id": "py-g2-python_11",
+          "title": "Match statement",
+          "concept": "match value ke hisaab se case chunta hai (Python 3.10+).",
+          "example": "x = 2\nmatch x:\n    case 1:\n        print('one')\n    case 2:\n        print('two')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "match ka default case kya hai?",
+              "options": [
+                "case _",
+                "case else",
+                "default",
+                "case all"
+              ],
+              "answer": 0,
+              "explain": "_ wildcard hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default case likho.",
+              "template": "case ___:",
+              "answers": [
+                "_"
+              ],
+              "distractors": [
+                "else",
+                "*"
+              ],
+              "explain": "case _ default hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g3-python_11",
+          "title": "Recursion",
+          "concept": "Function jo khud ko call kare, use recursion kehte hain. Base case zaroori hai.",
+          "example": "def fact(n):\n    if n == 1:\n        return 1\n    return n * fact(n - 1)\nprint(fact(4))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Recursion mein base case kyun?",
+              "options": [
+                "Speed ke liye",
+                "Infinite loop rokne ke liye",
+                "Error ke liye",
+                "Print ke liye"
+              ],
+              "answer": 1,
+              "explain": "Base case recursion rokta hai.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Factorial ka return.",
+              "template": "return n * fact(n ___ 1)",
+              "answers": [
+                "-"
+              ],
+              "distractors": [
+                "+",
+                "*"
+              ],
+              "explain": "n-1 chhota karta hai.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g4-python_11",
+          "title": "Magic methods",
+          "concept": "__str__ print ke liye text, __eq__ == ke liye, __len__ len() ke liye.",
+          "example": "class A:\n    def __str__(self):\n        return 'A!'\nprint(A())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "print(obj) ke liye kaunsa magic method?",
+              "options": [
+                "__str__",
+                "__len__",
+                "__init__",
+                "__eq__"
+              ],
+              "answer": 0,
+              "explain": "__str__ text deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Length ke liye magic method.",
+              "template": "def ___(self):",
+              "answers": [
+                "__len__"
+              ],
+              "distractors": [
+                "__size__",
+                "__count__"
+              ],
+              "explain": "__len__ len() ke saath chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g5-python_11",
+          "title": "Encapsulation aur class properties",
+          "concept": "_ aur __ se private jaisa rakhte hain. @property se getter banate hain.",
+          "example": "class A:\n    def __init__(self):\n        self.__x = 5\n    @property\n    def x(self):\n        return self.__x",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Double underscore se kya hota hai?",
+              "options": [
+                "Name mangling (private jaisa)",
+                "Error",
+                "Delete",
+                "Naya object"
+              ],
+              "answer": 0,
+              "explain": "__x ko bahar se access mushkil hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Property banane ka decorator.",
+              "template": "___\ndef x(self):",
+              "answers": [
+                "@property"
+              ],
+              "distractors": [
+                "@getter",
+                "@prop"
+              ],
+              "explain": "@property getter hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g6-python_11",
+          "title": "Membership, identity aur bitwise operators",
+          "concept": "in list mein check karta hai, is same object ko check karta hai, & | bit-level operations hain.",
+          "example": "print(2 in [1,2])\nprint(None is None)\nprint(5 & 3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'in' operator kya check karta hai?",
+              "options": [
+                "Membership",
+                "Identity",
+                "Type",
+                "Bits"
+              ],
+              "answer": 0,
+              "explain": "in membership check hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Same object check ke liye.",
+              "template": "a ___ b",
+              "answers": [
+                "is"
+              ],
+              "distractors": [
+                "in",
+                "=="
+              ],
+              "explain": "is identity check hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g7",
+          "title": "Operator precedence aur ternary",
+          "concept": "* pehle, + baad mein. Ternary: a if condition else b.",
+          "example": "x = 5\nprint('big' if x > 3 else 'small')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2 + 3 * 2 kya dega?",
+              "options": [
+                "10",
+                "8",
+                "12",
+                "7"
+              ],
+              "answer": 1,
+              "explain": "* pehle hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ternary likho.",
+              "template": "'yes' ___ ok else 'no'",
+              "answers": [
+                "if"
+              ],
+              "distractors": [
+                "when",
+                "?"
+              ],
+              "explain": "Ternary mein if use hota hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g8",
+          "title": "Escape characters aur None",
+          "concept": "\\n nayi line, \\t tab. None ka matlab koi value nahi.",
+          "example": "print('a\\nb')\nx = None\nprint(x is None)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "\\n kya karta hai?",
+              "options": [
+                "Nayi line",
+                "Tab",
+                "Space",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "\\n nayi line deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Koi value nahi dikhane ke liye.",
+              "template": "x = ___",
+              "answers": [
+                "None"
+              ],
+              "distractors": [
+                "null",
+                "nil"
+              ],
+              "explain": "Python mein None."
+            }
+          ]
+        },
+        {
+          "id": "py-g9",
+          "title": "List copy, sort aur join",
+          "concept": "copy() naya list banata hai, sort() list ko sort karta hai, ' '.join() list ko string banata hai.",
+          "example": "a = [3,1]\na.sort()\nprint(', '.join(['x','y']))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya list copy kaunsa method?",
+              "options": [
+                "copy()",
+                "new()",
+                "clone()",
+                "dup()"
+              ],
+              "answer": 0,
+              "explain": "copy() copy banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "List ko string mein jodne ke liye.",
+              "template": "', '.___(['a','b'])",
+              "answers": [
+                "join"
+              ],
+              "distractors": [
+                "merge",
+                "add"
+              ],
+              "explain": "join() string se hota hai."
+            }
+          ]
+        },
+        {
+          "id": "py-g10",
+          "title": "pass aur Recursion ke alawa",
+          "concept": "pass ek placeholder statement hai jo kuch nahi karta.",
+          "example": "def f():\n    pass",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "pass kya karta hai?",
+              "options": [
+                "Kuch nahi (placeholder)",
+                "Program band",
+                "Error",
+                "Loop"
+              ],
+              "answer": 0,
+              "explain": "pass kuch nahi karta.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Khaali function ke andar.",
+              "template": "def f():\n    ___",
+              "answers": [
+                "pass"
+              ],
+              "distractors": [
+                "none",
+                "skip"
+              ],
+              "explain": "pass khaali block ke liye.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

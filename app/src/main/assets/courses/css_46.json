@@ -1,0 +1,307 @@
+{
+  "units": [
+    {
+      "title": "CSS Named Color Keywords (Poori List)",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cn-1",
+          "title": "Named colors (1 of 9)",
+          "concept": "Ye color keywords hain: aliceblue, antiquewhite, aqua, aquamarine, azure, beige, bisque, black, blanchedalmond, blue, blueviolet, brown, burlywood, cadetblue, chartreuse, chocolate.",
+          "example": "p { color: aliceblue; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'aliceblue' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "aliceblue ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "antiquewhite"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "antiquewhite ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-2",
+          "title": "Named colors (2 of 9)",
+          "concept": "Ye color keywords hain: coral, cornflowerblue, cornsilk, crimson, cyan, darkblue, darkcyan, darkgoldenrod, darkgray, darkgreen, darkkhaki, darkmagenta, darkolivegreen, darkorange, darkorchid, darkred.",
+          "example": "p { color: coral; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'coral' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "coral ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "cornflowerblue"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "cornflowerblue ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-3",
+          "title": "Named colors (3 of 9)",
+          "concept": "Ye color keywords hain: darksalmon, darkseagreen, darkslateblue, darkslategray, darkturquoise, darkviolet, deeppink, deepskyblue, dimgray, dodgerblue, firebrick, floralwhite, forestgreen, fuchsia, gainsboro, ghostwhite.",
+          "example": "p { color: darksalmon; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'darksalmon' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "darksalmon ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "darkseagreen"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "darkseagreen ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-4",
+          "title": "Named colors (4 of 9)",
+          "concept": "Ye color keywords hain: gold, goldenrod, gray, green, greenyellow, honeydew, hotpink, indianred, indigo, ivory, khaki, lavender, lavenderblush, lawngreen, lemonchiffon, lightblue.",
+          "example": "p { color: gold; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'gold' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "gold ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "goldenrod"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "goldenrod ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-5",
+          "title": "Named colors (5 of 9)",
+          "concept": "Ye color keywords hain: lightcoral, lightcyan, lightgoldenrodyellow, lightgray, lightgreen, lightpink, lightsalmon, lightseagreen, lightskyblue, lightslategray, lightsteelblue, lightyellow, lime, limegreen, linen, magenta.",
+          "example": "p { color: lightcoral; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'lightcoral' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "lightcoral ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "lightcyan"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "lightcyan ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-6",
+          "title": "Named colors (6 of 9)",
+          "concept": "Ye color keywords hain: maroon, mediumaquamarine, mediumblue, mediumorchid, mediumpurple, mediumseagreen, mediumslateblue, mediumspringgreen, mediumturquoise, mediumvioletred, midnightblue, mintcream, mistyrose, moccasin, navajowhite, navy.",
+          "example": "p { color: maroon; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'maroon' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "maroon ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "mediumaquamarine"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "mediumaquamarine ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-7",
+          "title": "Named colors (7 of 9)",
+          "concept": "Ye color keywords hain: oldlace, olive, olivedrab, orange, orangered, orchid, palegoldenrod, palegreen, paleturquoise, palevioletred, papayawhip, peachpuff, peru, pink, plum, powderblue.",
+          "example": "p { color: oldlace; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'oldlace' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "oldlace ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "olive"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "olive ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-8",
+          "title": "Named colors (8 of 9)",
+          "concept": "Ye color keywords hain: purple, rebeccapurple, red, rosybrown, royalblue, saddlebrown, salmon, sandybrown, seagreen, seashell, sienna, silver, skyblue, slateblue, slategray, snow.",
+          "example": "p { color: purple; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'purple' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "purple ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "rebeccapurple"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "rebeccapurple ek named color hai."
+            }
+          ]
+        },
+        {
+          "id": "cn-9",
+          "title": "Named colors (9 of 9)",
+          "concept": "Ye color keywords hain: springgreen, steelblue, tan, teal, thistle, tomato, turquoise, violet, wheat, white, whitesmoke, yellow, yellowgreen.",
+          "example": "p { color: springgreen; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'springgreen' ek CSS color keyword hai?",
+              "options": [
+                "Haan",
+                "Nahi, ye HTML tag hai",
+                "Nahi, ye property hai",
+                "Nahi, ye unit hai"
+              ],
+              "answer": 0,
+              "explain": "springgreen ek named color hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is batch ka ek color likho.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "steelblue"
+              ],
+              "distractors": [
+                "zzcolor",
+                "notacolor"
+              ],
+              "explain": "steelblue ek named color hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

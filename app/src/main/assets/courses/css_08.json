@@ -11,9 +11,41 @@
           "concept": "box-sizing: border-box padding aur border ko width ke andar rakhta hai, isliye layout sahi rehta hai. content-box (default) width ke upar padding jodta hai. min-width aur max-width size ki seema dete hain, jo responsive design mein kaam aate hain.",
           "example": "*, *::before, *::after {\n  box-sizing: border-box;\n}\n.card {\n  max-width: 600px;\n  min-width: 200px;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Padding aur border width ke andar rakhne wali value?", "options": ["content-box", "border-box", "padding-box", "outer-box"], "answer": 1, "explain": "border-box width ke andar rakhta hai."},
-            {"type": "fill", "prompt": "Element ki maximum width.", "template": "___-width: 600px;", "answers": ["max"], "distractors": ["top", "big"], "explain": "max-width upper limit deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: sab elements ke liye border-box.", "expected": "* {\n  box-sizing: border-box;\n}", "accepted": ["* { box-sizing: border-box; }", "*{box-sizing:border-box;}"], "explain": "* { box-sizing: border-box; }"}
+            {
+              "type": "choice",
+              "prompt": "Padding aur border width ke andar rakhne wali value?",
+              "options": [
+                "content-box",
+                "border-box",
+                "padding-box",
+                "outer-box"
+              ],
+              "answer": 1,
+              "explain": "border-box width ke andar rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ki maximum width.",
+              "template": "___-width: 600px;",
+              "answers": [
+                "max"
+              ],
+              "distractors": [
+                "top",
+                "big"
+              ],
+              "explain": "max-width upper limit deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: sab elements ke liye border-box.",
+              "expected": "* {\n  box-sizing: border-box;\n}",
+              "accepted": [
+                "* { box-sizing: border-box; }",
+                "*{box-sizing:border-box;}"
+              ],
+              "explain": "* { box-sizing: border-box; }"
+            }
           ]
         },
         {
@@ -22,9 +54,41 @@
           "concept": "counter-reset naam ko shuru karta hai, counter-increment ginti badhata hai, aur content: counter(naam) dikhata hai. Ye headings ya lists ka numbering apne aap karta hai, HTML mein number likhne ki zaroorat nahi.",
           "example": "body {\n  counter-reset: sec;\n}\nh2::before {\n  counter-increment: sec;\n  content: \"Section \" counter(sec) \": \";\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Ginti badhane wali property?", "options": ["counter-add", "counter-increment", "count++", "number-up"], "answer": 1, "explain": "counter-increment ginti badhata hai."},
-            {"type": "fill", "prompt": "Counter ki value dikhane ka function.", "template": "content: ___(sec);", "answers": ["counter"], "distractors": ["count", "num"], "explain": "counter(name) value dikhata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: body par counter-reset ka naam \"item\".", "expected": "body {\n  counter-reset: item;\n}", "accepted": ["body { counter-reset: item; }", "body{counter-reset:item;}"], "explain": "counter-reset: name;"}
+            {
+              "type": "choice",
+              "prompt": "Ginti badhane wali property?",
+              "options": [
+                "counter-add",
+                "counter-increment",
+                "count++",
+                "number-up"
+              ],
+              "answer": 1,
+              "explain": "counter-increment ginti badhata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Counter ki value dikhane ka function.",
+              "template": "content: ___(sec);",
+              "answers": [
+                "counter"
+              ],
+              "distractors": [
+                "count",
+                "num"
+              ],
+              "explain": "counter(name) value dikhata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: body par counter-reset ka naam \"item\".",
+              "expected": "body {\n  counter-reset: item;\n}",
+              "accepted": [
+                "body { counter-reset: item; }",
+                "body{counter-reset:item;}"
+              ],
+              "explain": "counter-reset: name;"
+            }
           ]
         },
         {
@@ -33,9 +97,41 @@
           "concept": "[type=\"text\"] wo element jiska type text ho. [href^=\"https\"] jo https se shuru ho. [href$=\".pdf\"] jo .pdf par khatam ho. [class*=\"btn\"] jisme btn shabd ho. Ye bina class lagaye element pakadte hain.",
           "example": "input[type=\"email\"] {\n  border: 1px solid blue;\n}\na[href^=\"https\"]::after {\n  content: \" ↗\";\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Jo attribute value 'https' se shuru ho?", "options": ["[href=https]", "[href^=\"https\"]", "[href*=https]", "[href~=https]"], "answer": 1, "explain": "^= shuruat ke liye hai."},
-            {"type": "fill", "prompt": "Jo attribute value '.pdf' par khatam ho.", "template": "a[href___\".pdf\"]", "answers": ["$="], "distractors": ["^=", "*="], "explain": "$= khatam hone ke liye."},
-            {"type": "type", "prompt": "Bina dekhe likho: input jiska type password ho.", "expected": "input[type=\"password\"]", "accepted": ["input[type=\"password\"]", "input[type='password']"], "explain": "tag[attr=\"value\"]"}
+            {
+              "type": "choice",
+              "prompt": "Jo attribute value 'https' se shuru ho?",
+              "options": [
+                "[href=https]",
+                "[href^=\"https\"]",
+                "[href*=https]",
+                "[href~=https]"
+              ],
+              "answer": 1,
+              "explain": "^= shuruat ke liye hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Jo attribute value '.pdf' par khatam ho.",
+              "template": "a[href___\".pdf\"]",
+              "answers": [
+                "$="
+              ],
+              "distractors": [
+                "^=",
+                "*="
+              ],
+              "explain": "$= khatam hone ke liye."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: input jiska type password ho.",
+              "expected": "input[type=\"password\"]",
+              "accepted": [
+                "input[type=\"password\"]",
+                "input[type='password']"
+              ],
+              "explain": "tag[attr=\"value\"]"
+            }
           ]
         }
       ]
@@ -50,9 +146,41 @@
           "concept": "Input par border, padding, font-size aur border-radius lagte hain. :focus state mein outline ya border-color badalte hain. :invalid aur :valid states validation ke hisaab se style karte hain. ::placeholder ka rang badal sakte hain.",
           "example": "input {\n  padding: 10px;\n  border: 1px solid #ccc;\n  border-radius: 6px;\n}\ninput:focus {\n  border-color: teal;\n  outline: none;\n}\ninput:invalid {\n  border-color: red;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Input khali ya galat format par style ke liye?", "options": [":valid", ":invalid", ":error", ":wrong"], "answer": 1, "explain": ":invalid galat input par chalta hai."},
-            {"type": "fill", "prompt": "Input par focus hone par style.", "template": "input:___ { border-color: teal; }", "answers": ["focus"], "distractors": ["active2", "select"], "explain": ":focus input active hone par chalta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: input ka border-radius 8px.", "expected": "input {\n  border-radius: 8px;\n}", "accepted": ["input { border-radius: 8px; }", "input{border-radius:8px;}"], "explain": "border-radius: value;"}
+            {
+              "type": "choice",
+              "prompt": "Input khali ya galat format par style ke liye?",
+              "options": [
+                ":valid",
+                ":invalid",
+                ":error",
+                ":wrong"
+              ],
+              "answer": 1,
+              "explain": ":invalid galat input par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input par focus hone par style.",
+              "template": "input:___ { border-color: teal; }",
+              "answers": [
+                "focus"
+              ],
+              "distractors": [
+                "active",
+                "select"
+              ],
+              "explain": ":focus input active hone par chalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: input ka border-radius 8px.",
+              "expected": "input {\n  border-radius: 8px;\n}",
+              "accepted": [
+                "input { border-radius: 8px; }",
+                "input{border-radius:8px;}"
+              ],
+              "explain": "border-radius: value;"
+            }
           ]
         },
         {
@@ -61,9 +189,41 @@
           "concept": "Navbar ke liye ul ko display: flex karte hain, list-style: none aur gap se spacing. Vertical navbar ke liye flex-direction: column. Active link ke liye ek class lagate hain. Hover par background badalta hai.",
           "example": "nav ul {\n  display: flex;\n  gap: 16px;\n  list-style: none;\n}\nnav a:hover {\n  background: #eee;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Horizontal navbar ke liye ul ko kya lagate hain?", "options": ["display: flex", "float: none", "position: row", "list: row"], "answer": 0, "explain": "display: flex items ko line mein rakhta hai."},
-            {"type": "fill", "prompt": "Vertical navbar ke liye flex direction.", "template": "flex-direction: ___;", "answers": ["column"], "distractors": ["vertical", "down"], "explain": "column items ko upar-neeche karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: nav ul ke bullets hatane wala code.", "expected": "nav ul {\n  list-style: none;\n}", "accepted": ["nav ul { list-style: none; }", "nav ul{list-style:none;}"], "explain": "list-style: none;"}
+            {
+              "type": "choice",
+              "prompt": "Horizontal navbar ke liye ul ko kya lagate hain?",
+              "options": [
+                "display: flex",
+                "float: none",
+                "position: row",
+                "list: row"
+              ],
+              "answer": 0,
+              "explain": "display: flex items ko line mein rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vertical navbar ke liye flex direction.",
+              "template": "flex-direction: ___;",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "vertical",
+                "down"
+              ],
+              "explain": "column items ko upar-neeche karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: nav ul ke bullets hatane wala code.",
+              "expected": "nav ul {\n  list-style: none;\n}",
+              "accepted": [
+                "nav ul { list-style: none; }",
+                "nav ul{list-style:none;}"
+              ],
+              "explain": "list-style: none;"
+            }
           ]
         }
       ]
@@ -78,9 +238,41 @@
           "concept": "perspective parent par lagta hai aur batata hai ki 3D kitni door se dikhe. rotateX, rotateY, rotateZ 3D mein ghumate hain. transform-style: preserve-3d child ko 3D space mein rakhta hai. backface-visibility: hidden card flip mein peeche ka side chhupata hai.",
           "example": ".scene {\n  perspective: 800px;\n}\n.card {\n  transform-style: preserve-3d;\n  transition: transform 0.6s;\n}\n.card:hover {\n  transform: rotateY(180deg);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "3D depth dikhane ke liye parent par kya lagta hai?", "options": ["depth", "perspective", "z-depth", "3d: true"], "answer": 1, "explain": "perspective 3D effect deta hai."},
-            {"type": "fill", "prompt": "Y axis par 180 degree ghumane ke liye.", "template": "transform: ___(180deg);", "answers": ["rotateY"], "distractors": ["rotateZ2", "turnY"], "explain": "rotateY Y axis par ghumata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .scene par perspective 500px.", "expected": ".scene {\n  perspective: 500px;\n}", "accepted": [".scene { perspective: 500px; }", ".scene{perspective:500px;}"], "explain": "perspective: value;"}
+            {
+              "type": "choice",
+              "prompt": "3D depth dikhane ke liye parent par kya lagta hai?",
+              "options": [
+                "depth",
+                "perspective",
+                "z-depth",
+                "3d: true"
+              ],
+              "answer": 1,
+              "explain": "perspective 3D effect deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Y axis par 180 degree ghumane ke liye.",
+              "template": "transform: ___(180deg);",
+              "answers": [
+                "rotateY"
+              ],
+              "distractors": [
+                "rotateZ",
+                "turnY"
+              ],
+              "explain": "rotateY Y axis par ghumata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .scene par perspective 500px.",
+              "expected": ".scene {\n  perspective: 500px;\n}",
+              "accepted": [
+                ".scene { perspective: 500px; }",
+                ".scene{perspective:500px;}"
+              ],
+              "explain": "perspective: value;"
+            }
           ]
         },
         {
@@ -89,9 +281,41 @@
           "concept": "attr(data-tip) kisi attribute ki value content mein lagata hai. Tooltip ke liye ::after par content: attr(data-tip) aur position absolute, aur hover par visibility ya opacity badalte hain. Tooltip ka box parent ke relative hota hai.",
           "example": ".tip {\n  position: relative;\n}\n.tip::after {\n  content: attr(data-tip);\n  position: absolute;\n  opacity: 0;\n}\n.tip:hover::after {\n  opacity: 1;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Attribute ki value content mein lene ka function?", "options": ["get()", "attr()", "data()", "value()"], "answer": 1, "explain": "attr(name) attribute ki value deta hai."},
-            {"type": "fill", "prompt": "Tooltip ke box ke liye parent position.", "template": "position: ___;", "answers": ["relative"], "distractors": ["floating", "box"], "explain": "relative parent banata hai jiske hisaab se tooltip absolute hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: ::after jiska content attr(data-tip) ho.", "expected": "::after {\n  content: attr(data-tip);\n}", "accepted": ["::after { content: attr(data-tip); }", "::after{content:attr(data-tip);}"], "explain": "content: attr(name);"}
+            {
+              "type": "choice",
+              "prompt": "Attribute ki value content mein lene ka function?",
+              "options": [
+                "get()",
+                "attr()",
+                "data()",
+                "value()"
+              ],
+              "answer": 1,
+              "explain": "attr(name) attribute ki value deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tooltip ke box ke liye parent position.",
+              "template": "position: ___;",
+              "answers": [
+                "relative"
+              ],
+              "distractors": [
+                "floating",
+                "box"
+              ],
+              "explain": "relative parent banata hai jiske hisaab se tooltip absolute hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: ::after jiska content attr(data-tip) ho.",
+              "expected": "::after {\n  content: attr(data-tip);\n}",
+              "accepted": [
+                "::after { content: attr(data-tip); }",
+                "::after{content:attr(data-tip);}"
+              ],
+              "explain": "content: attr(name);"
+            }
           ]
         },
         {
@@ -100,9 +324,41 @@
           "concept": "column-count: 3 text ko 3 columns mein todta hai. column-gap columns ke beech space. column-rule ek line dikhata hai beech mein. column-span: all heading ko sab columns mein phailaata hai.",
           "example": ".article {\n  column-count: 3;\n  column-gap: 24px;\n  column-rule: 1px solid #ccc;\n}\nh2 {\n  column-span: all;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Text ko 3 columns mein todne ke liye?", "options": ["column-count: 3", "columns: 3px", "split: 3", "col: 3"], "answer": 0, "explain": "column-count columns ki ginti deta hai."},
-            {"type": "fill", "prompt": "Columns ke beech space.", "template": "column-___: 20px;", "answers": ["gap"], "distractors": ["space", "margin2"], "explain": "column-gap columns ke beech gap deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .text ko 2 columns mein.", "expected": ".text {\n  column-count: 2;\n}", "accepted": [".text { column-count: 2; }", ".text{column-count:2;}"], "explain": "column-count: 2;"}
+            {
+              "type": "choice",
+              "prompt": "Text ko 3 columns mein todne ke liye?",
+              "options": [
+                "column-count: 3",
+                "columns: 3px",
+                "split: 3",
+                "col: 3"
+              ],
+              "answer": 0,
+              "explain": "column-count columns ki ginti deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Columns ke beech space.",
+              "template": "column-___: 20px;",
+              "answers": [
+                "gap"
+              ],
+              "distractors": [
+                "space",
+                "margin"
+              ],
+              "explain": "column-gap columns ke beech gap deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .text ko 2 columns mein.",
+              "expected": ".text {\n  column-count: 2;\n}",
+              "accepted": [
+                ".text { column-count: 2; }",
+                ".text{column-count:2;}"
+              ],
+              "explain": "column-count: 2;"
+            }
           ]
         }
       ]
@@ -117,9 +373,41 @@
           "concept": "Ek element par kai background images comma se lagte hain. background-clip: text text ke andar background dikhata hai. background-origin padding ya content ke hisaab se shuru hota hai. border-image border ko image ya gradient se bharta hai.",
           "example": ".title {\n  background: linear-gradient(90deg, red, blue);\n  background-clip: text;\n  color: transparent;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Background ko text ke andar dikhane ke liye?", "options": ["background-clip: text", "text-background: on", "clip: text2", "bg-text: true"], "answer": 0, "explain": "background-clip: text gradient ko text tak seemit karta hai."},
-            {"type": "fill", "prompt": "Text ka color transparent karne ke liye (gradient dikhane ke liye).", "template": "color: ___;", "answers": ["transparent"], "distractors": ["clear2", "none"], "explain": "transparent text ko chhupata hai, background dikhta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .box par background-clip padding-box.", "expected": ".box {\n  background-clip: padding-box;\n}", "accepted": [".box { background-clip: padding-box; }", ".box{background-clip:padding-box;}"], "explain": "background-clip: padding-box;"}
+            {
+              "type": "choice",
+              "prompt": "Background ko text ke andar dikhane ke liye?",
+              "options": [
+                "background-clip: text",
+                "text-background: on",
+                "clip: text2",
+                "bg-text: true"
+              ],
+              "answer": 0,
+              "explain": "background-clip: text gradient ko text tak seemit karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ka color transparent karne ke liye (gradient dikhane ke liye).",
+              "template": "color: ___;",
+              "answers": [
+                "transparent"
+              ],
+              "distractors": [
+                "clear",
+                "none"
+              ],
+              "explain": "transparent text ko chhupata hai, background dikhta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .box par background-clip padding-box.",
+              "expected": ".box {\n  background-clip: padding-box;\n}",
+              "accepted": [
+                ".box { background-clip: padding-box; }",
+                ".box{background-clip:padding-box;}"
+              ],
+              "explain": "background-clip: padding-box;"
+            }
           ]
         },
         {
@@ -128,9 +416,41 @@
           "concept": "min(a, b) chhoti value leta hai, max(a, b) badi. clamp(min, preferred, max) value ko seema mein rakhta hai: font-size: clamp(16px, 2.5vw, 28px). Ye responsive sizes ke liye bahut kaam aata hai.",
           "example": ".title {\n  font-size: clamp(18px, 3vw, 32px);\n  width: min(90%, 600px);\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Value ko min aur max ke beech rakhne wala function?", "options": ["limit()", "clamp()", "range()", "bound()"], "answer": 1, "explain": "clamp(min, preferred, max) seema deta hai."},
-            {"type": "fill", "prompt": "Do values mein se badi lene ke liye.", "template": "width: ___(300px, 50%);", "answers": ["max"], "distractors": ["big", "top2"], "explain": "max() badi value deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .text ka font-size clamp 14px, 2vw, 20px.", "expected": ".text {\n  font-size: clamp(14px, 2vw, 20px);\n}", "accepted": [".text { font-size: clamp(14px, 2vw, 20px); }", ".text{font-size:clamp(14px,2vw,20px);}"], "explain": "font-size: clamp(min, val, max);"}
+            {
+              "type": "choice",
+              "prompt": "Value ko min aur max ke beech rakhne wala function?",
+              "options": [
+                "limit()",
+                "clamp()",
+                "range()",
+                "bound()"
+              ],
+              "answer": 1,
+              "explain": "clamp(min, preferred, max) seema deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Do values mein se badi lene ke liye.",
+              "template": "width: ___(300px, 50%);",
+              "answers": [
+                "max"
+              ],
+              "distractors": [
+                "big",
+                "top"
+              ],
+              "explain": "max() badi value deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .text ka font-size clamp 14px, 2vw, 20px.",
+              "expected": ".text {\n  font-size: clamp(14px, 2vw, 20px);\n}",
+              "accepted": [
+                ".text { font-size: clamp(14px, 2vw, 20px); }",
+                ".text{font-size:clamp(14px,2vw,20px);}"
+              ],
+              "explain": "font-size: clamp(min, val, max);"
+            }
           ]
         },
         {
@@ -139,9 +459,44 @@
           "concept": "mask-image mein image ya gradient se element ka hissa dikhta hai, bahar ka chhup jaata hai. object-position image ke crop ka center set karta hai, jaise object-position: top. object-fit: cover ke saath ye kaam aata hai.",
           "example": ".round-mask {\n  mask-image: radial-gradient(circle, black 60%, transparent 70%);\n}\nimg {\n  object-fit: cover;\n  object-position: top;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Element ka kuch hissa chhupane ke liye (mask)?", "options": ["mask-image", "hide-part", "clip-out", "cut-image"], "answer": 0, "explain": "mask-image mask banata hai."},
-            {"type": "fill", "prompt": "Image ka crop center top par set karne ke liye.", "template": "object-___: top;", "answers": ["position"], "distractors": ["place", "align2"], "explain": "object-position image ka focus point deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: img ka object-position center.", "expected": "img {\n  object-position: center;\n}", "accepted": ["img { object-position: center; }", "img{object-position:center;}"], "explain": "object-position: center;"}
+            {
+              "type": "choice",
+              "prompt": "Element ka kuch hissa chhupane ke liye (mask)?",
+              "options": [
+                "mask-image",
+                "hide-part",
+                "clip-out",
+                "cut-image"
+              ],
+              "answer": 0,
+              "explain": "mask-image mask banata hai.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka crop center top par set karne ke liye.",
+              "template": "object-___: top;",
+              "answers": [
+                "position"
+              ],
+              "distractors": [
+                "place",
+                "align"
+              ],
+              "explain": "object-position image ka focus point deta hai.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: img ka object-position center.",
+              "expected": "img {\n  object-position: center;\n}",
+              "accepted": [
+                "img { object-position: center; }",
+                "img{object-position:center;}"
+              ],
+              "explain": "object-position: center;",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
           ]
         },
         {
@@ -150,9 +505,44 @@
           "concept": "Pagination mein links ko inline-block, padding, aur .active class se current page dikhate hain. Gallery ke liye grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) se columns automatic badalte hain. img ko width: 100% aur object-fit: cover se bhara jaata hai.",
           "example": ".gallery {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));\n  gap: 8px;\n}\n.gallery img {\n  width: 100%;\n  object-fit: cover;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Screen ke hisaab se columns apne aap badalne ke liye?", "options": ["auto-fill", "fixed-cols", "dynamic", "flex-wrap-all"], "answer": 0, "explain": "repeat(auto-fill, minmax()) columns adjust karta hai."},
-            {"type": "fill", "prompt": "Grid column ki minimum size ke liye function.", "template": "grid-template-columns: repeat(auto-fill, ___(150px, 1fr));", "answers": ["minmax"], "distractors": ["minsize", "clampit"], "explain": "minmax() size ki range deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: img ko poori width mein lene wala css.", "expected": "img {\n  width: 100%;\n}", "accepted": ["img { width: 100%; }", "img{width:100%;}"], "explain": "width: 100%;"}
+            {
+              "type": "choice",
+              "prompt": "Screen ke hisaab se columns apne aap badalne ke liye?",
+              "options": [
+                "auto-fill",
+                "fixed-cols",
+                "dynamic",
+                "flex-wrap-all"
+              ],
+              "answer": 0,
+              "explain": "repeat(auto-fill, minmax()) columns adjust karta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid column ki minimum size ke liye function.",
+              "template": "grid-template-columns: repeat(auto-fill, ___(150px, 1fr));",
+              "answers": [
+                "minmax"
+              ],
+              "distractors": [
+                "minsize",
+                "clampit"
+              ],
+              "explain": "minmax() size ki range deta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: img ko poori width mein lene wala css.",
+              "expected": "img {\n  width: 100%;\n}",
+              "accepted": [
+                "img { width: 100%; }",
+                "img{width:100%;}"
+              ],
+              "explain": "width: 100%;",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
           ]
         }
       ]

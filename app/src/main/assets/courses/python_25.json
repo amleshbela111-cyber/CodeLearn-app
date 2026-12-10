@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Python String Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pys-1",
+          "title": "String method 1",
+          "concept": "upper — sab capital; lower — sab chhota; strip — start-end spaces hatana; lstrip — start ki spaces hatana; rstrip — end ki spaces hatana; split — list mein todna; join — list ko string mein jodna; replace — text badalna",
+          "example": "s.upper()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab capital' kaun sa Python string method hai?",
+              "options": [
+                "upper",
+                "lower",
+                "strip",
+                "lstrip"
+              ],
+              "answer": 0,
+              "explain": "upper: sab capital."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "lower"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "lower: sab chhota."
+            }
+          ]
+        },
+        {
+          "id": "pys-2",
+          "title": "String method 2",
+          "concept": "find — substring ka index (nahi mila to -1); index — substring ka index (nahi mila to error); count — substring kitni baar; startswith — shuru hota hai?; endswith — khatam hota hai?; isdigit — sab digits?; isalpha — sab letters?; isalnum — letters ya digits?",
+          "example": "s.find('x')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring ka index (nahi mila to -1)' kaun sa Python string method hai?",
+              "options": [
+                "find",
+                "upper",
+                "lower",
+                "strip"
+              ],
+              "answer": 0,
+              "explain": "find: substring ka index (nahi mila to -1)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('x')",
+              "answers": [
+                "index"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "index: substring ka index (nahi mila to error)."
+            }
+          ]
+        },
+        {
+          "id": "pys-3",
+          "title": "String method 3",
+          "concept": "isupper — sab capital?; title — har word capital; center — center mein pad; zfill — zero se pad",
+          "example": "s.isupper()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab capital?' kaun sa Python string method hai?",
+              "options": [
+                "isupper",
+                "upper",
+                "lower",
+                "strip"
+              ],
+              "answer": 0,
+              "explain": "isupper: sab capital?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "title: har word capital."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

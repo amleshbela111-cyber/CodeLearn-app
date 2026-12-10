@@ -1,0 +1,1002 @@
+{
+  "units": [
+    {
+      "title": "JavaScript String Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jss-1-javascript_36",
+          "title": "String: charAt",
+          "concept": "charAt — index par character.",
+          "example": "'abc'.charAt(1) // 'b'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index par character' kaun sa String method karta hai?",
+              "options": [
+                "charAt",
+                "charCodeAt",
+                "at"
+              ],
+              "answer": 0,
+              "explain": "charAt: index par character."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(0)",
+              "answers": [
+                "charAt"
+              ],
+              "distractors": [
+                "zzcha",
+                "qqcha"
+              ],
+              "explain": "charAt method."
+            }
+          ]
+        },
+        {
+          "id": "jss-2-javascript_36",
+          "title": "String: charCodeAt",
+          "concept": "charCodeAt — index par UTF-16 code.",
+          "example": "'A'.charCodeAt(0) // 65",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index par UTF-16 code' kaun sa String method karta hai?",
+              "options": [
+                "charCodeAt",
+                "charAt",
+                "codePointAt"
+              ],
+              "answer": 0,
+              "explain": "charCodeAt: index par UTF-16 code."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(0)",
+              "answers": [
+                "charCodeAt"
+              ],
+              "distractors": [
+                "zzcha",
+                "qqcha"
+              ],
+              "explain": "charCodeAt method."
+            }
+          ]
+        },
+        {
+          "id": "jss-3-javascript_36",
+          "title": "String: codePointAt",
+          "concept": "codePointAt — index par code point.",
+          "example": "'😀'.codePointAt(0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index par code point' kaun sa String method karta hai?",
+              "options": [
+                "codePointAt",
+                "charCodeAt",
+                "charAt"
+              ],
+              "answer": 0,
+              "explain": "codePointAt: index par code point."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(0)",
+              "answers": [
+                "codePointAt"
+              ],
+              "distractors": [
+                "zzcod",
+                "qqcod"
+              ],
+              "explain": "codePointAt method."
+            }
+          ]
+        },
+        {
+          "id": "jss-4-javascript_36",
+          "title": "String: at",
+          "concept": "at — index (negative bhi).",
+          "example": "'abc'.at(-1) // 'c'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'index (negative bhi)' kaun sa String method karta hai?",
+              "options": [
+                "at",
+                "charAt",
+                "slice"
+              ],
+              "answer": 0,
+              "explain": "at: index (negative bhi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(-1)",
+              "answers": [
+                "at"
+              ],
+              "distractors": [
+                "zzat",
+                "qqat"
+              ],
+              "explain": "at method."
+            }
+          ]
+        },
+        {
+          "id": "jss-5",
+          "title": "String: concat",
+          "concept": "concat — strings jodta hai.",
+          "example": "'a'.concat('b') // 'ab'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'strings jodta hai' kaun sa String method karta hai?",
+              "options": [
+                "concat",
+                "join",
+                "repeat"
+              ],
+              "answer": 0,
+              "explain": "concat: strings jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('b')",
+              "answers": [
+                "concat"
+              ],
+              "distractors": [
+                "zzcon",
+                "qqcon"
+              ],
+              "explain": "concat method."
+            }
+          ]
+        },
+        {
+          "id": "jss-6",
+          "title": "String: includes",
+          "concept": "includes — substring hai? true/false.",
+          "example": "'hello'.includes('ell') // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring hai? true/false' kaun sa String method karta hai?",
+              "options": [
+                "includes",
+                "indexOf",
+                "search"
+              ],
+              "answer": 0,
+              "explain": "includes: substring hai? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('ell')",
+              "answers": [
+                "includes"
+              ],
+              "distractors": [
+                "zzinc",
+                "qqinc"
+              ],
+              "explain": "includes method."
+            }
+          ]
+        },
+        {
+          "id": "jss-7",
+          "title": "String: indexOf",
+          "concept": "indexOf — substring ka pehla index (-1 agar nahi).",
+          "example": "'hello'.indexOf('l') // 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring ka pehla index (-1 agar nahi)' kaun sa String method karta hai?",
+              "options": [
+                "indexOf",
+                "lastIndexOf",
+                "search"
+              ],
+              "answer": 0,
+              "explain": "indexOf: substring ka pehla index (-1 agar nahi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('l')",
+              "answers": [
+                "indexOf"
+              ],
+              "distractors": [
+                "zzind",
+                "qqind"
+              ],
+              "explain": "indexOf method."
+            }
+          ]
+        },
+        {
+          "id": "jss-8",
+          "title": "String: lastIndexOf",
+          "concept": "lastIndexOf — substring ka aakhri index.",
+          "example": "'hello'.lastIndexOf('l') // 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring ka aakhri index' kaun sa String method karta hai?",
+              "options": [
+                "lastIndexOf",
+                "indexOf",
+                "search"
+              ],
+              "answer": 0,
+              "explain": "lastIndexOf: substring ka aakhri index."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('l')",
+              "answers": [
+                "lastIndexOf"
+              ],
+              "distractors": [
+                "zzlas",
+                "qqlas"
+              ],
+              "explain": "lastIndexOf method."
+            }
+          ]
+        },
+        {
+          "id": "jss-9",
+          "title": "String: search",
+          "concept": "search — regex ka pehla index.",
+          "example": "'hi5'.search(/\\d/) // 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'regex ka pehla index' kaun sa String method karta hai?",
+              "options": [
+                "search",
+                "match",
+                "indexOf"
+              ],
+              "answer": 0,
+              "explain": "search: regex ka pehla index."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(/\\d/)",
+              "answers": [
+                "search"
+              ],
+              "distractors": [
+                "zzsea",
+                "qqsea"
+              ],
+              "explain": "search method."
+            }
+          ]
+        },
+        {
+          "id": "jss-10",
+          "title": "String: match",
+          "concept": "match — regex ke matches.",
+          "example": "'a1b2'.match(/\\d/g) // ['1','2']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'regex ke matches' kaun sa String method karta hai?",
+              "options": [
+                "match",
+                "search",
+                "matchAll"
+              ],
+              "answer": 0,
+              "explain": "match: regex ke matches."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(/\\d/g)",
+              "answers": [
+                "match"
+              ],
+              "distractors": [
+                "zzmat",
+                "qqmat"
+              ],
+              "explain": "match method."
+            }
+          ]
+        },
+        {
+          "id": "jss-11",
+          "title": "String: matchAll",
+          "concept": "matchAll — sab matches ka iterator (groups ke saath).",
+          "example": "[...'a1'.matchAll(/\\d/g)]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab matches ka iterator (groups ke saath)' kaun sa String method karta hai?",
+              "options": [
+                "matchAll",
+                "match",
+                "search"
+              ],
+              "answer": 0,
+              "explain": "matchAll: sab matches ka iterator (groups ke saath)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(/\\d/g)",
+              "answers": [
+                "matchAll"
+              ],
+              "distractors": [
+                "zzmat",
+                "qqmat"
+              ],
+              "explain": "matchAll method."
+            }
+          ]
+        },
+        {
+          "id": "jss-12",
+          "title": "String: replace",
+          "concept": "replace — pehla match badalta hai.",
+          "example": "'aa'.replace('a','b') // 'ba'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla match badalta hai' kaun sa String method karta hai?",
+              "options": [
+                "replace",
+                "replaceAll",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "replace: pehla match badalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('a', 'b')",
+              "answers": [
+                "replace"
+              ],
+              "distractors": [
+                "zzrep",
+                "qqrep"
+              ],
+              "explain": "replace method."
+            }
+          ]
+        },
+        {
+          "id": "jss-13",
+          "title": "String: replaceAll",
+          "concept": "replaceAll — sab matches badalta hai.",
+          "example": "'aa'.replaceAll('a','b') // 'bb'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab matches badalta hai' kaun sa String method karta hai?",
+              "options": [
+                "replaceAll",
+                "replace",
+                "join"
+              ],
+              "answer": 0,
+              "explain": "replaceAll: sab matches badalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('a', 'b')",
+              "answers": [
+                "replaceAll"
+              ],
+              "distractors": [
+                "zzrep",
+                "qqrep"
+              ],
+              "explain": "replaceAll method."
+            }
+          ]
+        },
+        {
+          "id": "jss-14",
+          "title": "String: slice",
+          "concept": "slice — start/end se hissa (negative bhi).",
+          "example": "'hello'.slice(1,3) // 'el'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start/end se hissa (negative bhi)' kaun sa String method karta hai?",
+              "options": [
+                "slice",
+                "substring",
+                "substr"
+              ],
+              "answer": 0,
+              "explain": "slice: start/end se hissa (negative bhi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(1, 3)",
+              "answers": [
+                "slice"
+              ],
+              "distractors": [
+                "zzsli",
+                "qqsli"
+              ],
+              "explain": "slice method."
+            }
+          ]
+        },
+        {
+          "id": "jss-15",
+          "title": "String: substring",
+          "concept": "substring — start/end se hissa (negative nahi).",
+          "example": "'hello'.substring(1,3) // 'el'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start/end se hissa (negative nahi)' kaun sa String method karta hai?",
+              "options": [
+                "substring",
+                "slice",
+                "substr"
+              ],
+              "answer": 0,
+              "explain": "substring: start/end se hissa (negative nahi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(1, 3)",
+              "answers": [
+                "substring"
+              ],
+              "distractors": [
+                "zzsub",
+                "qqsub"
+              ],
+              "explain": "substring method."
+            }
+          ]
+        },
+        {
+          "id": "jss-16",
+          "title": "String: substr",
+          "concept": "substr — start se length ka hissa (deprecated).",
+          "example": "'hello'.substr(1,2) // 'el'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start se length ka hissa (deprecated)' kaun sa String method karta hai?",
+              "options": [
+                "substr",
+                "slice",
+                "substring"
+              ],
+              "answer": 0,
+              "explain": "substr: start se length ka hissa (deprecated)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(1, 2)",
+              "answers": [
+                "substr"
+              ],
+              "distractors": [
+                "zzsub",
+                "qqsub"
+              ],
+              "explain": "substr method."
+            }
+          ]
+        },
+        {
+          "id": "jss-17",
+          "title": "String: split",
+          "concept": "split — separator par tukde (array).",
+          "example": "'a,b'.split(',') // ['a','b']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'separator par tukde (array)' kaun sa String method karta hai?",
+              "options": [
+                "split",
+                "join",
+                "match"
+              ],
+              "answer": 0,
+              "explain": "split: separator par tukde (array)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(',')",
+              "answers": [
+                "split"
+              ],
+              "distractors": [
+                "zzspl",
+                "qqspl"
+              ],
+              "explain": "split method."
+            }
+          ]
+        },
+        {
+          "id": "jss-18",
+          "title": "String: toUpperCase",
+          "concept": "toUpperCase — sab capital.",
+          "example": "'ab'.toUpperCase() // 'AB'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab capital' kaun sa String method karta hai?",
+              "options": [
+                "toUpperCase",
+                "toLowerCase",
+                "capitalize"
+              ],
+              "answer": 0,
+              "explain": "toUpperCase: sab capital."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "toUpperCase"
+              ],
+              "distractors": [
+                "zztoU",
+                "qqtoU"
+              ],
+              "explain": "toUpperCase method."
+            }
+          ]
+        },
+        {
+          "id": "jss-19",
+          "title": "String: toLowerCase",
+          "concept": "toLowerCase — sab chhota.",
+          "example": "'AB'.toLowerCase() // 'ab'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab chhota' kaun sa String method karta hai?",
+              "options": [
+                "toLowerCase",
+                "toUpperCase",
+                "trim"
+              ],
+              "answer": 0,
+              "explain": "toLowerCase: sab chhota."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "toLowerCase"
+              ],
+              "distractors": [
+                "zztoL",
+                "qqtoL"
+              ],
+              "explain": "toLowerCase method."
+            }
+          ]
+        },
+        {
+          "id": "jss-20",
+          "title": "String: trim",
+          "concept": "trim — start aur end ki spaces hatata.",
+          "example": "' a '.trim() // 'a'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start aur end ki spaces hatata' kaun sa String method karta hai?",
+              "options": [
+                "trim",
+                "trimStart",
+                "padStart"
+              ],
+              "answer": 0,
+              "explain": "trim: start aur end ki spaces hatata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "trim"
+              ],
+              "distractors": [
+                "zztri",
+                "qqtri"
+              ],
+              "explain": "trim method."
+            }
+          ]
+        },
+        {
+          "id": "jss-21",
+          "title": "String: trimStart",
+          "concept": "trimStart — start ki spaces hatata.",
+          "example": "' a'.trimStart()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start ki spaces hatata' kaun sa String method karta hai?",
+              "options": [
+                "trimStart",
+                "trim",
+                "trimEnd"
+              ],
+              "answer": 0,
+              "explain": "trimStart: start ki spaces hatata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "trimStart"
+              ],
+              "distractors": [
+                "zztri",
+                "qqtri"
+              ],
+              "explain": "trimStart method."
+            }
+          ]
+        },
+        {
+          "id": "jss-22",
+          "title": "String: trimEnd",
+          "concept": "trimEnd — end ki spaces hatata.",
+          "example": "'a '.trimEnd()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end ki spaces hatata' kaun sa String method karta hai?",
+              "options": [
+                "trimEnd",
+                "trim",
+                "trimStart"
+              ],
+              "answer": 0,
+              "explain": "trimEnd: end ki spaces hatata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "trimEnd"
+              ],
+              "distractors": [
+                "zztri",
+                "qqtri"
+              ],
+              "explain": "trimEnd method."
+            }
+          ]
+        },
+        {
+          "id": "jss-23",
+          "title": "String: padStart",
+          "concept": "padStart — start mein pad karta.",
+          "example": "'5'.padStart(3,'0') // '005'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start mein pad karta' kaun sa String method karta hai?",
+              "options": [
+                "padStart",
+                "padEnd",
+                "repeat"
+              ],
+              "answer": 0,
+              "explain": "padStart: start mein pad karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(3, '0')",
+              "answers": [
+                "padStart"
+              ],
+              "distractors": [
+                "zzpad",
+                "qqpad"
+              ],
+              "explain": "padStart method."
+            }
+          ]
+        },
+        {
+          "id": "jss-24",
+          "title": "String: padEnd",
+          "concept": "padEnd — end mein pad karta.",
+          "example": "'5'.padEnd(3,'.') // '5..'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end mein pad karta' kaun sa String method karta hai?",
+              "options": [
+                "padEnd",
+                "padStart",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "padEnd: end mein pad karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(3, '.')",
+              "answers": [
+                "padEnd"
+              ],
+              "distractors": [
+                "zzpad",
+                "qqpad"
+              ],
+              "explain": "padEnd method."
+            }
+          ]
+        },
+        {
+          "id": "jss-25",
+          "title": "String: repeat",
+          "concept": "repeat — string ko n baar.",
+          "example": "'ab'.repeat(2) // 'abab'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'string ko n baar' kaun sa String method karta hai?",
+              "options": [
+                "repeat",
+                "padStart",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "repeat: string ko n baar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(2)",
+              "answers": [
+                "repeat"
+              ],
+              "distractors": [
+                "zzrep",
+                "qqrep"
+              ],
+              "explain": "repeat method."
+            }
+          ]
+        },
+        {
+          "id": "jss-26",
+          "title": "String: startsWith",
+          "concept": "startsWith — shuru hota hai? true/false.",
+          "example": "'hello'.startsWith('he') // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'shuru hota hai? true/false' kaun sa String method karta hai?",
+              "options": [
+                "startsWith",
+                "endsWith",
+                "includes"
+              ],
+              "answer": 0,
+              "explain": "startsWith: shuru hota hai? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('he')",
+              "answers": [
+                "startsWith"
+              ],
+              "distractors": [
+                "zzsta",
+                "qqsta"
+              ],
+              "explain": "startsWith method."
+            }
+          ]
+        },
+        {
+          "id": "jss-27",
+          "title": "String: endsWith",
+          "concept": "endsWith — khatam hota hai? true/false.",
+          "example": "'hello'.endsWith('lo') // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'khatam hota hai? true/false' kaun sa String method karta hai?",
+              "options": [
+                "endsWith",
+                "startsWith",
+                "includes"
+              ],
+              "answer": 0,
+              "explain": "endsWith: khatam hota hai? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('lo')",
+              "answers": [
+                "endsWith"
+              ],
+              "distractors": [
+                "zzend",
+                "qqend"
+              ],
+              "explain": "endsWith method."
+            }
+          ]
+        },
+        {
+          "id": "jss-28",
+          "title": "String: localeCompare",
+          "concept": "localeCompare — locale ke hisaab se compare (-1,0,1).",
+          "example": "'a'.localeCompare('b') // -1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'locale ke hisaab se compare (-1,0,1)' kaun sa String method karta hai?",
+              "options": [
+                "localeCompare",
+                "sort",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "localeCompare: locale ke hisaab se compare (-1,0,1)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('b')",
+              "answers": [
+                "localeCompare"
+              ],
+              "distractors": [
+                "zzloc",
+                "qqloc"
+              ],
+              "explain": "localeCompare method."
+            }
+          ]
+        },
+        {
+          "id": "jss-29",
+          "title": "String: normalize",
+          "concept": "normalize — unicode normalize.",
+          "example": "'é'.normalize('NFC')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'unicode normalize' kaun sa String method karta hai?",
+              "options": [
+                "normalize",
+                "trim",
+                "toUpperCase"
+              ],
+              "answer": 0,
+              "explain": "normalize: unicode normalize."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('NFC')",
+              "answers": [
+                "normalize"
+              ],
+              "distractors": [
+                "zznor",
+                "qqnor"
+              ],
+              "explain": "normalize method."
+            }
+          ]
+        },
+        {
+          "id": "jss-30",
+          "title": "String: isWellFormed",
+          "concept": "isWellFormed — valid unicode? true/false.",
+          "example": "'abc'.isWellFormed() // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'valid unicode? true/false' kaun sa String method karta hai?",
+              "options": [
+                "isWellFormed",
+                "normalize",
+                "includes"
+              ],
+              "answer": 0,
+              "explain": "isWellFormed: valid unicode? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "isWellFormed"
+              ],
+              "distractors": [
+                "zzisW",
+                "qqisW"
+              ],
+              "explain": "isWellFormed method."
+            }
+          ]
+        },
+        {
+          "id": "jss-31",
+          "title": "String: toWellFormed",
+          "concept": "toWellFormed — broken unicode ko fix.",
+          "example": "'a\\uD800'.toWellFormed()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'broken unicode ko fix' kaun sa String method karta hai?",
+              "options": [
+                "toWellFormed",
+                "normalize",
+                "trim"
+              ],
+              "answer": 0,
+              "explain": "toWellFormed: broken unicode ko fix."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "toWellFormed"
+              ],
+              "distractors": [
+                "zztoW",
+                "qqtoW"
+              ],
+              "explain": "toWellFormed method."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

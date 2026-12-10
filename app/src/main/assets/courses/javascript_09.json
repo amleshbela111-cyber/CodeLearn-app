@@ -1,0 +1,116 @@
+{
+  "units": [
+    {
+      "title": "Getters, Setters aur Copy",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "js-i7",
+          "title": "Getter aur Setter",
+          "concept": "get aur set keywords se property ki tarah value padh aur badal sakte hain, function ki tarah call nahi karna padta.",
+          "example": "class Person {\n  constructor(n) { this._name = n; }\n  get name() { return this._name; }\n  set name(v) { this._name = v; }\n}\nconst p = new Person('Ravi');\np.name = 'Amit';\nconsole.log(p.name);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Getter kaunse keyword se banta hai?",
+              "options": [
+                "get",
+                "fetch",
+                "value",
+                "read"
+              ],
+              "answer": 0,
+              "explain": "get keyword getter banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Setter banane ke liye keyword bharo.",
+              "template": "___ name(v) { this._name = v; }",
+              "answers": [
+                "set"
+              ],
+              "distractors": [
+                "put",
+                "update"
+              ],
+              "explain": "set keyword setter banata hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Ek class mein getter banao (sahi order).",
+              "lines": [
+                "get area() { return this.w * this.h; }",
+                "class Box {",
+                "}"
+              ],
+              "explain": "Pehle class, phir getter, phir closing brace."
+            },
+            {
+              "type": "type",
+              "prompt": "Object literal mein getter 'full' likho jo 'hi' return kare.",
+              "expected": "get full() { return 'hi'; }",
+              "accepted": [
+                "get full() { return 'hi'; }"
+              ],
+              "explain": "Getter ke aage get likhte hain."
+            }
+          ]
+        },
+        {
+          "id": "js-i8",
+          "title": "Spread se copy aur Object.assign",
+          "concept": "Spread (...) array ya object ki copy banata hai. Object.assign target object mein properties copy karta hai. Nested object ki copy shallow hoti hai.",
+          "example": "const a = {x: 1};\nconst b = {...a, y: 2};\nconst c = Object.assign({}, a);\nconsole.log(b, c);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object ki shallow copy ke liye sabse aam tarika?",
+              "options": [
+                "Spread {...obj}",
+                "obj.copy()",
+                "copy(obj)",
+                "new obj"
+              ],
+              "answer": 0,
+              "explain": "Spread copy karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array 'b' ko 'a' ki copy banao.",
+              "template": "const b = [___a];",
+              "answers": [
+                "..."
+              ],
+              "distractors": [
+                "..",
+                "=>"
+              ],
+              "explain": "Spread operator ... array copy karta hai."
+            },
+            {
+              "type": "choice",
+              "prompt": "Object.assign({}, a) kya karta hai?",
+              "options": [
+                "a ko badalta hai",
+                "Naya object banakar a ki properties copy karta hai",
+                "Error deta hai",
+                "a delete karta hai"
+              ],
+              "answer": 1,
+              "explain": "Pehla argument target hai, jo naya khali object hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Spread se object 'o' ki copy 'p' banao.",
+              "expected": "const p = {...o};",
+              "accepted": [
+                "const p = {...o};"
+              ],
+              "explain": "Spread se copy banti hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

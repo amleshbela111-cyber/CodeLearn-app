@@ -1,0 +1,538 @@
+{
+  "units": [
+    {
+      "title": "HTML Input Types, Autocomplete, Sandbox, Canvas, SVG, Dialog",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "it1",
+          "title": "input type=text, password, search: values aur edge",
+          "concept": "text plain text; password masked; search clear button ke saath.",
+          "example": "<input type=\"password\" minlength=\"8\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Masked input ka type?",
+              "options": [
+                "password",
+                "secret",
+                "hidden",
+                "mask"
+              ],
+              "answer": 0,
+              "explain": "password."
+            },
+            {
+              "type": "fill",
+              "prompt": "Search box ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "search"
+              ],
+              "distractors": [
+                "find",
+                "query"
+              ],
+              "explain": "search."
+            }
+          ]
+        },
+        {
+          "id": "it2",
+          "title": "input type=email aur url: multiple aur validation",
+          "concept": "email ek ya zyada (multiple), url valid URL check karta hai.",
+          "example": "<input type=\"email\" multiple>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek se zyada email ke liye?",
+              "options": [
+                "multiple",
+                "many",
+                "list",
+                "more"
+              ],
+              "answer": 0,
+              "explain": "multiple."
+            },
+            {
+              "type": "fill",
+              "prompt": "URL input type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "url"
+              ],
+              "distractors": [
+                "link",
+                "web"
+              ],
+              "explain": "url."
+            }
+          ]
+        },
+        {
+          "id": "it3",
+          "title": "input type=number aur range: min, max, step edge",
+          "concept": "step default 1, decimal ke liye step=any ya 0.01.",
+          "example": "<input type=\"number\" step=\"0.01\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Decimal allow karne ka step value?",
+              "options": [
+                "any",
+                "decimal",
+                "float",
+                "all"
+              ],
+              "answer": 0,
+              "explain": "step=\"any\" ya decimal value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ka step default.",
+              "template": "step default is ___",
+              "answers": [
+                "1"
+              ],
+              "distractors": [
+                "0.1",
+                "10"
+              ],
+              "explain": "default 1."
+            }
+          ]
+        },
+        {
+          "id": "it4",
+          "title": "input type=checkbox aur radio: name, value, checked",
+          "concept": "radio group ke liye same name, checkbox ka value.",
+          "example": "<input type=\"radio\" name=\"g\" value=\"a\" checked>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Radio buttons ko group karne wala attribute?",
+              "options": [
+                "name",
+                "group",
+                "id",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "same name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radio ka value attribute.",
+              "template": "<input type=\"radio\" ___=\"a\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "data",
+                "tag"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "it5",
+          "title": "input type=hidden aur image",
+          "concept": "hidden value form ke saath bhejta hai par dikhta nahi, image type submit button image hota hai.",
+          "example": "<input type=\"hidden\" name=\"token\" value=\"x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form mein chhupa data bhejne ke liye?",
+              "options": [
+                "hidden",
+                "invisible",
+                "secret",
+                "mask"
+              ],
+              "answer": 0,
+              "explain": "hidden."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image submit button type.",
+              "template": "<input type=\"___\" src=\"go.png\">",
+              "answers": [
+                "image"
+              ],
+              "distractors": [
+                "img",
+                "picture"
+              ],
+              "explain": "image."
+            }
+          ]
+        },
+        {
+          "id": "it6",
+          "title": "input type=datetime-local aur month, week",
+          "concept": "local date-time, mahina, hafta.",
+          "example": "<input type=\"month\">\n<input type=\"week\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf mahina chunne ke liye?",
+              "options": [
+                "month",
+                "monthly",
+                "calendar",
+                "date"
+              ],
+              "answer": 0,
+              "explain": "month."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hafta chunne ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "week"
+              ],
+              "distractors": [
+                "weekly",
+                "sem"
+              ],
+              "explain": "week."
+            }
+          ]
+        },
+        {
+          "id": "ac1",
+          "title": "autocomplete: on/off aur name, email",
+          "concept": "autocomplete browser ko fill karne ka hint; on/off, aur tokens jaise name, email.",
+          "example": "<input autocomplete=\"email\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Email autofill token?",
+              "options": [
+                "email",
+                "mail",
+                "address",
+                "id"
+              ],
+              "answer": 0,
+              "explain": "email."
+            },
+            {
+              "type": "fill",
+              "prompt": "Autofill band karne ka value.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "off"
+              ],
+              "distractors": [
+                "no",
+                "false"
+              ],
+              "explain": "off."
+            }
+          ]
+        },
+        {
+          "id": "ac2",
+          "title": "autocomplete: tel, street-address, cc-number",
+          "concept": "address aur payment tokens, sensitive data ke liye carefully.",
+          "example": "<input autocomplete=\"street-address\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Address field ka token?",
+              "options": [
+                "street-address",
+                "address",
+                "street",
+                "location"
+              ],
+              "answer": 0,
+              "explain": "street-address."
+            },
+            {
+              "type": "fill",
+              "prompt": "Card number token.",
+              "template": "autocomplete=\"___\"",
+              "answers": [
+                "cc-number"
+              ],
+              "distractors": [
+                "card",
+                "credit"
+              ],
+              "explain": "cc-number."
+            }
+          ]
+        },
+        {
+          "id": "sb1",
+          "title": "sandbox: allow-scripts, allow-same-origin",
+          "concept": "sandbox restrictions hatane wale allow-* values.",
+          "example": "<iframe sandbox=\"allow-scripts allow-same-origin\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scripts chalane ka sandbox value?",
+              "options": [
+                "allow-scripts",
+                "scripts",
+                "js",
+                "enable"
+              ],
+              "answer": 0,
+              "explain": "allow-scripts."
+            },
+            {
+              "type": "fill",
+              "prompt": "Same origin allow.",
+              "template": "sandbox=\"allow-scripts ___\"",
+              "answers": [
+                "allow-same-origin"
+              ],
+              "distractors": [
+                "same",
+                "origin"
+              ],
+              "explain": "allow-same-origin."
+            }
+          ]
+        },
+        {
+          "id": "sb2",
+          "title": "sandbox: allow-forms, allow-popups, allow-top-navigation",
+          "concept": "forms submit, popup khulne, top page navigate allow.",
+          "example": "<iframe sandbox=\"allow-forms allow-popups\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit allow?",
+              "options": [
+                "allow-forms",
+                "forms",
+                "submit",
+                "form-ok"
+              ],
+              "answer": 0,
+              "explain": "allow-forms."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popups allow.",
+              "template": "sandbox=\"___-popups\"",
+              "answers": [
+                "allow"
+              ],
+              "distractors": [
+                "enable",
+                "on"
+              ],
+              "explain": "allow-popups."
+            }
+          ]
+        },
+        {
+          "id": "cv1",
+          "title": "canvas: getContext aur 2d",
+          "concept": "canvas par drawing ke liye 2d context chahiye.",
+          "example": "<canvas id=\"c\"></canvas>\n<script>const ctx = c.getContext('2d');</script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2D drawing context method?",
+              "options": [
+                "getContext",
+                "context",
+                "ctx",
+                "draw"
+              ],
+              "answer": 0,
+              "explain": "getContext."
+            },
+            {
+              "type": "fill",
+              "prompt": "2D context ka naam.",
+              "template": "getContext('___')",
+              "answers": [
+                "2d"
+              ],
+              "distractors": [
+                "3d2",
+                "draw"
+              ],
+              "explain": "2d."
+            }
+          ]
+        },
+        {
+          "id": "cv2",
+          "title": "canvas: fillRect, strokeRect, clearRect",
+          "concept": "rectangle fill, border, aur clear.",
+          "example": "ctx.fillRect(0,0,50,50);\nctx.clearRect(0,0,10,10);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rectangle clear karne ka method?",
+              "options": [
+                "clearRect",
+                "erase",
+                "wipe",
+                "remove"
+              ],
+              "answer": 0,
+              "explain": "clearRect."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rectangle fill method.",
+              "template": "ctx.___(0,0,50,50)",
+              "answers": [
+                "fillRect"
+              ],
+              "distractors": [
+                "fill",
+                "rect"
+              ],
+              "explain": "fillRect."
+            }
+          ]
+        },
+        {
+          "id": "sv1",
+          "title": "svg: viewBox aur path",
+          "concept": "viewBox coordinate system, path d attribute.",
+          "example": "<svg viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/></svg>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Coordinate system batane wala?",
+              "options": [
+                "viewBox",
+                "size",
+                "scale",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "viewBox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Path ka data attribute.",
+              "template": "<path ___=\"M0 0\">",
+              "answers": [
+                "d"
+              ],
+              "distractors": [
+                "data",
+                "points"
+              ],
+              "explain": "d."
+            }
+          ]
+        },
+        {
+          "id": "dd1",
+          "title": "dialog: showModal, show, close aur returnValue",
+          "concept": "modal aur non-modal dialog, close se value.",
+          "example": "dlg.showModal();\ndlg.close('ok');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Non-modal dialog kholne ka method?",
+              "options": [
+                "show",
+                "open",
+                "display",
+                "start"
+              ],
+              "answer": 0,
+              "explain": "show()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dialog ka return value property.",
+              "template": "dlg.___",
+              "answers": [
+                "returnValue"
+              ],
+              "distractors": [
+                "result",
+                "value"
+              ],
+              "explain": "returnValue."
+            }
+          ]
+        },
+        {
+          "id": "dd2",
+          "title": "details: name aur toggle event",
+          "concept": "details ke group (name) aur toggle event.",
+          "example": "<details name=\"faq\"><summary>Q</summary></details>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek hi group mein sirf ek khule rahe?",
+              "options": [
+                "name",
+                "group",
+                "id",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Toggle hone par chalne wala event attribute.",
+              "template": "<details ___=\"f()\">",
+              "answers": [
+                "ontoggle"
+              ],
+              "distractors": [
+                "onopen",
+                "onclick"
+              ],
+              "explain": "toggle event."
+            }
+          ]
+        },
+        {
+          "id": "ms1",
+          "title": "picture: sizes aur srcset ka 1x/2x",
+          "concept": "sizes width batata hai, srcset 1x/2x density.",
+          "example": "<img srcset=\"a.jpg 1x, a-2x.jpg 2x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Density descriptor?",
+              "options": [
+                "2x",
+                "2px2",
+                "high",
+                "hd"
+              ],
+              "answer": 0,
+              "explain": "2x."
+            },
+            {
+              "type": "fill",
+              "prompt": "Width descriptor.",
+              "template": "srcset=\"a.jpg ___\"",
+              "answers": [
+                "480w"
+              ],
+              "distractors": [
+                "480px2",
+                "w2"
+              ],
+              "explain": "w descriptor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

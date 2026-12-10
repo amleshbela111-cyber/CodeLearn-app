@@ -1,0 +1,243 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Text Extras, Columns aur Print",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tx-9",
+          "title": "text-emphasis aur text-orientation",
+          "concept": "emphasis marks; vertical text ka orientation.",
+          "example": "p { text-emphasis: filled circle; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Emphasis mark ka style?",
+              "options": [
+                "filled circle",
+                "dot",
+                "star",
+                "bold"
+              ],
+              "answer": 0,
+              "explain": "filled circle."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vertical text upright.",
+              "template": "p { text-orientation: ___; }",
+              "answers": [
+                "upright"
+              ],
+              "distractors": [
+                "vertical",
+                "stand"
+              ],
+              "explain": "upright."
+            }
+          ]
+        },
+        {
+          "id": "tx-10",
+          "title": "initial-letter aur drop cap",
+          "concept": "pehla bada letter.",
+          "example": "p::first-letter { initial-letter: 3; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Drop cap property?",
+              "options": [
+                "initial-letter",
+                "drop-cap",
+                "big-letter",
+                "first-size"
+              ],
+              "answer": 0,
+              "explain": "initial-letter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drop cap ki lines.",
+              "template": "p { initial-letter: ___; }",
+              "answers": [
+                "3"
+              ],
+              "distractors": [
+                "big",
+                "large"
+              ],
+              "explain": "3 (number of lines)."
+            }
+          ]
+        },
+        {
+          "id": "tx-11",
+          "title": "columns aur column-fill",
+          "concept": "multi-column layout.",
+          "example": "div { columns: 3; column-fill: balance; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Columns barabar bharne wali value?",
+              "options": [
+                "balance",
+                "auto",
+                "even",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "balance."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number of columns shorthand.",
+              "template": "div { ___: 3; }",
+              "answers": [
+                "columns"
+              ],
+              "distractors": [
+                "column-count",
+                "cols"
+              ],
+              "explain": "columns (count bhi sahi hai)."
+            }
+          ]
+        },
+        {
+          "id": "tx-12",
+          "title": "break-inside aur break-after",
+          "concept": "columns ya pages mein tootna.",
+          "example": "div { break-inside: avoid; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element ko toot ne se rokna?",
+              "options": [
+                "avoid",
+                "no",
+                "keep",
+                "stop"
+              ],
+              "answer": 0,
+              "explain": "avoid."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ke baad page break.",
+              "template": "div { break-after: ___; }",
+              "answers": [
+                "page"
+              ],
+              "distractors": [
+                "new",
+                "next"
+              ],
+              "explain": "page."
+            }
+          ]
+        },
+        {
+          "id": "tx-13",
+          "title": "orphans aur widows",
+          "concept": "page/column ke bottom aur top par lines.",
+          "example": "p { orphans: 2; widows: 2; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ke niche kam se kam lines?",
+              "options": [
+                "orphans",
+                "widows",
+                "lines",
+                "min"
+              ],
+              "answer": 0,
+              "explain": "orphans."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page ke upar kam se kam lines.",
+              "template": "p { ___: 2; }",
+              "answers": [
+                "widows"
+              ],
+              "distractors": [
+                "top",
+                "head"
+              ],
+              "explain": "widows."
+            }
+          ]
+        },
+        {
+          "id": "tx-14",
+          "title": "hanging-punctuation aur text-justify",
+          "concept": "punctuation bahar lataka; justify ka method.",
+          "example": "p { text-justify: inter-word; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Words ke beech justify?",
+              "options": [
+                "inter-word",
+                "space",
+                "word",
+                "all"
+              ],
+              "answer": 0,
+              "explain": "inter-word."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hanging punctuation value.",
+              "template": "p { hanging-punctuation: ___; }",
+              "answers": [
+                "first"
+              ],
+              "distractors": [
+                "start",
+                "open"
+              ],
+              "explain": "first."
+            }
+          ]
+        },
+        {
+          "id": "tx-15",
+          "title": "text-emphasis-position aur ruby",
+          "concept": "ruby annotation.",
+          "example": "ruby { ruby-position: over; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ruby annotation upar?",
+              "options": [
+                "over",
+                "top",
+                "above",
+                "up"
+              ],
+              "answer": 0,
+              "explain": "over.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ruby ke liye display.",
+              "template": "ruby { display: ___; }",
+              "answers": [
+                "ruby"
+              ],
+              "distractors": [
+                "annotation",
+                "text"
+              ],
+              "explain": "ruby.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

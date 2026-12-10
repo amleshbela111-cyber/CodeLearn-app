@@ -11,9 +11,40 @@
           "concept": "random.randint(a, b) a se b tak (dono shamil) random integer. random.choice(list) list se ek item. random.shuffle(list) list ko mix karta hai (in-place). random.random() 0 se 1 ke beech decimal.",
           "example": "import random\nprint(random.randint(1, 6))\nprint(random.choice(['a', 'b']))\nitems = [1, 2, 3]\nrandom.shuffle(items)",
           "exercises": [
-            {"type": "choice", "prompt": "1 se 6 ke beech random integer (6 shamil)?", "options": ["random.randint(1, 6)", "random.choice(6)", "random.int(1, 6)", "random.range(1, 6)"], "answer": 0, "explain": "randint dono end shamil karta hai."},
-            {"type": "fill", "prompt": "List se random item lene ke liye.", "template": "random.___(['a', 'b'])", "answers": ["choice"], "distractors": ["pick", "select2"], "explain": "random.choice list se ek item deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: list nums ko random mix karna.", "expected": "random.shuffle(nums)", "accepted": ["random.shuffle(nums)"], "explain": "random.shuffle(list)"}
+            {
+              "type": "choice",
+              "prompt": "1 se 6 ke beech random integer (6 shamil)?",
+              "options": [
+                "random.randint(1, 6)",
+                "random.choice(6)",
+                "random.int(1, 6)",
+                "random.range(1, 6)"
+              ],
+              "answer": 0,
+              "explain": "randint dono end shamil karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "List se random item lene ke liye.",
+              "template": "random.___(['a', 'b'])",
+              "answers": [
+                "choice"
+              ],
+              "distractors": [
+                "pick",
+                "select"
+              ],
+              "explain": "random.choice list se ek item deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: list nums ko random mix karna.",
+              "expected": "random.shuffle(nums)",
+              "accepted": [
+                "random.shuffle(nums)"
+              ],
+              "explain": "random.shuffle(list)"
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "enumerate(list, start=1) index ko 1 se shuru kar sakta hai. zip sabse chhoti list tak chalta hai. zip(*pairs) pairs ko wapas columns mein todta hai (unzip). list(zip(a, b)) pairs ki list deta hai.",
           "example": "for i, x in enumerate(['a', 'b'], start=1):\n    print(i, x)\nprint(list(zip([1, 2], ['x', 'y'])))",
           "exercises": [
-            {"type": "choice", "prompt": "enumerate ka index 1 se shuru karne ke liye?", "options": ["start=1", "from=1", "begin=1", "index=1"], "answer": 0, "explain": "enumerate(list, start=1)."},
-            {"type": "fill", "prompt": "Do lists ko pair mein jodne ke liye function.", "template": "list(___(a, b))", "answers": ["zip"], "distractors": ["join2", "pair2"], "explain": "zip pairs banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: enumerate jo index 0 se shuru ho, list lst ke liye.", "expected": "enumerate(lst)", "accepted": ["enumerate(lst)"], "explain": "enumerate(lst)"}
+            {
+              "type": "choice",
+              "prompt": "enumerate ka index 1 se shuru karne ke liye?",
+              "options": [
+                "start=1",
+                "from=1",
+                "begin=1",
+                "index=1"
+              ],
+              "answer": 0,
+              "explain": "enumerate(list, start=1)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Do lists ko pair mein jodne ke liye function.",
+              "template": "list(___(a, b))",
+              "answers": [
+                "zip"
+              ],
+              "distractors": [
+                "join",
+                "pair"
+              ],
+              "explain": "zip pairs banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: enumerate jo index 0 se shuru ho, list lst ke liye.",
+              "expected": "enumerate(lst)",
+              "accepted": [
+                "enumerate(lst)"
+              ],
+              "explain": "enumerate(lst)"
+            }
           ]
         }
       ]
@@ -39,9 +101,40 @@
           "concept": "itertools.chain(a, b) kai iterables ko ek ke baad ek jodta hai. itertools.product(a, b) sab combinations deta hai (nested loop ki tarah). itertools.count() infinite numbers deta hai, islye islice se limit lagate hain.",
           "example": "from itertools import chain, product\nprint(list(chain([1], [2, 3])))\nprint(list(product('ab', [1, 2])))",
           "exercises": [
-            {"type": "choice", "prompt": "Kai iterables ko ek ke baad ek jodne ke liye?", "options": ["itertools.chain", "itertools.join", "itertools.merge", "itertools.add"], "answer": 0, "explain": "chain sequentially jodta hai."},
-            {"type": "fill", "prompt": "Sab combinations ke liye function.", "template": "from itertools import ___", "answers": ["product"], "distractors": ["combo", "cross"], "explain": "product() cartesian product deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: a aur b ko chain se jodne ka code.", "expected": "list(chain(a, b))", "accepted": ["list(chain(a, b))"], "explain": "list(chain(a, b))"}
+            {
+              "type": "choice",
+              "prompt": "Kai iterables ko ek ke baad ek jodne ke liye?",
+              "options": [
+                "itertools.chain",
+                "itertools.join",
+                "itertools.merge",
+                "itertools.add"
+              ],
+              "answer": 0,
+              "explain": "chain sequentially jodta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sab combinations ke liye function.",
+              "template": "from itertools import ___",
+              "answers": [
+                "product"
+              ],
+              "distractors": [
+                "combo",
+                "cross"
+              ],
+              "explain": "product() cartesian product deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: a aur b ko chain se jodne ka code.",
+              "expected": "list(chain(a, b))",
+              "accepted": [
+                "list(chain(a, b))"
+              ],
+              "explain": "list(chain(a, b))"
+            }
           ]
         },
         {
@@ -50,9 +143,40 @@
           "concept": "functools.reduce(func, list) list ko ek value tak ghatata hai, jaise sum. functools.partial(func, arg) function ka kuch argument pehle se fix kar deta hai. reduce ke liye pehle se import karna padta hai.",
           "example": "from functools import reduce, partial\nprint(reduce(lambda a, b: a + b, [1, 2, 3]))\ndouble = partial(lambda x, y: x * y, 2)\nprint(double(5))",
           "exercises": [
-            {"type": "choice", "prompt": "List ko ek value tak ghatane ke liye?", "options": ["reduce", "map2", "filter2", "shrink"], "answer": 0, "explain": "reduce list ko ek value tak laata hai."},
-            {"type": "fill", "prompt": "Function ka argument pehle se fix karne ke liye.", "template": "from functools import ___", "answers": ["partial"], "distractors": ["fixed", "preset"], "explain": "partial argument fix karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: reduce import karne ki line.", "expected": "from functools import reduce", "accepted": ["from functools import reduce"], "explain": "from functools import reduce"}
+            {
+              "type": "choice",
+              "prompt": "List ko ek value tak ghatane ke liye?",
+              "options": [
+                "reduce",
+                "map",
+                "filter",
+                "shrink"
+              ],
+              "answer": 0,
+              "explain": "reduce list ko ek value tak laata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Function ka argument pehle se fix karne ke liye.",
+              "template": "from functools import ___",
+              "answers": [
+                "partial"
+              ],
+              "distractors": [
+                "fixed",
+                "preset"
+              ],
+              "explain": "partial argument fix karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: reduce import karne ki line.",
+              "expected": "from functools import reduce",
+              "accepted": [
+                "from functools import reduce"
+              ],
+              "explain": "from functools import reduce"
+            }
           ]
         },
         {
@@ -61,9 +185,40 @@
           "concept": "@dataclass decorator class ke liye __init__, __repr__ apne aap banata hai. Fields type hint ke saath likhte hain: name: str. Default value ke liye name: str = 'Guest'. Ye data rakhne wali classes ke liye bahut kaam ka hai.",
           "example": "from dataclasses import dataclass\n\n@dataclass\nclass User:\n    name: str\n    age: int = 0\n\nprint(User('Ravi'))",
           "exercises": [
-            {"type": "choice", "prompt": "__init__ apne aap banane wala decorator?", "options": ["@dataclass", "@init", "@class", "@auto"], "answer": 0, "explain": "@dataclass init aur repr deta hai."},
-            {"type": "fill", "prompt": "Dataclass ko import karne ke liye.", "template": "from ___ import dataclass", "answers": ["dataclasses"], "distractors": ["dataclass2", "classes"], "explain": "dataclasses module se import hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: dataclass Point jiska x int aur y int ho.", "expected": "@dataclass\nclass Point:\n    x: int\n    y: int", "accepted": ["@dataclass\nclass Point:\n    x: int\n    y: int"], "explain": "@dataclass class Name: field: type"}
+            {
+              "type": "choice",
+              "prompt": "__init__ apne aap banane wala decorator?",
+              "options": [
+                "@dataclass",
+                "@init",
+                "@class",
+                "@auto"
+              ],
+              "answer": 0,
+              "explain": "@dataclass init aur repr deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dataclass ko import karne ke liye.",
+              "template": "from ___ import dataclass",
+              "answers": [
+                "dataclasses"
+              ],
+              "distractors": [
+                "dataclass",
+                "classes"
+              ],
+              "explain": "dataclasses module se import hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: dataclass Point jiska x int aur y int ho.",
+              "expected": "@dataclass\nclass Point:\n    x: int\n    y: int",
+              "accepted": [
+                "@dataclass\nclass Point:\n    x: int\n    y: int"
+              ],
+              "explain": "@dataclass class Name: field: type"
+            }
           ]
         }
       ]
@@ -78,9 +233,40 @@
           "concept": "Type hints batate hain variable ya function ka type: def add(a: int, b: int) -> int. List[int], Optional[str] (ho sakta hai None), Dict[str, int]. Ye code ko chalate nahi, par tools aur editors ke liye madadgar hain.",
           "example": "from typing import List, Optional\n\ndef total(nums: List[int]) -> int:\n    return sum(nums)\n\ndef find(name: str) -> Optional[str]:\n    return None",
           "exercises": [
-            {"type": "choice", "prompt": "Type hints kis chheez ke liye hain?", "options": ["sirf documentation aur tools", "speed badhane ke liye", "errors automatically fix", "code ko compile"], "answer": 0, "explain": "Python type hints ko runtime par enforce nahi karta."},
-            {"type": "fill", "prompt": "Ek type ya None ho sakta hai, uske liye.", "template": "from typing import ___", "answers": ["Optional"], "distractors": ["Maybe", "Null2"], "explain": "Optional[str] str ya None deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: function greet jo name (str) le aur str return kare.", "expected": "def greet(name: str) -> str:", "accepted": ["def greet(name: str) -> str:"], "explain": "def name(arg: type) -> type:"}
+            {
+              "type": "choice",
+              "prompt": "Type hints kis chheez ke liye hain?",
+              "options": [
+                "sirf documentation aur tools",
+                "speed badhane ke liye",
+                "errors automatically fix",
+                "code ko compile"
+              ],
+              "answer": 0,
+              "explain": "Python type hints ko runtime par enforce nahi karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek type ya None ho sakta hai, uske liye.",
+              "template": "from typing import ___",
+              "answers": [
+                "Optional"
+              ],
+              "distractors": [
+                "Maybe",
+                "Null"
+              ],
+              "explain": "Optional[str] str ya None deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: function greet jo name (str) le aur str return kare.",
+              "expected": "def greet(name: str) -> str:",
+              "accepted": [
+                "def greet(name: str) -> str:"
+              ],
+              "explain": "def name(arg: type) -> type:"
+            }
           ]
         },
         {
@@ -89,9 +275,40 @@
           "concept": "pathlib.Path file path ko object banata hai. Path('data') / 'a.txt' paths jodta hai. path.exists() check karta hai. path.read_text() aur path.write_text() file padhte aur likhte hain. path.name file ka naam.",
           "example": "from pathlib import Path\np = Path('data') / 'a.txt'\nif p.exists():\n    print(p.read_text())",
           "exercises": [
-            {"type": "choice", "prompt": "Path check karne ka method?", "options": ["exists()", "isThere()", "found()", "check()"], "answer": 0, "explain": "exists() path hai ya nahi batata hai."},
-            {"type": "fill", "prompt": "Path ko folder ke saath jodne ka operator.", "template": "Path('data') ___ 'a.txt'", "answers": ["/"], "distractors": ["+", "\\\\"], "explain": "pathlib mein / se paths jodte hain."},
-            {"type": "type", "prompt": "Bina dekhe likho: Path object p ka text read karna.", "expected": "p.read_text()", "accepted": ["p.read_text()"], "explain": "p.read_text()"}
+            {
+              "type": "choice",
+              "prompt": "Path check karne ka method?",
+              "options": [
+                "exists()",
+                "isThere()",
+                "found()",
+                "check()"
+              ],
+              "answer": 0,
+              "explain": "exists() path hai ya nahi batata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Path ko folder ke saath jodne ka operator.",
+              "template": "Path('data') ___ 'a.txt'",
+              "answers": [
+                "/"
+              ],
+              "distractors": [
+                "+",
+                "\\\\"
+              ],
+              "explain": "pathlib mein / se paths jodte hain."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: Path object p ka text read karna.",
+              "expected": "p.read_text()",
+              "accepted": [
+                "p.read_text()"
+              ],
+              "explain": "p.read_text()"
+            }
           ]
         },
         {
@@ -100,9 +317,40 @@
           "concept": "subprocess.run(['ls', '-l']) bahar ka command chalata hai. capture_output=True output pakadta hai, text=True string deta hai. subprocess shell commands ke liye hai, isliye input par dhyan do (security).",
           "example": "import subprocess\nresult = subprocess.run(['python', '--version'], capture_output=True, text=True)\nprint(result.stdout)",
           "exercises": [
-            {"type": "choice", "prompt": "Bahar ka command chalane wala module?", "options": ["subprocess", "os.run2", "shell", "command"], "answer": 0, "explain": "subprocess.run command chalata hai."},
-            {"type": "fill", "prompt": "Command ka output pakadne ka argument.", "template": "subprocess.run(cmd, ___=True)", "answers": ["capture_output"], "distractors": ["output2", "get"], "explain": "capture_output=True output save karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: result ka stdout print karna.", "expected": "print(result.stdout)", "accepted": ["print(result.stdout)"], "explain": "print(result.stdout)"}
+            {
+              "type": "choice",
+              "prompt": "Bahar ka command chalane wala module?",
+              "options": [
+                "subprocess",
+                "os.run2",
+                "shell",
+                "command"
+              ],
+              "answer": 0,
+              "explain": "subprocess.run command chalata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Command ka output pakadne ka argument.",
+              "template": "subprocess.run(cmd, ___=True)",
+              "answers": [
+                "capture_output"
+              ],
+              "distractors": [
+                "output",
+                "get"
+              ],
+              "explain": "capture_output=True output save karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: result ka stdout print karna.",
+              "expected": "print(result.stdout)",
+              "accepted": [
+                "print(result.stdout)"
+              ],
+              "explain": "print(result.stdout)"
+            }
           ]
         }
       ]

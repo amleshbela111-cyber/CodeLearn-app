@@ -17,6 +17,13 @@ class Store(ctx: Context) {
         fun today(): Long = System.currentTimeMillis() / DAY_MS
     }
 
+    var theme: String
+        get() = try { prefs.getString("theme", "warm") ?: "warm" } catch (e: Exception) { "warm" }
+        set(v) { try { prefs.edit().putString("theme", v).apply() } catch (e: Exception) { } }
+    var userName: String
+        get() = try { prefs.getString("name", "Coder") ?: "Coder" } catch (e: Exception) { "Coder" }
+        set(v) { try { prefs.edit().putString("name", v.take(20)).apply() } catch (e: Exception) { } }
+
     var xp: Int
         get() = prefs.getInt("xp", 0)
         set(v) = prefs.edit().putInt("xp", v).apply()

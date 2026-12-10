@@ -1,0 +1,406 @@
+{
+  "units": [
+    {
+      "title": "Python Aur Detail: Django, Pandas, NumPy, Matplotlib, SQLite",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dj-8",
+          "title": "Django: class-based views aur generic views",
+          "concept": "ListView, DetailView jaise ready views.",
+          "example": "class PostList(ListView): model = Post",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ready-made list view?",
+              "options": [
+                "ListView",
+                "ListFunc2",
+                "PostList2",
+                "Viewer2"
+              ],
+              "answer": 0,
+              "explain": "ListView."
+            },
+            {
+              "type": "fill",
+              "prompt": "Detail page ke liye view.",
+              "template": "class PostDetail(___): model = Post",
+              "answers": [
+                "DetailView"
+              ],
+              "distractors": [
+                "ShowView2",
+                "ItemView2"
+              ],
+              "explain": "DetailView."
+            }
+          ]
+        },
+        {
+          "id": "dj-9",
+          "title": "Django: authentication aur login",
+          "concept": "user login/logout.",
+          "example": "from django.contrib.auth import authenticate, login",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "User verify karne ka function?",
+              "options": [
+                "authenticate()",
+                "verify2()",
+                "check2()",
+                "login2()"
+              ],
+              "answer": 0,
+              "explain": "authenticate()."
+            },
+            {
+              "type": "fill",
+              "prompt": "User ko session mein login karna.",
+              "template": "___(request, user)",
+              "answers": [
+                "login"
+              ],
+              "distractors": [
+                "signin2",
+                "auth2"
+              ],
+              "explain": "login()."
+            }
+          ]
+        },
+        {
+          "id": "dj-10",
+          "title": "Django: ORM queries (filter, get, all)",
+          "concept": "database query Python se.",
+          "example": "Post.objects.filter(title='x')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab records?",
+              "options": [
+                "Post.objects.all()",
+                "Post.all2()",
+                "Post.list2()",
+                "Post.select2()"
+              ],
+              "answer": 0,
+              "explain": "objects.all()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek record lena.",
+              "template": "Post.objects.___(id=1)",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "first2",
+                "one2"
+              ],
+              "explain": "get()."
+            }
+          ]
+        },
+        {
+          "id": "dj-11",
+          "title": "Django: static files aur media",
+          "concept": "CSS/JS/images ke liye.",
+          "example": "STATIC_URL = '/static/'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Static files ka URL setting?",
+              "options": [
+                "STATIC_URL",
+                "STATIC_PATH2",
+                "ASSETS2",
+                "FILES2"
+              ],
+              "answer": 0,
+              "explain": "STATIC_URL."
+            },
+            {
+              "type": "fill",
+              "prompt": "Uploaded files ka setting.",
+              "template": "MEDIA____ = 'media/'",
+              "answers": [
+                "ROOT"
+              ],
+              "distractors": [
+                "PATH2",
+                "DIR2"
+              ],
+              "explain": "MEDIA_ROOT."
+            }
+          ]
+        },
+        {
+          "id": "pd-9",
+          "title": "Pandas: time series aur to_datetime",
+          "concept": "dates ko samajhna.",
+          "example": "pd.to_datetime(df['d'])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "String ko date banane ka function?",
+              "options": [
+                "to_datetime",
+                "as_date2",
+                "parse_date2",
+                "date2"
+              ],
+              "answer": 0,
+              "explain": "to_datetime()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Date ka index set karna.",
+              "template": "df.set_index('___')",
+              "answers": [
+                "d"
+              ],
+              "distractors": [
+                "date2",
+                "time2"
+              ],
+              "explain": "date column."
+            }
+          ]
+        },
+        {
+          "id": "pd-10",
+          "title": "Pandas: apply aur map, rename aur drop",
+          "concept": "column ko badalna.",
+          "example": "df.rename(columns={'a':'b'})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column ka naam badalne ke liye?",
+              "options": [
+                "rename",
+                "change2",
+                "setname2",
+                "relabel2"
+              ],
+              "answer": 0,
+              "explain": "rename()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column hatana.",
+              "template": "df.___('a', axis=1)",
+              "answers": [
+                "drop"
+              ],
+              "distractors": [
+                "remove2",
+                "delete2"
+              ],
+              "explain": "drop()."
+            }
+          ]
+        },
+        {
+          "id": "pd-11",
+          "title": "Pandas: fillna aur isnull",
+          "concept": "missing values bharna.",
+          "example": "df.fillna(0); df.isnull()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Missing values ko value se bharna?",
+              "options": [
+                "fillna",
+                "fill2",
+                "replaceNA2",
+                "setna2"
+              ],
+              "answer": 0,
+              "explain": "fillna()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Missing check karna.",
+              "template": "df.___()",
+              "answers": [
+                "isnull"
+              ],
+              "distractors": [
+                "isna2 (alag naam)",
+                "missing2"
+              ],
+              "explain": "isnull()."
+            }
+          ]
+        },
+        {
+          "id": "np-7",
+          "title": "NumPy: linear algebra (dot, inv)",
+          "concept": "matrix math.",
+          "example": "np.dot(a, b); np.linalg.inv(a)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Matrix multiplication?",
+              "options": [
+                "np.dot",
+                "np.mult2",
+                "np.matmul2 (alag)",
+                "np.cross2"
+              ],
+              "answer": 0,
+              "explain": "np.dot()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Matrix ka inverse.",
+              "template": "np.linalg.___(a)",
+              "answers": [
+                "inv"
+              ],
+              "distractors": [
+                "inverse2",
+                "invert2"
+              ],
+              "explain": "inv()."
+            }
+          ]
+        },
+        {
+          "id": "np-8",
+          "title": "NumPy: broadcasting aur stack",
+          "concept": "shapes milana.",
+          "example": "a + 1; np.vstack([a, b])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhote array ko bade par apply?",
+              "options": [
+                "broadcasting",
+                "padding2",
+                "mapping2",
+                "expanding2"
+              ],
+              "answer": 0,
+              "explain": "broadcasting."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vertical stack.",
+              "template": "np.___([a, b])",
+              "answers": [
+                "vstack"
+              ],
+              "distractors": [
+                "stack2",
+                "join2"
+              ],
+              "explain": "vstack()."
+            }
+          ]
+        },
+        {
+          "id": "mp-5",
+          "title": "Matplotlib: histogram aur save figure",
+          "concept": "distribution aur file mein save.",
+          "example": "plt.hist(data); plt.savefig('a.png')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Distribution chart?",
+              "options": [
+                "plt.hist",
+                "plt.bars2",
+                "plt.dist2",
+                "plt.area2"
+              ],
+              "answer": 0,
+              "explain": "plt.hist()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart ko file mein save.",
+              "template": "plt.___('a.png')",
+              "answers": [
+                "savefig"
+              ],
+              "distractors": [
+                "save2",
+                "export2"
+              ],
+              "explain": "savefig()."
+            }
+          ]
+        },
+        {
+          "id": "sq-3",
+          "title": "SQLite: insert, update, delete",
+          "concept": "data badalna.",
+          "example": "cur.execute('INSERT INTO t VALUES (?)', (1,))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "SQL insert ke liye placeholder?",
+              "options": [
+                "?",
+                "%s2 (MySQL)",
+                "$1 2",
+                "@x2"
+              ],
+              "answer": 0,
+              "explain": "? (SQLite)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Data badalne ka SQL.",
+              "template": "___ t SET a=1",
+              "answers": [
+                "UPDATE"
+              ],
+              "distractors": [
+                "CHANGE2",
+                "MODIFY2"
+              ],
+              "explain": "UPDATE."
+            }
+          ]
+        },
+        {
+          "id": "ex-4",
+          "title": "Python Exercises: file read aur write",
+          "concept": "file ke saath practice.",
+          "example": "with open('a.txt','w') as f: f.write('hi')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File mein likhne ka method?",
+              "options": [
+                "write()",
+                "put2()",
+                "save2()",
+                "insert2()"
+              ],
+              "answer": 0,
+              "explain": "write()."
+            },
+            {
+              "type": "fill",
+              "prompt": "File ki lines list mein.",
+              "template": "lines = f.___()",
+              "answers": [
+                "readlines"
+              ],
+              "distractors": [
+                "readline2",
+                "getlines2"
+              ],
+              "explain": "readlines()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

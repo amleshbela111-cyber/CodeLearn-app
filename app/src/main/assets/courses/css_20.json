@@ -1,0 +1,185 @@
+{
+  "units": [
+    {
+      "title": "Flex aur Grid Complete Properties",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cp1",
+          "title": "Flex: flex-flow aur flex shorthand",
+          "concept": "flex-flow direction aur wrap ek saath set karta hai, flex shorthand grow shrink basis ek saath.",
+          "example": "div {\n  flex-flow: row wrap;\n  flex: 1 1 auto;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Direction aur wrap ek saath?",
+              "options": [
+                "flex-flow",
+                "flex-dir",
+                "wrap-all",
+                "flex-set"
+              ],
+              "answer": 0,
+              "explain": "flex-flow.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shorthand grow shrink basis.",
+              "template": "flex: 1 1 ___;",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "none",
+                "0px2"
+              ],
+              "explain": "auto.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "cp2",
+          "title": "Flex: align-items baseline aur stretch",
+          "concept": "baseline text ki baseline par align karta hai, stretch items ko poori height deta hai.",
+          "example": "div {\n  display: flex;\n  align-items: baseline;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Items ko poori height dene ke liye?",
+              "options": [
+                "stretch",
+                "fill",
+                "full",
+                "expand"
+              ],
+              "answer": 0,
+              "explain": "stretch.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text baseline par align.",
+              "template": "align-items: ___;",
+              "answers": [
+                "baseline"
+              ],
+              "distractors": [
+                "base",
+                "line"
+              ],
+              "explain": "baseline.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "cp3",
+          "title": "Grid: grid-auto-columns aur grid-auto-rows",
+          "concept": "implicit grid ke extra rows/columns ka size.",
+          "example": "div {\n  display: grid;\n  grid-auto-rows: 60px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Extra rows ka size?",
+              "options": [
+                "grid-auto-rows",
+                "grid-row-size",
+                "rows",
+                "auto-size"
+              ],
+              "answer": 0,
+              "explain": "grid-auto-rows.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Extra columns ka size.",
+              "template": "grid-___: 100px;",
+              "answers": [
+                "auto-columns"
+              ],
+              "distractors": [
+                "column",
+                "col-size"
+              ],
+              "explain": "grid-auto-columns.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cp4",
+          "title": "Grid: place-content aur justify-content grid",
+          "concept": "pure grid ko center ya stretch karna.",
+          "example": "div {\n  display: grid;\n  place-content: center;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pure grid ko center karne ke liye?",
+              "options": [
+                "place-content",
+                "center-grid",
+                "align-all",
+                "grid-center"
+              ],
+              "answer": 0,
+              "explain": "place-content.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid justify-content ka stretch value.",
+              "template": "justify-content: ___;",
+              "answers": [
+                "stretch"
+              ],
+              "distractors": [
+                "fill",
+                "wide"
+              ],
+              "explain": "stretch.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cp5",
+          "title": "Grid: grid-template shorthand",
+          "concept": "grid-template rows, columns aur areas ek saath set karta hai.",
+          "example": "div {\n  grid-template: 'a a' 40px / 1fr 1fr;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rows, columns aur areas ek line mein?",
+              "options": [
+                "grid-template",
+                "grid-all",
+                "grid-set",
+                "grid-main"
+              ],
+              "answer": 0,
+              "explain": "grid-template.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rows aur columns ke beech separator.",
+              "template": "grid-template: 40px ___ 1fr 1fr;",
+              "answers": [
+                "/"
+              ],
+              "distractors": [
+                "|2",
+                "-2"
+              ],
+              "explain": "/.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

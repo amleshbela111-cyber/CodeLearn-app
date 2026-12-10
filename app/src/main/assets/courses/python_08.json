@@ -1,0 +1,170 @@
+{
+  "units": [
+    {
+      "title": "Dictionary, Set aur String ke Methods",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "py-b7",
+          "title": "Dictionary ke methods",
+          "concept": "keys(), values(), items() dictionary ke hisse dete hain. pop() key hatakar value deta hai. update() dusri dictionary merge karta hai.",
+          "example": "d = {'a': 1, 'b': 2}\nprint(list(d.keys()))\nd.update({'c': 3})\nprint(d.pop('a'))\nprint(d)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "d.keys() kya deta hai?",
+              "options": [
+                "keys ki list/view",
+                "values",
+                "pairs",
+                "count"
+              ],
+              "answer": 0,
+              "explain": "keys() saari keys deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "key 'a' hatakar value nikalo.",
+              "template": "d.___('a')",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "remove",
+                "delete"
+              ],
+              "explain": "pop() key hatakar value deta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Dictionary mein 'c' jodo aur print karo.",
+              "lines": [
+                "d['c'] = 3",
+                "d = {'a': 1}",
+                "print(d)"
+              ],
+              "explain": "Pehle dict, phir key jodna, phir print."
+            },
+            {
+              "type": "type",
+              "prompt": "Dictionary ka key 'name' ki value 'Ravi' hai. Ye likho (naam: d) : d = {'name': 'Ravi'}",
+              "expected": "d = {'name': 'Ravi'}",
+              "accepted": [
+                "d = {'name': 'Ravi'}"
+              ],
+              "explain": "Dictionary mein key:value colon se judte hain."
+            }
+          ]
+        },
+        {
+          "id": "py-b8",
+          "title": "Set ke methods",
+          "concept": "add() ek item jodta hai, remove() item hatata hai (na mile to error), discard() bina error ke hatata hai. Set mein duplicate nahi hote.",
+          "example": "s = {1, 2}\ns.add(3)\ns.discard(9)\nprint(s)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Set mein duplicate values kaisi rehti hain?",
+              "options": [
+                "Dono rehti hain",
+                "Automatic hat jaati hain",
+                "Error aata hai",
+                "List ban jati hai"
+              ],
+              "answer": 1,
+              "explain": "Set sirf unique values rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Set mein 5 jodo.",
+              "template": "s.___(5)",
+              "answers": [
+                "add"
+              ],
+              "distractors": [
+                "append",
+                "push"
+              ],
+              "explain": "Set mein add() use hota hai, append() list ka method hai."
+            },
+            {
+              "type": "choice",
+              "prompt": "remove(9) jab 9 set mein na ho to kya hoga?",
+              "options": [
+                "Kuch nahi",
+                "KeyError",
+                "Error (KeyError)",
+                "9 jud jayega"
+              ],
+              "answer": 2,
+              "explain": "remove() missing item par error deta hai, discard() nahi."
+            },
+            {
+              "type": "type",
+              "prompt": "Set mein 'x' jodne ka code likho.",
+              "expected": "s.add('x')",
+              "accepted": [
+                "s.add('x')"
+              ],
+              "explain": "add() set ka method hai."
+            }
+          ]
+        },
+        {
+          "id": "py-b9",
+          "title": "String ke aur methods",
+          "concept": "find() index deta hai ya -1, count() kitni baar aaya, startswith() aur endswith() check karte hain, isdigit() digits check karta hai.",
+          "example": "t = 'python'\nprint(t.find('t'))\nprint(t.startswith('py'))\nprint('123'.isdigit())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'hello'.find('z') kya dega?",
+              "options": [
+                "0",
+                "-1",
+                "None",
+                "Error"
+              ],
+              "answer": 1,
+              "explain": "find() na milne par -1 deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "'banana' mein 'a' kitni baar hai?",
+              "template": "'banana'.___('a')",
+              "answers": [
+                "count"
+              ],
+              "distractors": [
+                "len",
+                "find"
+              ],
+              "explain": "count() occurrences deta hai."
+            },
+            {
+              "type": "choice",
+              "prompt": "'abc'.isdigit() ka result?",
+              "options": [
+                "True",
+                "False",
+                "Error",
+                "None"
+              ],
+              "answer": 1,
+              "explain": "'abc' digits nahi hain."
+            },
+            {
+              "type": "type",
+              "prompt": "'hi' ko 3 baar jodkar print karne ka code likho.",
+              "expected": "print('hi' * 3)",
+              "accepted": [
+                "print('hi' * 3)"
+              ],
+              "explain": "String ko * se repeat kar sakte hain."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

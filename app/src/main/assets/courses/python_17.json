@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "SQL aur MongoDB Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sql-1",
+          "title": "SQLite: INSERT aur SELECT",
+          "concept": "INSERT data jodta hai, SELECT data padhta hai.",
+          "example": "import sqlite3\nc = sqlite3.connect(':memory:').cursor()\nc.execute('CREATE TABLE u (n TEXT)')\nc.execute(\"INSERT INTO u VALUES ('Ravi')\")\nprint(c.execute('SELECT * FROM u').fetchall())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data jodne ka SQL command?",
+              "options": [
+                "INSERT",
+                "ADD",
+                "PUT",
+                "SAVE"
+              ],
+              "answer": 0,
+              "explain": "INSERT INTO."
+            },
+            {
+              "type": "fill",
+              "prompt": "Data padhne ka command.",
+              "template": "___ * FROM u",
+              "answers": [
+                "SELECT"
+              ],
+              "distractors": [
+                "GET",
+                "READ"
+              ],
+              "explain": "SELECT."
+            }
+          ]
+        },
+        {
+          "id": "sql-2",
+          "title": "WHERE, ORDER BY aur UPDATE/DELETE",
+          "concept": "WHERE filter karta hai, ORDER BY sort karta hai, UPDATE data badalta hai, DELETE rows hatata hai.",
+          "example": "SELECT * FROM u WHERE n = 'Ravi' ORDER BY n;\nUPDATE u SET n = 'Amit' WHERE n = 'Ravi';",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rows hatane ka command?",
+              "options": [
+                "DELETE",
+                "REMOVE",
+                "DROP ROW",
+                "CLEAR"
+              ],
+              "answer": 0,
+              "explain": "DELETE."
+            },
+            {
+              "type": "fill",
+              "prompt": "Filter condition ka keyword.",
+              "template": "SELECT * FROM u ___ n = 'a'",
+              "answers": [
+                "WHERE"
+              ],
+              "distractors": [
+                "IF",
+                "FILTER"
+              ],
+              "explain": "WHERE."
+            }
+          ]
+        },
+        {
+          "id": "sql-3",
+          "title": "JOIN",
+          "concept": "JOIN do tables ko common column par jodta hai.",
+          "example": "SELECT * FROM a JOIN b ON a.id = b.id;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do tables jodne ka keyword?",
+              "options": [
+                "JOIN",
+                "MERGE",
+                "UNION",
+                "LINK"
+              ],
+              "answer": 0,
+              "explain": "JOIN."
+            },
+            {
+              "type": "fill",
+              "prompt": "Join condition ka keyword.",
+              "template": "JOIN b ___ a.id = b.id",
+              "answers": [
+                "ON"
+              ],
+              "distractors": [
+                "WHERE",
+                "IF"
+              ],
+              "explain": "ON."
+            }
+          ]
+        },
+        {
+          "id": "mongo-1",
+          "title": "MongoDB insert aur find",
+          "concept": "MongoDB documents (JSON jaise) store karta hai. insertOne ek document jodta hai, find data dhoondhta hai.",
+          "example": "db.users.insertOne({name:'Ravi'})\ndb.users.find({name:'Ravi'})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek document jodne ka method?",
+              "options": [
+                "insertOne",
+                "addRow",
+                "create",
+                "put"
+              ],
+              "answer": 0,
+              "explain": "insertOne."
+            },
+            {
+              "type": "fill",
+              "prompt": "Documents dhoondhne ka method.",
+              "template": "db.users.___({})",
+              "answers": [
+                "find"
+              ],
+              "distractors": [
+                "search",
+                "select"
+              ],
+              "explain": "find."
+            }
+          ]
+        },
+        {
+          "id": "mongo-2",
+          "title": "MongoDB update aur delete",
+          "concept": "updateOne ek document badalta hai, deleteOne ek hatata hai.",
+          "example": "db.users.updateOne({name:'Ravi'},{$set:{age:20}})\ndb.users.deleteOne({name:'Ravi'})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "$set kya karta hai?",
+              "options": [
+                "Field set/update karta hai",
+                "Delete karta hai",
+                "Sort karta hai",
+                "Count karta hai"
+              ],
+              "answer": 0,
+              "explain": "$set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek document hatane ka method.",
+              "template": "db.users.___({name:'a'})",
+              "answers": [
+                "deleteOne"
+              ],
+              "distractors": [
+                "remove",
+                "drop"
+              ],
+              "explain": "deleteOne."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

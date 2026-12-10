@@ -13,6 +13,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
@@ -85,6 +86,18 @@ fun ExerciseScreen(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
             Text(exercise.prompt, fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 30.sp, color = E_INK)
+            var showHint by remember(exercise.id) { mutableStateOf(false) }
+            if (exercise.hint.isNotBlank() && !checked) {
+                if (!showHint) {
+                    Text("💡 Hint dikhao", color = E_PRIMARY, fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier.tappable { showHint = true }.padding(vertical = 4.dp))
+                } else {
+                    Surface(shape = RoundedCornerShape(16.dp), color = E_PRIMARY_CONTAINER_SOFT,
+                        modifier = Modifier.fillMaxWidth()) {
+                        Text("💡 " + exercise.hint, modifier = Modifier.padding(14.dp), color = E_INK, fontSize = 15.sp)
+                    }
+                }
+            }
             Spacer(Modifier.height(16.dp))
 
             when (exercise) {
@@ -219,7 +232,13 @@ fun ExerciseScreen(
                         peeked -> ORANGE
                         else -> RED
                     }
-                    Text(header, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = headColor)
+                    val pop = remember { androidx.compose.animation.core.Animatable(0.6f) }
+                    LaunchedEffect(Unit) {
+                        pop.animateTo(1.15f, androidx.compose.animation.core.tween(180))
+                        pop.animateTo(1f, androidx.compose.animation.core.tween(120))
+                    }
+                    Text(header, fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = headColor,
+                        modifier = Modifier.graphicsLayer { scaleX = pop.value; scaleY = pop.value })
                     if (!ok) {
                         Spacer(Modifier.height(8.dp))
                         Text("Sahi code:", color = MUTED, fontSize = 13.sp)

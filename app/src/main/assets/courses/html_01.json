@@ -11,10 +11,56 @@
           "concept": "Har HTML page <!DOCTYPE html> se shuru hota hai, phir <html> ke andar do hisse: <head> (page ki jaankari, jaise title aur charset jo dikhta nahi) aur <body> (jo user dekhta hai). Tags aam taur par khulte aur band hote hain: <p>text</p>. Kuch tags khaali hote hain jaise <br> aur <img>, unhe band karne ki zaroorat nahi (HTML5 mein).",
           "example": "<!DOCTYPE html>\n<html lang=\"hi\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Mera Page</title>\n</head>\n<body>\n  <p>Hello</p>\n</body>\n</html>",
           "exercises": [
-            {"type": "choice", "prompt": "Page ka title (browser tab par dikhne wala) kis tag mein hota hai?", "options": ["<body>", "<title>", "<h1>", "<meta>"], "answer": 1, "explain": "<title> head ke andar hota hai aur browser tab par dikhta hai."},
-            {"type": "fill", "prompt": "Page ka sabse upar wala declaration bharo.", "template": "___ html>", "answers": ["<!DOCTYPE"], "distractors": ["<DOC", "<html!"], "explain": "<!DOCTYPE html> batata hai ye HTML5 page hai."},
-            {"type": "order", "prompt": "Sahi order lagao: html, head, title, body.", "lines": ["<html>", "<head>", "<title>Hi</title>", "</head>", "<body>", "</body>", "</html>"], "explain": "head aur body html ke andar, title head ke andar."},
-            {"type": "type", "prompt": "Bina dekhe likho: charset UTF-8 wala meta tag.", "expected": "<meta charset=\"UTF-8\">", "accepted": ["<meta charset=\"UTF-8\">", "<meta charset=\"utf-8\">", "<meta charset=\"UTF-8\" />"], "explain": "<meta charset=\"UTF-8\"> hindi aur special characters sahi dikhate hain."}
+            {
+              "type": "choice",
+              "prompt": "Page ka title (browser tab par dikhne wala) kis tag mein hota hai?",
+              "options": [
+                "<body>",
+                "<title>",
+                "<h1>",
+                "<meta>"
+              ],
+              "answer": 1,
+              "explain": "<title> head ke andar hota hai aur browser tab par dikhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page ka sabse upar wala declaration bharo.",
+              "template": "___ html>",
+              "answers": [
+                "<!DOCTYPE"
+              ],
+              "distractors": [
+                "<DOC",
+                "<html!"
+              ],
+              "explain": "<!DOCTYPE html> batata hai ye HTML5 page hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: html, head, title, body.",
+              "lines": [
+                "<html>",
+                "<head>",
+                "<title>Hi</title>",
+                "</head>",
+                "<body>",
+                "</body>",
+                "</html>"
+              ],
+              "explain": "head aur body html ke andar, title head ke andar."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: charset UTF-8 wala meta tag.",
+              "expected": "<meta charset=\"UTF-8\">",
+              "accepted": [
+                "<meta charset=\"UTF-8\">",
+                "<meta charset=\"utf-8\">",
+                "<meta charset=\"UTF-8\" />"
+              ],
+              "explain": "<meta charset=\"UTF-8\"> hindi aur special characters sahi dikhate hain."
+            }
           ]
         },
         {
@@ -23,10 +69,50 @@
           "concept": "<h1> se <h6> tak headings hain, h1 sabse bada aur sabse zaroori. <p> paragraph hai. <strong> bold karta hai aur matlab bhi batata hai, <b> sirf bold. <em> italic (emphasis), <i> sirf italic. <br> line break deta hai, <hr> horizontal line. Comment <!-- ye comment --> browser nahi dikhata.",
           "example": "<h1>Main Title</h1>\n<h2>Sub Title</h2>\n<p>Ye <strong>zaroori</strong> hai.</p>\n<!-- ye comment hai -->\n<hr>",
           "exercises": [
-            {"type": "choice", "prompt": "Sabse bada heading tag?", "options": ["<h6>", "<h1>", "<head>", "<heading>"], "answer": 1, "explain": "h1 sabse bada aur sabse important heading hai."},
-            {"type": "fill", "prompt": "Text ko matlab ke saath bold karne wala tag.", "template": "<___>Zaroori</strong>", "answers": ["strong"], "distractors": ["bold", "b2"], "explain": "strong bold karta hai aur importance batata hai."},
-            {"type": "order", "prompt": "Sahi order lagao: heading, phir paragraph, phir horizontal line.", "lines": ["<h2>Title</h2>", "<p>Text</p>", "<hr>"], "explain": "Pehle heading, phir content, phir separator."},
-            {"type": "type", "prompt": "Bina dekhe likho: h3 tag mein \"Notes\" likho.", "expected": "<h3>Notes</h3>", "accepted": ["<h3>Notes</h3>"], "explain": "<h3>text</h3>"}
+            {
+              "type": "choice",
+              "prompt": "Sabse bada heading tag?",
+              "options": [
+                "<h6>",
+                "<h1>",
+                "<head>",
+                "<heading>"
+              ],
+              "answer": 1,
+              "explain": "h1 sabse bada aur sabse important heading hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ko matlab ke saath bold karne wala tag.",
+              "template": "<___>Zaroori</strong>",
+              "answers": [
+                "strong"
+              ],
+              "distractors": [
+                "bold",
+                "b2"
+              ],
+              "explain": "strong bold karta hai aur importance batata hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: heading, phir paragraph, phir horizontal line.",
+              "lines": [
+                "<h2>Title</h2>",
+                "<p>Text</p>",
+                "<hr>"
+              ],
+              "explain": "Pehle heading, phir content, phir separator."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: h3 tag mein \"Notes\" likho.",
+              "expected": "<h3>Notes</h3>",
+              "accepted": [
+                "<h3>Notes</h3>"
+              ],
+              "explain": "<h3>text</h3>"
+            }
           ]
         },
         {
@@ -35,10 +121,51 @@
           "concept": "Attribute tag ke andar extra jaankari hota hai: <a href=\"...\">. Format hamesha name=\"value\" hota hai, quotes ke saath. id ek unique naam hai (ek page par ek hi), class kai elements par ho sakti hai. title attribute mouse hover par tooltip dikhata hai.",
           "example": "<p id=\"intro\" class=\"big\" title=\"Tooltip\">Hello</p>\n<!-- ek comment -->",
           "exercises": [
-            {"type": "choice", "prompt": "Ek page par sirf ek element ke liye kaun sa attribute use karte hain?", "options": ["class", "id", "style", "title"], "answer": 1, "explain": "id unique hota hai, class ko kai elements par laga sakte hain."},
-            {"type": "fill", "prompt": "Element ko class naam 'box' do.", "template": "<div ___=\"box\"></div>", "answers": ["class"], "distractors": ["id2", "name"], "explain": "class attribute se CSS style ka selector banta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: opening tag, attribute, content, closing tag.", "lines": ["<p", " id=\"a\">", "Text", "</p>"], "explain": "Tag khulta hai, attribute andar, content, phir band."},
-            {"type": "type", "prompt": "Bina dekhe likho: div jiska id \"main\" ho.", "expected": "<div id=\"main\"></div>", "accepted": ["<div id=\"main\"></div>"], "explain": "<div id=\"name\"></div>"}
+            {
+              "type": "choice",
+              "prompt": "Ek page par sirf ek element ke liye kaun sa attribute use karte hain?",
+              "options": [
+                "class",
+                "id",
+                "style",
+                "title"
+              ],
+              "answer": 1,
+              "explain": "id unique hota hai, class ko kai elements par laga sakte hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ko class naam 'box' do.",
+              "template": "<div ___=\"box\"></div>",
+              "answers": [
+                "class"
+              ],
+              "distractors": [
+                "id",
+                "name"
+              ],
+              "explain": "class attribute se CSS style ka selector banta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: opening tag, attribute, content, closing tag.",
+              "lines": [
+                "<p",
+                " id=\"a\">",
+                "Text",
+                "</p>"
+              ],
+              "explain": "Tag khulta hai, attribute andar, content, phir band."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: div jiska id \"main\" ho.",
+              "expected": "<div id=\"main\"></div>",
+              "accepted": [
+                "<div id=\"main\"></div>"
+              ],
+              "explain": "<div id=\"name\"></div>"
+            }
           ]
         }
       ]
@@ -53,10 +180,51 @@
           "concept": "<a href=\"URL\">text</a> link banata hai. target=\"_blank\" naye tab mein kholta hai. Image <img src=\"file.jpg\" alt=\"description\"> se. alt text zaroori hai: agar image load na ho to ye dikhta hai, aur screen reader ise padhta hai. width aur height attribute image ka size dete hain.",
           "example": "<a href=\"https://example.com\" target=\"_blank\">Site</a>\n<img src=\"cat.jpg\" alt=\"Ek billi\" width=\"200\">",
           "exercises": [
-            {"type": "choice", "prompt": "Link naye tab mein kholne ke liye attribute?", "options": ["new=true", "target=\"_blank\"", "open=\"tab\"", "href=\"new\""], "answer": 1, "explain": "target=\"_blank\" naye tab mein kholta hai."},
-            {"type": "fill", "prompt": "Image ka source attribute bharo.", "template": "<img ___=\"logo.png\" alt=\"Logo\">", "answers": ["src"], "distractors": ["href", "link"], "explain": "img ka file path src mein hota hai."},
-            {"type": "order", "prompt": "Sahi order lagao: link ka text ke saath tag.", "lines": ["<a href=\"x.html\">", "Page", "</a>"], "explain": "Opening tag, text, closing tag."},
-            {"type": "type", "prompt": "Bina dekhe likho: image \"dog.png\" alt \"Kutta\" ke saath.", "expected": "<img src=\"dog.png\" alt=\"Kutta\">", "accepted": ["<img src=\"dog.png\" alt=\"Kutta\">", "<img src=\"dog.png\" alt=\"Kutta\" />"], "explain": "<img src=\"file\" alt=\"text\">"}
+            {
+              "type": "choice",
+              "prompt": "Link naye tab mein kholne ke liye attribute?",
+              "options": [
+                "new=true",
+                "target=\"_blank\"",
+                "open=\"tab\"",
+                "href=\"new\""
+              ],
+              "answer": 1,
+              "explain": "target=\"_blank\" naye tab mein kholta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka source attribute bharo.",
+              "template": "<img ___=\"logo.png\" alt=\"Logo\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "href",
+                "link"
+              ],
+              "explain": "img ka file path src mein hota hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: link ka text ke saath tag.",
+              "lines": [
+                "<a href=\"x.html\">",
+                "Page",
+                "</a>"
+              ],
+              "explain": "Opening tag, text, closing tag."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: image \"dog.png\" alt \"Kutta\" ke saath.",
+              "expected": "<img src=\"dog.png\" alt=\"Kutta\">",
+              "accepted": [
+                "<img src=\"dog.png\" alt=\"Kutta\">",
+                "<img src=\"dog.png\" alt=\"Kutta\" />"
+              ],
+              "explain": "<img src=\"file\" alt=\"text\">"
+            }
           ]
         },
         {
@@ -65,10 +233,50 @@
           "concept": "ul bullet list hai, ol numbered list. Har item li ke andar hota hai. List ke andar list rakhna nested list hai, jo andar wali li ke andar hoti hai.",
           "example": "<ul>\n  <li>Fruits\n    <ol>\n      <li>Apple</li>\n      <li>Mango</li>\n    </ol>\n  </li>\n</ul>",
           "exercises": [
-            {"type": "choice", "prompt": "Numbered list ka tag?", "options": ["<ul>", "<ol>", "<li>", "<list>"], "answer": 1, "explain": "ol = ordered list (1, 2, 3)."},
-            {"type": "fill", "prompt": "List ka ek item banao.", "template": "<___>Mango</li>", "answers": ["li"], "distractors": ["ul", "item"], "explain": "Har list item li ke andar."},
-            {"type": "order", "prompt": "Sahi order lagao: ul khole, li, li band, ul band.", "lines": ["<ul>", "<li>Ek</li>", "</ul>"], "explain": "List ke andar item, phir band."},
-            {"type": "type", "prompt": "Bina dekhe likho: ul ke andar \"Chai\" aur \"Coffee\" items.", "expected": "<ul>\n  <li>Chai</li>\n  <li>Coffee</li>\n</ul>", "accepted": ["<ul><li>Chai</li><li>Coffee</li></ul>"], "explain": "<ul><li>item</li></ul>"}
+            {
+              "type": "choice",
+              "prompt": "Numbered list ka tag?",
+              "options": [
+                "<ul>",
+                "<ol>",
+                "<li>",
+                "<list>"
+              ],
+              "answer": 1,
+              "explain": "ol = ordered list (1, 2, 3)."
+            },
+            {
+              "type": "fill",
+              "prompt": "List ka ek item banao.",
+              "template": "<___>Mango</li>",
+              "answers": [
+                "li"
+              ],
+              "distractors": [
+                "ul",
+                "item"
+              ],
+              "explain": "Har list item li ke andar."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: ul khole, li, li band, ul band.",
+              "lines": [
+                "<ul>",
+                "<li>Ek</li>",
+                "</ul>"
+              ],
+              "explain": "List ke andar item, phir band."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: ul ke andar \"Chai\" aur \"Coffee\" items.",
+              "expected": "<ul>\n  <li>Chai</li>\n  <li>Coffee</li>\n</ul>",
+              "accepted": [
+                "<ul><li>Chai</li><li>Coffee</li></ul>"
+              ],
+              "explain": "<ul><li>item</li></ul>"
+            }
           ]
         },
         {
@@ -77,10 +285,52 @@
           "concept": "Table: <table> ke andar <tr> (row), uske andar <th> (heading) ya <td> (data). Form data bhejne ke liye hai: <form> ke andar <input type=\"text\">, <label> (field ka naam), <select> aur <option>, <textarea> (lamba text), aur <button type=\"submit\">.",
           "example": "<table>\n  <tr><th>Naam</th><th>Umar</th></tr>\n  <tr><td>Ravi</td><td>20</td></tr>\n</table>\n<form>\n  <label>Naam <input type=\"text\"></label>\n  <button type=\"submit\">Bhejo</button>\n</form>",
           "exercises": [
-            {"type": "choice", "prompt": "Table mein ek row ka tag?", "options": ["<td>", "<tr>", "<th>", "<row>"], "answer": 1, "explain": "tr = table row."},
-            {"type": "fill", "prompt": "Text input ka type.", "template": "<input type=\"___\">", "answers": ["text"], "distractors": ["string", "txt2"], "explain": "type=\"text\" simple text box deta hai."},
-            {"type": "order", "prompt": "Sahi order lagao: table, row, cell.", "lines": ["<table>", "<tr>", "<td>Data</td>", "</tr>", "</table>"], "explain": "table > tr > td."},
-            {"type": "type", "prompt": "Bina dekhe likho: submit button jiska text \"Save\" ho.", "expected": "<button type=\"submit\">Save</button>", "accepted": ["<button type=\"submit\">Save</button>"], "explain": "<button type=\"submit\">text</button>"}
+            {
+              "type": "choice",
+              "prompt": "Table mein ek row ka tag?",
+              "options": [
+                "<td>",
+                "<tr>",
+                "<th>",
+                "<row>"
+              ],
+              "answer": 1,
+              "explain": "tr = table row."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text input ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "text"
+              ],
+              "distractors": [
+                "string",
+                "txt"
+              ],
+              "explain": "type=\"text\" simple text box deta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Sahi order lagao: table, row, cell.",
+              "lines": [
+                "<table>",
+                "<tr>",
+                "<td>Data</td>",
+                "</tr>",
+                "</table>"
+              ],
+              "explain": "table > tr > td."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: submit button jiska text \"Save\" ho.",
+              "expected": "<button type=\"submit\">Save</button>",
+              "accepted": [
+                "<button type=\"submit\">Save</button>"
+              ],
+              "explain": "<button type=\"submit\">text</button>"
+            }
           ]
         }
       ]

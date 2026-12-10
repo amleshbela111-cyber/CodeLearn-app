@@ -1,0 +1,344 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics: JS Core aur Browser",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-g1-javascript_12",
+          "title": "Type coercion aur NaN",
+          "concept": "JS automatic type badalta hai. NaN 'Not a Number' hai, aur NaN === NaN false hota hai.",
+          "example": "console.log('5' + 2);\nconsole.log(NaN === NaN);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'5' + 2 kya dega?",
+              "options": [
+                "7",
+                "'52'",
+                "Error",
+                "NaN"
+              ],
+              "answer": 1,
+              "explain": "+ string ke saath string banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "NaN check ka function.",
+              "template": "Number.___(x)",
+              "answers": [
+                "isNaN"
+              ],
+              "distractors": [
+                "isNumber",
+                "notNumber"
+              ],
+              "explain": "Number.isNaN sahi check hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g2-javascript_12",
+          "title": "undefined aur toString()",
+          "concept": "undefined ka matlab value set nahi. toString() value ko string banata hai.",
+          "example": "let x;\nconsole.log(x);\nconsole.log((255).toString(16));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "let x; ke baad x kya hai?",
+              "options": [
+                "null",
+                "undefined",
+                "0",
+                "''"
+              ],
+              "answer": 1,
+              "explain": "Bina value ke variable undefined hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ko string mein badalne ka method.",
+              "template": "n.___()",
+              "answers": [
+                "toString"
+              ],
+              "distractors": [
+                "toText",
+                "str"
+              ],
+              "explain": "toString() method hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g3-javascript_12",
+          "title": "call, apply aur bind",
+          "concept": "call/apply function ko kisi aur this ke saath chalate hain, bind naya function deta hai.",
+          "example": "function hi(g) { return g + this.name; }\nconsole.log(hi.call({name:'Ravi'}, 'Namaste '));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "bind() kya deta hai?",
+              "options": [
+                "Naya function",
+                "Number",
+                "Object",
+                "Error"
+              ],
+              "answer": 0,
+              "explain": "bind naya function banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "this ke saath call karne ka method.",
+              "template": "fn.___(obj)",
+              "answers": [
+                "call"
+              ],
+              "distractors": [
+                "run",
+                "this"
+              ],
+              "explain": "call() this set karta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g4-javascript_12",
+          "title": "IIFE aur this",
+          "concept": "IIFE turant chalne wala function hai: (function(){ })(). this ka matlab current object.",
+          "example": "(function() {\n  console.log('chala!');\n})();",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "IIFE kab chalta hai?",
+              "options": [
+                "Turant",
+                "Kabhi nahi",
+                "Baad mein",
+                "Click par"
+              ],
+              "answer": 0,
+              "explain": "IIFE turant chalta hai.",
+              "hint": "this ka matlab us object se hai jisne function ko call kiya, arrow function mein ye bahar wala this leta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "IIFE ka wrapping bracket.",
+              "template": "___function() {})();",
+              "answers": [
+                "("
+              ],
+              "distractors": [
+                "[",
+                "{"
+              ],
+              "explain": "Pehle ( lagta hai.",
+              "hint": "this ka matlab us object se hai jisne function ko call kiya, arrow function mein ye bahar wala this leta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g5-javascript_12",
+          "title": "Object constructors aur Object display",
+          "concept": "new se object banate hain. Object ko console mein dekhna.",
+          "example": "function P(n) { this.n = n; }\nconst p = new P('Ravi');\nconsole.log(p.n);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "new keyword kya karta hai?",
+              "options": [
+                "Naya object banata hai",
+                "Variable delete karta hai",
+                "Loop chalata hai",
+                "Error deta hai"
+              ],
+              "answer": 0,
+              "explain": "new constructor se object banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Constructor se object banane ke liye.",
+              "template": "const p = ___ P();",
+              "answers": [
+                "new"
+              ],
+              "distractors": [
+                "make",
+                "create"
+              ],
+              "explain": "new keyword lagta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g6-javascript_12",
+          "title": "DOM navigation",
+          "concept": "parentNode, children, nextElementSibling se DOM mein upar, niche, aur barabar ke elements milte hain.",
+          "example": "const p = el.parentNode;\nconst c = el.children;",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child elements kaun se property mein milte hain?",
+              "options": [
+                "children",
+                "child",
+                "kids",
+                "items"
+              ],
+              "answer": 0,
+              "explain": "children child elements deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent ka property.",
+              "template": "el.___",
+              "answers": [
+                "parentNode"
+              ],
+              "distractors": [
+                "parent",
+                "up"
+              ],
+              "explain": "parentNode parent hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g7",
+          "title": "Mouse aur keyboard events",
+          "concept": "mouseover, mouseout, keydown, keyup event hain.",
+          "example": "input.addEventListener('keydown', e => console.log(e.key));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Key press ka event kaunsa?",
+              "options": [
+                "keydown",
+                "click",
+                "load",
+                "hover"
+              ],
+              "answer": 0,
+              "explain": "keydown key dabane par chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mouse ke upar aane ka event.",
+              "template": "el.addEventListener('___', fn)",
+              "answers": [
+                "mouseover"
+              ],
+              "distractors": [
+                "hover",
+                "enter"
+              ],
+              "explain": "mouseover event hai."
+            }
+          ]
+        },
+        {
+          "id": "js-g8",
+          "title": "window location, history, navigator aur cookies",
+          "concept": "location URL deta hai, navigator browser ki info, document.cookie cookies.",
+          "example": "console.log(location.href);\nconsole.log(navigator.language);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Current URL kaunsa object deta hai?",
+              "options": [
+                "location",
+                "screen",
+                "history",
+                "cookie"
+              ],
+              "answer": 0,
+              "explain": "location.href URL hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser ki language ke liye.",
+              "template": "navigator.___",
+              "answers": [
+                "language"
+              ],
+              "distractors": [
+                "lang",
+                "locale"
+              ],
+              "explain": "navigator.language."
+            }
+          ]
+        },
+        {
+          "id": "js-g9",
+          "title": "Proxy aur Reflect",
+          "concept": "Proxy object ki operations ko intercept karta hai. Reflect unhe help karta hai.",
+          "example": "const p = new Proxy({}, { get: (t, k) => 'hi ' + k });\nconsole.log(p.name);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Proxy kya karta hai?",
+              "options": [
+                "Operations ko intercept karta hai",
+                "Array sort karta hai",
+                "Loop chalata hai",
+                "HTML banata hai"
+              ],
+              "answer": 0,
+              "explain": "Proxy operations pakadta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Proxy banane ka constructor.",
+              "template": "new ___(target, handler)",
+              "answers": [
+                "Proxy"
+              ],
+              "distractors": [
+                "Reflect",
+                "Object"
+              ],
+              "explain": "new Proxy."
+            }
+          ]
+        },
+        {
+          "id": "js-g10",
+          "title": "Typed arrays aur async event loop",
+          "concept": "Typed arrays binary numbers rakhte hain. Event loop callbacks ko queue mein chalata hai.",
+          "example": "const a = new Uint8Array(3);\nconsole.log(a.length);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Typed array kis type ka data rakhta hai?",
+              "options": [
+                "Binary numbers",
+                "Strings",
+                "Objects",
+                "Functions"
+              ],
+              "answer": 0,
+              "explain": "Typed arrays fixed number type rakhte hain.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "8-bit unsigned array.",
+              "template": "new ___(3)",
+              "answers": [
+                "Uint8Array"
+              ],
+              "distractors": [
+                "Array",
+                "Int8"
+              ],
+              "explain": "Uint8Array.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

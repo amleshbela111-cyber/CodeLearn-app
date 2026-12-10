@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "itertools aur functools Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "it-1-python_19",
+          "title": "itertools: count, cycle, repeat",
+          "concept": "count infinite numbers deta hai, cycle items ko repeat karta hai.",
+          "example": "from itertools import count, islice\nprint(list(islice(count(1), 3)))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Infinite numbers ka iterator?",
+              "options": [
+                "count",
+                "range",
+                "loop",
+                "inf"
+              ],
+              "answer": 0,
+              "explain": "count."
+            },
+            {
+              "type": "fill",
+              "prompt": "Items ko infinite repeat.",
+              "template": "itertools.___(['a','b'])",
+              "answers": [
+                "cycle"
+              ],
+              "distractors": [
+                "repeat",
+                "loop"
+              ],
+              "explain": "cycle."
+            }
+          ]
+        },
+        {
+          "id": "it-2-python_19",
+          "title": "itertools: permutations aur combinations",
+          "concept": "permutations order matter karta hai, combinations nahi.",
+          "example": "from itertools import permutations\nprint(list(permutations([1,2])))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Order matter karne wala?",
+              "options": [
+                "permutations",
+                "combinations",
+                "product",
+                "count"
+              ],
+              "answer": 0,
+              "explain": "permutations."
+            },
+            {
+              "type": "fill",
+              "prompt": "Do items ke combinations.",
+              "template": "itertools.___([1,2,3], 2)",
+              "answers": [
+                "combinations"
+              ],
+              "distractors": [
+                "combine",
+                "pairs"
+              ],
+              "explain": "combinations."
+            }
+          ]
+        },
+        {
+          "id": "it-3-python_19",
+          "title": "itertools: groupby aur accumulate",
+          "concept": "groupby same key wale consecutive items ko group karta hai, accumulate running total deta hai.",
+          "example": "from itertools import accumulate\nprint(list(accumulate([1,2,3])))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Running total ke liye?",
+              "options": [
+                "accumulate",
+                "sum",
+                "total",
+                "running"
+              ],
+              "answer": 0,
+              "explain": "accumulate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Consecutive group karne ka function.",
+              "template": "itertools.___(data)",
+              "answers": [
+                "groupby"
+              ],
+              "distractors": [
+                "group",
+                "split"
+              ],
+              "explain": "groupby."
+            }
+          ]
+        },
+        {
+          "id": "ft-1",
+          "title": "functools: lru_cache",
+          "concept": "lru_cache same input ka result yaad rakhta hai, speed badhta hai.",
+          "example": "from functools import lru_cache\n@lru_cache\ndef sq(n): return n*n",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Result yaad rakhne ka decorator?",
+              "options": [
+                "lru_cache",
+                "cache",
+                "memo",
+                "store"
+              ],
+              "answer": 0,
+              "explain": "lru_cache."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decorator ka naam.",
+              "template": "@functools.___",
+              "answers": [
+                "lru_cache"
+              ],
+              "distractors": [
+                "cache",
+                "memo"
+              ],
+              "explain": "lru_cache."
+            }
+          ]
+        },
+        {
+          "id": "ft-2",
+          "title": "functools: partial aur wraps",
+          "concept": "partial function ke kuch argument pehle se fix karta hai, wraps decorator mein naam bachata hai.",
+          "example": "from functools import partial\ndouble = partial(lambda a,b: a*b, 2)\nprint(double(5))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Argument pehle se fix karne wala?",
+              "options": [
+                "partial",
+                "fix",
+                "preset",
+                "bind"
+              ],
+              "answer": 0,
+              "explain": "partial."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decorator ka naam bachane wala.",
+              "template": "@functools.___(f)",
+              "answers": [
+                "wraps"
+              ],
+              "distractors": [
+                "keep",
+                "name"
+              ],
+              "explain": "wraps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

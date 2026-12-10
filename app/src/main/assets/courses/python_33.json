@@ -1,0 +1,472 @@
+{
+  "units": [
+    {
+      "title": "Python Data Science aur Frameworks: Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "np-1-python_33",
+          "title": "NumPy: np.array aur shape",
+          "concept": "NumPy array ka size.",
+          "example": "import numpy as np\na = np.array([[1,2],[3,4]]); a.shape",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2D array ka shape?",
+              "options": [
+                "(2, 2)",
+                "(4,)2",
+                "2x42",
+                "[2,2]2"
+              ],
+              "answer": 0,
+              "explain": "(2, 2)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array ka data type.",
+              "template": "a.___",
+              "answers": [
+                "dtype"
+              ],
+              "distractors": [
+                "type2",
+                "kind2"
+              ],
+              "explain": "dtype."
+            }
+          ]
+        },
+        {
+          "id": "np-2-python_33",
+          "title": "NumPy: zeros, ones, arange, linspace",
+          "concept": "shortcut arrays.",
+          "example": "np.zeros(3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab zeros wala array?",
+              "options": [
+                "np.zeros",
+                "np.empty2",
+                "np.none2",
+                "np.blank2"
+              ],
+              "answer": 0,
+              "explain": "np.zeros."
+            },
+            {
+              "type": "fill",
+              "prompt": "Equal gap wale numbers.",
+              "template": "np.___(0, 1, 5)",
+              "answers": [
+                "linspace"
+              ],
+              "distractors": [
+                "range2",
+                "spread2"
+              ],
+              "explain": "linspace()."
+            }
+          ]
+        },
+        {
+          "id": "np-3-python_33",
+          "title": "NumPy: indexing aur slicing",
+          "concept": "2D mein index.",
+          "example": "a[0, 1]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Row 0 col 1 ka value?",
+              "options": [
+                "a[0, 1]",
+                "a[1, 0]2",
+                "a[0][0]2 (alag)",
+                "a.get2"
+              ],
+              "answer": 0,
+              "explain": "a[0, 1]."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek row lena.",
+              "template": "a[___]",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "1 2",
+                "all2"
+              ],
+              "explain": "a[0]."
+            }
+          ]
+        },
+        {
+          "id": "np-4",
+          "title": "NumPy: math aur aggregate (sum, mean, std)",
+          "concept": "array par math.",
+          "example": "np.mean(a)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Average ke liye?",
+              "options": [
+                "np.mean",
+                "np.avg2",
+                "np.average2 (alag)",
+                "np.sum2"
+              ],
+              "answer": 0,
+              "explain": "np.mean."
+            },
+            {
+              "type": "fill",
+              "prompt": "Standard deviation.",
+              "template": "np.___(a)",
+              "answers": [
+                "std"
+              ],
+              "distractors": [
+                "deviation2",
+                "sd2"
+              ],
+              "explain": "np.std()."
+            }
+          ]
+        },
+        {
+          "id": "pd-1-python_33",
+          "title": "Pandas: DataFrame aur head",
+          "concept": "table data.",
+          "example": "import pandas as pd\ndf = pd.DataFrame({'a':[1,2]}); df.head()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table ka main structure?",
+              "options": [
+                "DataFrame",
+                "Table2",
+                "Sheet2",
+                "Grid2"
+              ],
+              "answer": 0,
+              "explain": "DataFrame."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehle 5 rows.",
+              "template": "df.___()",
+              "answers": [
+                "head"
+              ],
+              "distractors": [
+                "top2",
+                "first2"
+              ],
+              "explain": "head()."
+            }
+          ]
+        },
+        {
+          "id": "pd-2-python_33",
+          "title": "Pandas: read_csv aur describe",
+          "concept": "CSV padhna aur summary.",
+          "example": "df = pd.read_csv('a.csv'); df.describe()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSV file kaise padhte?",
+              "options": [
+                "pd.read_csv",
+                "pd.load_csv2",
+                "pd.open2",
+                "pd.csv2"
+              ],
+              "answer": 0,
+              "explain": "pd.read_csv."
+            },
+            {
+              "type": "fill",
+              "prompt": "Statistics summary.",
+              "template": "df.___()",
+              "answers": [
+                "describe"
+              ],
+              "distractors": [
+                "summary2",
+                "stats2"
+              ],
+              "explain": "describe()."
+            }
+          ]
+        },
+        {
+          "id": "pd-3-python_33",
+          "title": "Pandas: column select, filter, sort",
+          "concept": "data par kaam.",
+          "example": "df[df['a'] > 1].sort_values('a')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column ka sort method?",
+              "options": [
+                "sort_values",
+                "sort2",
+                "order2",
+                "arrange2"
+              ],
+              "answer": 0,
+              "explain": "sort_values()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column select.",
+              "template": "df[___]",
+              "answers": [
+                "'a'"
+              ],
+              "distractors": [
+                "a2",
+                "0"
+              ],
+              "explain": "df['a']."
+            }
+          ]
+        },
+        {
+          "id": "pd-4-python_33",
+          "title": "Pandas: groupby aur missing values",
+          "concept": "groups aur NaN.",
+          "example": "df.groupby('a').sum(); df.dropna()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Missing rows hatane ka method?",
+              "options": [
+                "dropna",
+                "removena2",
+                "clean2",
+                "fill2"
+              ],
+              "answer": 0,
+              "explain": "dropna()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group karna.",
+              "template": "df.___('a')",
+              "answers": [
+                "groupby"
+              ],
+              "distractors": [
+                "group2",
+                "gather2"
+              ],
+              "explain": "groupby()."
+            }
+          ]
+        },
+        {
+          "id": "mp-1",
+          "title": "Matplotlib: plot aur show",
+          "concept": "line chart.",
+          "example": "import matplotlib.pyplot as plt\nplt.plot([1,2]); plt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chart dikhane ka function?",
+              "options": [
+                "plt.show()",
+                "plt.display2()",
+                "plt.view2()",
+                "plt.open2()"
+              ],
+              "answer": 0,
+              "explain": "plt.show()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart ka title.",
+              "template": "plt.___('Sales')",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "name2",
+                "heading2"
+              ],
+              "explain": "title()."
+            }
+          ]
+        },
+        {
+          "id": "mp-2",
+          "title": "Matplotlib: bar, scatter, pie, labels",
+          "concept": "chart ke types.",
+          "example": "plt.bar(x, y); plt.scatter(x, y)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pie chart function?",
+              "options": [
+                "plt.pie",
+                "plt.circle2",
+                "plt.donut2",
+                "plt.round2"
+              ],
+              "answer": 0,
+              "explain": "plt.pie()."
+            },
+            {
+              "type": "fill",
+              "prompt": "X-axis label.",
+              "template": "plt.___('Month')",
+              "answers": [
+                "xlabel"
+              ],
+              "distractors": [
+                "xaxis2",
+                "label2"
+              ],
+              "explain": "xlabel()."
+            }
+          ]
+        },
+        {
+          "id": "dj-1-python_33",
+          "title": "Django: project aur app",
+          "concept": "Django ka structure.",
+          "example": "django-admin startproject mysite",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naya project command?",
+              "options": [
+                "startproject",
+                "newproject2",
+                "create2",
+                "init2"
+              ],
+              "answer": 0,
+              "explain": "startproject."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya app banana.",
+              "template": "python manage.py ___ blog",
+              "answers": [
+                "startapp"
+              ],
+              "distractors": [
+                "newapp2",
+                "createapp2"
+              ],
+              "explain": "startapp."
+            }
+          ]
+        },
+        {
+          "id": "dj-2-python_33",
+          "title": "Django: models aur migrations",
+          "concept": "database tables.",
+          "example": "class Post(models.Model): title = models.CharField(max_length=100)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Database tables ke liye base class?",
+              "options": [
+                "models.Model",
+                "Table2",
+                "Base2",
+                "Schema2"
+              ],
+              "answer": 0,
+              "explain": "models.Model."
+            },
+            {
+              "type": "fill",
+              "prompt": "Migrations banane ka command.",
+              "template": "python manage.py ___",
+              "answers": [
+                "makemigrations"
+              ],
+              "distractors": [
+                "migrate2 (alag)",
+                "createmig2"
+              ],
+              "explain": "makemigrations."
+            }
+          ]
+        },
+        {
+          "id": "ml-1-python_33",
+          "title": "Machine Learning: train-test split aur model",
+          "concept": "data ko train/test mein.",
+          "example": "from sklearn.model_selection import train_test_split",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Split function?",
+              "options": [
+                "train_test_split",
+                "split_data2",
+                "divide2",
+                "cut2"
+              ],
+              "answer": 0,
+              "explain": "train_test_split."
+            },
+            {
+              "type": "fill",
+              "prompt": "Linear regression model.",
+              "template": "model = ___()",
+              "answers": [
+                "LinearRegression"
+              ],
+              "distractors": [
+                "Regression2",
+                "LinearModel2"
+              ],
+              "explain": "LinearRegression()."
+            }
+          ]
+        },
+        {
+          "id": "ml-2-python_33",
+          "title": "Machine Learning: accuracy aur predict",
+          "concept": "model ka result.",
+          "example": "model.predict(X_test)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Model se prediction?",
+              "options": [
+                "predict()",
+                "guess2()",
+                "output2()",
+                "run2()"
+              ],
+              "answer": 0,
+              "explain": "predict()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Accuracy score function.",
+              "template": "___(y_test, pred)",
+              "answers": [
+                "accuracy_score"
+              ],
+              "distractors": [
+                "score2",
+                "accuracy2"
+              ],
+              "explain": "accuracy_score()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "HTML Global Attribute Values aur Edge Cases",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "gv-1",
+          "title": "dir attribute: ltr, rtl, auto",
+          "concept": "text direction set karta hai; Urdu/Arabic ke liye rtl.",
+          "example": "<p dir=\"rtl\">مرحبا</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Urdu/Arabic text ke liye direction?",
+              "options": [
+                "rtl",
+                "ltr",
+                "right",
+                "auto"
+              ],
+              "answer": 0,
+              "explain": "rtl (right-to-left)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Auto detect direction.",
+              "template": "<p dir=\"___\">",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "detect",
+                "both"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "gv-2",
+          "title": "translate attribute: yes aur no",
+          "concept": "element ka text translate hona chahiye ya nahi.",
+          "example": "<code translate=\"no\">npm</code>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Translate band karne ki value?",
+              "options": [
+                "no",
+                "off",
+                "false",
+                "stop"
+              ],
+              "answer": 0,
+              "explain": "translate=\"no\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Translate allow karne ki value.",
+              "template": "<p translate=\"___\">",
+              "answers": [
+                "yes"
+              ],
+              "distractors": [
+                "on",
+                "true"
+              ],
+              "explain": "yes."
+            }
+          ]
+        },
+        {
+          "id": "gv-3",
+          "title": "contenteditable: true, false, plaintext-only",
+          "concept": "user element ko edit kar sakta hai.",
+          "example": "<p contenteditable=\"plaintext-only\">Edit</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf plain text allow karne ki value?",
+              "options": [
+                "plaintext-only",
+                "text",
+                "plain",
+                "only"
+              ],
+              "answer": 0,
+              "explain": "plaintext-only."
+            },
+            {
+              "type": "fill",
+              "prompt": "Edit on karne ki value.",
+              "template": "<div contenteditable=\"___\">",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "on",
+                "yes"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "gv-4",
+          "title": "spellcheck: true aur false",
+          "concept": "spelling check on ya off.",
+          "example": "<textarea spellcheck=\"false\"></textarea>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Spell check band karne ki value?",
+              "options": [
+                "false",
+                "off",
+                "no",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "spellcheck=\"false\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Spell check on karne ki value.",
+              "template": "<input spellcheck=\"___\">",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "on",
+                "yes"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "gv-5",
+          "title": "draggable: true, false, auto",
+          "concept": "element drag ho sakta hai ya nahi.",
+          "example": "<img draggable=\"false\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Drag band karne ki value?",
+              "options": [
+                "false",
+                "no",
+                "off",
+                "stop"
+              ],
+              "answer": 0,
+              "explain": "draggable=\"false\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drag allow karne ki value.",
+              "template": "<div draggable=\"___\">",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "on",
+                "yes"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "gv-6",
+          "title": "hidden values: until-found aur hidden",
+          "concept": "element chhupana; until-found browser find se khul sakta hai.",
+          "example": "<div hidden=\"until-found\">Text</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Find se khulne wala hidden value?",
+              "options": [
+                "until-found",
+                "find",
+                "search",
+                "open"
+              ],
+              "answer": 0,
+              "explain": "until-found."
+            },
+            {
+              "type": "fill",
+              "prompt": "Simple hidden value.",
+              "template": "<div ___>",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "off",
+                "none"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "gv-7",
+          "title": "inputmode values: numeric, decimal, tel, email, url, search, none",
+          "concept": "mobile keyboard type set karta hai.",
+          "example": "<input inputmode=\"decimal\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf digits wala keyboard?",
+              "options": [
+                "numeric",
+                "digits",
+                "num",
+                "number"
+              ],
+              "answer": 0,
+              "explain": "numeric."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decimal point wala keyboard.",
+              "template": "<input inputmode=\"___\">",
+              "answers": [
+                "decimal"
+              ],
+              "distractors": [
+                "float",
+                "point"
+              ],
+              "explain": "decimal."
+            }
+          ]
+        },
+        {
+          "id": "gv-8",
+          "title": "enterkeyhint values",
+          "concept": "mobile Enter key ka label.",
+          "example": "<input enterkeyhint=\"search\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Enter key par search label?",
+              "options": [
+                "search",
+                "find",
+                "go",
+                "ok"
+              ],
+              "answer": 0,
+              "explain": "enterkeyhint=\"search\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Next field par jaane ke liye.",
+              "template": "<input enterkeyhint=\"___\">",
+              "answers": [
+                "next"
+              ],
+              "distractors": [
+                "forward",
+                "tab"
+              ],
+              "explain": "next."
+            }
+          ]
+        },
+        {
+          "id": "gv-9",
+          "title": "aria-hidden true aur focusable",
+          "concept": "screen reader se chhupana; focusable element ke saath dhyan.",
+          "example": "<span aria-hidden=\"true\">★</span>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Screen reader se element chhupane ka attribute?",
+              "options": [
+                "aria-hidden",
+                "aria-off",
+                "hide",
+                "sr-hide"
+              ],
+              "answer": 0,
+              "explain": "aria-hidden=\"true\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Focus ke liye tabindex value.",
+              "template": "<button tabindex=\"___\">",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "-2",
+                "2"
+              ],
+              "explain": "0 focus order mein rakhta hai."
+            }
+          ]
+        },
+        {
+          "id": "gv-10",
+          "title": "role presentation aur none",
+          "concept": "semantics hatane ke liye, sirf jab zaroori ho.",
+          "example": "<ul role=\"presentation\"></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Semantics hatane wala role?",
+              "options": [
+                "presentation",
+                "none",
+                "plain",
+                "empty"
+              ],
+              "answer": 0,
+              "explain": "presentation (none bhi same)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dono ek hi kaam: role ___.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "blank",
+                "clear"
+              ],
+              "explain": "none."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

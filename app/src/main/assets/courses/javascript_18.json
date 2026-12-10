@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "Typed Arrays aur Proxy Extra",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tb-1",
+          "title": "ArrayBuffer aur DataView read/write",
+          "concept": "DataView byte-level read/write karta hai, setInt16 endian ke saath.",
+          "example": "const b = new ArrayBuffer(4);\nconst v = new DataView(b);\nv.setInt16(0, 300);\nconsole.log(v.getInt16(0));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "DataView se int write karne ka method?",
+              "options": [
+                "setInt16",
+                "writeInt",
+                "putInt",
+                "setNum"
+              ],
+              "answer": 0,
+              "explain": "setInt16."
+            },
+            {
+              "type": "fill",
+              "prompt": "ArrayBuffer ka size argument.",
+              "template": "new ArrayBuffer(___)",
+              "answers": [
+                "4"
+              ],
+              "distractors": [
+                "four",
+                "size"
+              ],
+              "explain": "bytes ki ginti."
+            }
+          ]
+        },
+        {
+          "id": "tb-2",
+          "title": "Typed array: map, from aur of",
+          "concept": "Typed arrays par map/from/of kaam karte hain.",
+          "example": "const u = Uint8Array.from([1,2]);\nconsole.log(u.map(x => x*2));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Normal array se typed array banane ka static method?",
+              "options": [
+                "from",
+                "make",
+                "create",
+                "new"
+              ],
+              "answer": 0,
+              "explain": "from."
+            },
+            {
+              "type": "fill",
+              "prompt": "Typed array ke elements ko loop karne ke liye.",
+              "template": "u.___(x => x*2)",
+              "answers": [
+                "map"
+              ],
+              "distractors": [
+                "each",
+                "loop"
+              ],
+              "explain": "map."
+            }
+          ]
+        },
+        {
+          "id": "tb-3",
+          "title": "Proxy: has aur ownKeys",
+          "concept": "has trap 'in' operator ko control karta hai, ownKeys Object.keys ko.",
+          "example": "const p = new Proxy({a:1}, {\n  has: (t,k) => k === 'a'\n});\nconsole.log('a' in p);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'in' operator ke liye trap?",
+              "options": [
+                "has",
+                "in",
+                "exists",
+                "check"
+              ],
+              "answer": 0,
+              "explain": "has."
+            },
+            {
+              "type": "fill",
+              "prompt": "Keys list trap.",
+              "template": "{ ___(t) { return ['a']; } }",
+              "answers": [
+                "ownKeys"
+              ],
+              "distractors": [
+                "keys",
+                "list"
+              ],
+              "explain": "ownKeys."
+            }
+          ]
+        },
+        {
+          "id": "tb-4",
+          "title": "Proxy: apply aur construct",
+          "concept": "apply trap function call ko, construct trap new ko control karta hai.",
+          "example": "const f = new Proxy(() => 1, {\n  apply: () => 99\n});\nconsole.log(f());",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Function call par trap?",
+              "options": [
+                "apply",
+                "call",
+                "run",
+                "invoke"
+              ],
+              "answer": 0,
+              "explain": "apply."
+            },
+            {
+              "type": "fill",
+              "prompt": "new par trap ka naam.",
+              "template": "{ ___(t, args) { return t; } }",
+              "answers": [
+                "construct"
+              ],
+              "distractors": [
+                "create",
+                "new"
+              ],
+              "explain": "construct."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

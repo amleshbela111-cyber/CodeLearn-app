@@ -1,0 +1,309 @@
+{
+  "units": [
+    {
+      "title": "HTML Emojis, Symbols, Performance aur Style Guide",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "gap-1",
+          "title": "Emojis: direct character aur entity",
+          "concept": "emoji ko seedha ya &#x code se likh sakte hain.",
+          "example": "<p>&#128512;</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Emoji entity ka format?",
+              "options": [
+                "&#x...;",
+                "\\u...",
+                "%...",
+                "@..."
+              ],
+              "answer": 0,
+              "explain": "&#x... (hex)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decimal entity ka format.",
+              "template": "&#___;",
+              "answers": [
+                "128512"
+              ],
+              "distractors": [
+                "0x1F600",
+                "U+1F600"
+              ],
+              "explain": "decimal number."
+            }
+          ]
+        },
+        {
+          "id": "gap-2",
+          "title": "Symbols: copyright, euro, trademark entities",
+          "concept": "common symbols ke entity names.",
+          "example": "<p>&copy; &euro; &trade;</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Copyright symbol entity?",
+              "options": [
+                "&copy;",
+                "&c;2",
+                "&(c);2",
+                "&circle;2"
+              ],
+              "answer": 0,
+              "explain": "&copy;."
+            },
+            {
+              "type": "fill",
+              "prompt": "Euro symbol.",
+              "template": "&___;",
+              "answers": [
+                "euro"
+              ],
+              "distractors": [
+                "eur",
+                "rupee"
+              ],
+              "explain": "&euro;."
+            }
+          ]
+        },
+        {
+          "id": "gap-3",
+          "title": "Symbols: non-breaking space aur special chars",
+          "concept": "&nbsp; aur &lt; &gt; &amp;.",
+          "example": "<p>A&nbsp;B &lt;tag&gt;</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Non-breaking space?",
+              "options": [
+                "&nbsp;",
+                "&space;2",
+                "&sp;2",
+                "&blank;2"
+              ],
+              "answer": 0,
+              "explain": "&nbsp;."
+            },
+            {
+              "type": "fill",
+              "prompt": "Less than sign entity.",
+              "template": "&___;",
+              "answers": [
+                "lt"
+              ],
+              "distractors": [
+                "less",
+                "lesser"
+              ],
+              "explain": "&lt;."
+            }
+          ]
+        },
+        {
+          "id": "gap-4",
+          "title": "Performance: defer aur async scripts",
+          "concept": "script load aur run ka time.",
+          "example": "<script defer src=\"a.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "HTML parse ke baad chalne wala script?",
+              "options": [
+                "defer",
+                "async",
+                "sync",
+                "now"
+              ],
+              "answer": 0,
+              "explain": "defer.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Jaldi chalne wala script attribute.",
+              "template": "<script ___ src=\"a.js\">",
+              "answers": [
+                "async"
+              ],
+              "distractors": [
+                "fast",
+                "now"
+              ],
+              "explain": "async.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        },
+        {
+          "id": "gap-5",
+          "title": "Performance: preload aur preconnect",
+          "concept": "resource pehle se load karna.",
+          "example": "<link rel=\"preload\" href=\"font.woff2\" as=\"font\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Resource pehle se load karne wala rel?",
+              "options": [
+                "preload",
+                "prefetch",
+                "load",
+                "fetch"
+              ],
+              "answer": 0,
+              "explain": "preload."
+            },
+            {
+              "type": "fill",
+              "prompt": "Server se jaldi connect karne ke liye.",
+              "template": "<link rel=\"___\" href=\"https://cdn.x\">",
+              "answers": [
+                "preconnect"
+              ],
+              "distractors": [
+                "connect",
+                "early"
+              ],
+              "explain": "preconnect."
+            }
+          ]
+        },
+        {
+          "id": "gap-6",
+          "title": "Performance: lazy loading images",
+          "concept": "screen par aane par load.",
+          "example": "<img loading=\"lazy\" src=\"a.jpg\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ko late load karne ki value?",
+              "options": [
+                "lazy",
+                "defer",
+                "late",
+                "slow"
+              ],
+              "answer": 0,
+              "explain": "loading=\"lazy\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Turant load karne ki value.",
+              "template": "<img loading=\"___\">",
+              "answers": [
+                "eager"
+              ],
+              "distractors": [
+                "now",
+                "fast"
+              ],
+              "explain": "eager."
+            }
+          ]
+        },
+        {
+          "id": "gap-7",
+          "title": "Responsive images: srcset aur sizes",
+          "concept": "screen size ke hisaab se image.",
+          "example": "<img srcset=\"a.jpg 480w, b.jpg 800w\" sizes=\"50vw\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Width descriptor unit?",
+              "options": [
+                "w",
+                "px",
+                "x2",
+                "vw"
+              ],
+              "answer": 0,
+              "explain": "w."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image sizes attribute.",
+              "template": "<img ___=\"100vw\">",
+              "answers": [
+                "sizes"
+              ],
+              "distractors": [
+                "size",
+                "width"
+              ],
+              "explain": "sizes."
+            }
+          ]
+        },
+        {
+          "id": "gap-8",
+          "title": "Style guide: lowercase tags aur quotes",
+          "concept": "HTML ko saaf likhne ke rules.",
+          "example": "<p class=\"intro\">Hi</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Recommended tag case?",
+              "options": [
+                "lowercase",
+                "UPPERCASE",
+                "Mixed",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "lowercase."
+            },
+            {
+              "type": "fill",
+              "prompt": "Attribute value ke quotes.",
+              "template": "<p class=\"___\">",
+              "answers": [
+                "intro"
+              ],
+              "distractors": [
+                "x2",
+                "y2"
+              ],
+              "explain": "Value ko quotes mein rakhna achha."
+            }
+          ]
+        },
+        {
+          "id": "gap-9",
+          "title": "Style guide: indentation aur comments",
+          "concept": "nested tags ko indent karna.",
+          "example": "<ul>\n  <li>A</li>\n</ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Nested elements ka tareeka?",
+              "options": [
+                "indent karna",
+                "ek line mein",
+                "random",
+                "no spaces"
+              ],
+              "answer": 0,
+              "explain": "indent karna."
+            },
+            {
+              "type": "fill",
+              "prompt": "HTML comment syntax.",
+              "template": "<!-- ___ -->",
+              "answers": [
+                "note"
+              ],
+              "distractors": [
+                "x2",
+                "code"
+              ],
+              "explain": "Comment likhte hain."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Array Methods: Baaki Poore",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "am-1",
+          "title": "Array methods (poore) 1",
+          "concept": "copyWithin — array ke andar hissa copy karna; entries — index aur value iterator; keys — index iterator; values — value iterator; lastIndexOf — aakhri index; findLast — aakhri match item; findLastIndex — aakhri match ka index; flatMap — map karke flat",
+          "example": "arr.copyWithin(0, 3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'array ke andar hissa copy karna' kaun sa method hai?",
+              "options": [
+                "copyWithin",
+                "entries",
+                "keys",
+                "values"
+              ],
+              "answer": 0,
+              "explain": "copyWithin: array ke andar hissa copy karna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "arr.___()",
+              "answers": [
+                "entries"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "entries: index aur value iterator."
+            }
+          ]
+        },
+        {
+          "id": "am-2",
+          "title": "Array methods (poore) 2",
+          "concept": "toReversed — ulta copy; toSpliced — splice ki copy; Array.from — iterable se array; Array.of — arguments se array; Array.isArray — array hai?; length — array ki length (property); concat — arrays jodna; toString — string banana",
+          "example": "arr.toReversed()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ulta copy' kaun sa method hai?",
+              "options": [
+                "toReversed",
+                "copyWithin",
+                "entries",
+                "keys"
+              ],
+              "answer": 0,
+              "explain": "toReversed: ulta copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "arr.___(1, 1)",
+              "answers": [
+                "toSpliced"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "toSpliced: splice ki copy."
+            }
+          ]
+        },
+        {
+          "id": "am-3",
+          "title": "Array methods (poore) 3",
+          "concept": "unshift — start mein add; indexOf — index dhoondhna; reduceRight — right se reduce; sort — sort karna",
+          "example": "arr.unshift(0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start mein add' kaun sa method hai?",
+              "options": [
+                "unshift",
+                "copyWithin",
+                "entries",
+                "keys"
+              ],
+              "answer": 0,
+              "explain": "unshift: start mein add."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "arr.___(2)",
+              "answers": [
+                "indexOf"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "indexOf: index dhoondhna."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

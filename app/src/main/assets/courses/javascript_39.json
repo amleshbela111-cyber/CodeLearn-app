@@ -1,0 +1,650 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Date Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsd-1-javascript_39",
+          "title": "Date method: getFullYear",
+          "concept": "getFullYear — saal.",
+          "example": "d.getFullYear()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'saal' kaun sa Date method method karta hai?",
+              "options": [
+                "getFullYear",
+                "getYear",
+                "getDate"
+              ],
+              "answer": 0,
+              "explain": "getFullYear: saal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getFullYear"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getFullYear."
+            }
+          ]
+        },
+        {
+          "id": "jsd-2-javascript_39",
+          "title": "Date method: getMonth",
+          "concept": "getMonth — month (0-11).",
+          "example": "d.getMonth() // 0 = January",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'month (0-11)' kaun sa Date method method karta hai?",
+              "options": [
+                "getMonth",
+                "getDate",
+                "getDay"
+              ],
+              "answer": 0,
+              "explain": "getMonth: month (0-11)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getMonth"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getMonth."
+            }
+          ]
+        },
+        {
+          "id": "jsd-3-javascript_39",
+          "title": "Date method: getDate",
+          "concept": "getDate — tarikh (1-31).",
+          "example": "d.getDate()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'tarikh (1-31)' kaun sa Date method method karta hai?",
+              "options": [
+                "getDate",
+                "getDay",
+                "getMonth"
+              ],
+              "answer": 0,
+              "explain": "getDate: tarikh (1-31)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getDate"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getDate."
+            }
+          ]
+        },
+        {
+          "id": "jsd-4",
+          "title": "Date method: getDay",
+          "concept": "getDay — hafte ka din (0=Sun).",
+          "example": "d.getDay()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'hafte ka din (0=Sun)' kaun sa Date method method karta hai?",
+              "options": [
+                "getDay",
+                "getDate",
+                "getHours"
+              ],
+              "answer": 0,
+              "explain": "getDay: hafte ka din (0=Sun)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getDay"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getDay."
+            }
+          ]
+        },
+        {
+          "id": "jsd-5",
+          "title": "Date method: getHours",
+          "concept": "getHours — ghanta (0-23).",
+          "example": "d.getHours()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ghanta (0-23)' kaun sa Date method method karta hai?",
+              "options": [
+                "getHours",
+                "getMinutes",
+                "getTime"
+              ],
+              "answer": 0,
+              "explain": "getHours: ghanta (0-23)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getHours"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getHours."
+            }
+          ]
+        },
+        {
+          "id": "jsd-6",
+          "title": "Date method: getMinutes",
+          "concept": "getMinutes — minute.",
+          "example": "d.getMinutes()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'minute' kaun sa Date method method karta hai?",
+              "options": [
+                "getMinutes",
+                "getSeconds",
+                "getHours"
+              ],
+              "answer": 0,
+              "explain": "getMinutes: minute."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getMinutes"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getMinutes."
+            }
+          ]
+        },
+        {
+          "id": "jsd-7",
+          "title": "Date method: getSeconds",
+          "concept": "getSeconds — second.",
+          "example": "d.getSeconds()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'second' kaun sa Date method method karta hai?",
+              "options": [
+                "getSeconds",
+                "getMinutes",
+                "getMilliseconds"
+              ],
+              "answer": 0,
+              "explain": "getSeconds: second."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getSeconds"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getSeconds."
+            }
+          ]
+        },
+        {
+          "id": "jsd-8",
+          "title": "Date method: getTime",
+          "concept": "getTime — 1970 se milliseconds.",
+          "example": "d.getTime()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'1970 se milliseconds' kaun sa Date method method karta hai?",
+              "options": [
+                "getTime",
+                "Date.now",
+                "valueOf2"
+              ],
+              "answer": 0,
+              "explain": "getTime: 1970 se milliseconds."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getTime"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getTime."
+            }
+          ]
+        },
+        {
+          "id": "jsd-9",
+          "title": "Date method: Date.now",
+          "concept": "Date.now — abhi ka time ms mein.",
+          "example": "Date.now()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'abhi ka time ms mein' kaun sa Date method method karta hai?",
+              "options": [
+                "Date.now",
+                "getTime",
+                "new Date"
+              ],
+              "answer": 0,
+              "explain": "Date.now: abhi ka time ms mein."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Date.___()",
+              "answers": [
+                "Date.now"
+              ],
+              "distractors": [
+                "zzDat",
+                "qqDat"
+              ],
+              "explain": "Date.now."
+            }
+          ]
+        },
+        {
+          "id": "jsd-10",
+          "title": "Date method: toISOString",
+          "concept": "toISOString — ISO format string (UTC).",
+          "example": "d.toISOString() // 2026-01-01T00:00:00.000Z",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ISO format string (UTC)' kaun sa Date method method karta hai?",
+              "options": [
+                "toISOString",
+                "toJSON",
+                "toDateString"
+              ],
+              "answer": 0,
+              "explain": "toISOString: ISO format string (UTC)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "toISOString"
+              ],
+              "distractors": [
+                "zztoI",
+                "qqtoI"
+              ],
+              "explain": "toISOString."
+            }
+          ]
+        },
+        {
+          "id": "jsd-11",
+          "title": "Date method: toDateString",
+          "concept": "toDateString — readable date string.",
+          "example": "d.toDateString()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'readable date string' kaun sa Date method method karta hai?",
+              "options": [
+                "toDateString",
+                "toISOString",
+                "toTimeString"
+              ],
+              "answer": 0,
+              "explain": "toDateString: readable date string."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "toDateString"
+              ],
+              "distractors": [
+                "zztoD",
+                "qqtoD"
+              ],
+              "explain": "toDateString."
+            }
+          ]
+        },
+        {
+          "id": "jsd-12",
+          "title": "Date method: toLocaleDateString",
+          "concept": "toLocaleDateString — locale ke hisaab se date.",
+          "example": "d.toLocaleDateString('hi-IN')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'locale ke hisaab se date' kaun sa Date method method karta hai?",
+              "options": [
+                "toLocaleDateString",
+                "toDateString",
+                "toISOString"
+              ],
+              "answer": 0,
+              "explain": "toLocaleDateString: locale ke hisaab se date."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___('hi-IN')",
+              "answers": [
+                "toLocaleDateString"
+              ],
+              "distractors": [
+                "zztoL",
+                "qqtoL"
+              ],
+              "explain": "toLocaleDateString."
+            }
+          ]
+        },
+        {
+          "id": "jsd-13",
+          "title": "Date method: setFullYear",
+          "concept": "setFullYear — saal set.",
+          "example": "d.setFullYear(2027)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'saal set' kaun sa Date method method karta hai?",
+              "options": [
+                "setFullYear",
+                "setDate",
+                "setTime"
+              ],
+              "answer": 0,
+              "explain": "setFullYear: saal set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___(2027)",
+              "answers": [
+                "setFullYear"
+              ],
+              "distractors": [
+                "zzset",
+                "qqset"
+              ],
+              "explain": "setFullYear."
+            }
+          ]
+        },
+        {
+          "id": "jsd-14",
+          "title": "Date method: setDate",
+          "concept": "setDate — tarikh set.",
+          "example": "d.setDate(15)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'tarikh set' kaun sa Date method method karta hai?",
+              "options": [
+                "setDate",
+                "setMonth",
+                "setHours"
+              ],
+              "answer": 0,
+              "explain": "setDate: tarikh set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___(15)",
+              "answers": [
+                "setDate"
+              ],
+              "distractors": [
+                "zzset",
+                "qqset"
+              ],
+              "explain": "setDate."
+            }
+          ]
+        },
+        {
+          "id": "jsd-15",
+          "title": "Date method: setMonth",
+          "concept": "setMonth — month set (0-11).",
+          "example": "d.setMonth(5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'month set (0-11)' kaun sa Date method method karta hai?",
+              "options": [
+                "setMonth",
+                "setDate",
+                "setFullYear"
+              ],
+              "answer": 0,
+              "explain": "setMonth: month set (0-11)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___(5)",
+              "answers": [
+                "setMonth"
+              ],
+              "distractors": [
+                "zzset",
+                "qqset"
+              ],
+              "explain": "setMonth."
+            }
+          ]
+        },
+        {
+          "id": "jsd-16",
+          "title": "Date method: setHours",
+          "concept": "setHours — ghanta set.",
+          "example": "d.setHours(9)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ghanta set' kaun sa Date method method karta hai?",
+              "options": [
+                "setHours",
+                "setMinutes",
+                "setDate"
+              ],
+              "answer": 0,
+              "explain": "setHours: ghanta set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___(9)",
+              "answers": [
+                "setHours"
+              ],
+              "distractors": [
+                "zzset",
+                "qqset"
+              ],
+              "explain": "setHours."
+            }
+          ]
+        },
+        {
+          "id": "jsd-17",
+          "title": "Date method: getTimezoneOffset",
+          "concept": "getTimezoneOffset — UTC se minutes ka difference.",
+          "example": "d.getTimezoneOffset()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'UTC se minutes ka difference' kaun sa Date method method karta hai?",
+              "options": [
+                "getTimezoneOffset",
+                "getUTCHours",
+                "getTime"
+              ],
+              "answer": 0,
+              "explain": "getTimezoneOffset: UTC se minutes ka difference."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "getTimezoneOffset"
+              ],
+              "distractors": [
+                "zzget",
+                "qqget"
+              ],
+              "explain": "getTimezoneOffset."
+            }
+          ]
+        },
+        {
+          "id": "jsd-18",
+          "title": "Date method: Date.parse",
+          "concept": "Date.parse — string se ms.",
+          "example": "Date.parse('2026-01-01')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'string se ms' kaun sa Date method method karta hai?",
+              "options": [
+                "Date.parse",
+                "Date.now",
+                "Date.UTC"
+              ],
+              "answer": 0,
+              "explain": "Date.parse: string se ms."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Date.___('2026-01-01')",
+              "answers": [
+                "Date.parse"
+              ],
+              "distractors": [
+                "zzDat",
+                "qqDat"
+              ],
+              "explain": "Date.parse."
+            }
+          ]
+        },
+        {
+          "id": "jsd-19",
+          "title": "Date method: toJSON",
+          "concept": "toJSON — JSON ke liye date string.",
+          "example": "d.toJSON()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'JSON ke liye date string' kaun sa Date method method karta hai?",
+              "options": [
+                "toJSON",
+                "toISOString",
+                "toString"
+              ],
+              "answer": 0,
+              "explain": "toJSON: JSON ke liye date string."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "toJSON"
+              ],
+              "distractors": [
+                "zztoJ",
+                "qqtoJ"
+              ],
+              "explain": "toJSON."
+            }
+          ]
+        },
+        {
+          "id": "jsd-20",
+          "title": "Date method: valueOf",
+          "concept": "valueOf — number value (ms).",
+          "example": "d.valueOf()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'number value (ms)' kaun sa Date method method karta hai?",
+              "options": [
+                "valueOf",
+                "getTime2",
+                "toString"
+              ],
+              "answer": 0,
+              "explain": "valueOf: number value (ms)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d.___()",
+              "answers": [
+                "valueOf"
+              ],
+              "distractors": [
+                "zzval",
+                "qqval"
+              ],
+              "explain": "valueOf."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

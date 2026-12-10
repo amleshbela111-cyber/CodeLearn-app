@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "ARIA States aur Properties: Baaki",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "as-1",
+          "title": "aria-expanded aur aria-controls",
+          "concept": "dropdown khula ya band, kis element ko control karta.",
+          "example": "<button aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khula/band batane wala state?",
+              "options": [
+                "aria-expanded",
+                "aria-open",
+                "aria-show",
+                "aria-state"
+              ],
+              "answer": 0,
+              "explain": "aria-expanded."
+            },
+            {
+              "type": "fill",
+              "prompt": "Control karne wala attribute.",
+              "template": "<button ___=\"menu\">",
+              "answers": [
+                "aria-controls"
+              ],
+              "distractors": [
+                "aria-target",
+                "aria-for"
+              ],
+              "explain": "aria-controls."
+            }
+          ]
+        },
+        {
+          "id": "as-2",
+          "title": "aria-pressed aur aria-checked",
+          "concept": "toggle button ki state.",
+          "example": "<button aria-pressed=\"true\">Bold</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Toggle button ki state?",
+              "options": [
+                "aria-pressed",
+                "aria-on",
+                "aria-active",
+                "aria-toggle"
+              ],
+              "answer": 0,
+              "explain": "aria-pressed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mixed state value.",
+              "template": "<div aria-checked=\"___\">",
+              "answers": [
+                "mixed"
+              ],
+              "distractors": [
+                "half",
+                "partial"
+              ],
+              "explain": "mixed."
+            }
+          ]
+        },
+        {
+          "id": "as-3",
+          "title": "aria-disabled aur disabled ka fark",
+          "concept": "disabled element focus nahi hota; aria-disabled sirf bataata hai.",
+          "example": "<div role=\"button\" aria-disabled=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Native disabled attribute ka alternative state?",
+              "options": [
+                "aria-disabled",
+                "aria-off",
+                "aria-block",
+                "aria-none"
+              ],
+              "answer": 0,
+              "explain": "aria-disabled."
+            },
+            {
+              "type": "fill",
+              "prompt": "Required field batane ka attribute.",
+              "template": "<input ___=\"true\">",
+              "answers": [
+                "aria-required"
+              ],
+              "distractors": [
+                "aria-must",
+                "aria-need"
+              ],
+              "explain": "aria-required."
+            }
+          ]
+        },
+        {
+          "id": "as-4",
+          "title": "aria-valuemin, aria-valuemax, aria-valuenow",
+          "concept": "range widgets ki values.",
+          "example": "<div role=\"slider\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Current value attribute?",
+              "options": [
+                "aria-valuenow",
+                "aria-value",
+                "aria-current",
+                "aria-now"
+              ],
+              "answer": 0,
+              "explain": "aria-valuenow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Maximum value.",
+              "template": "<div ___=\"100\">",
+              "answers": [
+                "aria-valuemax"
+              ],
+              "distractors": [
+                "aria-max",
+                "aria-top"
+              ],
+              "explain": "aria-valuemax."
+            }
+          ]
+        },
+        {
+          "id": "as-5",
+          "title": "aria-live: off, polite, assertive",
+          "concept": "update hone par screen reader kab bolega.",
+          "example": "<div aria-live=\"polite\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Turant bolne wala live value?",
+              "options": [
+                "assertive",
+                "urgent",
+                "now",
+                "loud"
+              ],
+              "answer": 0,
+              "explain": "assertive."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dheere bolne wali value.",
+              "template": "<div aria-live=\"___\">",
+              "answers": [
+                "polite"
+              ],
+              "distractors": [
+                "soft",
+                "slow"
+              ],
+              "explain": "polite."
+            }
+          ]
+        },
+        {
+          "id": "as-6",
+          "title": "aria-atomic aur aria-relevant",
+          "concept": "poora region padhna ya sirf badlaav; kya badlaav relevant.",
+          "example": "<div aria-live=\"polite\" aria-atomic=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Poora region dobara padhna?",
+              "options": [
+                "aria-atomic=\"true\"",
+                "aria-relevant",
+                "aria-all",
+                "aria-full"
+              ],
+              "answer": 0,
+              "explain": "aria-atomic=\"true\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Additions ke liye relevant value.",
+              "template": "<div aria-relevant=\"___\">",
+              "answers": [
+                "additions"
+              ],
+              "distractors": [
+                "add",
+                "new"
+              ],
+              "explain": "additions."
+            }
+          ]
+        },
+        {
+          "id": "as-7",
+          "title": "aria-haspopup aur aria-modal",
+          "concept": "popup ka type; modal dialog.",
+          "example": "<button aria-haspopup=\"menu\">Open</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Popup type batane wala attribute?",
+              "options": [
+                "aria-haspopup",
+                "aria-popup",
+                "aria-menu",
+                "aria-pop"
+              ],
+              "answer": 0,
+              "explain": "aria-haspopup."
+            },
+            {
+              "type": "fill",
+              "prompt": "Modal dialog attribute.",
+              "template": "<div role=\"dialog\" ___=\"true\">",
+              "answers": [
+                "aria-modal"
+              ],
+              "distractors": [
+                "aria-blocked",
+                "aria-lock"
+              ],
+              "explain": "aria-modal."
+            }
+          ]
+        },
+        {
+          "id": "as-8",
+          "title": "aria-sort aur aria-rowcount",
+          "concept": "table sort direction aur total rows.",
+          "example": "<th aria-sort=\"ascending\">Name</th>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ascending sort value?",
+              "options": [
+                "ascending",
+                "asc",
+                "up",
+                "increase"
+              ],
+              "answer": 0,
+              "explain": "ascending."
+            },
+            {
+              "type": "fill",
+              "prompt": "Total rows batane wala attribute.",
+              "template": "<table ___=\"12\">",
+              "answers": [
+                "aria-rowcount"
+              ],
+              "distractors": [
+                "aria-rows",
+                "aria-count"
+              ],
+              "explain": "aria-rowcount."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

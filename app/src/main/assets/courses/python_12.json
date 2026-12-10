@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics 2: Python Misc",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-h1-python_12",
+          "title": "Python Turtle aur Tkinter ka intro",
+          "concept": "turtle graphics ka module hai jo screen par chalta hai. tkinter GUI (window) banane ka module hai.",
+          "example": "import tkinter\nroot = tkinter.Tk()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "GUI window ka module?",
+              "options": [
+                "tkinter",
+                "random",
+                "math",
+                "time"
+              ],
+              "answer": 0,
+              "explain": "tkinter GUI deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Window object banane ka function.",
+              "template": "root = tkinter.___()",
+              "answers": [
+                "Tk"
+              ],
+              "distractors": [
+                "Window",
+                "New"
+              ],
+              "explain": "Tk()."
+            }
+          ]
+        },
+        {
+          "id": "py-h2-python_12",
+          "title": "Python Inner classes aur Magic extras",
+          "concept": "Class ke andar class ho sakti hai. __repr__ debugging ke liye text deta hai.",
+          "example": "class A:\n    class B:\n        pass",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Class ke andar class ko kya kehte?",
+              "options": [
+                "Inner class",
+                "Sub function",
+                "Module",
+                "Object"
+              ],
+              "answer": 0,
+              "explain": "Inner class."
+            },
+            {
+              "type": "fill",
+              "prompt": "Debug text magic method.",
+              "template": "def ___(self):",
+              "answers": [
+                "__repr__"
+              ],
+              "distractors": [
+                "__debug__",
+                "__text__"
+              ],
+              "explain": "__repr__."
+            }
+          ]
+        },
+        {
+          "id": "py-h3-python_12",
+          "title": "Python DSA: list, stack aur queue",
+          "concept": "Stack LIFO hai (pop last), queue FIFO hai (pop first).",
+          "example": "stack = [1,2]\nstack.pop()\nprint(stack)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Stack ka order?",
+              "options": [
+                "LIFO (Last In First Out)",
+                "FIFO",
+                "Random",
+                "Sorted"
+              ],
+              "answer": 0,
+              "explain": "Stack LIFO."
+            },
+            {
+              "type": "fill",
+              "prompt": "Queue ke pehle item ko hatane ka tarika (deque).",
+              "template": "q.___()",
+              "answers": [
+                "popleft"
+              ],
+              "distractors": [
+                "pop",
+                "remove"
+              ],
+              "explain": "popleft."
+            }
+          ]
+        },
+        {
+          "id": "py-h4-python_12",
+          "title": "Python ML ka intro: mean, median, mode",
+          "concept": "mean average hai, median beech ki value hai, mode sabse zyada baar aane wali value hai.",
+          "example": "import statistics\nprint(statistics.mean([1,2,3]))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse zyada baar aane wali value?",
+              "options": [
+                "Mode",
+                "Mean",
+                "Median",
+                "Range"
+              ],
+              "answer": 0,
+              "explain": "Mode."
+            },
+            {
+              "type": "fill",
+              "prompt": "Average nikalne ka function.",
+              "template": "statistics.___([1,2])",
+              "answers": [
+                "mean"
+              ],
+              "distractors": [
+                "avg",
+                "sum"
+              ],
+              "explain": "mean."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

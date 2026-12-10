@@ -1,0 +1,114 @@
+{
+  "units": [
+    {
+      "title": "Class Methods aur Context",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-a12",
+          "title": "classmethod aur staticmethod",
+          "concept": "@classmethod pehla argument cls leta hai (class), @staticmethod kuch nahi leta.",
+          "example": "class A:\n    @classmethod\n    def make(cls):\n        return cls()\n    @staticmethod\n    def add(a, b):\n        return a + b\nprint(A.add(2, 3))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "@classmethod pehla argument kya leta hai?",
+              "options": [
+                "self",
+                "cls",
+                "value",
+                "nothing"
+              ],
+              "answer": 1,
+              "explain": "cls class ko refer karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Static method ka decorator.",
+              "template": "@___",
+              "answers": [
+                "staticmethod"
+              ],
+              "distractors": [
+                "static",
+                "method"
+              ],
+              "explain": "@staticmethod decorator hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Class method ka order.",
+              "lines": [
+                "@classmethod",
+                "def make(cls):",
+                "    return cls()"
+              ],
+              "explain": "Decorator, def, return."
+            },
+            {
+              "type": "type",
+              "prompt": "Static method ka decorator likho.",
+              "expected": "@staticmethod",
+              "accepted": [
+                "@staticmethod"
+              ],
+              "explain": "Decorator @ se shuru hota hai."
+            }
+          ]
+        },
+        {
+          "id": "py-a13",
+          "title": "with aur context manager",
+          "concept": "with block file ya resource ko apne aap band karta hai, bhale hi error aaye.",
+          "example": "with open('a.txt', 'w') as f:\n    f.write('hi')\nprint(f.closed)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "with block ka sabse bada fayda?",
+              "options": [
+                "Speed",
+                "Resource apne aap band hota hai",
+                "Naya module",
+                "Loop"
+              ],
+              "answer": 1,
+              "explain": "with cleanup apne aap karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "File ko with mein khol kar 'f' naam do.",
+              "template": "with open('a.txt') ___ f:",
+              "answers": [
+                "as"
+              ],
+              "distractors": [
+                "to",
+                "in"
+              ],
+              "explain": "as se naam dete hain."
+            },
+            {
+              "type": "order",
+              "prompt": "File likhne ka sahi order.",
+              "lines": [
+                "with open('a.txt','w') as f:",
+                "    f.write('x')",
+                "print('done')"
+              ],
+              "explain": "Open, write, then continue."
+            },
+            {
+              "type": "type",
+              "prompt": "Context manager mein 'as' ke baad kaunsa keyword?",
+              "expected": "as",
+              "accepted": [
+                "as"
+              ],
+              "explain": "with ... as naam."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Object aur JSON Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jso-1-javascript_37",
+          "title": "Object method: Object.keys",
+          "concept": "Object.keys — keys ki array.",
+          "example": "Object.keys({a:1}) // ['a']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'keys ki array' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.keys",
+                "Object.values",
+                "Object.entries"
+              ],
+              "answer": 0,
+              "explain": "Object.keys: keys ki array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.keys"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.keys."
+            }
+          ]
+        },
+        {
+          "id": "jso-2-javascript_37",
+          "title": "Object method: Object.values",
+          "concept": "Object.values — values ki array.",
+          "example": "Object.values({a:1}) // [1]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'values ki array' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.values",
+                "Object.keys",
+                "Object.entries"
+              ],
+              "answer": 0,
+              "explain": "Object.values: values ki array."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.values"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.values."
+            }
+          ]
+        },
+        {
+          "id": "jso-3-javascript_37",
+          "title": "Object method: Object.entries",
+          "concept": "Object.entries — [key,value] pairs.",
+          "example": "Object.entries({a:1}) // [['a',1]]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'[key,value] pairs' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.entries",
+                "Object.keys",
+                "Object.fromEntries"
+              ],
+              "answer": 0,
+              "explain": "Object.entries: [key,value] pairs."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.entries"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.entries."
+            }
+          ]
+        },
+        {
+          "id": "jso-4",
+          "title": "Object method: Object.fromEntries",
+          "concept": "Object.fromEntries — pairs se object.",
+          "example": "Object.fromEntries([['a',1]])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pairs se object' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.fromEntries",
+                "Object.entries",
+                "Object.assign"
+              ],
+              "answer": 0,
+              "explain": "Object.fromEntries: pairs se object."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___([['a', 1]])",
+              "answers": [
+                "Object.fromEntries"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.fromEntries."
+            }
+          ]
+        },
+        {
+          "id": "jso-5",
+          "title": "Object method: Object.assign",
+          "concept": "Object.assign — properties target mein copy/merge.",
+          "example": "Object.assign({}, a, b)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'properties target mein copy/merge' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.assign",
+                "Object.create",
+                "structuredClone"
+              ],
+              "answer": 0,
+              "explain": "Object.assign: properties target mein copy/merge."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___({}, a)",
+              "answers": [
+                "Object.assign"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.assign."
+            }
+          ]
+        },
+        {
+          "id": "jso-6",
+          "title": "Object method: Object.create",
+          "concept": "Object.create — prototype wala naya object.",
+          "example": "Object.create(proto)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'prototype wala naya object' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.create",
+                "Object.assign",
+                "new"
+              ],
+              "answer": 0,
+              "explain": "Object.create: prototype wala naya object."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(proto)",
+              "answers": [
+                "Object.create"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.create."
+            }
+          ]
+        },
+        {
+          "id": "jso-7",
+          "title": "Object method: Object.freeze",
+          "concept": "Object.freeze — object lock (change nahi).",
+          "example": "Object.freeze(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'object lock (change nahi)' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.freeze",
+                "Object.seal",
+                "Object.preventExtensions"
+              ],
+              "answer": 0,
+              "explain": "Object.freeze: object lock (change nahi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.freeze"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.freeze."
+            }
+          ]
+        },
+        {
+          "id": "jso-8",
+          "title": "Object method: Object.isFrozen",
+          "concept": "Object.isFrozen — frozen hai? true/false.",
+          "example": "Object.isFrozen(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'frozen hai? true/false' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.isFrozen",
+                "Object.isSealed",
+                "Object.is"
+              ],
+              "answer": 0,
+              "explain": "Object.isFrozen: frozen hai? true/false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.isFrozen"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.isFrozen."
+            }
+          ]
+        },
+        {
+          "id": "jso-9",
+          "title": "Object method: Object.seal",
+          "concept": "Object.seal — naye properties nahi, edit ok.",
+          "example": "Object.seal(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'naye properties nahi, edit ok' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.seal",
+                "Object.freeze",
+                "Object.defineProperty"
+              ],
+              "answer": 0,
+              "explain": "Object.seal: naye properties nahi, edit ok."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.seal"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.seal."
+            }
+          ]
+        },
+        {
+          "id": "jso-10",
+          "title": "Object method: Object.isSealed",
+          "concept": "Object.isSealed — sealed hai?.",
+          "example": "Object.isSealed(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sealed hai?' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.isSealed",
+                "Object.isFrozen",
+                "Object.is"
+              ],
+              "answer": 0,
+              "explain": "Object.isSealed: sealed hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(obj)",
+              "answers": [
+                "Object.isSealed"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.isSealed."
+            }
+          ]
+        },
+        {
+          "id": "jso-11",
+          "title": "Object method: Object.defineProperty",
+          "concept": "Object.defineProperty — ek property ka descriptor set.",
+          "example": "Object.defineProperty(o,'x',{value:1})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'ek property ka descriptor set' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.defineProperty",
+                "Object.assign",
+                "Object.create"
+              ],
+              "answer": 0,
+              "explain": "Object.defineProperty: ek property ka descriptor set."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(o, 'x', {value: 1})",
+              "answers": [
+                "Object.defineProperty"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.defineProperty."
+            }
+          ]
+        },
+        {
+          "id": "jso-12",
+          "title": "Object method: Object.getOwnPropertyNames",
+          "concept": "Object.getOwnPropertyNames — sab own property names.",
+          "example": "Object.getOwnPropertyNames(o)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab own property names' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.getOwnPropertyNames",
+                "Object.keys",
+                "Reflect.ownKeys"
+              ],
+              "answer": 0,
+              "explain": "Object.getOwnPropertyNames: sab own property names."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(o)",
+              "answers": [
+                "Object.getOwnPropertyNames"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.getOwnPropertyNames."
+            }
+          ]
+        },
+        {
+          "id": "jso-13",
+          "title": "Object method: Object.getPrototypeOf",
+          "concept": "Object.getPrototypeOf — prototype dekhna.",
+          "example": "Object.getPrototypeOf(o)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'prototype dekhna' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.getPrototypeOf",
+                "Object.setPrototypeOf",
+                "Object.create"
+              ],
+              "answer": 0,
+              "explain": "Object.getPrototypeOf: prototype dekhna.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(o)",
+              "answers": [
+                "Object.getPrototypeOf"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.getPrototypeOf.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            }
+          ]
+        },
+        {
+          "id": "jso-14",
+          "title": "Object method: Object.is",
+          "concept": "Object.is — strict equal (NaN ke liye bhi).",
+          "example": "Object.is(NaN, NaN) // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'strict equal (NaN ke liye bhi)' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.is",
+                "===",
+                "=="
+              ],
+              "answer": 0,
+              "explain": "Object.is: strict equal (NaN ke liye bhi)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(NaN, NaN)",
+              "answers": [
+                "Object.is"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.is."
+            }
+          ]
+        },
+        {
+          "id": "jso-15",
+          "title": "Object method: Object.groupBy",
+          "concept": "Object.groupBy — group karke object.",
+          "example": "Object.groupBy(items, f)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'group karke object' kaun sa Object method method karta hai?",
+              "options": [
+                "Object.groupBy",
+                "Array.from",
+                "Object.entries"
+              ],
+              "answer": 0,
+              "explain": "Object.groupBy: group karke object."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Object.___(items, x => x.t)",
+              "answers": [
+                "Object.groupBy"
+              ],
+              "distractors": [
+                "zzObj",
+                "qqObj"
+              ],
+              "explain": "Object.groupBy."
+            }
+          ]
+        },
+        {
+          "id": "jso-16",
+          "title": "Object method: hasOwnProperty",
+          "concept": "hasOwnProperty — own property hai?.",
+          "example": "o.hasOwnProperty('x')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'own property hai?' kaun sa Object method method karta hai?",
+              "options": [
+                "hasOwnProperty",
+                "in",
+                "Object.keys"
+              ],
+              "answer": 0,
+              "explain": "hasOwnProperty: own property hai?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "o.___('x')",
+              "answers": [
+                "hasOwnProperty"
+              ],
+              "distractors": [
+                "zzhas",
+                "qqhas"
+              ],
+              "explain": "hasOwnProperty."
+            }
+          ]
+        },
+        {
+          "id": "jso-17",
+          "title": "Object method: JSON.stringify",
+          "concept": "JSON.stringify — object se JSON string.",
+          "example": "JSON.stringify({a:1})",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'object se JSON string' kaun sa Object method method karta hai?",
+              "options": [
+                "JSON.stringify",
+                "JSON.parse",
+                "String"
+              ],
+              "answer": 0,
+              "explain": "JSON.stringify: object se JSON string."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "JSON.___({a: 1})",
+              "answers": [
+                "JSON.stringify"
+              ],
+              "distractors": [
+                "zzJSO",
+                "qqJSO"
+              ],
+              "explain": "JSON.stringify."
+            }
+          ]
+        },
+        {
+          "id": "jso-18",
+          "title": "Object method: JSON.parse",
+          "concept": "JSON.parse — JSON string se object.",
+          "example": "JSON.parse('{\"a\":1}')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'JSON string se object' kaun sa Object method method karta hai?",
+              "options": [
+                "JSON.parse",
+                "JSON.stringify",
+                "Object.fromEntries"
+              ],
+              "answer": 0,
+              "explain": "JSON.parse: JSON string se object."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "JSON.___('{}')",
+              "answers": [
+                "JSON.parse"
+              ],
+              "distractors": [
+                "zzJSO",
+                "qqJSO"
+              ],
+              "explain": "JSON.parse."
+            }
+          ]
+        },
+        {
+          "id": "jso-19",
+          "title": "Object method: structuredClone",
+          "concept": "structuredClone — deep copy.",
+          "example": "structuredClone(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'deep copy' kaun sa Object method method karta hai?",
+              "options": [
+                "structuredClone",
+                "Object.assign",
+                "JSON.parse"
+              ],
+              "answer": 0,
+              "explain": "structuredClone: deep copy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___(obj)",
+              "answers": [
+                "structuredClone"
+              ],
+              "distractors": [
+                "zzstr",
+                "qqstr"
+              ],
+              "explain": "structuredClone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

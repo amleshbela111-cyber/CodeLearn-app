@@ -1,0 +1,307 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics 2: CSS Effects aur Reference",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-h1-css_13",
+          "title": "Rounded corners aur border images",
+          "concept": "border-radius har kone ko alag set kar sakta hai. border-image border ko image se banata hai.",
+          "example": "div {\n  border-radius: 10px 0 10px 0;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek kone ka sirf chaaron mein se ek?",
+              "options": [
+                "border-radius",
+                "corner",
+                "round",
+                "bend"
+              ],
+              "answer": 0,
+              "explain": "border-radius."
+            },
+            {
+              "type": "fill",
+              "prompt": "Border image ka property.",
+              "template": "___: url(b.png) 30;",
+              "answers": [
+                "border-image"
+              ],
+              "distractors": [
+                "border-img",
+                "frame"
+              ],
+              "explain": "border-image."
+            }
+          ]
+        },
+        {
+          "id": "css-h2-css_13",
+          "title": "Background origin aur multiple backgrounds",
+          "concept": "background-origin batata hai image kahan se shuru ho. Ek element par kai background ho sakte hain.",
+          "example": "div {\n  background-origin: content-box;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Background ka origin set karne ki property?",
+              "options": [
+                "background-origin",
+                "origin",
+                "bg-start",
+                "background-from"
+              ],
+              "answer": 0,
+              "explain": "background-origin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Background clip ke liye property.",
+              "template": "background-___: border-box;",
+              "answers": [
+                "clip"
+              ],
+              "distractors": [
+                "cut",
+                "trim"
+              ],
+              "explain": "background-clip."
+            }
+          ]
+        },
+        {
+          "id": "css-h3-css_13",
+          "title": "Text effects aur custom fonts",
+          "concept": "text-shadow aur text-stroke text ko style karta hai. Custom font @font-face se aata hai.",
+          "example": "h1 {\n  text-shadow: 2px 2px 4px gray;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text par shadow property?",
+              "options": [
+                "text-shadow",
+                "shadow-text",
+                "font-shadow",
+                "text-glow"
+              ],
+              "answer": 0,
+              "explain": "text-shadow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom font load karne ka at-rule.",
+              "template": "___ { font-family: 'X'; }",
+              "answers": [
+                "@font-face"
+              ],
+              "distractors": [
+                "@font",
+                "@custom"
+              ],
+              "explain": "@font-face."
+            }
+          ]
+        },
+        {
+          "id": "css-h4-css_13",
+          "title": "Image styling, filters aur image effects",
+          "concept": "filter: grayscale() ya blur() image effect deta hai. Hover overlays hover par dikhte hain.",
+          "example": "img {\n  filter: grayscale(100%);\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Black and white image ke liye?",
+              "options": [
+                "grayscale()",
+                "bw()",
+                "black()",
+                "gray()"
+              ],
+              "answer": 0,
+              "explain": "grayscale()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blur effect ka filter function.",
+              "template": "filter: ___(4px);",
+              "answers": [
+                "blur"
+              ],
+              "distractors": [
+                "fade",
+                "soft"
+              ],
+              "explain": "blur()."
+            }
+          ]
+        },
+        {
+          "id": "css-h5-css_13",
+          "title": "Tooltip arrows aur multiple column rules",
+          "concept": "column-rule columns ke beech line banata hai. Tooltip mein arrow pseudo-element se banta hai.",
+          "example": "p {\n  column-count: 2;\n  column-rule: 1px solid gray;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Columns ke beech line ke liye property?",
+              "options": [
+                "column-rule",
+                "column-line",
+                "divider",
+                "rule-col"
+              ],
+              "answer": 0,
+              "explain": "column-rule."
+            },
+            {
+              "type": "fill",
+              "prompt": "Columns ki ginti.",
+              "template": "column-___: 2;",
+              "answers": [
+                "count"
+              ],
+              "distractors": [
+                "number",
+                "total"
+              ],
+              "explain": "column-count."
+            }
+          ]
+        },
+        {
+          "id": "css-h6-css_13",
+          "title": "CSS functions aur at-rules",
+          "concept": "calc(), min(), max() functions hain. @media, @keyframes, @supports at-rules hain.",
+          "example": "div {\n  width: calc(100% - 20px);\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSS at-rule kaunsa hai?",
+              "options": [
+                "@media",
+                "#media",
+                "$media",
+                "media()"
+              ],
+              "answer": 0,
+              "explain": "@media at-rule."
+            },
+            {
+              "type": "fill",
+              "prompt": "Width mein math ke liye function.",
+              "template": "width: ___(100% - 20px);",
+              "answers": [
+                "calc"
+              ],
+              "distractors": [
+                "math",
+                "sum"
+              ],
+              "explain": "calc()."
+            }
+          ]
+        },
+        {
+          "id": "css-h7",
+          "title": "Animatable properties aur web safe fonts",
+          "concept": "Har CSS property animate nahi hoti. Web safe fonts har device par milte hain (Arial, Times).",
+          "example": "p {\n  font-family: Arial, sans-serif;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har device par milne wala font?",
+              "options": [
+                "Arial",
+                "Mine",
+                "Custom",
+                "Random"
+              ],
+              "answer": 0,
+              "explain": "Arial web safe hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Font fallback ke liye generic family.",
+              "template": "font-family: Arial, ___;",
+              "answers": [
+                "sans-serif"
+              ],
+              "distractors": [
+                "serif",
+                "mono"
+              ],
+              "explain": "sans-serif fallback."
+            }
+          ]
+        },
+        {
+          "id": "css-h8",
+          "title": "px, em aur units ka converter",
+          "concept": "1em aam taur par current font size hai, 1px ek screen pixel.",
+          "example": "p {\n  font-size: 1.5em;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Font size relative unit kaun sa?",
+              "options": [
+                "em",
+                "px",
+                "pt",
+                "cm"
+              ],
+              "answer": 0,
+              "explain": "em relative hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Root element ke relative unit.",
+              "template": "font-size: 2___;",
+              "answers": [
+                "rem"
+              ],
+              "distractors": [
+                "ram",
+                "re"
+              ],
+              "explain": "rem."
+            }
+          ]
+        },
+        {
+          "id": "css-h9",
+          "title": "Accessibility aur website layout",
+          "concept": "Accessible CSS mein kaafi contrast aur focus visible hona chahiye. Layout header, main, footer se banta hai.",
+          "example": "button:focus {\n  outline: 2px solid blue;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keyboard focus dikhane ka pseudo-class?",
+              "options": [
+                "focus",
+                "hover",
+                "click",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "focus."
+            },
+            {
+              "type": "fill",
+              "prompt": "Website layout ka main section ka selector.",
+              "template": "___ { }",
+              "answers": [
+                "main"
+              ],
+              "distractors": [
+                "body",
+                "section"
+              ],
+              "explain": "main."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

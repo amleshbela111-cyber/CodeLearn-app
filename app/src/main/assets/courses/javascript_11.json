@@ -1,0 +1,120 @@
+{
+  "units": [
+    {
+      "title": "Callbacks aur Events Advanced",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "js-a10",
+          "title": "Callbacks aur Event Bubbling",
+          "concept": "callback wo function hai jo baad mein call hota hai. Event bubbling mein event child se parent tak jaata hai.",
+          "example": "function run(cb) { cb(); }\nrun(() => console.log('done'));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Callback kya hai?",
+              "options": [
+                "Ek function jo dusre function ko argument mein diya jaata hai",
+                "Ek class",
+                "Ek loop",
+                "Ek variable"
+              ],
+              "answer": 0,
+              "explain": "Callback ek function argument hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Callback call karne ka syntax.",
+              "template": "___();",
+              "answers": [
+                "cb"
+              ],
+              "distractors": [
+                "cb.run",
+                "run"
+              ],
+              "explain": "Callback ko () se call karte hain."
+            },
+            {
+              "type": "order",
+              "prompt": "Callback ka order.",
+              "lines": [
+                "function run(cb) {",
+                "  cb();",
+                "}"
+              ],
+              "explain": "Function, callback call, close."
+            },
+            {
+              "type": "type",
+              "prompt": "Event listener ka callback arrow function ke saath likho (click).",
+              "expected": "btn.addEventListener('click', () => {});",
+              "accepted": [
+                "btn.addEventListener('click', () => {});"
+              ],
+              "explain": "Callback arrow function ho sakta hai."
+            }
+          ]
+        },
+        {
+          "id": "js-a11",
+          "title": "Prototype aur Error types",
+          "concept": "Har object ka prototype hota hai. Error types: TypeError, ReferenceError, SyntaxError.",
+          "example": "try { null.x; } catch (e) { console.log(e.name); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "null.x chalane par kaunsa error?",
+              "options": [
+                "TypeError",
+                "SyntaxError",
+                "ReferenceError",
+                "RangeError"
+              ],
+              "answer": 0,
+              "explain": "null par property access TypeError deta hai.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Object ke prototype ka property naam.",
+              "template": "obj.___",
+              "answers": [
+                "__proto__"
+              ],
+              "distractors": [
+                "proto",
+                "prototype_"
+              ],
+              "explain": "__proto__ prototype dikhata hai (advanced).",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "order",
+              "prompt": "try/catch ka order.",
+              "lines": [
+                "try {",
+                "  risky();",
+                "} catch (e) {",
+                "  console.log(e.name);",
+                "}"
+              ],
+              "explain": "try, catch block.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Error ka naam dene wali property?",
+              "expected": "name",
+              "accepted": [
+                "name"
+              ],
+              "explain": "e.name error ka type deti hai.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

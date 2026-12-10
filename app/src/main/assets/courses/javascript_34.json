@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Remaining Built-ins: Poore",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "jsx-1",
+          "title": "JavaScript built-in 1",
+          "concept": "String.raw — template string ko raw rakhta hai; String.fromCharCode — code se character; codePointAt — character ka code point; normalize — unicode normalize; isWellFormed — valid unicode?; toWellFormed — invalid unicode fix; Number.isSafeInteger — safe integer hai?; Math.clz32 — leading zero bits",
+          "example": "String.String.raw`a\\nb`",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'template string ko raw rakhta hai' kaun sa built-in hai?",
+              "options": [
+                "String.raw",
+                "String.fromCharCode",
+                "codePointAt",
+                "normalize"
+              ],
+              "answer": 0,
+              "explain": "String.raw: template string ko raw rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "String.___(65)",
+              "answers": [
+                "String.fromCharCode"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "String.fromCharCode: code se character."
+            }
+          ]
+        },
+        {
+          "id": "jsx-2",
+          "title": "JavaScript built-in 2",
+          "concept": "Math.log2 — base 2 log; Math.fround — float32 mein round; Math.atan2 — do values se angle; Date.UTC — UTC milliseconds; getUTCFullYear — UTC saal; toUTCString — UTC string; toTimeString — time string; toLocaleString — local date-time string",
+          "example": "Math.Math.log2(8)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'base 2 log' kaun sa built-in hai?",
+              "options": [
+                "Math.log2",
+                "String.raw",
+                "String.fromCharCode",
+                "codePointAt"
+              ],
+              "answer": 0,
+              "explain": "Math.log2: base 2 log."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Math.___(5.5)",
+              "answers": [
+                "Math.fround"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "Math.fround: float32 mein round."
+            }
+          ]
+        },
+        {
+          "id": "jsx-3",
+          "title": "JavaScript built-in 3",
+          "concept": "getUTCHours — UTC ghanta; Intl.NumberFormat — number format (currency etc.); Intl.DateTimeFormat — date format (locale); structuredClone — deep copy",
+          "example": "d.getUTCHours()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'UTC ghanta' kaun sa built-in hai?",
+              "options": [
+                "getUTCHours",
+                "String.raw",
+                "String.fromCharCode",
+                "codePointAt"
+              ],
+              "answer": 0,
+              "explain": "getUTCHours: UTC ghanta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "new Intl.___('en-IN')",
+              "answers": [
+                "Intl.NumberFormat"
+              ],
+              "distractors": [
+                "zz2",
+                "qq2"
+              ],
+              "explain": "Intl.NumberFormat: number format (currency etc.)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

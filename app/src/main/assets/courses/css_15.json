@@ -1,0 +1,212 @@
+{
+  "units": [
+    {
+      "title": "Sass, Bootstrap aur Tailwind Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "sass-1",
+          "title": "Sass mixins aur nesting",
+          "concept": "@mixin reusable style hai, @include use karta hai. Nesting se selectors andar likhte hain.",
+          "example": "@mixin box { padding: 8px; }\n.card { @include box; p { color: red; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Reusable style block kaunsa keyword?",
+              "options": [
+                "@mixin",
+                "@use2",
+                "@each2",
+                "@func2"
+              ],
+              "answer": 0,
+              "explain": "@mixin."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mixin use karne ka keyword.",
+              "template": "___ box;",
+              "answers": [
+                "@include"
+              ],
+              "distractors": [
+                "@use",
+                "@call"
+              ],
+              "explain": "@include."
+            }
+          ]
+        },
+        {
+          "id": "sass-2",
+          "title": "Sass functions aur partials",
+          "concept": "@function value return karta hai. _file.scss partial hai, @use se import hoti hai.",
+          "example": "@function double($n) { @return $n * 2; }\nwidth: double(4px);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Function return keyword?",
+              "options": [
+                "@return",
+                "@give",
+                "@out",
+                "@send"
+              ],
+              "answer": 0,
+              "explain": "@return."
+            },
+            {
+              "type": "fill",
+              "prompt": "Partial file ka prefix.",
+              "template": "_colors.___",
+              "answers": [
+                "scss"
+              ],
+              "distractors": [
+                "css",
+                "sass"
+              ],
+              "explain": "scss."
+            }
+          ]
+        },
+        {
+          "id": "bs-1",
+          "title": "Bootstrap grid aur responsive",
+          "concept": "row aur col-md classes grid banate hain. col-md screen medium par column deta hai.",
+          "example": "<div class=\"row\">\n  <div class=\"col-md-6\">A</div>\n  <div class=\"col-md-6\">B</div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Half width column ka class?",
+              "options": [
+                "col-md-6",
+                "col-6-md",
+                "half",
+                "md-col6"
+              ],
+              "answer": 0,
+              "explain": "col-md-6 half hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row container class.",
+              "template": "<div class=\"___\">",
+              "answers": [
+                "row"
+              ],
+              "distractors": [
+                "grid",
+                "flex"
+              ],
+              "explain": "row.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "bs-2",
+          "title": "Bootstrap components: navbar aur modal",
+          "concept": "navbar navigation banata hai, modal popup dikhata hai.",
+          "example": "<nav class=\"navbar\">...</nav>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Navigation bar class?",
+              "options": [
+                "navbar",
+                "nav-bar",
+                "topbar",
+                "menu"
+              ],
+              "answer": 0,
+              "explain": "navbar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Popup window class.",
+              "template": "class=\"___\"",
+              "answers": [
+                "modal"
+              ],
+              "distractors": [
+                "popup",
+                "dialog"
+              ],
+              "explain": "modal."
+            }
+          ]
+        },
+        {
+          "id": "tw-1",
+          "title": "Tailwind responsive aur hover",
+          "concept": "md: prefix screen size par class lagata hai, hover: hover par.",
+          "example": "<button class=\"bg-blue-500 hover:bg-blue-700 md:w-1/2\">Hi</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hover par class lagane ka prefix?",
+              "options": [
+                "hover:",
+                "on:",
+                "over:",
+                "mouse:"
+              ],
+              "answer": 0,
+              "explain": "hover:."
+            },
+            {
+              "type": "fill",
+              "prompt": "Medium screen prefix.",
+              "template": "class=\"___:w-1/2\"",
+              "answers": [
+                "md"
+              ],
+              "distractors": [
+                "lg",
+                "sm"
+              ],
+              "explain": "md."
+            }
+          ]
+        },
+        {
+          "id": "tw-2",
+          "title": "Tailwind flex aur spacing",
+          "concept": "flex layout deta hai, p-4 padding, m-2 margin.",
+          "example": "<div class=\"flex gap-4 p-4\">...</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Flex layout class?",
+              "options": [
+                "flex",
+                "row",
+                "box",
+                "grid"
+              ],
+              "answer": 0,
+              "explain": "flex.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Padding class.",
+              "template": "class=\"___-4\"",
+              "answers": [
+                "p"
+              ],
+              "distractors": [
+                "pad",
+                "m2"
+              ],
+              "explain": "p-4.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

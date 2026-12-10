@@ -11,9 +11,40 @@
           "concept": "Math.round() paas ke integer par round karta hai. Math.floor() neeche, Math.ceil() upar. Math.random() 0 se 1 ke beech (1 shamil nahi) random number deta hai. Math.max() aur Math.min() kai numbers mein se. Number.isInteger(x) check karta hai integer hai ya nahi.",
           "example": "console.log(Math.round(2.6));\nconsole.log(Math.floor(2.9));\nconst r = Math.floor(Math.random() * 10);\nconsole.log(Number.isInteger(5));",
           "exercises": [
-            {"type": "choice", "prompt": "Hamesha neeche round karne wala method?", "options": ["Math.round", "Math.floor", "Math.ceil", "Math.down"], "answer": 1, "explain": "Math.floor neeche round karta hai."},
-            {"type": "fill", "prompt": "0 se 1 ke beech random number.", "template": "Math.___()", "answers": ["random"], "distractors": ["rand", "randomize"], "explain": "Math.random() 0 se 1 ke beech deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: number n ko upar round karne ka code.", "expected": "Math.ceil(n)", "accepted": ["Math.ceil(n)"], "explain": "Math.ceil upar round karta hai."}
+            {
+              "type": "choice",
+              "prompt": "Hamesha neeche round karne wala method?",
+              "options": [
+                "Math.round",
+                "Math.floor",
+                "Math.ceil",
+                "Math.down"
+              ],
+              "answer": 1,
+              "explain": "Math.floor neeche round karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "0 se 1 ke beech random number.",
+              "template": "Math.___()",
+              "answers": [
+                "random"
+              ],
+              "distractors": [
+                "rand",
+                "randomize"
+              ],
+              "explain": "Math.random() 0 se 1 ke beech deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: number n ko upar round karne ka code.",
+              "expected": "Math.ceil(n)",
+              "accepted": [
+                "Math.ceil(n)"
+              ],
+              "explain": "Math.ceil upar round karta hai."
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "typeof value type batata hai (\"number\", \"string\", \"object\"). Array ke liye Array.isArray(x) sahi hai, typeof array \"object\" deta hai. instanceof check karta hai object kis class ka hai. Number.isNaN(x) NaN check karta hai. isNaN() zyada loose hai.",
           "example": "console.log(typeof \"hi\");\nconsole.log(Array.isArray([1, 2]));\nconsole.log([] instanceof Array);\nconsole.log(Number.isNaN(0 / 0));",
           "exercises": [
-            {"type": "choice", "prompt": "Array check karne ka sahi tarika?", "options": ["typeof x === 'array'", "Array.isArray(x)", "x.type === 'array'", "x == Array"], "answer": 1, "explain": "Array.isArray(x) sahi check hai."},
-            {"type": "fill", "prompt": "Value ka type batane wala operator.", "template": "___ 42", "answers": ["typeof"], "distractors": ["type", "kind"], "explain": "typeof type string deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: x ka NaN check karne ka code.", "expected": "Number.isNaN(x)", "accepted": ["Number.isNaN(x)"], "explain": "Number.isNaN(x)"}
+            {
+              "type": "choice",
+              "prompt": "Array check karne ka sahi tarika?",
+              "options": [
+                "typeof x === 'array'",
+                "Array.isArray(x)",
+                "x.type === 'array'",
+                "x == Array"
+              ],
+              "answer": 1,
+              "explain": "Array.isArray(x) sahi check hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Value ka type batane wala operator.",
+              "template": "___ 42",
+              "answers": [
+                "typeof"
+              ],
+              "distractors": [
+                "type",
+                "kind"
+              ],
+              "explain": "typeof type string deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: x ka NaN check karne ka code.",
+              "expected": "Number.isNaN(x)",
+              "accepted": [
+                "Number.isNaN(x)"
+              ],
+              "explain": "Number.isNaN(x)"
+            }
           ]
         }
       ]
@@ -39,9 +101,41 @@
           "concept": "localStorage browser mein data rakhta hai, page reload ke baad bhi. setItem(key, value) save karta hai, getItem(key) wapas deta hai (string), removeItem(key) hataata hai. Sirf strings save hoti hain, objects ke liye JSON.stringify lagao.",
           "example": "localStorage.setItem(\"name\", \"Ravi\");\nconsole.log(localStorage.getItem(\"name\"));\nlocalStorage.setItem(\"user\", JSON.stringify({ id: 1 }));",
           "exercises": [
-            {"type": "choice", "prompt": "localStorage mein object save karne se pehle kya karein?", "options": ["kuch nahi", "JSON.stringify", "toBinary", "encrypt"], "answer": 1, "explain": "localStorage sirf string leta hai, object ko JSON.stringify karo."},
-            {"type": "fill", "prompt": "Value save karne ka method.", "template": "localStorage.___(\"k\", \"v\")", "answers": ["setItem"], "distractors": ["saveItem", "put"], "explain": "setItem(key, value)."},
-            {"type": "type", "prompt": "Bina dekhe likho: localStorage se key \"theme\" lene ka code.", "expected": "localStorage.getItem(\"theme\")", "accepted": ["localStorage.getItem(\"theme\")", "localStorage.getItem('theme')"], "explain": "getItem(key)"}
+            {
+              "type": "choice",
+              "prompt": "localStorage mein object save karne se pehle kya karein?",
+              "options": [
+                "kuch nahi",
+                "JSON.stringify",
+                "toBinary",
+                "encrypt"
+              ],
+              "answer": 1,
+              "explain": "localStorage sirf string leta hai, object ko JSON.stringify karo."
+            },
+            {
+              "type": "fill",
+              "prompt": "Value save karne ka method.",
+              "template": "localStorage.___(\"k\", \"v\")",
+              "answers": [
+                "setItem"
+              ],
+              "distractors": [
+                "saveItem",
+                "put"
+              ],
+              "explain": "setItem(key, value)."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: localStorage se key \"theme\" lene ka code.",
+              "expected": "localStorage.getItem(\"theme\")",
+              "accepted": [
+                "localStorage.getItem(\"theme\")",
+                "localStorage.getItem('theme')"
+              ],
+              "explain": "getItem(key)"
+            }
           ]
         },
         {
@@ -50,9 +144,40 @@
           "concept": "new Date() abhi ka time deta hai. getFullYear(), getMonth() (0 se 11, January 0 hai), getDate() din batata hai. toISOString() standard format deta hai. Date mein month 0 se shuru hota hai, ye bahut common galti hai.",
           "example": "const now = new Date();\nconsole.log(now.getFullYear());\nconsole.log(now.getMonth());\nconsole.log(now.toISOString());",
           "exercises": [
-            {"type": "choice", "prompt": "Date mein January ka month number?", "options": ["1", "0", "12", "-1"], "answer": 1, "explain": "getMonth() January ke liye 0 deta hai."},
-            {"type": "fill", "prompt": "Saal lene ka method.", "template": "now.___()", "answers": ["getFullYear"], "distractors": ["getYear2", "year"], "explain": "getFullYear() poora saal deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: abhi ka Date object banane ka code.", "expected": "new Date()", "accepted": ["new Date()"], "explain": "new Date() abhi ka time."}
+            {
+              "type": "choice",
+              "prompt": "Date mein January ka month number?",
+              "options": [
+                "1",
+                "0",
+                "12",
+                "-1"
+              ],
+              "answer": 1,
+              "explain": "getMonth() January ke liye 0 deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Saal lene ka method.",
+              "template": "now.___()",
+              "answers": [
+                "getFullYear"
+              ],
+              "distractors": [
+                "getYear",
+                "year"
+              ],
+              "explain": "getFullYear() poora saal deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: abhi ka Date object banane ka code.",
+              "expected": "new Date()",
+              "accepted": [
+                "new Date()"
+              ],
+              "explain": "new Date() abhi ka time."
+            }
           ]
         }
       ]
@@ -67,9 +192,40 @@
           "concept": "Regex /pattern/ likha jaata hai. regex.test(str) true ya false deta hai. str.match(regex) matches ki list deta hai. \\d digit, \\w word character, ^ shuruat, $ ant, g flag saare matches. Email jaise format check karne mein kaam aata hai.",
           "example": "const re = /^\\d{10}$/;\nconsole.log(re.test(\"9876543210\"));\nconsole.log(\"a1b2\".match(/\\d/g));",
           "exercises": [
-            {"type": "choice", "prompt": "String pattern se match karta hai ya nahi, batane ka method?", "options": ["regex.test(str)", "regex.find(str)", "regex.has(str)", "regex.check(str)"], "answer": 0, "explain": "test() true/false deta hai."},
-            {"type": "fill", "prompt": "Shuruat check karne wala regex symbol.", "template": "/___\\d+/", "answers": ["^"], "distractors": ["$", "*"], "explain": "^ string ki shuruat ko match karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: regex jo saare digits match kare (global flag ke saath).", "expected": "/\\d/g", "accepted": ["/\\d/g"], "explain": "/\\d/g saare digits."}
+            {
+              "type": "choice",
+              "prompt": "String pattern se match karta hai ya nahi, batane ka method?",
+              "options": [
+                "regex.test(str)",
+                "regex.find(str)",
+                "regex.has(str)",
+                "regex.check(str)"
+              ],
+              "answer": 0,
+              "explain": "test() true/false deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Shuruat check karne wala regex symbol.",
+              "template": "/___\\d+/",
+              "answers": [
+                "^"
+              ],
+              "distractors": [
+                "$",
+                "*"
+              ],
+              "explain": "^ string ki shuruat ko match karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: regex jo saare digits match kare (global flag ke saath).",
+              "expected": "/\\d/g",
+              "accepted": [
+                "/\\d/g"
+              ],
+              "explain": "/\\d/g saare digits."
+            }
           ]
         },
         {
@@ -78,9 +234,40 @@
           "concept": "fetch(url) server se data mangta hai aur Promise deta hai. await fetch(url) async function ke andar. res.json() JSON object banata hai. try/catch se network error pakda jaata hai, kyunki fetch fail hone par error throw karta hai.",
           "example": "async function load() {\n  try {\n    const res = await fetch(\"/api/user\");\n    const data = await res.json();\n    console.log(data);\n  } catch (err) {\n    console.log(\"Error:\", err);\n  }\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Server se data lene ke liye?", "options": ["fetch()", "get()", "load()", "request()"], "answer": 0, "explain": "fetch(url) data mangta hai."},
-            {"type": "fill", "prompt": "Async function ke andar promise ka wait karne ka keyword.", "template": "const res = ___ fetch(url);", "answers": ["await"], "distractors": ["wait", "async2"], "explain": "await promise ka result ka intezaar karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: response res se JSON data nikalne ka line.", "expected": "const data = await res.json();", "accepted": ["const data = await res.json();"], "explain": "await res.json()"}
+            {
+              "type": "choice",
+              "prompt": "Server se data lene ke liye?",
+              "options": [
+                "fetch()",
+                "get()",
+                "load()",
+                "request()"
+              ],
+              "answer": 0,
+              "explain": "fetch(url) data mangta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Async function ke andar promise ka wait karne ka keyword.",
+              "template": "const res = ___ fetch(url);",
+              "answers": [
+                "await"
+              ],
+              "distractors": [
+                "wait",
+                "async"
+              ],
+              "explain": "await promise ka result ka intezaar karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: response res se JSON data nikalne ka line.",
+              "expected": "const data = await res.json();",
+              "accepted": [
+                "const data = await res.json();"
+              ],
+              "explain": "await res.json()"
+            }
           ]
         }
       ]

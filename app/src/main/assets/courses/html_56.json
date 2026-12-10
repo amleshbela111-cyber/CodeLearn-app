@@ -1,0 +1,903 @@
+{
+  "units": [
+    {
+      "title": "HTML Media aur Form Attributes: Har Attribute Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "hattr2-1",
+          "title": "video: src aur controls",
+          "concept": "Video ka source aur player controls.",
+          "example": "<video src=\"a.mp4\" controls></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Video player controls dikhane ka attribute?",
+              "options": [
+                "controls",
+                "show2",
+                "player2",
+                "ui2"
+              ],
+              "answer": 0,
+              "explain": "controls."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<video ___ src=\"a.mp4\"></video>",
+              "answers": [
+                "controls"
+              ],
+              "distractors": [
+                "show2",
+                "player2"
+              ],
+              "explain": "controls."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-2",
+          "title": "video: autoplay",
+          "concept": "Video apne aap chalna.",
+          "example": "<video autoplay muted></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Auto start attribute?",
+              "options": [
+                "autoplay",
+                "start2",
+                "auto2",
+                "play2"
+              ],
+              "answer": 0,
+              "explain": "autoplay."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<video ___ muted></video>",
+              "answers": [
+                "autoplay"
+              ],
+              "distractors": [
+                "start2",
+                "auto2"
+              ],
+              "explain": "autoplay."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-3",
+          "title": "video: loop",
+          "concept": "Video repeat.",
+          "example": "<video loop></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Repeat attribute?",
+              "options": [
+                "loop",
+                "repeat2",
+                "again2",
+                "replay2"
+              ],
+              "answer": 0,
+              "explain": "loop."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<video ___></video>",
+              "answers": [
+                "loop"
+              ],
+              "distractors": [
+                "repeat2",
+                "again2"
+              ],
+              "explain": "loop."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-4",
+          "title": "video: poster",
+          "concept": "Video se pehle ki image.",
+          "example": "<video poster=\"p.jpg\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Thumbnail image attribute?",
+              "options": [
+                "poster",
+                "thumb2",
+                "cover2",
+                "preview2"
+              ],
+              "answer": 0,
+              "explain": "poster."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<video ___=\"p.jpg\"></video>",
+              "answers": [
+                "poster"
+              ],
+              "distractors": [
+                "thumb2",
+                "cover2"
+              ],
+              "explain": "poster."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-5",
+          "title": "video: preload",
+          "concept": "Video ka pehle se load.",
+          "example": "<video preload=\"metadata\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf metadata load karna?",
+              "options": [
+                "metadata",
+                "meta2",
+                "info2",
+                "header2"
+              ],
+              "answer": 0,
+              "explain": "metadata."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<video preload=\"___\"></video>",
+              "answers": [
+                "metadata"
+              ],
+              "distractors": [
+                "meta2",
+                "info2"
+              ],
+              "explain": "metadata."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-6",
+          "title": "audio: src aur controls",
+          "concept": "Audio player.",
+          "example": "<audio src=\"a.mp3\" controls></audio>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Audio player controls?",
+              "options": [
+                "controls",
+                "play2",
+                "show2",
+                "ui2"
+              ],
+              "answer": 0,
+              "explain": "controls."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<audio ___ src=\"a.mp3\"></audio>",
+              "answers": [
+                "controls"
+              ],
+              "distractors": [
+                "play2",
+                "show2"
+              ],
+              "explain": "controls."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-7",
+          "title": "source: type",
+          "concept": "Multiple format ke liye source.",
+          "example": "<source src=\"a.webm\" type=\"video/webm\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Source ka MIME type attribute?",
+              "options": [
+                "type",
+                "format2",
+                "kind2",
+                "mime2"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<source src=\"a.webm\" ___=\"video/webm\">",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "format2",
+                "kind2"
+              ],
+              "explain": "type."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-8",
+          "title": "track: captions",
+          "concept": "Subtitles ka track.",
+          "example": "<track kind=\"captions\" src=\"c.vtt\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Subtitle file ka kind value?",
+              "options": [
+                "captions",
+                "subs2",
+                "text2",
+                "cc2"
+              ],
+              "answer": 0,
+              "explain": "captions."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<track kind=\"___\" src=\"c.vtt\">",
+              "answers": [
+                "captions"
+              ],
+              "distractors": [
+                "subs2",
+                "cc2"
+              ],
+              "explain": "captions."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-9",
+          "title": "iframe: src",
+          "concept": "Dusri website embed.",
+          "example": "<iframe src=\"https://x.com\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe ka source attribute?",
+              "options": [
+                "src",
+                "href2",
+                "link2",
+                "url2"
+              ],
+              "answer": 0,
+              "explain": "src."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<iframe ___=\"https://x.com\"></iframe>",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "href2",
+                "url2"
+              ],
+              "explain": "src."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-10",
+          "title": "iframe: sandbox",
+          "concept": "Iframe ko restrict karna.",
+          "example": "<iframe sandbox=\"allow-scripts\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe restrict karne ka attribute?",
+              "options": [
+                "sandbox",
+                "safe2",
+                "limit2",
+                "guard2"
+              ],
+              "answer": 0,
+              "explain": "sandbox."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<iframe ___=\"allow-scripts\"></iframe>",
+              "answers": [
+                "sandbox"
+              ],
+              "distractors": [
+                "safe2",
+                "guard2"
+              ],
+              "explain": "sandbox."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-11",
+          "title": "iframe: allow",
+          "concept": "Iframe ko features dena.",
+          "example": "<iframe allow=\"camera\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe ko camera permission?",
+              "options": [
+                "allow",
+                "perm2",
+                "feature2",
+                "access2"
+              ],
+              "answer": 0,
+              "explain": "allow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<iframe ___=\"camera\"></iframe>",
+              "answers": [
+                "allow"
+              ],
+              "distractors": [
+                "perm2",
+                "feature2"
+              ],
+              "explain": "allow."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-12",
+          "title": "iframe: loading",
+          "concept": "Iframe lazy load.",
+          "example": "<iframe loading=\"lazy\"></iframe>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Iframe lazy load value?",
+              "options": [
+                "lazy",
+                "defer2",
+                "later2",
+                "idle2"
+              ],
+              "answer": 0,
+              "explain": "lazy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<iframe loading=\"___\"></iframe>",
+              "answers": [
+                "lazy"
+              ],
+              "distractors": [
+                "defer2",
+                "later2"
+              ],
+              "explain": "lazy."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-13",
+          "title": "embed: type",
+          "concept": "Embed content ka type.",
+          "example": "<embed src=\"a.pdf\" type=\"application/pdf\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Embed ka content type attribute?",
+              "options": [
+                "type",
+                "kind2",
+                "format2",
+                "mime2"
+              ],
+              "answer": 0,
+              "explain": "type."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<embed src=\"a.pdf\" ___=\"application/pdf\">",
+              "answers": [
+                "type"
+              ],
+              "distractors": [
+                "kind2",
+                "format2"
+              ],
+              "explain": "type."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-14",
+          "title": "object: data",
+          "concept": "Object ka source.",
+          "example": "<object data=\"a.pdf\"></object>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object ka source attribute?",
+              "options": [
+                "data",
+                "src2",
+                "file2",
+                "link2"
+              ],
+              "answer": 0,
+              "explain": "data."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<object ___=\"a.pdf\"></object>",
+              "answers": [
+                "data"
+              ],
+              "distractors": [
+                "src2",
+                "file2"
+              ],
+              "explain": "data."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-15",
+          "title": "form: action",
+          "concept": "Form data kahan jaye.",
+          "example": "<form action=\"/save\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit URL attribute?",
+              "options": [
+                "action",
+                "url2",
+                "target2",
+                "send2"
+              ],
+              "answer": 0,
+              "explain": "action."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<form ___=\"/save\"></form>",
+              "answers": [
+                "action"
+              ],
+              "distractors": [
+                "url2",
+                "send2"
+              ],
+              "explain": "action."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-16",
+          "title": "form: method",
+          "concept": "Form ka HTTP method.",
+          "example": "<form method=\"post\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Data bhejne ka secure method?",
+              "options": [
+                "post",
+                "put2",
+                "send2",
+                "push2"
+              ],
+              "answer": 0,
+              "explain": "post."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<form method=\"___\"></form>",
+              "answers": [
+                "post"
+              ],
+              "distractors": [
+                "put2",
+                "push2"
+              ],
+              "explain": "post."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-17",
+          "title": "form: enctype",
+          "concept": "Form data encoding.",
+          "example": "<form enctype=\"multipart/form-data\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File upload ke liye enctype?",
+              "options": [
+                "multipart/form-data",
+                "file2",
+                "binary2",
+                "upload2"
+              ],
+              "answer": 0,
+              "explain": "multipart/form-data."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<form enctype=\"___\"></form>",
+              "answers": [
+                "multipart/form-data"
+              ],
+              "distractors": [
+                "file2",
+                "binary2"
+              ],
+              "explain": "multipart/form-data."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-18",
+          "title": "form: novalidate",
+          "concept": "Browser validation band.",
+          "example": "<form novalidate></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Browser validation band karne ka attribute?",
+              "options": [
+                "novalidate",
+                "nocheck2",
+                "skip2",
+                "off2"
+              ],
+              "answer": 0,
+              "explain": "novalidate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<form ___></form>",
+              "answers": [
+                "novalidate"
+              ],
+              "distractors": [
+                "nocheck2",
+                "skip2"
+              ],
+              "explain": "novalidate."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-19",
+          "title": "table: colspan",
+          "concept": "Column merge.",
+          "example": "<td colspan=\"2\">x</td>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do columns merge karne ka attribute?",
+              "options": [
+                "colspan",
+                "cols2",
+                "span2",
+                "merge2"
+              ],
+              "answer": 0,
+              "explain": "colspan."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<td ___=\"2\">x</td>",
+              "answers": [
+                "colspan"
+              ],
+              "distractors": [
+                "cols2",
+                "merge2"
+              ],
+              "explain": "colspan."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-20",
+          "title": "table: rowspan",
+          "concept": "Row merge.",
+          "example": "<td rowspan=\"2\">x</td>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do rows merge karne ka attribute?",
+              "options": [
+                "rowspan",
+                "rows2",
+                "span2",
+                "merge2"
+              ],
+              "answer": 0,
+              "explain": "rowspan."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<td ___=\"2\">x</td>",
+              "answers": [
+                "rowspan"
+              ],
+              "distractors": [
+                "rows2",
+                "merge2"
+              ],
+              "explain": "rowspan."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-21",
+          "title": "table: headers",
+          "concept": "Cell ka header link.",
+          "example": "<td headers=\"h1\">x</td>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Cell ko header se jodne wala attribute?",
+              "options": [
+                "headers",
+                "head2",
+                "label2",
+                "link2"
+              ],
+              "answer": 0,
+              "explain": "headers."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<td ___=\"h1\">x</td>",
+              "answers": [
+                "headers"
+              ],
+              "distractors": [
+                "head2",
+                "link2"
+              ],
+              "explain": "headers."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-22",
+          "title": "list: reversed",
+          "concept": "Ulta order list.",
+          "example": "<ol reversed></ol>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ulta ginti wala attribute?",
+              "options": [
+                "reversed",
+                "back2",
+                "flip2",
+                "desc2"
+              ],
+              "answer": 0,
+              "explain": "reversed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<ol ___></ol>",
+              "answers": [
+                "reversed"
+              ],
+              "distractors": [
+                "back2",
+                "flip2"
+              ],
+              "explain": "reversed."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-23",
+          "title": "list: start",
+          "concept": "List ka shuru number.",
+          "example": "<ol start=\"5\"></ol>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ginti kis number se shuru?",
+              "options": [
+                "start",
+                "first2",
+                "begin2",
+                "from2"
+              ],
+              "answer": 0,
+              "explain": "start."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<ol ___=\"5\"></ol>",
+              "answers": [
+                "start"
+              ],
+              "distractors": [
+                "first2",
+                "begin2"
+              ],
+              "explain": "start."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-24",
+          "title": "script: defer",
+          "concept": "Script HTML ke baad chale.",
+          "example": "<script defer src=\"a.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "HTML parse hone ke baad chalne wala attribute?",
+              "options": [
+                "defer",
+                "later2",
+                "delay2",
+                "wait2"
+              ],
+              "answer": 0,
+              "explain": "defer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<script ___ src=\"a.js\"></script>",
+              "answers": [
+                "defer"
+              ],
+              "distractors": [
+                "later2",
+                "delay2"
+              ],
+              "explain": "defer."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-25",
+          "title": "script: async",
+          "concept": "Script turant parallel load.",
+          "example": "<script async src=\"a.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Parallel download attribute?",
+              "options": [
+                "async",
+                "sync2",
+                "parallel2",
+                "fast2"
+              ],
+              "answer": 0,
+              "explain": "async.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<script ___ src=\"a.js\"></script>",
+              "answers": [
+                "async"
+              ],
+              "distractors": [
+                "sync2",
+                "parallel2"
+              ],
+              "explain": "async.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-26",
+          "title": "button: type",
+          "concept": "Button ka type.",
+          "example": "<button type=\"submit\">x</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form submit karne wala button type?",
+              "options": [
+                "submit",
+                "send2",
+                "go2",
+                "post2"
+              ],
+              "answer": 0,
+              "explain": "submit."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<button type=\"___\">x</button>",
+              "answers": [
+                "submit"
+              ],
+              "distractors": [
+                "send2",
+                "go2"
+              ],
+              "explain": "submit."
+            }
+          ]
+        },
+        {
+          "id": "hattr2-27",
+          "title": "img: srcset",
+          "concept": "Alag screen ke liye images.",
+          "example": "<img srcset=\"a.jpg 1x, b.jpg 2x\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Responsive images ka attribute?",
+              "options": [
+                "srcset",
+                "set2",
+                "sources2",
+                "multi2"
+              ],
+              "answer": 0,
+              "explain": "srcset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "<img ___=\"a.jpg 1x\">",
+              "answers": [
+                "srcset"
+              ],
+              "distractors": [
+                "set2",
+                "sources2"
+              ],
+              "explain": "srcset."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

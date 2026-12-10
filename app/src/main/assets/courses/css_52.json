@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "CSS Remaining Properties: Layout aur Behaviour",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cval3-1",
+          "title": "css: will-change",
+          "concept": "Browser ko pehle batana.",
+          "example": "div { will-change: transform; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Animation se pehle hint?",
+              "options": [
+                "will-change",
+                "prepare2",
+                "hint2",
+                "ready2"
+              ],
+              "answer": 0,
+              "explain": "will-change."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: transform; }",
+              "answers": [
+                "will-change"
+              ],
+              "distractors": [
+                "prepare2",
+                "hint2"
+              ],
+              "explain": "will-change."
+            }
+          ]
+        },
+        {
+          "id": "cval3-2",
+          "title": "css: contain",
+          "concept": "Layout alag rakhna.",
+          "example": "div { contain: layout; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Isolation property?",
+              "options": [
+                "contain",
+                "isolate2",
+                "box2",
+                "scope2"
+              ],
+              "answer": 0,
+              "explain": "contain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: layout; }",
+              "answers": [
+                "contain"
+              ],
+              "distractors": [
+                "isolate2",
+                "scope2"
+              ],
+              "explain": "contain."
+            }
+          ]
+        },
+        {
+          "id": "cval3-3",
+          "title": "css: text-wrap",
+          "concept": "Balanced text lines.",
+          "example": "h1 { text-wrap: balance; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Balanced line wrap value?",
+              "options": [
+                "balance",
+                "even2",
+                "equal2",
+                "fair2"
+              ],
+              "answer": 0,
+              "explain": "balance."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "h1 { text-wrap: ___; }",
+              "answers": [
+                "balance"
+              ],
+              "distractors": [
+                "even2",
+                "fair2"
+              ],
+              "explain": "balance."
+            }
+          ]
+        },
+        {
+          "id": "cval3-4",
+          "title": "css: hyphens",
+          "concept": "Word mein hyphen.",
+          "example": "p { hyphens: auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Automatic hyphen value?",
+              "options": [
+                "auto",
+                "dash2",
+                "on2",
+                "smart2"
+              ],
+              "answer": 0,
+              "explain": "auto."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { hyphens: ___; }",
+              "answers": [
+                "auto"
+              ],
+              "distractors": [
+                "dash2",
+                "smart2"
+              ],
+              "explain": "auto."
+            }
+          ]
+        },
+        {
+          "id": "cval3-5",
+          "title": "css: scroll-behavior",
+          "concept": "Smooth scroll.",
+          "example": "html { scroll-behavior: smooth; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Smooth scroll value?",
+              "options": [
+                "smooth",
+                "soft2",
+                "slow2",
+                "animate2"
+              ],
+              "answer": 0,
+              "explain": "smooth."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "html { scroll-behavior: ___; }",
+              "answers": [
+                "smooth"
+              ],
+              "distractors": [
+                "soft2",
+                "slow2"
+              ],
+              "explain": "smooth."
+            }
+          ]
+        },
+        {
+          "id": "cval3-6",
+          "title": "css: pointer-events",
+          "concept": "Click allow/band.",
+          "example": "div { pointer-events: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Click na ho?",
+              "options": [
+                "none",
+                "off2",
+                "block2",
+                "no2"
+              ],
+              "answer": 0,
+              "explain": "none.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { pointer-events: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off2",
+                "block2"
+              ],
+              "explain": "none.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "cval3-7",
+          "title": "css: appearance",
+          "concept": "Native style hatana.",
+          "example": "select { appearance: none; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default look hatane ki value?",
+              "options": [
+                "none",
+                "off2",
+                "plain2",
+                "clear2"
+              ],
+              "answer": 0,
+              "explain": "none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "select { appearance: ___; }",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "off2",
+                "plain2"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "cval3-8",
+          "title": "css: tab-size",
+          "concept": "Tab ki width.",
+          "example": "pre { tab-size: 4; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab character ki size property?",
+              "options": [
+                "tab-size",
+                "tab2",
+                "indent2",
+                "space2"
+              ],
+              "answer": 0,
+              "explain": "tab-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "pre { ___: 4; }",
+              "answers": [
+                "tab-size"
+              ],
+              "distractors": [
+                "tab2",
+                "indent2"
+              ],
+              "explain": "tab-size."
+            }
+          ]
+        },
+        {
+          "id": "cval3-9",
+          "title": "css: place-items",
+          "concept": "Grid items center.",
+          "example": "div { place-items: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Align aur justify ek saath?",
+              "options": [
+                "place-items",
+                "align-all2",
+                "center2",
+                "fit2"
+              ],
+              "answer": 0,
+              "explain": "place-items."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: center; }",
+              "answers": [
+                "place-items"
+              ],
+              "distractors": [
+                "align-all2",
+                "fit2"
+              ],
+              "explain": "place-items."
+            }
+          ]
+        },
+        {
+          "id": "cval3-10",
+          "title": "css: row-gap",
+          "concept": "Rows ke beech gap.",
+          "example": "div { row-gap: 10px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Row gap property?",
+              "options": [
+                "row-gap",
+                "gap-y2",
+                "vgap2",
+                "space2"
+              ],
+              "answer": 0,
+              "explain": "row-gap."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { ___: 10px; }",
+              "answers": [
+                "row-gap"
+              ],
+              "distractors": [
+                "gap-y2",
+                "vgap2"
+              ],
+              "explain": "row-gap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

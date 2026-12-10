@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Math aur Number Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsm-1",
+          "title": "JS Math & Number 1",
+          "concept": "Math.abs — absolute value; Math.ceil — upar round; Math.floor — neeche round; Math.round — nearest round; Math.trunc — decimal hatata; Math.sign — sign (-1,0,1); Math.max — sabse bada; Math.min — sabse chhota",
+          "example": "Math.Math.abs(-5)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'absolute value' kaun sa Math/Number method hai?",
+              "options": [
+                "Math.abs",
+                "Math.ceil",
+                "Math.floor",
+                "Math.round"
+              ],
+              "answer": 0,
+              "explain": "Math.abs: absolute value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (upar round).",
+              "template": "Math.___(4.2)",
+              "answers": [
+                "Math.ceil"
+              ],
+              "distractors": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.EPSILON"
+              ],
+              "explain": "Math.ceil: upar round."
+            }
+          ]
+        },
+        {
+          "id": "jsm-2",
+          "title": "JS Math & Number 2",
+          "concept": "Math.pow — power; Math.sqrt — square root; Math.cbrt — cube root; Math.random — 0 se 1 ke beech random; Math.PI — pi ka value; Math.E — euler number; Math.log — natural log; Math.log10 — base 10 log",
+          "example": "Math.Math.pow(2, 3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'power' kaun sa Math/Number method hai?",
+              "options": [
+                "Math.pow",
+                "Math.abs",
+                "Math.ceil",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Math.pow: power."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (square root).",
+              "template": "Math.___(16)",
+              "answers": [
+                "Math.sqrt"
+              ],
+              "distractors": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.EPSILON"
+              ],
+              "explain": "Math.sqrt: square root."
+            }
+          ]
+        },
+        {
+          "id": "jsm-3",
+          "title": "JS Math & Number 3",
+          "concept": "Math.sin — sine; Math.cos — cosine; Math.hypot — hypotenuse; Math.exp — e ki power; Number.isInteger — integer hai?; Number.isNaN — NaN hai?; Number.isFinite — finite hai?; Number.parseFloat — string se float",
+          "example": "Math.Math.sin(0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sine' kaun sa Math/Number method hai?",
+              "options": [
+                "Math.sin",
+                "Math.abs",
+                "Math.ceil",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Math.sin: sine."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (cosine).",
+              "template": "Math.___(0)",
+              "answers": [
+                "Math.cos"
+              ],
+              "distractors": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.EPSILON"
+              ],
+              "explain": "Math.cos: cosine."
+            }
+          ]
+        },
+        {
+          "id": "jsm-4",
+          "title": "JS Math & Number 4",
+          "concept": "Number.parseInt — string se integer; toFixed — decimal digits fix; toPrecision — total digits fix; toString — radix ke saath string; Number.MAX_SAFE_INTEGER — safe max integer; Number.EPSILON — chhota gap",
+          "example": "Number.Number.parseInt(\"42px\")",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'string se integer' kaun sa Math/Number method hai?",
+              "options": [
+                "Number.parseInt",
+                "Math.abs",
+                "Math.ceil",
+                "Math.floor"
+              ],
+              "answer": 0,
+              "explain": "Number.parseInt: string se integer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (decimal digits fix).",
+              "template": "n.___(2)",
+              "answers": [
+                "toFixed"
+              ],
+              "distractors": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.EPSILON"
+              ],
+              "explain": "toFixed: decimal digits fix."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

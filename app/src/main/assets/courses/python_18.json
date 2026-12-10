@@ -1,0 +1,210 @@
+{
+  "units": [
+    {
+      "title": "Python Advanced Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pa-1",
+          "title": "File modes aur seek/tell",
+          "concept": "'r' read, 'w' write (purana hatata), 'a' append, 'r+' read-write. seek() position badalta hai.",
+          "example": "with open('a.txt','a') as f:\n    f.write('new\\n')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File mein end par jodne ka mode?",
+              "options": [
+                "a",
+                "w",
+                "r",
+                "x2"
+              ],
+              "answer": 0,
+              "explain": "'a' append."
+            },
+            {
+              "type": "fill",
+              "prompt": "File position wapas start par.",
+              "template": "f.___(0)",
+              "answers": [
+                "seek"
+              ],
+              "distractors": [
+                "move",
+                "go"
+              ],
+              "explain": "seek(0)."
+            }
+          ]
+        },
+        {
+          "id": "pa-2",
+          "title": "Exception hierarchy aur raise",
+          "concept": "sab exceptions Exception class se aate hain. raise khud exception chhedta hai.",
+          "example": "try:\n    raise ValueError('bad')\nexcept Exception as e:\n    print(e)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Exception chhedne ka keyword?",
+              "options": [
+                "raise",
+                "throw",
+                "error",
+                "fail"
+              ],
+              "answer": 0,
+              "explain": "raise."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom error ko ValueError ki type.",
+              "template": "raise ___('x')",
+              "answers": [
+                "ValueError"
+              ],
+              "distractors": [
+                "Error",
+                "Bad"
+              ],
+              "explain": "ValueError."
+            }
+          ]
+        },
+        {
+          "id": "pa-3",
+          "title": "Generator expression aur yield from",
+          "concept": "(x for x in ...) lazy generator hai. yield from doosre generator ko delegate karta hai.",
+          "example": "g = (x*2 for x in range(3))\nprint(list(g))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lazy generator ka bracket?",
+              "options": [
+                "()",
+                "[]",
+                "{}",
+                "<>"
+              ],
+              "answer": 0,
+              "explain": "Parentheses.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Doosre generator ko delegate.",
+              "template": "___ inner()",
+              "answers": [
+                "yield from"
+              ],
+              "distractors": [
+                "yield to",
+                "return"
+              ],
+              "explain": "yield from.",
+              "hint": "yield function ko ruk-ruk kar value deta hai. Har next() par agla yield chalta hai."
+            }
+          ]
+        },
+        {
+          "id": "pa-4",
+          "title": "Iterator protocol: __iter__ aur __next__",
+          "concept": "class mein __iter__ aur __next__ dene se wo iterator banta hai. StopIteration se loop khatam.",
+          "example": "class C:\n    def __init__(self): self.i = 0\n    def __iter__(self): return self\n    def __next__(self):\n        self.i += 1\n        if self.i > 2: raise StopIteration\n        return self.i",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Loop khatam karne ka signal?",
+              "options": [
+                "StopIteration",
+                "EndError",
+                "Break",
+                "Exit"
+              ],
+              "answer": 0,
+              "explain": "StopIteration."
+            },
+            {
+              "type": "fill",
+              "prompt": "Iterator ka dunder next method.",
+              "template": "def ___(self):",
+              "answers": [
+                "__next__"
+              ],
+              "distractors": [
+                "__iter2__",
+                "__get__"
+              ],
+              "explain": "__next__."
+            }
+          ]
+        },
+        {
+          "id": "pa-5",
+          "title": "Dunder methods: __eq__, __lt__, __add__",
+          "concept": "operators ko class ke liye define kar sakte hain.",
+          "example": "class P:\n    def __init__(self, v): self.v = v\n    def __add__(self, o): return P(self.v + o.v)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "+ operator ka dunder?",
+              "options": [
+                "__add__",
+                "__plus__",
+                "__sum__",
+                "__pl__"
+              ],
+              "answer": 0,
+              "explain": "__add__."
+            },
+            {
+              "type": "fill",
+              "prompt": "== ka dunder method.",
+              "template": "def ___(self, o):",
+              "answers": [
+                "__eq__"
+              ],
+              "distractors": [
+                "__equal__",
+                "__same__"
+              ],
+              "explain": "__eq__."
+            }
+          ]
+        },
+        {
+          "id": "pa-6",
+          "title": "Context manager class: __enter__ aur __exit__",
+          "concept": "class mein __enter__ aur __exit__ dene se with block kaam karta hai.",
+          "example": "class R:\n    def __enter__(self): return self\n    def __exit__(self, *a): print('bye')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "with block ka exit dunder?",
+              "options": [
+                "__exit__",
+                "__end__",
+                "__close__",
+                "__done__"
+              ],
+              "answer": 0,
+              "explain": "__exit__."
+            },
+            {
+              "type": "fill",
+              "prompt": "with start ka dunder.",
+              "template": "def ___(self):",
+              "answers": [
+                "__enter__"
+              ],
+              "distractors": [
+                "__start__",
+                "__open__"
+              ],
+              "explain": "__enter__."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

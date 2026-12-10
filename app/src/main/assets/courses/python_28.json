@@ -1,0 +1,810 @@
+{
+  "units": [
+    {
+      "title": "Python String Methods: Har Method Alag",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pys-1-python_28",
+          "title": "String method: upper",
+          "concept": "upper — sab capital.",
+          "example": "'ab'.upper() # 'AB'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab capital' kaun sa string method method karta hai?",
+              "options": [
+                "upper",
+                "lower",
+                "title"
+              ],
+              "answer": 0,
+              "explain": "upper: sab capital."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "upper"
+              ],
+              "distractors": [
+                "zzupp",
+                "qqupp"
+              ],
+              "explain": "upper."
+            }
+          ]
+        },
+        {
+          "id": "pys-2-python_28",
+          "title": "String method: lower",
+          "concept": "lower — sab chhota.",
+          "example": "'AB'.lower() # 'ab'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab chhota' kaun sa string method method karta hai?",
+              "options": [
+                "lower",
+                "upper",
+                "casefold"
+              ],
+              "answer": 0,
+              "explain": "lower: sab chhota."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "lower"
+              ],
+              "distractors": [
+                "zzlow",
+                "qqlow"
+              ],
+              "explain": "lower."
+            }
+          ]
+        },
+        {
+          "id": "pys-3-python_28",
+          "title": "String method: title",
+          "concept": "title — har word ka pehla letter capital.",
+          "example": "'hi there'.title()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'har word ka pehla letter capital' kaun sa string method method karta hai?",
+              "options": [
+                "title",
+                "capitalize",
+                "upper"
+              ],
+              "answer": 0,
+              "explain": "title: har word ka pehla letter capital."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "zztit",
+                "qqtit"
+              ],
+              "explain": "title."
+            }
+          ]
+        },
+        {
+          "id": "pys-4",
+          "title": "String method: capitalize",
+          "concept": "capitalize — pehla letter capital.",
+          "example": "'hi'.capitalize() # 'Hi'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehla letter capital' kaun sa string method method karta hai?",
+              "options": [
+                "capitalize",
+                "title",
+                "upper"
+              ],
+              "answer": 0,
+              "explain": "capitalize: pehla letter capital."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "capitalize"
+              ],
+              "distractors": [
+                "zzcap",
+                "qqcap"
+              ],
+              "explain": "capitalize."
+            }
+          ]
+        },
+        {
+          "id": "pys-5",
+          "title": "String method: strip",
+          "concept": "strip — start-end spaces hatana.",
+          "example": "' a '.strip() # 'a'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start-end spaces hatana' kaun sa string method method karta hai?",
+              "options": [
+                "strip",
+                "lstrip",
+                "rstrip"
+              ],
+              "answer": 0,
+              "explain": "strip: start-end spaces hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "strip"
+              ],
+              "distractors": [
+                "zzstr",
+                "qqstr"
+              ],
+              "explain": "strip."
+            }
+          ]
+        },
+        {
+          "id": "pys-6",
+          "title": "String method: lstrip",
+          "concept": "lstrip — start ki spaces hatana.",
+          "example": "' a'.lstrip()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'start ki spaces hatana' kaun sa string method method karta hai?",
+              "options": [
+                "lstrip",
+                "strip",
+                "rstrip"
+              ],
+              "answer": 0,
+              "explain": "lstrip: start ki spaces hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "lstrip"
+              ],
+              "distractors": [
+                "zzlst",
+                "qqlst"
+              ],
+              "explain": "lstrip."
+            }
+          ]
+        },
+        {
+          "id": "pys-7",
+          "title": "String method: rstrip",
+          "concept": "rstrip — end ki spaces hatana.",
+          "example": "'a '.rstrip()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'end ki spaces hatana' kaun sa string method method karta hai?",
+              "options": [
+                "rstrip",
+                "strip",
+                "lstrip"
+              ],
+              "answer": 0,
+              "explain": "rstrip: end ki spaces hatana."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "rstrip"
+              ],
+              "distractors": [
+                "zzrst",
+                "qqrst"
+              ],
+              "explain": "rstrip."
+            }
+          ]
+        },
+        {
+          "id": "pys-8",
+          "title": "String method: split",
+          "concept": "split — list mein todna.",
+          "example": "'a,b'.split(',') # ['a','b']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'list mein todna' kaun sa string method method karta hai?",
+              "options": [
+                "split",
+                "join",
+                "partition"
+              ],
+              "answer": 0,
+              "explain": "split: list mein todna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(',')",
+              "answers": [
+                "split"
+              ],
+              "distractors": [
+                "zzspl",
+                "qqspl"
+              ],
+              "explain": "split."
+            }
+          ]
+        },
+        {
+          "id": "pys-9",
+          "title": "String method: join",
+          "concept": "join — list ko string mein jodna.",
+          "example": "','.join(['a','b']) # 'a,b'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'list ko string mein jodna' kaun sa string method method karta hai?",
+              "options": [
+                "join",
+                "split",
+                "concat"
+              ],
+              "answer": 0,
+              "explain": "join: list ko string mein jodna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "',' .___(['a', 'b'])",
+              "answers": [
+                "join"
+              ],
+              "distractors": [
+                "zzjoi",
+                "qqjoi"
+              ],
+              "explain": "join."
+            }
+          ]
+        },
+        {
+          "id": "pys-10",
+          "title": "String method: replace",
+          "concept": "replace — text badalna.",
+          "example": "'aa'.replace('a','b') # 'ba'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'text badalna' kaun sa string method method karta hai?",
+              "options": [
+                "replace",
+                "translate",
+                "split"
+              ],
+              "answer": 0,
+              "explain": "replace: text badalna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('a', 'b')",
+              "answers": [
+                "replace"
+              ],
+              "distractors": [
+                "zzrep",
+                "qqrep"
+              ],
+              "explain": "replace."
+            }
+          ]
+        },
+        {
+          "id": "pys-11",
+          "title": "String method: find",
+          "concept": "find — substring ka index (nahi mila to -1).",
+          "example": "'hello'.find('l') # 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring ka index (nahi mila to -1)' kaun sa string method method karta hai?",
+              "options": [
+                "find",
+                "index",
+                "count"
+              ],
+              "answer": 0,
+              "explain": "find: substring ka index (nahi mila to -1)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('l')",
+              "answers": [
+                "find"
+              ],
+              "distractors": [
+                "zzfin",
+                "qqfin"
+              ],
+              "explain": "find."
+            }
+          ]
+        },
+        {
+          "id": "pys-12",
+          "title": "String method: index",
+          "concept": "index — substring ka index (nahi mila to error).",
+          "example": "'hello'.index('l') # 2",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring ka index (nahi mila to error)' kaun sa string method method karta hai?",
+              "options": [
+                "index",
+                "find",
+                "count"
+              ],
+              "answer": 0,
+              "explain": "index: substring ka index (nahi mila to error)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('l')",
+              "answers": [
+                "index"
+              ],
+              "distractors": [
+                "zzind",
+                "qqind"
+              ],
+              "explain": "index."
+            }
+          ]
+        },
+        {
+          "id": "pys-13",
+          "title": "String method: count",
+          "concept": "count — substring kitni baar.",
+          "example": "'banana'.count('a') # 3",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'substring kitni baar' kaun sa string method method karta hai?",
+              "options": [
+                "count",
+                "find",
+                "len"
+              ],
+              "answer": 0,
+              "explain": "count: substring kitni baar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('a')",
+              "answers": [
+                "count"
+              ],
+              "distractors": [
+                "zzcou",
+                "qqcou"
+              ],
+              "explain": "count."
+            }
+          ]
+        },
+        {
+          "id": "pys-14",
+          "title": "String method: startswith",
+          "concept": "startswith — shuru hota hai? True/False.",
+          "example": "'hello'.startswith('he')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'shuru hota hai? True/False' kaun sa string method method karta hai?",
+              "options": [
+                "startswith",
+                "endswith",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "startswith: shuru hota hai? True/False."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('he')",
+              "answers": [
+                "startswith"
+              ],
+              "distractors": [
+                "zzsta",
+                "qqsta"
+              ],
+              "explain": "startswith."
+            }
+          ]
+        },
+        {
+          "id": "pys-15",
+          "title": "String method: endswith",
+          "concept": "endswith — khatam hota hai? True/False.",
+          "example": "'hello'.endswith('lo')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'khatam hota hai? True/False' kaun sa string method method karta hai?",
+              "options": [
+                "endswith",
+                "startswith",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "endswith: khatam hota hai? True/False."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('lo')",
+              "answers": [
+                "endswith"
+              ],
+              "distractors": [
+                "zzend",
+                "qqend"
+              ],
+              "explain": "endswith."
+            }
+          ]
+        },
+        {
+          "id": "pys-16",
+          "title": "String method: isdigit",
+          "concept": "isdigit — sab digits?.",
+          "example": "'123'.isdigit() # True",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab digits?' kaun sa string method method karta hai?",
+              "options": [
+                "isdigit",
+                "isnumeric",
+                "isalpha"
+              ],
+              "answer": 0,
+              "explain": "isdigit: sab digits?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "isdigit"
+              ],
+              "distractors": [
+                "zzisd",
+                "qqisd"
+              ],
+              "explain": "isdigit."
+            }
+          ]
+        },
+        {
+          "id": "pys-17",
+          "title": "String method: isalpha",
+          "concept": "isalpha — sab letters?.",
+          "example": "'abc'.isalpha() # True",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab letters?' kaun sa string method method karta hai?",
+              "options": [
+                "isalpha",
+                "isalnum",
+                "isdigit"
+              ],
+              "answer": 0,
+              "explain": "isalpha: sab letters?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "isalpha"
+              ],
+              "distractors": [
+                "zzisa",
+                "qqisa"
+              ],
+              "explain": "isalpha."
+            }
+          ]
+        },
+        {
+          "id": "pys-18",
+          "title": "String method: isalnum",
+          "concept": "isalnum — letters ya digits?.",
+          "example": "'a1'.isalnum() # True",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'letters ya digits?' kaun sa string method method karta hai?",
+              "options": [
+                "isalnum",
+                "isalpha",
+                "isspace"
+              ],
+              "answer": 0,
+              "explain": "isalnum: letters ya digits?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "isalnum"
+              ],
+              "distractors": [
+                "zzisa",
+                "qqisa"
+              ],
+              "explain": "isalnum."
+            }
+          ]
+        },
+        {
+          "id": "pys-19",
+          "title": "String method: isupper",
+          "concept": "isupper — sab capital?.",
+          "example": "'AB'.isupper() # True",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'sab capital?' kaun sa string method method karta hai?",
+              "options": [
+                "isupper",
+                "islower",
+                "istitle"
+              ],
+              "answer": 0,
+              "explain": "isupper: sab capital?."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___()",
+              "answers": [
+                "isupper"
+              ],
+              "distractors": [
+                "zzisu",
+                "qqisu"
+              ],
+              "explain": "isupper."
+            }
+          ]
+        },
+        {
+          "id": "pys-20",
+          "title": "String method: center",
+          "concept": "center — center mein pad.",
+          "example": "'hi'.center(6, '*') # '**hi**'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'center mein pad' kaun sa string method method karta hai?",
+              "options": [
+                "center",
+                "ljust",
+                "zfill"
+              ],
+              "answer": 0,
+              "explain": "center: center mein pad."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(6, '*')",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "zzcen",
+                "qqcen"
+              ],
+              "explain": "center."
+            }
+          ]
+        },
+        {
+          "id": "pys-21",
+          "title": "String method: ljust",
+          "concept": "ljust — left align pad.",
+          "example": "'hi'.ljust(5, '.')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'left align pad' kaun sa string method method karta hai?",
+              "options": [
+                "ljust",
+                "center",
+                "rjust"
+              ],
+              "answer": 0,
+              "explain": "ljust: left align pad."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5, '.')",
+              "answers": [
+                "ljust"
+              ],
+              "distractors": [
+                "zzlju",
+                "qqlju"
+              ],
+              "explain": "ljust."
+            }
+          ]
+        },
+        {
+          "id": "pys-22",
+          "title": "String method: rjust",
+          "concept": "rjust — right align pad.",
+          "example": "'hi'.rjust(5, '.')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'right align pad' kaun sa string method method karta hai?",
+              "options": [
+                "rjust",
+                "ljust",
+                "center"
+              ],
+              "answer": 0,
+              "explain": "rjust: right align pad."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5, '.')",
+              "answers": [
+                "rjust"
+              ],
+              "distractors": [
+                "zzrju",
+                "qqrju"
+              ],
+              "explain": "rjust."
+            }
+          ]
+        },
+        {
+          "id": "pys-23",
+          "title": "String method: zfill",
+          "concept": "zfill — zero se pad.",
+          "example": "'42'.zfill(5) # '00042'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'zero se pad' kaun sa string method method karta hai?",
+              "options": [
+                "zfill",
+                "rjust",
+                "center"
+              ],
+              "answer": 0,
+              "explain": "zfill: zero se pad."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___(5)",
+              "answers": [
+                "zfill"
+              ],
+              "distractors": [
+                "zzzfi",
+                "qqzfi"
+              ],
+              "explain": "zfill."
+            }
+          ]
+        },
+        {
+          "id": "pys-24",
+          "title": "String method: format",
+          "concept": "format — placeholders bharna.",
+          "example": "'Hi {}'.format('Ravi')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'placeholders bharna' kaun sa string method method karta hai?",
+              "options": [
+                "format",
+                "join",
+                "replace"
+              ],
+              "answer": 0,
+              "explain": "format: placeholders bharna."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('Ravi')",
+              "answers": [
+                "format"
+              ],
+              "distractors": [
+                "zzfor",
+                "qqfor"
+              ],
+              "explain": "format."
+            }
+          ]
+        },
+        {
+          "id": "pys-25",
+          "title": "String method: partition",
+          "concept": "partition — pehle separator par 3 hisse.",
+          "example": "'a-b'.partition('-') # ('a','-','b')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'pehle separator par 3 hisse' kaun sa string method method karta hai?",
+              "options": [
+                "partition",
+                "split",
+                "rsplit"
+              ],
+              "answer": 0,
+              "explain": "partition: pehle separator par 3 hisse."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "s.___('-')",
+              "answers": [
+                "partition"
+              ],
+              "distractors": [
+                "zzpar",
+                "qqpar"
+              ],
+              "explain": "partition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

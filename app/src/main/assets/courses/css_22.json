@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "CSS Display, Position aur Visibility Values",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "cv-1",
+          "title": "display: inline, block, inline-block",
+          "concept": "block poori line le leta hai; inline sirf content jitna; inline-block dono.",
+          "example": "span { display: inline-block; width: 80px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Width/height lagane wala inline value?",
+              "options": [
+                "inline-block",
+                "inline",
+                "flow",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "inline-block."
+            },
+            {
+              "type": "fill",
+              "prompt": "Poori line lene wala display.",
+              "template": "div { display: ___; }",
+              "answers": [
+                "block"
+              ],
+              "distractors": [
+                "flex",
+                "line"
+              ],
+              "explain": "block."
+            }
+          ]
+        },
+        {
+          "id": "cv-2",
+          "title": "display: none aur visibility: hidden ka fark",
+          "concept": "none jagah bhi nahi leta; hidden jagah leta hai par dikhta nahi.",
+          "example": "p { visibility: hidden; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Jagah na lene wala value?",
+              "options": [
+                "display: none",
+                "visibility: hidden",
+                "opacity: 0",
+                "hidden"
+              ],
+              "answer": 0,
+              "explain": "display: none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Jagah le kar chhupane ke liye.",
+              "template": "p { visibility: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none",
+                "off"
+              ],
+              "explain": "visibility: hidden."
+            }
+          ]
+        },
+        {
+          "id": "cv-3",
+          "title": "position: static, relative, absolute, fixed, sticky",
+          "concept": "static default; relative apni jagah se shift; absolute parent se; fixed viewport se; sticky scroll par chipakta hai.",
+          "example": "nav { position: sticky; top: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll par chipakne wala position?",
+              "options": [
+                "sticky",
+                "fixed",
+                "absolute",
+                "relative"
+              ],
+              "answer": 0,
+              "explain": "sticky.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent ke hisaab se place karne wala.",
+              "template": "div { position: ___; }",
+              "answers": [
+                "absolute"
+              ],
+              "distractors": [
+                "float",
+                "static"
+              ],
+              "explain": "absolute.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "cv-4",
+          "title": "top, right, bottom, left aur inset",
+          "concept": "offset values; inset shorthand.",
+          "example": "div { inset: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chaaron taraf 0 ka shorthand?",
+              "options": [
+                "inset: 0",
+                "margin: 0 all2",
+                "pos: 0",
+                "offset: 0"
+              ],
+              "answer": 0,
+              "explain": "inset: 0."
+            },
+            {
+              "type": "fill",
+              "prompt": "Left offset property.",
+              "template": "div { ___: 10px; }",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "side",
+                "start"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "cv-5",
+          "title": "float: left, right, none aur clear",
+          "concept": "text ko element ke side mein wrap karna.",
+          "example": "img { float: left; margin-right: 8px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Float ko band karne wali value?",
+              "options": [
+                "none",
+                "clear",
+                "off",
+                "stop"
+              ],
+              "answer": 0,
+              "explain": "float: none."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ko float ke neeche se hatane ke liye.",
+              "template": "p { ___: both; }",
+              "answers": [
+                "clear"
+              ],
+              "distractors": [
+                "float",
+                "wrap"
+              ],
+              "explain": "clear: both."
+            }
+          ]
+        },
+        {
+          "id": "cv-6",
+          "title": "overflow: visible, hidden, scroll, auto, clip",
+          "concept": "content box se bahar jaye to kya ho.",
+          "example": "div { overflow: auto; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scrollbar sirf zaroorat par?",
+              "options": [
+                "auto",
+                "scroll",
+                "visible",
+                "show"
+              ],
+              "answer": 0,
+              "explain": "overflow: auto."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bahar ka content dikhe hi nahi.",
+              "template": "div { overflow: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none",
+                "cut"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "cv-7",
+          "title": "z-index aur stacking context",
+          "concept": "z-index sirf positioned element par chalta hai.",
+          "example": "div { position: relative; z-index: 10; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse upar aane wali z-index?",
+              "options": [
+                "10 (sabse bada)",
+                "-1",
+                "0",
+                "auto"
+              ],
+              "answer": 0,
+              "explain": "Bada number upar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Positioned element ke saath z-index.",
+              "template": "div { position: relative; ___: 5; }",
+              "answers": [
+                "z-index"
+              ],
+              "distractors": [
+                "zindex",
+                "layer"
+              ],
+              "explain": "z-index."
+            }
+          ]
+        },
+        {
+          "id": "cv-8",
+          "title": "box-sizing: content-box aur border-box",
+          "concept": "width mein padding aur border shamil hain ya nahi.",
+          "example": "* { box-sizing: border-box; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Width mein padding/border bhi shamil karne wali value?",
+              "options": [
+                "border-box",
+                "content-box",
+                "padding-box",
+                "full"
+              ],
+              "answer": 0,
+              "explain": "border-box."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default value.",
+              "template": "div { box-sizing: ___; }",
+              "answers": [
+                "content-box"
+              ],
+              "distractors": [
+                "box",
+                "default"
+              ],
+              "explain": "content-box."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

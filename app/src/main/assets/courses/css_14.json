@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "Frameworks: Sass, Bootstrap, Tailwind Intro",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-t1",
+          "title": "Sass ka intro",
+          "concept": "Sass CSS ka extension hai, variables aur nesting deta hai. .scss file mein likhte hain.",
+          "example": "$main: red;\np { color: $main; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sass variable ka symbol?",
+              "options": [
+                "$",
+                "@",
+                "#",
+                "%"
+              ],
+              "answer": 0,
+              "explain": "$."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sass ki file ka extension.",
+              "template": "style.___",
+              "answers": [
+                "scss"
+              ],
+              "distractors": [
+                "css",
+                "sas"
+              ],
+              "explain": "scss."
+            }
+          ]
+        },
+        {
+          "id": "css-t2",
+          "title": "Bootstrap ka intro",
+          "concept": "Bootstrap ready-made classes deta hai, jaise container aur btn.",
+          "example": "<button class=\"btn btn-primary\">Hi</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bootstrap ka button class?",
+              "options": [
+                "btn",
+                "button",
+                "bs",
+                "b"
+              ],
+              "answer": 0,
+              "explain": "btn."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bootstrap ka container class.",
+              "template": "<div class=\"___\">",
+              "answers": [
+                "container"
+              ],
+              "distractors": [
+                "box",
+                "wrap"
+              ],
+              "explain": "container."
+            }
+          ]
+        },
+        {
+          "id": "css-t3",
+          "title": "Tailwind ka intro",
+          "concept": "Tailwind utility classes se style karta hai, jaise text-red-500.",
+          "example": "<p class=\"text-red-500 font-bold\">Hi</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tailwind mein red text class?",
+              "options": [
+                "text-red-500",
+                "red-text",
+                "color-red",
+                "text-r"
+              ],
+              "answer": 0,
+              "explain": "text-red-500."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bold text class.",
+              "template": "class=\"___\"",
+              "answers": [
+                "font-bold"
+              ],
+              "distractors": [
+                "bold",
+                "b"
+              ],
+              "explain": "font-bold."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,9 +11,40 @@
           "concept": "input() user se text leta hai, aur hamesha str return karta hai. Number chahiye to int() ya float() lagao. String ke methods: upper() capital, lower() chhota, strip() start-end ke spaces hataata hai, replace(a, b) badalta hai, split(',') list banata hai, join() list ko string banata hai. String immutable hai, to methods naya string return karte hain.",
           "example": "naam = input(\"Naam: \")\nprint(naam.upper())\nparts = \"a,b,c\".split(\",\")\nprint(\"-\".join(parts))",
           "exercises": [
-            {"type": "choice", "prompt": "input() kis type ka value deta hai?", "options": ["int", "str", "float", "bool"], "answer": 1, "explain": "input() hamesha string deta hai, number ke liye int() lagana padta hai."},
-            {"type": "fill", "prompt": "String ko commas par todo.", "template": "\"a,b,c\".___(\",\")", "answers": ["split"], "distractors": ["cut", "divide"], "explain": "split() string ko list mein todta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: s string ke spaces start aur end se hatane ka code.", "expected": "s.strip()", "accepted": ["s.strip()"], "explain": "strip() start aur end ke spaces hataata hai."}
+            {
+              "type": "choice",
+              "prompt": "input() kis type ka value deta hai?",
+              "options": [
+                "int",
+                "str",
+                "float",
+                "bool"
+              ],
+              "answer": 1,
+              "explain": "input() hamesha string deta hai, number ke liye int() lagana padta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "String ko commas par todo.",
+              "template": "\"a,b,c\".___(\",\")",
+              "answers": [
+                "split"
+              ],
+              "distractors": [
+                "cut",
+                "divide"
+              ],
+              "explain": "split() string ko list mein todta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: s string ke spaces start aur end se hatane ka code.",
+              "expected": "s.strip()",
+              "accepted": [
+                "s.strip()"
+              ],
+              "explain": "strip() start aur end ke spaces hataata hai."
+            }
           ]
         },
         {
@@ -22,9 +53,40 @@
           "concept": "Slicing s[start:end] se hissa nikalta hai, end shamil nahi hota. s[-1] aakhri character hai. s[::-1] ulta string deta hai. range(5) 0 se 4 tak, range(1, 6) 1 se 5 tak, range(0, 10, 2) step 2 ke saath deta hai.",
           "example": "s = \"Python\"\nprint(s[0:3])   # Pyt\nprint(s[-1])    # n\nprint(s[::-1])  # nohtyP\nfor i in range(1, 4):\n    print(i)",
           "exercises": [
-            {"type": "choice", "prompt": "\"Python\"[1:3] ka output?", "options": ["Py", "yt", "Pyt", "th"], "answer": 1, "explain": "Index 1 se 2 tak, 3 shamil nahi: 'yt'."},
-            {"type": "fill", "prompt": "1 se 5 tak numbers (5 shamil nahi) ke liye range.", "template": "for i in ___(1, 5):", "answers": ["range"], "distractors": ["list", "loop"], "explain": "range(1, 5) 1,2,3,4 deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: string s ka ulta (reverse) version.", "expected": "s[::-1]", "accepted": ["s[::-1]"], "explain": "[::-1] string ko ulta kar deta hai."}
+            {
+              "type": "choice",
+              "prompt": "\"Python\"[1:3] ka output?",
+              "options": [
+                "Py",
+                "yt",
+                "Pyt",
+                "th"
+              ],
+              "answer": 1,
+              "explain": "Index 1 se 2 tak, 3 shamil nahi: 'yt'."
+            },
+            {
+              "type": "fill",
+              "prompt": "1 se 5 tak numbers (5 shamil nahi) ke liye range.",
+              "template": "for i in ___(1, 5):",
+              "answers": [
+                "range"
+              ],
+              "distractors": [
+                "list",
+                "loop"
+              ],
+              "explain": "range(1, 5) 1,2,3,4 deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: string s ka ulta (reverse) version.",
+              "expected": "s[::-1]",
+              "accepted": [
+                "s[::-1]"
+              ],
+              "explain": "[::-1] string ko ulta kar deta hai."
+            }
           ]
         }
       ]
@@ -39,9 +101,41 @@
           "concept": "enumerate(list) index aur value dono deta hai, index 0 se shuru. zip(a, b) do lists ko ek saath jodta hai, pair-by-pair. Dono loops mein tuple unpacking se seedhe variables mein aate hain.",
           "example": "fruits = [\"aam\", \"seb\"]\nfor i, f in enumerate(fruits):\n    print(i, f)\nfor a, b in zip([1, 2], [\"x\", \"y\"]):\n    print(a, b)",
           "exercises": [
-            {"type": "choice", "prompt": "enumerate ek loop mein kya deta hai?", "options": ["sirf value", "index aur value", "sirf index", "length"], "answer": 1, "explain": "enumerate index aur value ka pair deta hai."},
-            {"type": "fill", "prompt": "Index aur value ek saath lene ke liye.", "template": "for i, x in ___(lista):", "answers": ["enumerate"], "distractors": ["indexed", "count2"], "explain": "enumerate index aur value deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: list nums ke har item ke saath index print karne ka loop.", "expected": "for i, n in enumerate(nums):\n    print(i, n)", "accepted": ["for i, n in enumerate(nums):\n    print(i, n)", "for i, n in enumerate(nums): print(i, n)"], "explain": "enumerate(nums) se index aur value."}
+            {
+              "type": "choice",
+              "prompt": "enumerate ek loop mein kya deta hai?",
+              "options": [
+                "sirf value",
+                "index aur value",
+                "sirf index",
+                "length"
+              ],
+              "answer": 1,
+              "explain": "enumerate index aur value ka pair deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Index aur value ek saath lene ke liye.",
+              "template": "for i, x in ___(lista):",
+              "answers": [
+                "enumerate"
+              ],
+              "distractors": [
+                "indexed",
+                "count"
+              ],
+              "explain": "enumerate index aur value deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: list nums ke har item ke saath index print karne ka loop.",
+              "expected": "for i, n in enumerate(nums):\n    print(i, n)",
+              "accepted": [
+                "for i, n in enumerate(nums):\n    print(i, n)",
+                "for i, n in enumerate(nums): print(i, n)"
+              ],
+              "explain": "enumerate(nums) se index aur value."
+            }
           ]
         },
         {
@@ -50,9 +144,40 @@
           "concept": "lambda chhota function hai: lambda x: x * 2. sorted(list) naya sorted list deta hai, key= se rule dete hain. len() length, sum() jod, max() aur min() sabse bada aur chhota. Ye sab built-in hain, import nahi karne padte.",
           "example": "nums = [3, 1, 2]\nprint(sorted(nums))\nprint(sorted(nums, key=lambda x: -x))\nprint(sum(nums), max(nums), len(nums))",
           "exercises": [
-            {"type": "choice", "prompt": "sorted() ka original list badalta hai?", "options": ["haan, hamesha", "nahi, naya list deta hai", "sirf numbers par", "error deta hai"], "answer": 1, "explain": "sorted() naya list return karta hai, original nahi badalta."},
-            {"type": "fill", "prompt": "Lambda se double karne ka function.", "template": "f = ___ x: x * 2", "answers": ["lambda"], "distractors": ["def2", "func"], "explain": "lambda chhota anonymous function hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: list nums ka sum print karne ka code.", "expected": "print(sum(nums))", "accepted": ["print(sum(nums))"], "explain": "sum() saare numbers ka jod deta hai."}
+            {
+              "type": "choice",
+              "prompt": "sorted() ka original list badalta hai?",
+              "options": [
+                "haan, hamesha",
+                "nahi, naya list deta hai",
+                "sirf numbers par",
+                "error deta hai"
+              ],
+              "answer": 1,
+              "explain": "sorted() naya list return karta hai, original nahi badalta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Lambda se double karne ka function.",
+              "template": "f = ___ x: x * 2",
+              "answers": [
+                "lambda"
+              ],
+              "distractors": [
+                "def",
+                "func"
+              ],
+              "explain": "lambda chhota anonymous function hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: list nums ka sum print karne ka code.",
+              "expected": "print(sum(nums))",
+              "accepted": [
+                "print(sum(nums))"
+              ],
+              "explain": "sum() saare numbers ka jod deta hai."
+            }
           ]
         }
       ]
@@ -67,9 +192,41 @@
           "concept": "Function ke andar assign kiya variable local hota hai. global keyword se function bahar wale variable ko badalta hai. Nested function mein nonlocal se outer function ka variable badalte hain. Bina zaroorat global ka use kam karo, kyunki code samajhna mushkil hota hai.",
           "example": "count = 0\ndef add():\n    global count\n    count += 1\n\ndef outer():\n    x = 1\n    def inner():\n        nonlocal x\n        x += 1\n    inner()\n    return x",
           "exercises": [
-            {"type": "choice", "prompt": "Function ke andar bahar wale global variable ko badalne ke liye?", "options": ["local", "global", "static", "const"], "answer": 1, "explain": "global keyword bahar wale variable ko access karta hai."},
-            {"type": "fill", "prompt": "Outer function ke variable ko inner function se badalne ke liye.", "template": "___ x", "answers": ["nonlocal"], "distractors": ["outer", "parent"], "explain": "nonlocal outer scope ke variable ko badalta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: function f jo global total ko 5 se badhaye.", "expected": "def f():\n    global total\n    total += 5", "accepted": ["def f():\n    global total\n    total += 5", "def f():\n    global total\n    total = total + 5"], "explain": "global total ke saath function ke andar badlo."}
+            {
+              "type": "choice",
+              "prompt": "Function ke andar bahar wale global variable ko badalne ke liye?",
+              "options": [
+                "local",
+                "global",
+                "static",
+                "const"
+              ],
+              "answer": 1,
+              "explain": "global keyword bahar wale variable ko access karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Outer function ke variable ko inner function se badalne ke liye.",
+              "template": "___ x",
+              "answers": [
+                "nonlocal"
+              ],
+              "distractors": [
+                "outer",
+                "parent"
+              ],
+              "explain": "nonlocal outer scope ke variable ko badalta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: function f jo global total ko 5 se badhaye.",
+              "expected": "def f():\n    global total\n    total += 5",
+              "accepted": [
+                "def f():\n    global total\n    total += 5",
+                "def f():\n    global total\n    total = total + 5"
+              ],
+              "explain": "global total ke saath function ke andar badlo."
+            }
           ]
         },
         {
@@ -78,9 +235,40 @@
           "concept": "*args bahut saare positional arguments ko tuple mein leta hai. **kwargs bahut saare keyword arguments ko dict mein leta hai. Walrus := ek jagah value assign karke usi expression mein use karne deta hai: if (n := len(s)) > 5. ",
           "example": "def show(*args, **kwargs):\n    print(args)\n    print(kwargs)\n\nshow(1, 2, name=\"Ravi\")\nif (n := len(\"hello\")) > 3:\n    print(n)",
           "exercises": [
-            {"type": "choice", "prompt": "**kwargs kis type ka data deta hai?", "options": ["list", "tuple", "dict", "set"], "answer": 2, "explain": "**kwargs keyword arguments ko dict mein deta hai."},
-            {"type": "fill", "prompt": "Positional arguments ko tuple mein lene ke liye.", "template": "def f(___args):", "answers": ["*"], "distractors": ["**", "&"], "explain": "*args positional arguments ko tuple banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: walrus se x ko 10 assign karke if x > 5 check karne ka line.", "expected": "if (x := 10) > 5:", "accepted": ["if (x := 10) > 5:"], "explain": "(x := value) assign aur use dono karta hai."}
+            {
+              "type": "choice",
+              "prompt": "**kwargs kis type ka data deta hai?",
+              "options": [
+                "list",
+                "tuple",
+                "dict",
+                "set"
+              ],
+              "answer": 2,
+              "explain": "**kwargs keyword arguments ko dict mein deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Positional arguments ko tuple mein lene ke liye.",
+              "template": "def f(___args):",
+              "answers": [
+                "*"
+              ],
+              "distractors": [
+                "**",
+                "&"
+              ],
+              "explain": "*args positional arguments ko tuple banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: walrus se x ko 10 assign karke if x > 5 check karne ka line.",
+              "expected": "if (x := 10) > 5:",
+              "accepted": [
+                "if (x := 10) > 5:"
+              ],
+              "explain": "(x := value) assign aur use dono karta hai."
+            }
           ]
         }
       ]

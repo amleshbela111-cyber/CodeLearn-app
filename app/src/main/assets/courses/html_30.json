@@ -1,0 +1,375 @@
+{
+  "units": [
+    {
+      "title": "HTML ARIA Roles: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "rl1",
+          "title": "Role: presentation aur none",
+          "concept": "presentation/none semantic meaning hata deta hai, sirf decoration ke liye.",
+          "example": "<ul role=\"presentation\"><li>A</li></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Semantics hatane wala role?",
+              "options": [
+                "presentation",
+                "hidden",
+                "decor",
+                "plain"
+              ],
+              "answer": 0,
+              "explain": "presentation."
+            },
+            {
+              "type": "fill",
+              "prompt": "None ka synonym.",
+              "template": "role=\"___\"",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "empty",
+                "blank"
+              ],
+              "explain": "none."
+            }
+          ]
+        },
+        {
+          "id": "rl2",
+          "title": "Role: button, link, checkbox aur radio",
+          "concept": "custom widget ko role se batana.",
+          "example": "<span role=\"link\" tabindex=\"0\">Go</span>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Clickable span ko link banane wala role?",
+              "options": [
+                "link",
+                "a2",
+                "url",
+                "anchor"
+              ],
+              "answer": 0,
+              "explain": "link."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radio button role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "radio"
+              ],
+              "distractors": [
+                "option",
+                "choice"
+              ],
+              "explain": "radio."
+            }
+          ]
+        },
+        {
+          "id": "rl3",
+          "title": "Role: combobox, listbox, option",
+          "concept": "dropdown input aur uske options.",
+          "example": "<div role=\"listbox\"><div role=\"option\">A</div></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Options ka role?",
+              "options": [
+                "option",
+                "item",
+                "choice",
+                "entry"
+              ],
+              "answer": 0,
+              "explain": "option."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dropdown input role.",
+              "template": "<input role=\"___\">",
+              "answers": [
+                "combobox"
+              ],
+              "distractors": [
+                "select",
+                "drop"
+              ],
+              "explain": "combobox."
+            }
+          ]
+        },
+        {
+          "id": "rl4",
+          "title": "Role: tab, tabpanel, tablist",
+          "concept": "tabs ke role.",
+          "example": "<div role=\"tablist\"><div role=\"tab\"></div></div><div role=\"tabpanel\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab content ka role?",
+              "options": [
+                "tabpanel",
+                "panel",
+                "content",
+                "body"
+              ],
+              "answer": 0,
+              "explain": "tabpanel."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tabs ka container.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "tablist"
+              ],
+              "distractors": [
+                "tabs",
+                "menu"
+              ],
+              "explain": "tablist."
+            }
+          ]
+        },
+        {
+          "id": "rl5",
+          "title": "Role: dialog, alertdialog, tooltip",
+          "concept": "popup, confirm dialog, tooltip.",
+          "example": "<div role=\"tooltip\" id=\"t\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Confirm dialog role?",
+              "options": [
+                "alertdialog",
+                "confirm",
+                "warning",
+                "prompt"
+              ],
+              "answer": 0,
+              "explain": "alertdialog."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hint role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "tooltip"
+              ],
+              "distractors": [
+                "hint",
+                "note"
+              ],
+              "explain": "tooltip."
+            }
+          ]
+        },
+        {
+          "id": "rl6",
+          "title": "Role: navigation, banner, main, contentinfo, complementary",
+          "concept": "landmarks page structure.",
+          "example": "<div role=\"main\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ka main content role?",
+              "options": [
+                "main",
+                "content",
+                "body",
+                "center"
+              ],
+              "answer": 0,
+              "explain": "main."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sidebar role.",
+              "template": "<aside role=\"___\">",
+              "answers": [
+                "complementary"
+              ],
+              "distractors": [
+                "sidebar",
+                "side"
+              ],
+              "explain": "complementary."
+            }
+          ]
+        },
+        {
+          "id": "rl7",
+          "title": "Role: search, form aur region",
+          "concept": "search form, form ka naam, region section.",
+          "example": "<form role=\"search\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Search form ka role?",
+              "options": [
+                "search",
+                "find",
+                "query",
+                "lookup"
+              ],
+              "answer": 0,
+              "explain": "search."
+            },
+            {
+              "type": "fill",
+              "prompt": "Section ka role jiska naam ho.",
+              "template": "<section role=\"___\" aria-label=\"News\">",
+              "answers": [
+                "region"
+              ],
+              "distractors": [
+                "area",
+                "zone"
+              ],
+              "explain": "region."
+            }
+          ]
+        },
+        {
+          "id": "rl8",
+          "title": "Role: progressbar, slider, spinbutton, scrollbar",
+          "concept": "value dikhane wale widgets.",
+          "example": "<div role=\"scrollbar\" aria-valuenow=\"30\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll position widget?",
+              "options": [
+                "scrollbar",
+                "scroll",
+                "bar",
+                "pos"
+              ],
+              "answer": 0,
+              "explain": "scrollbar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number stepper.",
+              "template": "<input role=\"___\">",
+              "answers": [
+                "spinbutton"
+              ],
+              "distractors": [
+                "number",
+                "stepper"
+              ],
+              "explain": "spinbutton."
+            }
+          ]
+        },
+        {
+          "id": "rl9",
+          "title": "Role: tree, treegrid, treeitem, group",
+          "concept": "hierarchy aur nested groups.",
+          "example": "<div role=\"group\"><div role=\"treeitem\"></div></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Nested items ka group role?",
+              "options": [
+                "group",
+                "list",
+                "set",
+                "box"
+              ],
+              "answer": 0,
+              "explain": "group.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hierarchy item role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "treeitem"
+              ],
+              "distractors": [
+                "node",
+                "leaf"
+              ],
+              "explain": "treeitem.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "rl10",
+          "title": "Role: table, cell, columnheader, rowheader",
+          "concept": "table ke semantic roles.",
+          "example": "<div role=\"table\"><div role=\"columnheader\">A</div></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column header role?",
+              "options": [
+                "columnheader",
+                "colheader",
+                "thead",
+                "header"
+              ],
+              "answer": 0,
+              "explain": "columnheader."
+            },
+            {
+              "type": "fill",
+              "prompt": "Row header role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "rowheader"
+              ],
+              "distractors": [
+                "rowhead",
+                "rowtitle"
+              ],
+              "explain": "rowheader."
+            }
+          ]
+        },
+        {
+          "id": "rl11",
+          "title": "Role: img, figure, note, math, status",
+          "concept": "image, figure, note, math, status.",
+          "example": "<div role=\"status\">Saved</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Halka update announce karne wala role?",
+              "options": [
+                "status",
+                "alert",
+                "info",
+                "update"
+              ],
+              "answer": 0,
+              "explain": "status."
+            },
+            {
+              "type": "fill",
+              "prompt": "Math equation role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "math"
+              ],
+              "distractors": [
+                "formula",
+                "eq"
+              ],
+              "explain": "math."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

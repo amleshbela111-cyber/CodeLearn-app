@@ -1,0 +1,375 @@
+{
+  "units": [
+    {
+      "title": "Python DSA: Aur Algorithms",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pydsa-1",
+          "title": "DSA: Heap (priority queue)",
+          "concept": "Sabse chhota/bada jaldi milta.",
+          "example": "import heapq; heapq.heappush(h, 3)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Heap ka Python module?",
+              "options": [
+                "heapq",
+                "heap2",
+                "pq2",
+                "priority2"
+              ],
+              "answer": 0,
+              "explain": "heapq."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "import ___",
+              "answers": [
+                "heapq"
+              ],
+              "distractors": [
+                "heap2",
+                "pq2"
+              ],
+              "explain": "heapq."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-2",
+          "title": "DSA: heappop",
+          "concept": "Heap se chhota nikalna.",
+          "example": "heapq.heappop(h)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota item nikalne ka function?",
+              "options": [
+                "heappop",
+                "pop2",
+                "minpop2",
+                "get2"
+              ],
+              "answer": 0,
+              "explain": "heappop()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "heapq.___(h)",
+              "answers": [
+                "heappop"
+              ],
+              "distractors": [
+                "pop2",
+                "get2"
+              ],
+              "explain": "heappop."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-3",
+          "title": "DSA: Hash table collision",
+          "concept": "Do keys same bucket mein.",
+          "example": "d = {}; d['a'] = 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dict hash table jaisa lookup?",
+              "options": [
+                "O(1) average",
+                "O(n)2",
+                "O(log n)2",
+                "O(n^2)2"
+              ],
+              "answer": 0,
+              "explain": "O(1) average."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "d = {}; d['a'] = ___",
+              "answers": [
+                "1"
+              ],
+              "distractors": [
+                "x2",
+                "y2"
+              ],
+              "explain": "koi value."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-4",
+          "title": "DSA: Dynamic programming (fibonacci memo)",
+          "concept": "Repeat calculation se bachna.",
+          "example": "from functools import lru_cache",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Memoization ka decorator?",
+              "options": [
+                "lru_cache",
+                "memo2",
+                "cache2",
+                "save2"
+              ],
+              "answer": 0,
+              "explain": "lru_cache."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "@___",
+              "answers": [
+                "lru_cache"
+              ],
+              "distractors": [
+                "memo2",
+                "cache2"
+              ],
+              "explain": "lru_cache."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-5",
+          "title": "DSA: Insertion sort",
+          "concept": "Element ko sahi jagah daalna.",
+          "example": "for i in range(1, n): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Insertion sort kis tarah kaam karta?",
+              "options": [
+                "sorted part mein jagah",
+                "random2",
+                "max jump2",
+                "split2"
+              ],
+              "answer": 0,
+              "explain": "sorted part mein jagah."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "for i in range(1, ___)",
+              "answers": [
+                "n"
+              ],
+              "distractors": [
+                "len2",
+                "m2"
+              ],
+              "explain": "n (length)."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-6",
+          "title": "DSA: Selection sort",
+          "concept": "Har baar sabse chhota dhoondhna.",
+          "example": "min_idx = i",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Selection sort mein kya dhoondhte?",
+              "options": [
+                "minimum element",
+                "maximum2",
+                "median2",
+                "random2"
+              ],
+              "answer": 0,
+              "explain": "minimum element."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "min_idx = ___",
+              "answers": [
+                "i"
+              ],
+              "distractors": [
+                "j2",
+                "k2"
+              ],
+              "explain": "i."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-7",
+          "title": "DSA: Linked list insert",
+          "concept": "Node ko beech mein jodna.",
+          "example": "new.next = cur.next; cur.next = new",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Node ka next kya set?",
+              "options": [
+                "next",
+                "prev2",
+                "head2",
+                "data2"
+              ],
+              "answer": 0,
+              "explain": "next."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "cur.___ = new",
+              "answers": [
+                "next"
+              ],
+              "distractors": [
+                "prev2",
+                "head2"
+              ],
+              "explain": "next."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-8",
+          "title": "DSA: Hash map (set) membership",
+          "concept": "Set mein check fast.",
+          "example": "if x in s:",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Set mein check ki complexity?",
+              "options": [
+                "O(1) average",
+                "O(n)2",
+                "O(n log n)2",
+                "O(n^2)2"
+              ],
+              "answer": 0,
+              "explain": "O(1) average."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "if x ___ s:",
+              "answers": [
+                "in"
+              ],
+              "distractors": [
+                "is2",
+                "has2"
+              ],
+              "explain": "in."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-9",
+          "title": "DSA: Two pointers",
+          "concept": "Do index se list scan.",
+          "example": "l, r = 0, len(a)-1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do pointers ka pattern?",
+              "options": [
+                "two pointers",
+                "stack2",
+                "queue2",
+                "recursion2"
+              ],
+              "answer": 0,
+              "explain": "two pointers.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "l, r = 0, len(a) ___ 1",
+              "answers": [
+                "-"
+              ],
+              "distractors": [
+                "+2",
+                "*2"
+              ],
+              "explain": "-.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-10",
+          "title": "DSA: Sliding window",
+          "concept": "Subarray ka window.",
+          "example": "for r in range(len(a)): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Fixed/variable window technique?",
+              "options": [
+                "sliding window",
+                "stack2",
+                "hash2",
+                "greedy2"
+              ],
+              "answer": 0,
+              "explain": "sliding window."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "for r in range(len(a)): ___",
+              "answers": [
+                "pass"
+              ],
+              "distractors": [
+                "continue2",
+                "break2"
+              ],
+              "explain": "ya koi code."
+            }
+          ]
+        },
+        {
+          "id": "pydsa-11",
+          "title": "DSA: Greedy",
+          "concept": "Har step par best local choice.",
+          "example": "coins sorted desc",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har step par best choice wala approach?",
+              "options": [
+                "greedy",
+                "brute2",
+                "backtrack2",
+                "divide2"
+              ],
+              "answer": 0,
+              "explain": "greedy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "# ___ approach",
+              "answers": [
+                "greedy"
+              ],
+              "distractors": [
+                "brute2",
+                "random2"
+              ],
+              "explain": "greedy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

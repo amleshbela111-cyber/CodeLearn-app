@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Django aur Machine Learning Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dj-1",
+          "title": "Django models",
+          "concept": "models.py mein class database table banati hai. CharField text ke liye hai.",
+          "example": "from django.db import models\nclass Post(models.Model):\n    title = models.CharField(max_length=100)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Database table kis class se banti?",
+              "options": [
+                "models.Model",
+                "views.Page",
+                "urls.Path",
+                "forms.Form"
+              ],
+              "answer": 0,
+              "explain": "models.Model."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text field ka class.",
+              "template": "models.___(max_length=50)",
+              "answers": [
+                "CharField"
+              ],
+              "distractors": [
+                "TextBox",
+                "String"
+              ],
+              "explain": "CharField."
+            }
+          ]
+        },
+        {
+          "id": "dj-2",
+          "title": "Django views aur URLs",
+          "concept": "view function request leta hai aur response deta hai. urls.py path ko view se jodta hai.",
+          "example": "from django.http import HttpResponse\ndef home(request):\n    return HttpResponse('Hi')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Response dene wala class?",
+              "options": [
+                "HttpResponse",
+                "Request",
+                "Model",
+                "Form"
+              ],
+              "answer": 0,
+              "explain": "HttpResponse."
+            },
+            {
+              "type": "fill",
+              "prompt": "URL path banane ka function.",
+              "template": "path('', views.___)",
+              "answers": [
+                "home"
+              ],
+              "distractors": [
+                "page",
+                "show"
+              ],
+              "explain": "view ka naam."
+            }
+          ]
+        },
+        {
+          "id": "dj-3",
+          "title": "Django templates aur migrations",
+          "concept": "Template HTML mein data dikhata hai. makemigrations model ke changes ko record karta hai, migrate database par lagata hai.",
+          "example": "python manage.py makemigrations\npython manage.py migrate",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Database par changes lagane ka command?",
+              "options": [
+                "migrate",
+                "makemigrations",
+                "syncdb",
+                "push"
+              ],
+              "answer": 0,
+              "explain": "migrate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Migration file banane ka command.",
+              "template": "python manage.py ___",
+              "answers": [
+                "makemigrations"
+              ],
+              "distractors": [
+                "migrate",
+                "make"
+              ],
+              "explain": "makemigrations."
+            }
+          ]
+        },
+        {
+          "id": "ml-1",
+          "title": "Train test split aur accuracy",
+          "concept": "Data ko train aur test mein baant te hain. accuracy_score predictions ki sahi-galat ginti deta hai.",
+          "example": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test = train_test_split(X, y)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Test data ke liye kaunsa split?",
+              "options": [
+                "train_test_split",
+                "split_all",
+                "divide",
+                "cut"
+              ],
+              "answer": 0,
+              "explain": "train_test_split."
+            },
+            {
+              "type": "fill",
+              "prompt": "Accuracy ka function.",
+              "template": "accuracy___(y_test, pred)",
+              "answers": [
+                "_score"
+              ],
+              "distractors": [
+                "_check",
+                "_val"
+              ],
+              "explain": "accuracy_score."
+            }
+          ]
+        },
+        {
+          "id": "ml-2",
+          "title": "Classification aur KNN",
+          "concept": "KNN naye point ko paas ke k neighbors ke label se predict karta hai.",
+          "example": "from sklearn.neighbors import KNeighborsClassifier\nknn = KNeighborsClassifier(n_neighbors=3)\nknn.fit(X, y)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "KNN mein k kya hota hai?",
+              "options": [
+                "Neighbors ki ginti",
+                "Accuracy",
+                "Data size",
+                "Column"
+              ],
+              "answer": 0,
+              "explain": "n_neighbors."
+            },
+            {
+              "type": "fill",
+              "prompt": "Model ko train karne ka method.",
+              "template": "knn.___(X, y)",
+              "answers": [
+                "fit"
+              ],
+              "distractors": [
+                "train",
+                "learn"
+              ],
+              "explain": "fit()."
+            }
+          ]
+        },
+        {
+          "id": "ml-3",
+          "title": "Decision tree aur confusion matrix",
+          "concept": "Decision tree yes/no sawalon se predict karta hai. Confusion matrix sahi aur galat predictions dikhata hai.",
+          "example": "from sklearn.metrics import confusion_matrix\nprint(confusion_matrix(y_test, pred))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sahi aur galat predictions ka table?",
+              "options": [
+                "Confusion matrix",
+                "Histogram",
+                "Pie",
+                "Scatter"
+              ],
+              "answer": 0,
+              "explain": "Confusion matrix."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decision tree class.",
+              "template": "DecisionTree___",
+              "answers": [
+                "Classifier"
+              ],
+              "distractors": [
+                "Model",
+                "Tree"
+              ],
+              "explain": "DecisionTreeClassifier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

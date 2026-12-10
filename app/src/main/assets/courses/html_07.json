@@ -11,9 +11,41 @@
           "concept": "navigator.geolocation.getCurrentPosition(success, error) user ki location deta hai, sirf user ki permission ke baad. Location ke coords.latitude aur coords.longitude hote hain. HTTPS zaroori hai. User mana kare to error function chalta hai.",
           "example": "navigator.geolocation.getCurrentPosition(\n  pos => console.log(pos.coords.latitude),\n  err => console.log(\"Permission nahi mili\")\n);",
           "exercises": [
-            {"type": "choice", "prompt": "Location lene ke liye object?", "options": ["navigator.geolocation", "window.location2", "gps.get", "map.locate2"], "answer": 0, "explain": "navigator.geolocation location API hai."},
-            {"type": "fill", "prompt": "Latitude nikalne ke liye property.", "template": "pos.coords.___", "answers": ["latitude"], "distractors": ["lat2", "north"], "explain": "coords.latitude latitude deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: getCurrentPosition call jisme success function 'ok' ho.", "expected": "navigator.geolocation.getCurrentPosition(ok);", "accepted": ["navigator.geolocation.getCurrentPosition(ok);", "navigator.geolocation.getCurrentPosition(ok)"], "explain": "getCurrentPosition(success)"}
+            {
+              "type": "choice",
+              "prompt": "Location lene ke liye object?",
+              "options": [
+                "navigator.geolocation",
+                "window.location2",
+                "gps.get",
+                "map.locate2"
+              ],
+              "answer": 0,
+              "explain": "navigator.geolocation location API hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Latitude nikalne ke liye property.",
+              "template": "pos.coords.___",
+              "answers": [
+                "latitude"
+              ],
+              "distractors": [
+                "lat",
+                "north"
+              ],
+              "explain": "coords.latitude latitude deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: getCurrentPosition call jisme success function 'ok' ho.",
+              "expected": "navigator.geolocation.getCurrentPosition(ok);",
+              "accepted": [
+                "navigator.geolocation.getCurrentPosition(ok);",
+                "navigator.geolocation.getCurrentPosition(ok)"
+              ],
+              "explain": "getCurrentPosition(success)"
+            }
           ]
         },
         {
@@ -22,9 +54,40 @@
           "concept": "Element ko draggable=\"true\" se khinchne layak banate hain. dragstart event par dataTransfer.setData se data rakhte hain. dragover par event.preventDefault() zaroori hai, warna drop kaam nahi karta. drop event par dataTransfer.getData se data lete hain.",
           "example": "item.addEventListener(\"dragstart\", e => {\n  e.dataTransfer.setData(\"text\", \"apple\");\n});\nzone.addEventListener(\"dragover\", e => e.preventDefault());\nzone.addEventListener(\"drop\", e => {\n  console.log(e.dataTransfer.getData(\"text\"));\n});",
           "exercises": [
-            {"type": "choice", "prompt": "Drop allow karne ke liye dragover par kya karte hain?", "options": ["e.preventDefault()", "e.stop()", "e.allow()", "e.drop()"], "answer": 0, "explain": "preventDefault() drop ko allow karta hai."},
-            {"type": "fill", "prompt": "Drag ke data ko lene ke liye method.", "template": "e.dataTransfer.___(\"text\")", "answers": ["getData"], "distractors": ["takeData", "readData"], "explain": "getData data deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: element jo draggable true ho.", "expected": "<div draggable=\"true\"></div>", "accepted": ["<div draggable=\"true\"></div>"], "explain": "<div draggable=\"true\"></div>"}
+            {
+              "type": "choice",
+              "prompt": "Drop allow karne ke liye dragover par kya karte hain?",
+              "options": [
+                "e.preventDefault()",
+                "e.stop()",
+                "e.allow()",
+                "e.drop()"
+              ],
+              "answer": 0,
+              "explain": "preventDefault() drop ko allow karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drag ke data ko lene ke liye method.",
+              "template": "e.dataTransfer.___(\"text\")",
+              "answers": [
+                "getData"
+              ],
+              "distractors": [
+                "takeData",
+                "readData"
+              ],
+              "explain": "getData data deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: element jo draggable true ho.",
+              "expected": "<div draggable=\"true\"></div>",
+              "accepted": [
+                "<div draggable=\"true\"></div>"
+              ],
+              "explain": "<div draggable=\"true\"></div>"
+            }
           ]
         },
         {
@@ -33,9 +96,41 @@
           "concept": "localStorage browser band hone ke baad bhi data rakhta hai. sessionStorage sirf ek tab ke session tak. Dono mein sirf strings. setItem, getItem, removeItem, clear. Sensitive data (passwords) yahan nahi rakhte.",
           "example": "sessionStorage.setItem(\"step\", \"2\");\nconsole.log(sessionStorage.getItem(\"step\"));\nlocalStorage.clear();",
           "exercises": [
-            {"type": "choice", "prompt": "Sirf ek tab ke session tak data rakhne wala storage?", "options": ["localStorage", "sessionStorage", "cookieStore2", "tabStorage"], "answer": 1, "explain": "sessionStorage tab band hone par chala jaata hai."},
-            {"type": "fill", "prompt": "Storage se sab data hatane ke liye method.", "template": "localStorage.___()", "answers": ["clear"], "distractors": ["empty2", "reset"], "explain": "clear() sab key-value hata deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: sessionStorage mein key 'user' value 'Ravi' set karna.", "expected": "sessionStorage.setItem(\"user\", \"Ravi\");", "accepted": ["sessionStorage.setItem(\"user\", \"Ravi\");", "sessionStorage.setItem('user', 'Ravi');"], "explain": "setItem(key, value)"}
+            {
+              "type": "choice",
+              "prompt": "Sirf ek tab ke session tak data rakhne wala storage?",
+              "options": [
+                "localStorage",
+                "sessionStorage",
+                "cookieStore",
+                "tabStorage"
+              ],
+              "answer": 1,
+              "explain": "sessionStorage tab band hone par chala jaata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Storage se sab data hatane ke liye method.",
+              "template": "localStorage.___()",
+              "answers": [
+                "clear"
+              ],
+              "distractors": [
+                "empty",
+                "reset"
+              ],
+              "explain": "clear() sab key-value hata deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: sessionStorage mein key 'user' value 'Ravi' set karna.",
+              "expected": "sessionStorage.setItem(\"user\", \"Ravi\");",
+              "accepted": [
+                "sessionStorage.setItem(\"user\", \"Ravi\");",
+                "sessionStorage.setItem('user', 'Ravi');"
+              ],
+              "explain": "setItem(key, value)"
+            }
           ]
         }
       ]
@@ -50,9 +145,40 @@
           "concept": "popover attribute element ko bina JavaScript ke popup banata hai. Button ka popovertarget element ka id leta hai, aur popover element mein popover attribute hota hai. Click karne par popup khulta aur band hota hai, Esc se bhi band hota hai.",
           "example": "<button popovertarget=\"menu\">Menu</button>\n<div id=\"menu\" popover>\n  <p>Options</p>\n</div>",
           "exercises": [
-            {"type": "choice", "prompt": "Popup kholne wale button ka attribute?", "options": ["popovertarget", "open-popup", "data-pop", "target2"], "answer": 0, "explain": "popovertarget element ke id ko target karta hai."},
-            {"type": "fill", "prompt": "Element ko popover banane ke liye attribute.", "template": "<div ___>Hi</div>", "answers": ["popover"], "distractors": ["float", "modal2"], "explain": "popover attribute popup banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: button jiska popovertarget 'tip' ho.", "expected": "<button popovertarget=\"tip\"></button>", "accepted": ["<button popovertarget=\"tip\"></button>"], "explain": "<button popovertarget=\"id\"></button>"}
+            {
+              "type": "choice",
+              "prompt": "Popup kholne wale button ka attribute?",
+              "options": [
+                "popovertarget",
+                "open-popup",
+                "data-pop",
+                "target"
+              ],
+              "answer": 0,
+              "explain": "popovertarget element ke id ko target karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ko popover banane ke liye attribute.",
+              "template": "<div ___>Hi</div>",
+              "answers": [
+                "popover"
+              ],
+              "distractors": [
+                "float",
+                "modal"
+              ],
+              "explain": "popover attribute popup banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: button jiska popovertarget 'tip' ho.",
+              "expected": "<button popovertarget=\"tip\"></button>",
+              "accepted": [
+                "<button popovertarget=\"tip\"></button>"
+              ],
+              "explain": "<button popovertarget=\"id\"></button>"
+            }
           ]
         },
         {
@@ -61,9 +187,41 @@
           "concept": "Web Worker bhaari kaam ko alag thread mein chalata hai taaki page freeze na ho: new Worker(\"worker.js\"), postMessage se data bhejte hain. Server-Sent Events (EventSource) server se ek direction mein live data lete hain: new EventSource(\"/stream\").",
           "example": "const w = new Worker(\"worker.js\");\nw.postMessage(100);\nw.onmessage = e => console.log(e.data);\n\nconst es = new EventSource(\"/stream\");",
           "exercises": [
-            {"type": "choice", "prompt": "Bhaari kaam alag thread mein chalane ke liye?", "options": ["Web Worker", "setTimeout", "iframe", "Promise.all"], "answer": 0, "explain": "Web Worker alag thread mein chalta hai."},
-            {"type": "fill", "prompt": "Worker ko data bhejne ka method.", "template": "w.___(data);", "answers": ["postMessage"], "distractors": ["sendData", "emit"], "explain": "postMessage data bhejta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: EventSource jo /live stream se judhe.", "expected": "new EventSource(\"/live\");", "accepted": ["new EventSource(\"/live\");", "new EventSource('/live');"], "explain": "new EventSource(url)"}
+            {
+              "type": "choice",
+              "prompt": "Bhaari kaam alag thread mein chalane ke liye?",
+              "options": [
+                "Web Worker",
+                "setTimeout",
+                "iframe",
+                "Promise.all"
+              ],
+              "answer": 0,
+              "explain": "Web Worker alag thread mein chalta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Worker ko data bhejne ka method.",
+              "template": "w.___(data);",
+              "answers": [
+                "postMessage"
+              ],
+              "distractors": [
+                "sendData",
+                "emit"
+              ],
+              "explain": "postMessage data bhejta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: EventSource jo /live stream se judhe.",
+              "expected": "new EventSource(\"/live\");",
+              "accepted": [
+                "new EventSource(\"/live\");",
+                "new EventSource('/live');"
+              ],
+              "explain": "new EventSource(url)"
+            }
           ]
         },
         {
@@ -72,9 +230,41 @@
           "concept": "Web Components khud ke custom HTML tags banate hain. customElements.define(\"tag-name\", Class) se naya tag banta hai, jisme naam mein dash (-) zaroori hai. Shadow DOM style aur structure ko bahar se alag rakhta hai.",
           "example": "class Hello extends HTMLElement {\n  connectedCallback() {\n    this.textContent = \"Namaste\";\n  }\n}\ncustomElements.define(\"hello-card\", Hello);",
           "exercises": [
-            {"type": "choice", "prompt": "Custom element ke naam mein kya zaroori hai?", "options": ["dash (-)", "number", "uppercase", "underscore only"], "answer": 0, "explain": "custom elements ke naam mein dash hona zaroori hai."},
-            {"type": "fill", "prompt": "Naya custom element register karne ka method.", "template": "customElements.___(\"my-tag\", MyClass);", "answers": ["define"], "distractors": ["register2", "create"], "explain": "define() naya tag banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: shadow DOM attach karne ka code this ke saath open mode mein.", "expected": "this.attachShadow({ mode: \"open\" });", "accepted": ["this.attachShadow({ mode: \"open\" });", "this.attachShadow({mode:'open'});"], "explain": "attachShadow({ mode: \"open\" })"}
+            {
+              "type": "choice",
+              "prompt": "Custom element ke naam mein kya zaroori hai?",
+              "options": [
+                "dash (-)",
+                "number",
+                "uppercase",
+                "underscore only"
+              ],
+              "answer": 0,
+              "explain": "custom elements ke naam mein dash hona zaroori hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya custom element register karne ka method.",
+              "template": "customElements.___(\"my-tag\", MyClass);",
+              "answers": [
+                "define"
+              ],
+              "distractors": [
+                "register",
+                "create"
+              ],
+              "explain": "define() naya tag banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: shadow DOM attach karne ka code this ke saath open mode mein.",
+              "expected": "this.attachShadow({ mode: \"open\" });",
+              "accepted": [
+                "this.attachShadow({ mode: \"open\" });",
+                "this.attachShadow({mode:'open'});"
+              ],
+              "explain": "attachShadow({ mode: \"open\" })"
+            }
           ]
         }
       ]
@@ -89,9 +279,41 @@
           "concept": "User ka input seedha innerHTML mein dene se XSS hota hai, hacker script chala deta hai. textContent safe hai. Naye tab mein link kholte waqt target=\"_blank\" ke saath rel=\"noopener noreferrer\" lagao, taaki naya page purane page ko na chhoo sake.",
           "example": "<a href=\"https://site.com\" target=\"_blank\" rel=\"noopener noreferrer\">Site</a>\n<!-- JS mein: el.textContent = userInput; (innerHTML se bacho) -->",
           "exercises": [
-            {"type": "choice", "prompt": "User input ke liye safe property?", "options": ["innerHTML", "textContent", "outerHTML", "document.write"], "answer": 1, "explain": "textContent script run nahi karta."},
-            {"type": "fill", "prompt": "Naye tab ke liye link ka rel value.", "template": "rel=\"noopener ___\"", "answers": ["noreferrer"], "distractors": ["safe", "hide"], "explain": "noreferrer referrer info rokta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: el ka textContent userInput ke barabar.", "expected": "el.textContent = userInput;", "accepted": ["el.textContent = userInput;", "el.textContent = userInput"], "explain": "el.textContent = value;"}
+            {
+              "type": "choice",
+              "prompt": "User input ke liye safe property?",
+              "options": [
+                "innerHTML",
+                "textContent",
+                "outerHTML",
+                "document.write"
+              ],
+              "answer": 1,
+              "explain": "textContent script run nahi karta."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naye tab ke liye link ka rel value.",
+              "template": "rel=\"noopener ___\"",
+              "answers": [
+                "noreferrer"
+              ],
+              "distractors": [
+                "safe",
+                "hide"
+              ],
+              "explain": "noreferrer referrer info rokta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: el ka textContent userInput ke barabar.",
+              "expected": "el.textContent = userInput;",
+              "accepted": [
+                "el.textContent = userInput;",
+                "el.textContent = userInput"
+              ],
+              "explain": "el.textContent = value;"
+            }
           ]
         },
         {
@@ -100,9 +322,41 @@
           "concept": "DOM element ko document.querySelector(\"#id\") ya querySelectorAll(\".class\") se pakadte hain. .textContent aur .innerHTML se text badalte hain. .setAttribute(\"src\", url) aur .classList.add(\"active\") se attributes aur class badalte hain.",
           "example": "const title = document.querySelector(\"#title\");\ntitle.textContent = \"Naya\";\ntitle.classList.add(\"active\");\ntitle.setAttribute(\"data-x\", \"1\");",
           "exercises": [
-            {"type": "choice", "prompt": "Ek element id se pakadne ka method?", "options": ["querySelector", "findId", "getElement2", "select"], "answer": 0, "explain": "querySelector CSS selector se element deta hai."},
-            {"type": "fill", "prompt": "Element ki class mein 'active' jodne ke liye.", "template": "el.classList.___(\"active\");", "answers": ["add"], "distractors": ["push", "append2"], "explain": "classList.add class jodta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: document se class 'box' wale sab elements lene ka code.", "expected": "document.querySelectorAll(\".box\")", "accepted": ["document.querySelectorAll(\".box\")", "document.querySelectorAll('.box')"], "explain": "querySelectorAll(\".class\")"}
+            {
+              "type": "choice",
+              "prompt": "Ek element id se pakadne ka method?",
+              "options": [
+                "querySelector",
+                "findId",
+                "getElement",
+                "select"
+              ],
+              "answer": 0,
+              "explain": "querySelector CSS selector se element deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element ki class mein 'active' jodne ke liye.",
+              "template": "el.classList.___(\"active\");",
+              "answers": [
+                "add"
+              ],
+              "distractors": [
+                "push",
+                "append"
+              ],
+              "explain": "classList.add class jodta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: document se class 'box' wale sab elements lene ka code.",
+              "expected": "document.querySelectorAll(\".box\")",
+              "accepted": [
+                "document.querySelectorAll(\".box\")",
+                "document.querySelectorAll('.box')"
+              ],
+              "explain": "querySelectorAll(\".class\")"
+            }
           ]
         },
         {
@@ -111,9 +365,41 @@
           "concept": "element.addEventListener(\"click\", fn) event sunta hai. removeEventListener se hataate hain. Event object e mein e.target wo element hai jispar event hua. e.preventDefault() default action (jaise link ka navigation) rokta hai.",
           "example": "const btn = document.querySelector(\"button\");\nbtn.addEventListener(\"click\", e => {\n  console.log(e.target.textContent);\n});",
           "exercises": [
-            {"type": "choice", "prompt": "Event par function chalane ke liye?", "options": ["addEventListener", "onEvent2", "listen()", "bindEvent"], "answer": 0, "explain": "addEventListener event ko sunta hai."},
-            {"type": "fill", "prompt": "Event par element kya tha, ye batane wala property.", "template": "e.___", "answers": ["target"], "distractors": ["source", "element2"], "explain": "e.target event ka element deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: button par click listener jo console.log('hi') chalaye.", "expected": "btn.addEventListener(\"click\", () => console.log(\"hi\"));", "accepted": ["btn.addEventListener(\"click\", () => console.log(\"hi\"));", "btn.addEventListener('click', () => console.log('hi'));"], "explain": "addEventListener(\"click\", fn)"}
+            {
+              "type": "choice",
+              "prompt": "Event par function chalane ke liye?",
+              "options": [
+                "addEventListener",
+                "onEvent",
+                "listen()",
+                "bindEvent"
+              ],
+              "answer": 0,
+              "explain": "addEventListener event ko sunta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Event par element kya tha, ye batane wala property.",
+              "template": "e.___",
+              "answers": [
+                "target"
+              ],
+              "distractors": [
+                "source",
+                "element"
+              ],
+              "explain": "e.target event ka element deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: button par click listener jo console.log('hi') chalaye.",
+              "expected": "btn.addEventListener(\"click\", () => console.log(\"hi\"));",
+              "accepted": [
+                "btn.addEventListener(\"click\", () => console.log(\"hi\"));",
+                "btn.addEventListener('click', () => console.log('hi'));"
+              ],
+              "explain": "addEventListener(\"click\", fn)"
+            }
           ]
         }
       ]

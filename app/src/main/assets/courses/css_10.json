@@ -1,0 +1,118 @@
+{
+  "units": [
+    {
+      "title": "Advanced Layout aur Effects",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-a10",
+          "title": "grid-auto-flow aur place-items",
+          "concept": "grid-auto-flow items kaise bharte hain set karta hai, place-items align aur justify ek saath deta hai.",
+          "example": ".g {\n  display: grid;\n  grid-auto-flow: column;\n  place-items: center;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "place-items kya set karta hai?",
+              "options": [
+                "Align aur justify",
+                "Color",
+                "Font",
+                "Border"
+              ],
+              "answer": 0,
+              "explain": "place-items align-items aur justify-items ka shortcut hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid items column mein bharne ke liye.",
+              "template": "grid-auto-flow: ___;",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "row-col",
+                "side"
+              ],
+              "explain": "column flow set karta hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Grid ka sahi order.",
+              "lines": [
+                "display: grid;",
+                "place-items: center;",
+                ".g {"
+              ],
+              "explain": "Selector, display, align.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "type",
+              "prompt": "CSS mein text overflow ellipsis property ka naam likho.",
+              "expected": "text-overflow",
+              "accepted": [
+                "text-overflow"
+              ],
+              "explain": "text-overflow ... dikhata hai.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "css-a11",
+          "title": "@property aur clamp",
+          "concept": "@property CSS variable ka type batata hai. clamp() ek range mein value rakhta hai.",
+          "example": "@property --x { syntax: '<length>'; inherits: false; initial-value: 0px; }\np { width: clamp(100px, 50%, 400px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "clamp(min, val, max) kya karta hai?",
+              "options": [
+                "Sirf max deta hai",
+                "Value ko min aur max ke beech rakhta hai",
+                "Color badalta hai",
+                "Error deta hai"
+              ],
+              "answer": 1,
+              "explain": "clamp() range ke andar rakhta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Value ko 100px se kam na hone do.",
+              "template": "width: ___(100px, 50%, 400px);",
+              "answers": [
+                "clamp"
+              ],
+              "distractors": [
+                "min",
+                "max"
+              ],
+              "explain": "clamp() range set karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "@property ka order.",
+              "lines": [
+                "@property --x {",
+                "  syntax: '<length>';",
+                "}"
+              ],
+              "explain": "At-rule, syntax, close."
+            },
+            {
+              "type": "type",
+              "prompt": "clamp ka function naam likho.",
+              "expected": "clamp",
+              "accepted": [
+                "clamp"
+              ],
+              "explain": "clamp() CSS function hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

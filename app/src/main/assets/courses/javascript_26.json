@@ -1,0 +1,109 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Date Methods: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jsd-1",
+          "title": "JS Date Methods 1",
+          "concept": "getFullYear — saal; getMonth — month (0-11); getDate — tarikh (1-31); getDay — hafte ka din (0-6); getHours — ghanta; getMinutes — minute; getSeconds — second; getTime — milliseconds since 1970",
+          "example": "d.getFullYear()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'saal' kaun sa Date method hai?",
+              "options": [
+                "getFullYear",
+                "getMonth",
+                "getDate",
+                "getDay"
+              ],
+              "answer": 0,
+              "explain": "getFullYear: saal."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (month (0-11)).",
+              "template": "d.___()",
+              "answers": [
+                "getMonth"
+              ],
+              "distractors": [
+                "toJSON",
+                "valueOf"
+              ],
+              "explain": "getMonth: month (0-11)."
+            }
+          ]
+        },
+        {
+          "id": "jsd-2",
+          "title": "JS Date Methods 2",
+          "concept": "Date.now — abhi ka time ms mein; toISOString — ISO string; toDateString — readable date string; toLocaleDateString — local format date; setFullYear — saal set; setDate — tarikh set; setMonth — month set; setHours — ghanta set",
+          "example": "Date.Date.now()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'abhi ka time ms mein' kaun sa Date method hai?",
+              "options": [
+                "Date.now",
+                "getFullYear",
+                "getMonth",
+                "getDate"
+              ],
+              "answer": 0,
+              "explain": "Date.now: abhi ka time ms mein."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (ISO string).",
+              "template": "d.___()",
+              "answers": [
+                "toISOString"
+              ],
+              "distractors": [
+                "toJSON",
+                "valueOf"
+              ],
+              "explain": "toISOString: ISO string."
+            }
+          ]
+        },
+        {
+          "id": "jsd-3",
+          "title": "JS Date Methods 3",
+          "concept": "getTimezoneOffset — timezone offset minutes; Date.parse — string se ms; toJSON — JSON ke liye date string; valueOf — number value",
+          "example": "d.getTimezoneOffset()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'timezone offset minutes' kaun sa Date method hai?",
+              "options": [
+                "getTimezoneOffset",
+                "getFullYear",
+                "getMonth",
+                "getDate"
+              ],
+              "answer": 0,
+              "explain": "getTimezoneOffset: timezone offset minutes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (string se ms).",
+              "template": "Date.___(\"2026-01-01\")",
+              "answers": [
+                "Date.parse"
+              ],
+              "distractors": [
+                "toJSON",
+                "valueOf"
+              ],
+              "explain": "Date.parse: string se ms."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

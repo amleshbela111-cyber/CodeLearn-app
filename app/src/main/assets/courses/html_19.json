@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "HTML ARIA aur Tags Complete",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "h19-1",
+          "title": "ARIA: tooltip aur toolbar",
+          "concept": "tooltip chhota hint hai, toolbar buttons ka group hai.",
+          "example": "<button aria-describedby=\"tip\">Save</button>\n<span role=\"tooltip\" id=\"tip\">Save file</span>\n<div role=\"toolbar\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Chhota hint ka role?",
+              "options": [
+                "tooltip",
+                "hint",
+                "popup",
+                "label"
+              ],
+              "answer": 0,
+              "explain": "tooltip."
+            },
+            {
+              "type": "fill",
+              "prompt": "Buttons ka group role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "toolbar"
+              ],
+              "distractors": [
+                "group",
+                "bar"
+              ],
+              "explain": "toolbar."
+            }
+          ]
+        },
+        {
+          "id": "h19-2",
+          "title": "ARIA: treegrid aur row",
+          "concept": "treegrid tree aur grid ka mel hai (expandable table).",
+          "example": "<div role=\"treegrid\">\n  <div role=\"row\"></div>\n</div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Expandable table ka role?",
+              "options": [
+                "treegrid",
+                "tree",
+                "table",
+                "nested"
+              ],
+              "answer": 0,
+              "explain": "treegrid.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Table row role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "row"
+              ],
+              "distractors": [
+                "tr",
+                "line"
+              ],
+              "explain": "row.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "h19-3",
+          "title": "ARIA: switch aur radiogroup",
+          "concept": "switch on/off toggle hai, radiogroup radio buttons ka group.",
+          "example": "<div role=\"switch\" aria-checked=\"false\"></div>\n<div role=\"radiogroup\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "On/off toggle ka role?",
+              "options": [
+                "switch",
+                "toggle",
+                "on",
+                "button"
+              ],
+              "answer": 0,
+              "explain": "switch."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radio group ka role.",
+              "template": "<div role=\"___\">",
+              "answers": [
+                "radiogroup"
+              ],
+              "distractors": [
+                "radios",
+                "group"
+              ],
+              "explain": "radiogroup."
+            }
+          ]
+        },
+        {
+          "id": "h19-4",
+          "title": "ARIA: spinbutton aur searchbox",
+          "concept": "spinbutton number up/down ke saath, searchbox search input.",
+          "example": "<input role=\"spinbutton\" aria-valuenow=\"2\">\n<input role=\"searchbox\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Up/down number input ka role?",
+              "options": [
+                "spinbutton",
+                "number",
+                "stepper",
+                "counter"
+              ],
+              "answer": 0,
+              "explain": "spinbutton."
+            },
+            {
+              "type": "fill",
+              "prompt": "Search input ka role.",
+              "template": "<input role=\"___\">",
+              "answers": [
+                "searchbox"
+              ],
+              "distractors": [
+                "search",
+                "find"
+              ],
+              "explain": "searchbox."
+            }
+          ]
+        },
+        {
+          "id": "h19-5",
+          "title": "ARIA: banner, contentinfo aur complementary",
+          "concept": "banner header, contentinfo footer, complementary sidebar ka role.",
+          "example": "<header role=\"banner\"></header>\n<footer role=\"contentinfo\"></footer>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Header ka landmark role?",
+              "options": [
+                "banner",
+                "header",
+                "top",
+                "head"
+              ],
+              "answer": 0,
+              "explain": "banner."
+            },
+            {
+              "type": "fill",
+              "prompt": "Footer ka landmark role.",
+              "template": "<footer role=\"___\">",
+              "answers": [
+                "contentinfo"
+              ],
+              "distractors": [
+                "footer",
+                "bottom"
+              ],
+              "explain": "contentinfo."
+            }
+          ]
+        },
+        {
+          "id": "h19-6",
+          "title": "ARIA: aria-busy aur aria-atomic",
+          "concept": "aria-busy loading batata hai, aria-atomic poora region dobara padhwata hai.",
+          "example": "<div aria-busy=\"true\"></div>\n<div aria-live=\"polite\" aria-atomic=\"true\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Loading state ka attribute?",
+              "options": [
+                "aria-busy",
+                "loading",
+                "wait",
+                "spin"
+              ],
+              "answer": 0,
+              "explain": "aria-busy."
+            },
+            {
+              "type": "fill",
+              "prompt": "Poora region padhne ke liye.",
+              "template": "<div aria-live=\"polite\" ___=\"true\">",
+              "answers": [
+                "aria-atomic"
+              ],
+              "distractors": [
+                "atomic",
+                "all"
+              ],
+              "explain": "aria-atomic."
+            }
+          ]
+        },
+        {
+          "id": "h19-7",
+          "title": "ARIA: aria-pressed aur aria-current",
+          "concept": "toggle button pressed batata hai, aria-current current page/step batata hai.",
+          "example": "<button aria-pressed=\"true\">Bold</button>\n<a aria-current=\"page\">Home</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Toggle button state?",
+              "options": [
+                "aria-pressed",
+                "pressed",
+                "on",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "aria-pressed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Current page ka attribute.",
+              "template": "<a ___=\"page\">",
+              "answers": [
+                "aria-current"
+              ],
+              "distractors": [
+                "current",
+                "active"
+              ],
+              "explain": "aria-current."
+            }
+          ]
+        },
+        {
+          "id": "h19-8",
+          "title": "ARIA: aria-expanded aur aria-controls",
+          "concept": "expanded batata hai khula hai ya band, controls kis element ko control karta hai.",
+          "example": "<button aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Khula hai ya band?",
+              "options": [
+                "aria-expanded",
+                "open",
+                "state",
+                "expand"
+              ],
+              "answer": 0,
+              "explain": "aria-expanded."
+            },
+            {
+              "type": "fill",
+              "prompt": "Kis element ko control karta hai.",
+              "template": "<button ___=\"menu\">",
+              "answers": [
+                "aria-controls"
+              ],
+              "distractors": [
+                "control",
+                "target"
+              ],
+              "explain": "aria-controls."
+            }
+          ]
+        },
+        {
+          "id": "h19-9",
+          "title": "Tags: wbr aur bdi",
+          "concept": "wbr line break ka suggestion hai, bdi text direction alag rakhta hai.",
+          "example": "<p>Very<wbr>Long<wbr>Word</p>\n<bdi>مرحبا</bdi>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Line break ka suggestion tag?",
+              "options": [
+                "wbr",
+                "br",
+                "break",
+                "nobr"
+              ],
+              "answer": 0,
+              "explain": "wbr."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text direction alag rakhne ka tag.",
+              "template": "<___>text</bdi>",
+              "answers": [
+                "bdi"
+              ],
+              "distractors": [
+                "bd",
+                "dir"
+              ],
+              "explain": "bdi."
+            }
+          ]
+        },
+        {
+          "id": "h19-10",
+          "title": "Tags: bdo, ruby aur data",
+          "concept": "bdo text direction ulta karta hai, ruby east asian text ke upar annotation deta hai.",
+          "example": "<bdo dir=\"rtl\">abc</bdo>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text direction ulta karne ka tag?",
+              "options": [
+                "bdo",
+                "rtl",
+                "flip",
+                "dir"
+              ],
+              "answer": 0,
+              "explain": "bdo."
+            },
+            {
+              "type": "fill",
+              "prompt": "Annotation ke liye tag.",
+              "template": "<___>漢<rt>kan</rt></ruby>",
+              "answers": [
+                "ruby"
+              ],
+              "distractors": [
+                "rubi",
+                "note"
+              ],
+              "explain": "ruby."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

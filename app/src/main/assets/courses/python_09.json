@@ -1,0 +1,229 @@
+{
+  "units": [
+    {
+      "title": "Standard Library",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-a8",
+          "title": "datetime aur Counter/deque",
+          "concept": "datetime se date/time milta hai. Counter items ginta hai, deque dono sire se fast add/remove karta hai.",
+          "example": "from datetime import date\nfrom collections import Counter, deque\nprint(date(2026, 12, 10).year)\nprint(Counter('aab')['a'])\nq = deque([1]); q.appendleft(0); print(q)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Counter kya karta hai?",
+              "options": [
+                "Sum karta hai",
+                "Items ki ginti karta hai",
+                "Sort karta hai",
+                "Error deta hai"
+              ],
+              "answer": 1,
+              "explain": "Counter ginti ka dictionary jaisa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Deque ke start mein item jodo.",
+              "template": "q.___(0)",
+              "answers": [
+                "appendleft"
+              ],
+              "distractors": [
+                "append",
+                "push"
+              ],
+              "explain": "appendleft() start mein jodta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Date import karke aaj ka year print karo.",
+              "lines": [
+                "print(date.today().year)",
+                "from datetime import date"
+              ],
+              "explain": "Pehle import, phir use."
+            },
+            {
+              "type": "type",
+              "prompt": "Counter import karne ka code likho.",
+              "expected": "from collections import Counter",
+              "accepted": [
+                "from collections import Counter"
+              ],
+              "explain": "collections module se import hota hai."
+            }
+          ]
+        },
+        {
+          "id": "py-a9",
+          "title": "os aur sys",
+          "concept": "os file/folder aur environment se kaam karta hai, sys interpreter ki info deta hai aur exit karta hai.",
+          "example": "import os, sys\nprint(os.getcwd())\nprint(sys.version_info.major)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Current folder kaunsa function deta hai?",
+              "options": [
+                "os.getcwd()",
+                "sys.exit()",
+                "os.list()",
+                "sys.path()"
+              ],
+              "answer": 0,
+              "explain": "os.getcwd() current directory deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Program band karne ke liye sys ka function.",
+              "template": "sys.___()",
+              "answers": [
+                "exit"
+              ],
+              "distractors": [
+                "stop",
+                "end"
+              ],
+              "explain": "sys.exit() program band karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "os module import karne ka code likho.",
+              "expected": "import os",
+              "accepted": [
+                "import os"
+              ],
+              "explain": "os import karte hain."
+            },
+            {
+              "type": "choice",
+              "prompt": "sys.argv kya deta hai?",
+              "options": [
+                "Command-line arguments",
+                "Error",
+                "Dictionary",
+                "Module list"
+              ],
+              "answer": 0,
+              "explain": "argv command line ke args ki list hai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regex aur Asyncio",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "py-a10",
+          "title": "re ke advanced patterns",
+          "concept": "re.search pattern dhoondhta hai, re.findall sab matches deta hai, groups () se alag hote hain.",
+          "example": "import re\nprint(re.findall(r'\\d+', 'a1b22'))\nm = re.search(r'(\\w+)@', 'ravi@mail')\nprint(m.group(1))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "re.findall(r'\\d+', 'a1b22') kya dega?",
+              "options": [
+                "['1','22']",
+                "['a1b22']",
+                "['1']",
+                "None"
+              ],
+              "answer": 0,
+              "explain": "\\d+ sab digit groups pakadta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pattern mein koi bhi digit ke liye.",
+              "template": "r'___+'",
+              "answers": [
+                "\\d"
+              ],
+              "distractors": [
+                "d",
+                "\\D"
+              ],
+              "explain": "\\d digit ke liye hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Text mein 'abc' dhoondhne ka code.",
+              "lines": [
+                "m = re.search('abc', text)",
+                "import re",
+                "print(m)"
+              ],
+              "explain": "Import, search, print."
+            },
+            {
+              "type": "type",
+              "prompt": "Ek digit match karne ka raw pattern likho.",
+              "expected": "r'\\d'",
+              "accepted": [
+                "r'\\d'"
+              ],
+              "explain": "raw string mein \\d likhte hain."
+            }
+          ]
+        },
+        {
+          "id": "py-a11",
+          "title": "asyncio ke basics",
+          "concept": "async def coroutine banata hai, await us ka result wait karke leta hai, asyncio.run() chalata hai.",
+          "example": "import asyncio\nasync def hi():\n    await asyncio.sleep(1)\n    print('hi')\nasyncio.run(hi())",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "async function kya banata hai?",
+              "options": [
+                "Coroutine",
+                "Class",
+                "Module",
+                "Loop"
+              ],
+              "answer": 0,
+              "explain": "async def coroutine banata hai.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Coroutine ko run karne ka function.",
+              "template": "asyncio.___(main())",
+              "answers": [
+                "run"
+              ],
+              "distractors": [
+                "start",
+                "go"
+              ],
+              "explain": "asyncio.run() chalata hai.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Async function banane ka order.",
+              "lines": [
+                "async def f():",
+                "    await asyncio.sleep(1)",
+                "asyncio.run(f())"
+              ],
+              "explain": "Define, phir run.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Coroutine sleep ka await likho (1 sec).",
+              "expected": "await asyncio.sleep(1)",
+              "accepted": [
+                "await asyncio.sleep(1)"
+              ],
+              "explain": "await sleep ke saath chalta hai.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

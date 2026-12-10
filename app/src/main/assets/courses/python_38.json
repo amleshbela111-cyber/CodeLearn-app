@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "Python Django: Aur Gehrai",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pydj-1",
+          "title": "Django: Model Meta aur ordering",
+          "concept": "Model ke andar Meta class se default ordering.",
+          "example": "class Meta:\n    ordering = ['-id']",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default ordering set karne ka option?",
+              "options": [
+                "ordering",
+                "sort2",
+                "order_by2",
+                "arrange2"
+              ],
+              "answer": 0,
+              "explain": "ordering."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "Meta ke andar ___ = ['-id']",
+              "answers": [
+                "ordering"
+              ],
+              "distractors": [
+                "sort2",
+                "order2"
+              ],
+              "explain": "ordering."
+            }
+          ]
+        },
+        {
+          "id": "pydj-2",
+          "title": "Django: choices fields",
+          "concept": "Field options jaise choices.",
+          "example": "status = models.CharField(choices=STATUS)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Choices dene wala field option?",
+              "options": [
+                "choices",
+                "options2",
+                "pick2",
+                "list2"
+              ],
+              "answer": 0,
+              "explain": "choices."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "models.CharField(___=STATUS)",
+              "answers": [
+                "choices"
+              ],
+              "distractors": [
+                "option2",
+                "select2"
+              ],
+              "explain": "choices."
+            }
+          ]
+        },
+        {
+          "id": "pydj-3",
+          "title": "Django: ForeignKey aur on_delete",
+          "concept": "Doosre model se relation.",
+          "example": "author = models.ForeignKey(User, on_delete=models.CASCADE)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Relation field?",
+              "options": [
+                "ForeignKey",
+                "Link2",
+                "Relation2",
+                "Ref2"
+              ],
+              "answer": 0,
+              "explain": "ForeignKey."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "models.___(User)",
+              "answers": [
+                "ForeignKey"
+              ],
+              "distractors": [
+                "OneToOne2",
+                "Link2"
+              ],
+              "explain": "ForeignKey."
+            }
+          ]
+        },
+        {
+          "id": "pydj-4",
+          "title": "Django: ManyToManyField",
+          "concept": "Kai se kai relation.",
+          "example": "tags = models.ManyToManyField(Tag)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Many-to-many field?",
+              "options": [
+                "ManyToManyField",
+                "ManyField2",
+                "MultiKey2",
+                "Mapping2"
+              ],
+              "answer": 0,
+              "explain": "ManyToManyField."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "models.___(Tag)",
+              "answers": [
+                "ManyToManyField"
+              ],
+              "distractors": [
+                "ManyField2",
+                "Multi2"
+              ],
+              "explain": "ManyToManyField."
+            }
+          ]
+        },
+        {
+          "id": "pydj-5",
+          "title": "Django: get_object_or_404",
+          "concept": "Object na mile to 404 page.",
+          "example": "get_object_or_404(Post, pk=1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object na mile to kya?",
+              "options": [
+                "404 page",
+                "error2",
+                "None2",
+                "blank2"
+              ],
+              "answer": 0,
+              "explain": "404 page."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "___(Post, pk=1)",
+              "answers": [
+                "get_object_or_404"
+              ],
+              "distractors": [
+                "get2",
+                "find2"
+              ],
+              "explain": "get_object_or_404."
+            }
+          ]
+        },
+        {
+          "id": "pydj-6",
+          "title": "Django: reverse",
+          "concept": "URL name se URL.",
+          "example": "from django.urls import reverse",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Name se URL banana?",
+              "options": [
+                "reverse",
+                "link2",
+                "path2",
+                "route2"
+              ],
+              "answer": 0,
+              "explain": "reverse()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from django.urls import ___",
+              "answers": [
+                "reverse"
+              ],
+              "distractors": [
+                "route2",
+                "link2"
+              ],
+              "explain": "reverse."
+            }
+          ]
+        },
+        {
+          "id": "pydj-7",
+          "title": "Django: csrf_token",
+          "concept": "Form security tag.",
+          "example": "{% csrf_token %}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form security tag?",
+              "options": [
+                "csrf_token",
+                "token2",
+                "secure2",
+                "auth2"
+              ],
+              "answer": 0,
+              "explain": "csrf_token."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "{% ___ %}",
+              "answers": [
+                "csrf_token"
+              ],
+              "distractors": [
+                "token2",
+                "secure2"
+              ],
+              "explain": "csrf_token."
+            }
+          ]
+        },
+        {
+          "id": "pydj-8",
+          "title": "Django: include URLs",
+          "concept": "App URLs ko include karna.",
+          "example": "path('blog/', include('blog.urls'))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "URLs ko include karne ka function?",
+              "options": [
+                "include",
+                "import2",
+                "load2",
+                "attach2"
+              ],
+              "answer": 0,
+              "explain": "include()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "path('x/', ___('blog.urls'))",
+              "answers": [
+                "include"
+              ],
+              "distractors": [
+                "import2",
+                "load2"
+              ],
+              "explain": "include."
+            }
+          ]
+        },
+        {
+          "id": "pydj-9",
+          "title": "Django: session",
+          "concept": "User ka data request ke beech.",
+          "example": "request.session['user'] = 1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Session dict ka naam?",
+              "options": [
+                "request.session",
+                "session2",
+                "cookie2",
+                "store2"
+              ],
+              "answer": 0,
+              "explain": "request.session."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "request.___['user'] = 1",
+              "answers": [
+                "session"
+              ],
+              "distractors": [
+                "cookie2",
+                "store2"
+              ],
+              "explain": "session."
+            }
+          ]
+        },
+        {
+          "id": "pydj-10",
+          "title": "Django: messages",
+          "concept": "Ek baar ka message.",
+          "example": "messages.success(request, 'Saved')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Success message ka function?",
+              "options": [
+                "messages.success",
+                "flash2",
+                "alert2",
+                "notify2"
+              ],
+              "answer": 0,
+              "explain": "messages.success()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "messages.___(request, 'x')",
+              "answers": [
+                "success"
+              ],
+              "distractors": [
+                "flash2",
+                "alert2"
+              ],
+              "explain": "success."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

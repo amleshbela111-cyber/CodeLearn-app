@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "Python Machine Learning: Aur Gehrai",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pyml-1",
+          "title": "ML: StandardScaler",
+          "concept": "Features ko same scale par laana.",
+          "example": "from sklearn.preprocessing import StandardScaler",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scaling class?",
+              "options": [
+                "StandardScaler",
+                "Scaler2",
+                "Normalize2",
+                "Scale2"
+              ],
+              "answer": 0,
+              "explain": "StandardScaler."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.preprocessing import ___",
+              "answers": [
+                "StandardScaler"
+              ],
+              "distractors": [
+                "Scaler2",
+                "Scale2"
+              ],
+              "explain": "StandardScaler."
+            }
+          ]
+        },
+        {
+          "id": "pyml-2",
+          "title": "ML: OneHotEncoder",
+          "concept": "Categories ko 0/1 columns mein.",
+          "example": "from sklearn.preprocessing import OneHotEncoder",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Categories ko 0/1 columns mein?",
+              "options": [
+                "OneHotEncoder",
+                "LabelEncoder2",
+                "Dummy2",
+                "Encode2"
+              ],
+              "answer": 0,
+              "explain": "OneHotEncoder."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.preprocessing import ___",
+              "answers": [
+                "OneHotEncoder"
+              ],
+              "distractors": [
+                "Encoder2",
+                "OneHot2"
+              ],
+              "explain": "OneHotEncoder."
+            }
+          ]
+        },
+        {
+          "id": "pyml-3",
+          "title": "ML: LogisticRegression",
+          "concept": "Yes/No classification.",
+          "example": "from sklearn.linear_model import LogisticRegression",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Yes/No ke liye model?",
+              "options": [
+                "LogisticRegression",
+                "LinearRegression2",
+                "KMeans2",
+                "PCA2"
+              ],
+              "answer": 0,
+              "explain": "LogisticRegression."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "model = ___()",
+              "answers": [
+                "LogisticRegression"
+              ],
+              "distractors": [
+                "Logistic2",
+                "LogReg2"
+              ],
+              "explain": "LogisticRegression()."
+            }
+          ]
+        },
+        {
+          "id": "pyml-4",
+          "title": "ML: RandomForestClassifier",
+          "concept": "Kai trees ka vote.",
+          "example": "from sklearn.ensemble import RandomForestClassifier",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Trees ka ensemble?",
+              "options": [
+                "RandomForestClassifier",
+                "ForestTree2",
+                "BigTree2",
+                "Ensemble2"
+              ],
+              "answer": 0,
+              "explain": "RandomForestClassifier."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.ensemble import ___",
+              "answers": [
+                "RandomForestClassifier"
+              ],
+              "distractors": [
+                "RandomForest2",
+                "Forest2"
+              ],
+              "explain": "RandomForestClassifier."
+            }
+          ]
+        },
+        {
+          "id": "pyml-5",
+          "title": "ML: SVC",
+          "concept": "Support vector classifier.",
+          "example": "from sklearn.svm import SVC",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "SVM classifier class?",
+              "options": [
+                "SVC",
+                "SVM2",
+                "Vector2",
+                "SupportModel2"
+              ],
+              "answer": 0,
+              "explain": "SVC."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "model = ___()",
+              "answers": [
+                "SVC"
+              ],
+              "distractors": [
+                "SVM2",
+                "Vector2"
+              ],
+              "explain": "SVC()."
+            }
+          ]
+        },
+        {
+          "id": "pyml-6",
+          "title": "ML: GridSearchCV",
+          "concept": "Best hyperparameters dhoondhna.",
+          "example": "GridSearchCV(model, param_grid)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Best parameters dhoondhne ka tool?",
+              "options": [
+                "GridSearchCV",
+                "BestParams2",
+                "Tuner2",
+                "Search2"
+              ],
+              "answer": 0,
+              "explain": "GridSearchCV.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.model_selection import ___",
+              "answers": [
+                "GridSearchCV"
+              ],
+              "distractors": [
+                "ParamSearch2",
+                "Tuner2"
+              ],
+              "explain": "GridSearchCV.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "pyml-7",
+          "title": "ML: precision_score",
+          "concept": "Positive predictions kitne sahi.",
+          "example": "precision_score(y_test, pred)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Positive predictions kitne sahi?",
+              "options": [
+                "precision_score",
+                "accuracy2",
+                "recall2",
+                "f1_score2"
+              ],
+              "answer": 0,
+              "explain": "precision_score."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.metrics import ___",
+              "answers": [
+                "precision_score"
+              ],
+              "distractors": [
+                "precision2",
+                "prec2"
+              ],
+              "explain": "precision_score."
+            }
+          ]
+        },
+        {
+          "id": "pyml-8",
+          "title": "ML: f1_score",
+          "concept": "Precision aur recall ka balance.",
+          "example": "f1_score(y_test, pred)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Precision aur recall ka harmonic mean?",
+              "options": [
+                "f1_score",
+                "mean_score2",
+                "harmonic2",
+                "balance2"
+              ],
+              "answer": 0,
+              "explain": "f1_score."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "from sklearn.metrics import ___",
+              "answers": [
+                "f1_score"
+              ],
+              "distractors": [
+                "f1_metric2",
+                "f2_score2"
+              ],
+              "explain": "f1_score."
+            }
+          ]
+        },
+        {
+          "id": "pyml-9",
+          "title": "ML: test_size",
+          "concept": "Test data ka hissa.",
+          "example": "train_test_split(X, y, test_size=0.2)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Test ka hissa set karne ka argument?",
+              "options": [
+                "test_size",
+                "split2",
+                "ratio2",
+                "test2"
+              ],
+              "answer": 0,
+              "explain": "test_size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "train_test_split(X, y, ___=0.2)",
+              "answers": [
+                "test_size"
+              ],
+              "distractors": [
+                "split2",
+                "ratio2"
+              ],
+              "explain": "test_size."
+            }
+          ]
+        },
+        {
+          "id": "pyml-10",
+          "title": "ML: random_state",
+          "concept": "Reproducible result.",
+          "example": "train_test_split(X, y, random_state=42)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Same result har baar ke liye?",
+              "options": [
+                "random_state",
+                "seed2",
+                "fixed2",
+                "rs2"
+              ],
+              "answer": 0,
+              "explain": "random_state."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "model(random_state=___)",
+              "answers": [
+                "42"
+              ],
+              "distractors": [
+                "0 2",
+                "x2"
+              ],
+              "explain": "koi fixed number."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

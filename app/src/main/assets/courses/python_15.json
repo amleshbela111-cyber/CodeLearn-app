@@ -1,0 +1,144 @@
+{
+  "units": [
+    {
+      "title": "Matplotlib Deep",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "mpl-1",
+          "title": "Line aur bar chart",
+          "concept": "plt.plot line, plt.bar bar chart banata hai. title aur labels se chart samajh aata hai.",
+          "example": "import matplotlib.pyplot as plt\nplt.bar(['a','b'], [3,5])\nplt.title('Sales')\nplt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bar chart ka function?",
+              "options": [
+                "plt.bar",
+                "plt.column",
+                "plt.hist2",
+                "plt.box2"
+              ],
+              "answer": 0,
+              "explain": "plt.bar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chart ka title set karne ka function.",
+              "template": "plt.___('Sales')",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "name",
+                "head"
+              ],
+              "explain": "plt.title."
+            }
+          ]
+        },
+        {
+          "id": "mpl-2",
+          "title": "Labels, legend aur grid",
+          "concept": "xlabel, ylabel axis ka naam hai. legend() line ka naam dikhata hai. grid() grid lines.",
+          "example": "import matplotlib.pyplot as plt\nplt.plot([1,2], label='x')\nplt.legend()\nplt.grid(True)\nplt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "X-axis ka label?",
+              "options": [
+                "xlabel",
+                "xname",
+                "x_title",
+                "axisx"
+              ],
+              "answer": 0,
+              "explain": "xlabel.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Legend dikhane ka function.",
+              "template": "plt.___()",
+              "answers": [
+                "legend"
+              ],
+              "distractors": [
+                "label",
+                "key"
+              ],
+              "explain": "legend().",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "mpl-3",
+          "title": "Scatter, histogram aur pie chart",
+          "concept": "scatter points, hist distribution, pie circular chart.",
+          "example": "import matplotlib.pyplot as plt\nplt.scatter([1,2],[3,4])\nplt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Points ka chart?",
+              "options": [
+                "scatter",
+                "pie",
+                "hist",
+                "bar"
+              ],
+              "answer": 0,
+              "explain": "scatter."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pie chart ka function.",
+              "template": "plt.___([30,70])",
+              "answers": [
+                "pie"
+              ],
+              "distractors": [
+                "circle",
+                "donut"
+              ],
+              "explain": "plt.pie."
+            }
+          ]
+        },
+        {
+          "id": "mpl-4",
+          "title": "Subplot aur figure size",
+          "concept": "subplot ek figure mein kai charts banata hai. figsize size set karta hai.",
+          "example": "import matplotlib.pyplot as plt\nfig = plt.figure(figsize=(5,3))\nplt.subplot(1,2,1)\nplt.plot([1,2])\nplt.show()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek figure mein kai charts?",
+              "options": [
+                "subplot",
+                "multi",
+                "group",
+                "grid"
+              ],
+              "answer": 0,
+              "explain": "subplot."
+            },
+            {
+              "type": "fill",
+              "prompt": "Figure ka size argument.",
+              "template": "plt.figure(___=(5,3))",
+              "answers": [
+                "figsize"
+              ],
+              "distractors": [
+                "size",
+                "dim"
+              ],
+              "explain": "figsize."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

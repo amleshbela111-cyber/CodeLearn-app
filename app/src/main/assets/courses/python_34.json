@@ -1,0 +1,441 @@
+{
+  "units": [
+    {
+      "title": "Python Django, Pandas, Matplotlib aur NumPy: Aur Detail",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "dj-3-python_34",
+          "title": "Django: forms aur ModelForm",
+          "concept": "HTML form Django se.",
+          "example": "class PostForm(forms.ModelForm): class Meta: model = Post; fields = '__all__'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Model se form banane ka base?",
+              "options": [
+                "ModelForm",
+                "FormModel2",
+                "ModelInput2",
+                "FormBase2"
+              ],
+              "answer": 0,
+              "explain": "ModelForm."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form fields sab ke liye.",
+              "template": "fields = '___'",
+              "answers": [
+                "__all__"
+              ],
+              "distractors": [
+                "all2",
+                "*2"
+              ],
+              "explain": "'__all__'."
+            }
+          ]
+        },
+        {
+          "id": "dj-4",
+          "title": "Django: views aur URLs",
+          "concept": "request ko function se jodna.",
+          "example": "path('', views.home)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "URL ka function?",
+              "options": [
+                "path()",
+                "route2()",
+                "url2()",
+                "link2()"
+              ],
+              "answer": 0,
+              "explain": "path()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Request ka object naam.",
+              "template": "def home(___):",
+              "answers": [
+                "request"
+              ],
+              "distractors": [
+                "req2",
+                "r2"
+              ],
+              "explain": "request."
+            }
+          ]
+        },
+        {
+          "id": "dj-5",
+          "title": "Django: templates aur context",
+          "concept": "HTML mein data dikhana.",
+          "example": "{{ name }}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Template variable syntax?",
+              "options": [
+                "{{ }}",
+                "{% %}2 (logic ke liye)",
+                "[[ ]]2",
+                "<% %>2"
+              ],
+              "answer": 0,
+              "explain": "{{ }}."
+            },
+            {
+              "type": "fill",
+              "prompt": "Loop tag template mein.",
+              "template": "{% ___ item in items %}",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "loop2",
+                "each2"
+              ],
+              "explain": "for."
+            }
+          ]
+        },
+        {
+          "id": "dj-6",
+          "title": "Django: admin aur superuser",
+          "concept": "built-in admin panel.",
+          "example": "python manage.py createsuperuser",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Admin user banane ka command?",
+              "options": [
+                "createsuperuser",
+                "makeadmin2",
+                "newadmin2",
+                "adduser2"
+              ],
+              "answer": 0,
+              "explain": "createsuperuser."
+            },
+            {
+              "type": "fill",
+              "prompt": "Admin panel register.",
+              "template": "admin.site.___(Post)",
+              "answers": [
+                "register"
+              ],
+              "distractors": [
+                "add2",
+                "show2"
+              ],
+              "explain": "register()."
+            }
+          ]
+        },
+        {
+          "id": "dj-7",
+          "title": "Django: runserver aur settings",
+          "concept": "development server.",
+          "example": "python manage.py runserver",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dev server chalane ka command?",
+              "options": [
+                "runserver",
+                "start2",
+                "serve2",
+                "run2"
+              ],
+              "answer": 0,
+              "explain": "runserver."
+            },
+            {
+              "type": "fill",
+              "prompt": "Installed apps settings mein.",
+              "template": "INSTALLED_APPS = [ ___ ]",
+              "answers": [
+                "'blog'"
+              ],
+              "distractors": [
+                "blog2",
+                "'app2'"
+              ],
+              "explain": "apps ka naam."
+            }
+          ]
+        },
+        {
+          "id": "pd-5",
+          "title": "Pandas: merge aur concat",
+          "concept": "do tables jodna.",
+          "example": "pd.merge(df1, df2, on='id')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keys par tables jodne ka function?",
+              "options": [
+                "merge",
+                "join2",
+                "combine2",
+                "link2"
+              ],
+              "answer": 0,
+              "explain": "pd.merge()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rows ko neeche jodna.",
+              "template": "pd.___([df1, df2])",
+              "answers": [
+                "concat"
+              ],
+              "distractors": [
+                "append2",
+                "stack2"
+              ],
+              "explain": "pd.concat()."
+            }
+          ]
+        },
+        {
+          "id": "pd-6",
+          "title": "Pandas: pivot_table aur apply",
+          "concept": "table ko reshape.",
+          "example": "df.pivot_table(index='a', values='b', aggfunc='sum')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Reshape karne wala summary table?",
+              "options": [
+                "pivot_table",
+                "pivot2",
+                "table2",
+                "reshape2"
+              ],
+              "answer": 0,
+              "explain": "pivot_table."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har value par function lagana.",
+              "template": "df['a'].___(lambda x: x*2)",
+              "answers": [
+                "apply"
+              ],
+              "distractors": [
+                "map2",
+                "run2"
+              ],
+              "explain": "apply()."
+            }
+          ]
+        },
+        {
+          "id": "pd-7",
+          "title": "Pandas: loc aur iloc",
+          "concept": "label aur position se select.",
+          "example": "df.loc[0, 'a']; df.iloc[0, 0]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Label se row select?",
+              "options": [
+                "loc",
+                "iloc2",
+                "at2",
+                "pos2"
+              ],
+              "answer": 0,
+              "explain": "loc."
+            },
+            {
+              "type": "fill",
+              "prompt": "Position se row select.",
+              "template": "df.___[0]",
+              "answers": [
+                "iloc"
+              ],
+              "distractors": [
+                "loc2",
+                "pos2"
+              ],
+              "explain": "iloc."
+            }
+          ]
+        },
+        {
+          "id": "pd-8",
+          "title": "Pandas: value_counts aur unique",
+          "concept": "ginti aur unique values.",
+          "example": "df['a'].value_counts()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har value kitni baar?",
+              "options": [
+                "value_counts",
+                "count_all2",
+                "freq2",
+                "tally2"
+              ],
+              "answer": 0,
+              "explain": "value_counts()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Unique values.",
+              "template": "df['a'].___()",
+              "answers": [
+                "unique"
+              ],
+              "distractors": [
+                "uniq2",
+                "distinct2"
+              ],
+              "explain": "unique()."
+            }
+          ]
+        },
+        {
+          "id": "mp-3",
+          "title": "Matplotlib: subplot aur figure",
+          "concept": "ek figure mein kai charts.",
+          "example": "fig, ax = plt.subplots(1, 2)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Kai charts ek figure mein?",
+              "options": [
+                "subplots",
+                "subplot2 (alag)",
+                "multi2",
+                "grid2"
+              ],
+              "answer": 0,
+              "explain": "plt.subplots()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Figure size set.",
+              "template": "plt.figure(___=(8, 4))",
+              "answers": [
+                "figsize"
+              ],
+              "distractors": [
+                "size2",
+                "dim2"
+              ],
+              "explain": "figsize."
+            }
+          ]
+        },
+        {
+          "id": "mp-4",
+          "title": "Matplotlib: legend aur grid",
+          "concept": "chart ke niche ka label aur grid lines.",
+          "example": "plt.legend(); plt.grid(True)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Series ka label box?",
+              "options": [
+                "legend()",
+                "label2()",
+                "key2()",
+                "box2()"
+              ],
+              "answer": 0,
+              "explain": "legend().",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid lines on.",
+              "template": "plt.___(True)",
+              "answers": [
+                "grid"
+              ],
+              "distractors": [
+                "lines2",
+                "net2"
+              ],
+              "explain": "grid().",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "np-5",
+          "title": "NumPy: reshape aur transpose",
+          "concept": "array ka shape badalna.",
+          "example": "a.reshape(2, 3); a.T",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Rows aur columns swap?",
+              "options": [
+                "transpose (.T)",
+                "reverse2",
+                "flip2",
+                "swap2"
+              ],
+              "answer": 0,
+              "explain": "transpose (.T)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array ko naya shape dena.",
+              "template": "a.___(2, 3)",
+              "answers": [
+                "reshape"
+              ],
+              "distractors": [
+                "resize2",
+                "shape2"
+              ],
+              "explain": "reshape()."
+            }
+          ]
+        },
+        {
+          "id": "np-6",
+          "title": "NumPy: random aur where",
+          "concept": "random numbers aur condition.",
+          "example": "np.random.rand(3); np.where(a > 2, 1, 0)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Condition ke hisaab se value?",
+              "options": [
+                "np.where",
+                "np.select2",
+                "np.if2",
+                "np.cond2"
+              ],
+              "answer": 0,
+              "explain": "np.where."
+            },
+            {
+              "type": "fill",
+              "prompt": "0 se 1 ke random numbers.",
+              "template": "np.random.___(3)",
+              "answers": [
+                "rand"
+              ],
+              "distractors": [
+                "random2",
+                "float2"
+              ],
+              "explain": "rand()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

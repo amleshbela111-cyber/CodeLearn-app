@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "title": "JavaScript Missing Syllabus Topics",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "jx-1",
+          "title": "Number properties: MAX_SAFE_INTEGER, MIN_VALUE, Infinity",
+          "concept": "number ki limits.",
+          "example": "console.log(Number.MAX_SAFE_INTEGER);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Safe integer ki max value property?",
+              "options": [
+                "Number.MAX_SAFE_INTEGER",
+                "Number.MAX_INT2",
+                "Number.BIG2",
+                "Math.MAX2"
+              ],
+              "answer": 0,
+              "explain": "Number.MAX_SAFE_INTEGER."
+            },
+            {
+              "type": "fill",
+              "prompt": "Positive infinity.",
+              "template": "console.log(Number.___);",
+              "answers": [
+                "POSITIVE_INFINITY"
+              ],
+              "distractors": [
+                "INFINITY2",
+                "MAX2"
+              ],
+              "explain": "Number.POSITIVE_INFINITY ya Infinity."
+            }
+          ]
+        },
+        {
+          "id": "jx-2",
+          "title": "Array iteration: forEach, entries, keys, values",
+          "concept": "array par loop chalane ke tareeke.",
+          "example": "for (const [i, v] of arr.entries()) { }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Index aur value ek saath?",
+              "options": [
+                "entries()",
+                "keys()2",
+                "values()2",
+                "each2"
+              ],
+              "answer": 0,
+              "explain": "entries()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf index dene wala.",
+              "template": "for (const i of arr.___()) { }",
+              "answers": [
+                "keys"
+              ],
+              "distractors": [
+                "index2",
+                "idx2"
+              ],
+              "explain": "keys()."
+            }
+          ]
+        },
+        {
+          "id": "jx-3",
+          "title": "Array const aur mutation",
+          "concept": "const array ka reference fix hai, andar ka badal sakte hain.",
+          "example": "const a = [1]; a.push(2);",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "const array mein push ho sakta?",
+              "options": [
+                "haan",
+                "nahi",
+                "sirf pop2",
+                "sirf shift2"
+              ],
+              "answer": 0,
+              "explain": "haan, reference fix hai, content badal sakti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya array assign nahi kar sakte.",
+              "template": "const a = [1]; a ___ [2];",
+              "answers": [
+                "="
+              ],
+              "distractors": [
+                "==2",
+                "=>2"
+              ],
+              "explain": "reassignment error aayega."
+            }
+          ]
+        },
+        {
+          "id": "jx-4",
+          "title": "Operator precedence",
+          "concept": "kaun sa operator pehle chalta.",
+          "example": "let x = 2 + 3 * 4; // 14",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "2 + 3 * 4 ka result?",
+              "options": [
+                "14",
+                "20",
+                "24",
+                "10"
+              ],
+              "answer": 0,
+              "explain": "* pehle, 3*4=12, 2+12=14."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parentheses se order change.",
+              "template": "(2 + 3) ___ 4",
+              "answers": [
+                "*"
+              ],
+              "distractors": [
+                "+2",
+                "-2"
+              ],
+              "explain": "(5)*4 = 20."
+            }
+          ]
+        },
+        {
+          "id": "jx-5",
+          "title": "for...in aur for...of",
+          "concept": "object keys aur array values par loop.",
+          "example": "for (const k in obj) {}\nfor (const v of arr) {}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object ki keys par loop?",
+              "options": [
+                "for...in",
+                "for...of2",
+                "forEach2",
+                "while2"
+              ],
+              "answer": 0,
+              "explain": "for...in."
+            },
+            {
+              "type": "fill",
+              "prompt": "Array ki values par loop.",
+              "template": "for (const v ___ arr) {}",
+              "answers": [
+                "of"
+              ],
+              "distractors": [
+                "in2",
+                "on2"
+              ],
+              "explain": "for...of."
+            }
+          ]
+        },
+        {
+          "id": "jx-6",
+          "title": "Comparisons: == vs === aur < >",
+          "concept": "loose aur strict comparison.",
+          "example": "5 == '5' // true\n5 === '5' // false",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Type check ke saath strict?",
+              "options": [
+                "===",
+                "==2",
+                "=2",
+                "!=2"
+              ],
+              "answer": 0,
+              "explain": "==="
+            },
+            {
+              "type": "fill",
+              "prompt": "Greater than or equal.",
+              "template": "if (a ___ b) {}",
+              "answers": [
+                ">="
+              ],
+              "distractors": [
+                "=>2",
+                "=<2"
+              ],
+              "explain": ">=."
+            }
+          ]
+        },
+        {
+          "id": "jx-7",
+          "title": "Booleans aur truthy/falsy",
+          "concept": "true/false aur kya falsy hai.",
+          "example": "if (0) { } // false\nif ('a') { } // true",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Falsy value?",
+              "options": [
+                "0",
+                "'a'2",
+                "[]2",
+                "{}2"
+              ],
+              "answer": 0,
+              "explain": "0 falsy hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Boolean true value.",
+              "template": "let ok = ___;",
+              "answers": [
+                "true"
+              ],
+              "distractors": [
+                "yes2",
+                "1x2"
+              ],
+              "explain": "true."
+            }
+          ]
+        },
+        {
+          "id": "jx-8",
+          "title": "Type conversion: Number(), String(), Boolean()",
+          "concept": "ek type se doosre mein.",
+          "example": "Number('42') // 42\nString(42) // '42'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "String ko number banane ke liye?",
+              "options": [
+                "Number()",
+                "Int2",
+                "Parse2",
+                "ToNum2"
+              ],
+              "answer": 0,
+              "explain": "Number()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Number ko string.",
+              "template": "String(___)",
+              "answers": [
+                "42"
+              ],
+              "distractors": [
+                "x2",
+                "y2"
+              ],
+              "explain": "String(42) -> '42'."
+            }
+          ]
+        },
+        {
+          "id": "jx-9",
+          "title": "Best practices: const/let, === aur semicolon",
+          "concept": "achhe code ke rules.",
+          "example": "const name = 'Ravi';",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default variable keyword best practice?",
+              "options": [
+                "const",
+                "var2",
+                "global2",
+                "any2"
+              ],
+              "answer": 0,
+              "explain": "const (zarurat ho to let)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Strict equal use karo.",
+              "template": "if (a ___ b) {}",
+              "answers": [
+                "==="
+              ],
+              "distractors": [
+                "==2",
+                "=2"
+              ],
+              "explain": "===."
+            }
+          ]
+        },
+        {
+          "id": "jx-10",
+          "title": "Common mistakes: var hoisting, == aur floating point",
+          "concept": "aam galtiyan.",
+          "example": "console.log(0.1 + 0.2 === 0.3); // false",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "0.1+0.2 === 0.3?",
+              "options": [
+                "false",
+                "true2",
+                "0.3",
+                "error2"
+              ],
+              "answer": 0,
+              "explain": "floating point error ki wajah se false."
+            },
+            {
+              "type": "fill",
+              "prompt": "Block scope ke liye keyword.",
+              "template": "___ x = 1;",
+              "answers": [
+                "let"
+              ],
+              "distractors": [
+                "var2",
+                "int2"
+              ],
+              "explain": "let (block scoped)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

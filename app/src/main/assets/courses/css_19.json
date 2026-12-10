@@ -1,0 +1,185 @@
+{
+  "units": [
+    {
+      "title": "Flex aur Grid Patterns",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "p1",
+          "title": "Flex: column center pattern",
+          "concept": "column flex mein justify-content vertical aur align-items horizontal hota hai.",
+          "example": "div {\n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  height: 100vh;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column mein vertical center ke liye?",
+              "options": [
+                "justify-content",
+                "align-items",
+                "text-align",
+                "place"
+              ],
+              "answer": 0,
+              "explain": "Column mein main axis vertical hai.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Full viewport height.",
+              "template": "height: ___vh;",
+              "answers": [
+                "100"
+              ],
+              "distractors": [
+                "50",
+                "10"
+              ],
+              "explain": "100vh.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "title": "Flex: holy grail layout",
+          "concept": "header, main, footer ko column flex se stack karte hain, main flex-grow 1 leta hai.",
+          "example": "body { display: flex; flex-direction: column; min-height: 100vh; }\nmain { flex: 1; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Footer ko neeche rakhne ke liye main par?",
+              "options": [
+                "flex: 1",
+                "height: 0",
+                "margin: auto2",
+                "order: 9"
+              ],
+              "answer": 0,
+              "explain": "flex: 1.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column layout ka keyword.",
+              "template": "flex-direction: ___;",
+              "answers": [
+                "column"
+              ],
+              "distractors": [
+                "row",
+                "stack"
+              ],
+              "explain": "column.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "title": "Grid: auto-flow dense aur minmax",
+          "concept": "grid-auto-flow: dense chhote items ke gaps bharta hai.",
+          "example": "div {\n  display: grid;\n  grid-auto-flow: dense;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Gaps bharne ke liye flow value?",
+              "options": [
+                "dense",
+                "sparse",
+                "fill",
+                "pack"
+              ],
+              "answer": 0,
+              "explain": "dense.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid mein auto rows ka size.",
+              "template": "grid-auto-rows: ___;",
+              "answers": [
+                "minmax(100px, auto)"
+              ],
+              "distractors": [
+                "100px2",
+                "auto"
+              ],
+              "explain": "minmax.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "title": "Grid: subgrid aur aspect-ratio",
+          "concept": "subgrid parent grid ki lines use karta hai, aspect-ratio box ka ratio rakhta hai.",
+          "example": "div {\n  aspect-ratio: 16 / 9;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Box ka ratio ki property?",
+              "options": [
+                "aspect-ratio",
+                "ratio",
+                "shape",
+                "size-ratio"
+              ],
+              "answer": 0,
+              "explain": "aspect-ratio.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Subgrid ka value.",
+              "template": "grid-template-columns: ___;",
+              "answers": [
+                "subgrid"
+              ],
+              "distractors": [
+                "inherit",
+                "parent"
+              ],
+              "explain": "subgrid.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "title": "Flex: order aur gap pattern",
+          "concept": "order se items ka order badalte hain, gap spacing deta hai.",
+          "example": "div {\n  display: flex;\n  gap: 8px;\n}\n.first { order: 2; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek item ko end mein bhejne ke liye?",
+              "options": [
+                "order: 2",
+                "position: end2",
+                "z-index",
+                "float"
+              ],
+              "answer": 0,
+              "explain": "order.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Flex ke beech spacing.",
+              "template": "display: flex; ___: 8px;",
+              "answers": [
+                "gap"
+              ],
+              "distractors": [
+                "space",
+                "margin"
+              ],
+              "explain": "gap.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

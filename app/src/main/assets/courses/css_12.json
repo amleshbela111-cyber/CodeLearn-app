@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "Gap Topics: CSS Basics aur Advanced",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "css-g1-css_12",
+          "title": "Selectors grouping aur CSS ki jagah",
+          "concept": "Ek hi style kai selectors par ek saath: h1, h2 { }. CSS external, internal (style tag) ya inline ho sakti hai.",
+          "example": "h1, h2 {\n  color: red;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do selectors ko group karne ke liye?",
+              "options": [
+                "Comma (,)",
+                "Space",
+                "Plus (+)",
+                "Colon (:)"
+              ],
+              "answer": 0,
+              "explain": "Comma se group hote hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Inline style attribute.",
+              "template": "<p ___=\"color:red\">",
+              "answers": [
+                "style"
+              ],
+              "distractors": [
+                "css",
+                "class"
+              ],
+              "explain": "style attribute."
+            }
+          ]
+        },
+        {
+          "id": "css-g2-css_12",
+          "title": "Comments aur !important",
+          "concept": "/* */ comment hai. !important value ko sabse upar rakhta hai.",
+          "example": "/* ye comment */\np {\n  color: red !important;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "CSS comment ka syntax?",
+              "options": [
+                "/* */",
+                "//",
+                "<!-- -->",
+                "#"
+              ],
+              "answer": 0,
+              "explain": "CSS mein /* */ hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sabse upar rakhne ka keyword.",
+              "template": "color: red ___;",
+              "answers": [
+                "!important"
+              ],
+              "distractors": [
+                "!bold",
+                "!top"
+              ],
+              "explain": "!important."
+            }
+          ]
+        },
+        {
+          "id": "css-g3-css_12",
+          "title": "RGB, HEX aur HSL colors",
+          "concept": "rgb(255,0,0), #ff0000, hsl(0,100%,50%) same red dete hain.",
+          "example": "p { color: rgb(255,0,0); }\nh1 { color: #ff0000; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "HEX color kis se shuru hota hai?",
+              "options": [
+                "#",
+                "$",
+                "@",
+                "&"
+              ],
+              "answer": 0,
+              "explain": "# se shuru hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "RGB function ka naam.",
+              "template": "color: ___(255, 0, 0);",
+              "answers": [
+                "rgb"
+              ],
+              "distractors": [
+                "color",
+                "hex"
+              ],
+              "explain": "rgb() function."
+            }
+          ]
+        },
+        {
+          "id": "css-g4-css_12",
+          "title": "Background repeat, size aur shorthand",
+          "concept": "background-repeat image dohraata hai, background-size size set karta hai, shorthand sab ek line mein.",
+          "example": "div {\n  background: url(a.png) no-repeat center / cover;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Background ko dohraane se rokne ke liye?",
+              "options": [
+                "no-repeat",
+                "none",
+                "stop",
+                "single"
+              ],
+              "answer": 0,
+              "explain": "no-repeat dohraata nahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image cover karne ke liye size.",
+              "template": "background-size: ___;",
+              "answers": [
+                "cover"
+              ],
+              "distractors": [
+                "full",
+                "fill"
+              ],
+              "explain": "cover."
+            }
+          ]
+        },
+        {
+          "id": "css-g5-css_12",
+          "title": "Border sides, shorthand aur rounded",
+          "concept": "border-top alag side ke liye hai. border-radius kone round karta hai.",
+          "example": "div {\n  border-top: 2px solid red;\n  border-radius: 12px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf upar ki border ke liye?",
+              "options": [
+                "border-top",
+                "border-x",
+                "border-up",
+                "top-border"
+              ],
+              "answer": 0,
+              "explain": "border-top sahi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Gol kone ke liye property.",
+              "template": "___: 12px;",
+              "answers": [
+                "border-radius"
+              ],
+              "distractors": [
+                "radius",
+                "corner"
+              ],
+              "explain": "border-radius."
+            }
+          ]
+        },
+        {
+          "id": "css-g6-css_12",
+          "title": "Display visibility aur position offsets",
+          "concept": "visibility hidden jagah rakhta hai, opacity ya display none nahi. top/left/bottom/right offset dete hain.",
+          "example": "p {\n  visibility: hidden;\n  position: relative;\n  top: 10px;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Element chhupa ke jagah bhi rakhna?",
+              "options": [
+                "visibility: hidden",
+                "display: none",
+                "remove",
+                "opacity 0 bina"
+              ],
+              "answer": 0,
+              "explain": "visibility jagah rakhta hai.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Position offset top ke liye.",
+              "template": "p { ___: 10px; }",
+              "answers": [
+                "top"
+              ],
+              "distractors": [
+                "up",
+                "margin"
+              ],
+              "explain": "top offset.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "css-g7",
+          "title": "Overflow X aur Y, aur font pairing",
+          "concept": "overflow-x aur overflow-y alag set hote hain.",
+          "example": "div {\n  overflow-x: hidden;\n  overflow-y: auto;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf horizontal scroll rokne ke liye?",
+              "options": [
+                "overflow-x: hidden",
+                "overflow: none",
+                "overflow-y",
+                "scroll-x"
+              ],
+              "answer": 0,
+              "explain": "overflow-x."
+            },
+            {
+              "type": "fill",
+              "prompt": "Vertical scroll ke liye.",
+              "template": "overflow-___: auto;",
+              "answers": [
+                "y"
+              ],
+              "distractors": [
+                "x",
+                "z"
+              ],
+              "explain": "overflow-y vertical."
+            }
+          ]
+        },
+        {
+          "id": "css-g8",
+          "title": "Icons, links aur lists",
+          "concept": "Icon fonts (Font Awesome) ya SVG icons lagate hain. a:link, a:visited states hote hain.",
+          "example": "a:hover {\n  color: red;\n}\nul {\n  list-style: none;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Link ki hover state kaunsi?",
+              "options": [
+                "a:hover",
+                "a:over",
+                "a:mouse",
+                "a:point"
+              ],
+              "answer": 0,
+              "explain": "a:hover."
+            },
+            {
+              "type": "fill",
+              "prompt": "List bullets hatane ke liye.",
+              "template": "list-style: ___;",
+              "answers": [
+                "none"
+              ],
+              "distractors": [
+                "hide",
+                "off"
+              ],
+              "explain": "none bullets hatata hai."
+            }
+          ]
+        },
+        {
+          "id": "css-g9",
+          "title": "Text shadow, box shadow aur custom fonts",
+          "concept": "box-shadow shadow dalta hai, @font-face custom font load karta hai.",
+          "example": "div {\n  box-shadow: 0 4px 8px gray;\n}\n@font-face {\n  font-family: 'Mine';\n  src: url('f.woff2');\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Box ke liye shadow property?",
+              "options": [
+                "box-shadow",
+                "shadow",
+                "box-effect",
+                "shade"
+              ],
+              "answer": 0,
+              "explain": "box-shadow."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom font define karne ka at-rule.",
+              "template": "___ { font-family: 'X'; }",
+              "answers": [
+                "@font-face"
+              ],
+              "distractors": [
+                "@font",
+                "@fonts"
+              ],
+              "explain": "@font-face."
+            }
+          ]
+        },
+        {
+          "id": "css-g10",
+          "title": "Optimization aur 3D card flip",
+          "concept": "Optimization: kam selectors, kam repaint. 3D card flip ke liye backface-visibility hidden hota hai.",
+          "example": "div {\n  backface-visibility: hidden;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Card flip mein back side chhupane ke liye?",
+              "options": [
+                "backface-visibility: hidden",
+                "display: none",
+                "opacity 0",
+                "flip-hide"
+              ],
+              "answer": 0,
+              "explain": "backface-visibility chhupata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Chhoti selectors ka tip: class ka selector.",
+              "template": "___card { }",
+              "answers": [
+                "."
+              ],
+              "distractors": [
+                "#",
+                "*"
+              ],
+              "explain": "Class ke liye dot."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

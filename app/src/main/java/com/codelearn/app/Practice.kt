@@ -225,7 +225,7 @@ fun RanksScreen(xp: Int, streak: Int, modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun ProfileScreen(xp: Int, streak: Int, lessonsDone: Int, modifier: Modifier = Modifier) {
+fun ProfileScreen(xp: Int, streak: Int, lessonsDone: Int, store: Store, modifier: Modifier = Modifier) {
     Column(
         modifier.fillMaxSize().background(P_SURFACE).verticalScroll(rememberScrollState()).padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
@@ -241,7 +241,7 @@ fun ProfileScreen(xp: Int, streak: Int, lessonsDone: Int, modifier: Modifier = M
                 contentAlignment = Alignment.Center
             ) { Text("👤", fontSize = 32.sp) }
             Spacer(Modifier.height(10.dp))
-            Text("Coder", color = P_INK, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            Text(store.userName, color = P_INK, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Text("CodeLearn learner", color = P_MUTED_INK, fontSize = 13.sp)
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -256,5 +256,6 @@ fun ProfileScreen(xp: Int, streak: Int, lessonsDone: Int, modifier: Modifier = M
                 }
             }
         }
+        ProfileSettings(store)
     }
 }

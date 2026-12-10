@@ -11,9 +11,40 @@
           "concept": "HTML webpage ka dhaancha hai. Tags <> ke andar likhte hain, aur zyadatar tag khulte aur band hote hain: <p>text</p>. <!DOCTYPE html> pehli line hoti hai.",
           "example": "<!DOCTYPE html>\n<html>\n  <head><title>Mera Page</title></head>\n  <body>\n    <h1>Hello</h1>\n    <p>Pehla paragraph</p>\n  </body>\n</html>",
           "exercises": [
-            {"type": "choice", "prompt": "Heading bade font ke liye kaun sa tag?", "options": ["<p>", "<h1>", "<b>", "<div>"], "answer": 1, "explain": "<h1> sabse bada heading tag hai."},
-            {"type": "fill", "prompt": "Paragraph ka closing tag bharo.", "template": "<p>Hi</___>", "answers": ["p>"], "distractors": ["/p", "div>"], "explain": "Closing tag mein / aur same naam: </p>."},
-            {"type": "type", "prompt": "Bina dekhe likho: <h2> tag mein \"Welcome\" likho.", "expected": "<h2>Welcome</h2>", "accepted": ["<h2>Welcome</h2>"], "explain": "<tag>text</tag>"}
+            {
+              "type": "choice",
+              "prompt": "Heading bade font ke liye kaun sa tag?",
+              "options": [
+                "<p>",
+                "<h1>",
+                "<b>",
+                "<div>"
+              ],
+              "answer": 1,
+              "explain": "<h1> sabse bada heading tag hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Paragraph ka closing tag bharo.",
+              "template": "<p>Hi</___>",
+              "answers": [
+                "p>"
+              ],
+              "distractors": [
+                "/p",
+                "div>"
+              ],
+              "explain": "Closing tag mein / aur same naam: </p>."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: <h2> tag mein \"Welcome\" likho.",
+              "expected": "<h2>Welcome</h2>",
+              "accepted": [
+                "<h2>Welcome</h2>"
+              ],
+              "explain": "<tag>text</tag>"
+            }
           ]
         },
         {
@@ -22,9 +53,41 @@
           "concept": "Link <a href=\"...\"> se banta hai. Image <img src=\"...\" alt=\"...\"> se. alt text screen reader aur broken image ke liye zaroori hai.",
           "example": "<a href=\"https://example.com\">Website</a>\n<img src=\"cat.jpg\" alt=\"Ek billi\">",
           "exercises": [
-            {"type": "choice", "prompt": "Link ka URL kis attribute mein likhte hain?", "options": ["src", "href", "link", "url"], "answer": 1, "explain": "<a href> mein link hota hai."},
-            {"type": "fill", "prompt": "Image ka source attribute bharo.", "template": "<img ___=\"logo.png\" alt=\"Logo\">", "answers": ["src"], "distractors": ["href", "link"], "explain": "img ka source src se diya jaata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: <a> tag jo google.com par jaaye aur text \"Google\" ho.", "expected": "<a href=\"https://google.com\">Google</a>", "accepted": ["<a href=\"https://google.com\">Google</a>", "<a href='https://google.com'>Google</a>"], "explain": "<a href=\"URL\">text</a>"}
+            {
+              "type": "choice",
+              "prompt": "Link ka URL kis attribute mein likhte hain?",
+              "options": [
+                "src",
+                "href",
+                "link",
+                "url"
+              ],
+              "answer": 1,
+              "explain": "<a href> mein link hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ka source attribute bharo.",
+              "template": "<img ___=\"logo.png\" alt=\"Logo\">",
+              "answers": [
+                "src"
+              ],
+              "distractors": [
+                "href",
+                "link"
+              ],
+              "explain": "img ka source src se diya jaata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: <a> tag jo google.com par jaaye aur text \"Google\" ho.",
+              "expected": "<a href=\"https://google.com\">Google</a>",
+              "accepted": [
+                "<a href=\"https://google.com\">Google</a>",
+                "<a href='https://google.com'>Google</a>"
+              ],
+              "explain": "<a href=\"URL\">text</a>"
+            }
           ]
         },
         {
@@ -33,9 +96,40 @@
           "concept": "ul ek unordered list (bullets) hai, ol numbered list. Har item li mein. input form ka field hai, button click ke liye.",
           "example": "<ul>\n  <li>Apple</li>\n  <li>Mango</li>\n</ul>\n<input type=\"text\" placeholder=\"Naam\">\n<button>Bhejo</button>",
           "exercises": [
-            {"type": "choice", "prompt": "Numbered list ka tag?", "options": ["<ul>", "<ol>", "<li>", "<list>"], "answer": 1, "explain": "ol = ordered list (1, 2, 3)."},
-            {"type": "fill", "prompt": "List ka ek item banane ka tag.", "template": "<___>Mango</li>", "answers": ["li"], "distractors": ["ul", "item"], "explain": "Har list item <li> mein hota hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: ek button jiska text \"Click\" ho.", "expected": "<button>Click</button>", "accepted": ["<button>Click</button>"], "explain": "<button>text</button>"}
+            {
+              "type": "choice",
+              "prompt": "Numbered list ka tag?",
+              "options": [
+                "<ul>",
+                "<ol>",
+                "<li>",
+                "<list>"
+              ],
+              "answer": 1,
+              "explain": "ol = ordered list (1, 2, 3)."
+            },
+            {
+              "type": "fill",
+              "prompt": "List ka ek item banane ka tag.",
+              "template": "<___>Mango</li>",
+              "answers": [
+                "li"
+              ],
+              "distractors": [
+                "ul",
+                "item"
+              ],
+              "explain": "Har list item <li> mein hota hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: ek button jiska text \"Click\" ho.",
+              "expected": "<button>Click</button>",
+              "accepted": [
+                "<button>Click</button>"
+              ],
+              "explain": "<button>text</button>"
+            }
           ]
         }
       ]
@@ -50,9 +144,41 @@
           "concept": "CSS mein selector batata hai kise style karna hai, phir { property: value; } mein style likhte hain. Class ke liye . aur id ke liye # lagta hai.",
           "example": "h1 {\n  color: red;\n}\n.card {\n  background: #eef;\n}\n#title {\n  font-size: 24px;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Class selector ka symbol?", "options": ["#", ".", "*", "&"], "answer": 1, "explain": ". class ke liye, # id ke liye."},
-            {"type": "fill", "prompt": "Text ka rang red karo.", "template": "p {\n  ___: red;\n}", "answers": ["color"], "distractors": ["font", "bg"], "explain": "Text ka rang color property se."},
-            {"type": "type", "prompt": "Bina dekhe likho: .box class ko padding 10px do.", "expected": ".box {\n  padding: 10px;\n}", "accepted": [".box { padding: 10px; }", ".box{padding:10px;}"], "explain": ".class { property: value; }"}
+            {
+              "type": "choice",
+              "prompt": "Class selector ka symbol?",
+              "options": [
+                "#",
+                ".",
+                "*",
+                "&"
+              ],
+              "answer": 1,
+              "explain": ". class ke liye, # id ke liye."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ka rang red karo.",
+              "template": "p {\n  ___: red;\n}",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "font",
+                "bg"
+              ],
+              "explain": "Text ka rang color property se."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .box class ko padding 10px do.",
+              "expected": ".box {\n  padding: 10px;\n}",
+              "accepted": [
+                ".box { padding: 10px; }",
+                ".box{padding:10px;}"
+              ],
+              "explain": ".class { property: value; }"
+            }
           ]
         },
         {
@@ -61,9 +187,41 @@
           "concept": "Har element ek box hai. padding andar ki jagah hai, margin bahar ki. border dono ke beech. Values px, em ya % mein.",
           "example": ".box {\n  padding: 16px;\n  margin: 8px;\n  border: 1px solid black;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Element ke bahar ki jagah kaun si property?", "options": ["padding", "margin", "border", "gap"], "answer": 1, "explain": "margin bahar ka space hai."},
-            {"type": "fill", "prompt": "Andar ka space 20px karo.", "template": ".card {\n  ___: 20px;\n}", "answers": ["padding"], "distractors": ["margin", "spacing"], "explain": "padding andar ka space hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .btn ka margin 5px.", "expected": ".btn {\n  margin: 5px;\n}", "accepted": [".btn { margin: 5px; }", ".btn{margin:5px;}"], "explain": ".btn { margin: 5px; }"}
+            {
+              "type": "choice",
+              "prompt": "Element ke bahar ki jagah kaun si property?",
+              "options": [
+                "padding",
+                "margin",
+                "border",
+                "gap"
+              ],
+              "answer": 1,
+              "explain": "margin bahar ka space hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Andar ka space 20px karo.",
+              "template": ".card {\n  ___: 20px;\n}",
+              "answers": [
+                "padding"
+              ],
+              "distractors": [
+                "margin",
+                "spacing"
+              ],
+              "explain": "padding andar ka space hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .btn ka margin 5px.",
+              "expected": ".btn {\n  margin: 5px;\n}",
+              "accepted": [
+                ".btn { margin: 5px; }",
+                ".btn{margin:5px;}"
+              ],
+              "explain": ".btn { margin: 5px; }"
+            }
           ]
         }
       ]
@@ -78,9 +236,43 @@
           "concept": "display: flex parent par lagate hain, aur children ek line mein arrange hote hain. justify-content aage-peeche ka alignment hai, align-items upar-neeche ka.",
           "example": ".row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Flex layout chalu karne ka property?", "options": ["display: block", "display: flex", "float: left", "position: flex"], "answer": 1, "explain": "display: flex flexbox layout deta hai."},
-            {"type": "fill", "prompt": "Items ko center mein lao (horizontally).", "template": ".row {\n  display: flex;\n  justify-content: ___;\n}", "answers": ["center"], "distractors": ["middle", "mid"], "explain": "justify-content: center horizontal center karta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: .wrap display flex aur align-items center.", "expected": ".wrap {\n  display: flex;\n  align-items: center;\n}", "accepted": [".wrap { display: flex; align-items: center; }"], "explain": "display: flex; align-items: center;"}
+            {
+              "type": "choice",
+              "prompt": "Flex layout chalu karne ka property?",
+              "options": [
+                "display: block",
+                "display: flex",
+                "float: left",
+                "position: flex"
+              ],
+              "answer": 1,
+              "explain": "display: flex flexbox layout deta hai.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Items ko center mein lao (horizontally).",
+              "template": ".row {\n  display: flex;\n  justify-content: ___;\n}",
+              "answers": [
+                "center"
+              ],
+              "distractors": [
+                "middle",
+                "mid"
+              ],
+              "explain": "justify-content: center horizontal center karta hai.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: .wrap display flex aur align-items center.",
+              "expected": ".wrap {\n  display: flex;\n  align-items: center;\n}",
+              "accepted": [
+                ".wrap { display: flex; align-items: center; }"
+              ],
+              "explain": "display: flex; align-items: center;",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
           ]
         },
         {
@@ -89,9 +281,40 @@
           "concept": "@media se screen size ke hisaab se style badalte hain. Mobile ke liye chhoti width par alag style likhte hain.",
           "example": "@media (max-width: 600px) {\n  .box {\n    width: 100%;\n  }\n}",
           "exercises": [
-            {"type": "choice", "prompt": "Chhoti screen ke liye media query ka condition?", "options": ["min-width", "max-width", "screen-size", "device"], "answer": 1, "explain": "max-width: 600px matlab 600px tak ki screen."},
-            {"type": "fill", "prompt": "Media query ka keyword.", "template": "___ (max-width: 600px) { }", "answers": ["@media"], "distractors": ["@screen", "@query"], "explain": "CSS media query @media se shuru hoti hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: 768px tak screen par .menu display none.", "expected": "@media (max-width: 768px) {\n  .menu {\n    display: none;\n  }\n}", "accepted": ["@media (max-width: 768px) { .menu { display: none; } }"], "explain": "@media (condition) { selector { style } }"}
+            {
+              "type": "choice",
+              "prompt": "Chhoti screen ke liye media query ka condition?",
+              "options": [
+                "min-width",
+                "max-width",
+                "screen-size",
+                "device"
+              ],
+              "answer": 1,
+              "explain": "max-width: 600px matlab 600px tak ki screen."
+            },
+            {
+              "type": "fill",
+              "prompt": "Media query ka keyword.",
+              "template": "___ (max-width: 600px) { }",
+              "answers": [
+                "@media"
+              ],
+              "distractors": [
+                "@screen",
+                "@query"
+              ],
+              "explain": "CSS media query @media se shuru hoti hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: 768px tak screen par .menu display none.",
+              "expected": "@media (max-width: 768px) {\n  .menu {\n    display: none;\n  }\n}",
+              "accepted": [
+                "@media (max-width: 768px) { .menu { display: none; } }"
+              ],
+              "explain": "@media (condition) { selector { style } }"
+            }
           ]
         }
       ]

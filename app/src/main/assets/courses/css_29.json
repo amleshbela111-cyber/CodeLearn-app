@@ -1,0 +1,478 @@
+{
+  "units": [
+    {
+      "title": "CSS Advanced: Syllabus ke Baaki Topics",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cs-1",
+          "title": "Font pairings aur Google Fonts link",
+          "concept": "heading aur body fonts ka mel; Google Fonts ka link.",
+          "example": "<link href=\"https://fonts.googleapis.com/css2?family=Roboto\" rel=\"stylesheet\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Google Fonts kis tag se load?",
+              "options": [
+                "link",
+                "import",
+                "font",
+                "script"
+              ],
+              "answer": 0,
+              "explain": "link."
+            },
+            {
+              "type": "fill",
+              "prompt": "Heading aur body ka fonts alag rakhna.",
+              "template": "h1 { font-family: ___; }",
+              "answers": [
+                "Georgia"
+              ],
+              "distractors": [
+                "Arial",
+                "Times"
+              ],
+              "explain": "Serif heading ka example."
+            }
+          ]
+        },
+        {
+          "id": "cs-2",
+          "title": "Table responsive: overflow-x aur min-width",
+          "concept": "chhoti screen par table scroll.",
+          "example": "div { overflow-x: auto; } table { min-width: 600px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table ko horizontal scroll dene wali property?",
+              "options": [
+                "overflow-x",
+                "scroll-x",
+                "table-scroll",
+                "wide"
+              ],
+              "answer": 0,
+              "explain": "overflow-x."
+            },
+            {
+              "type": "fill",
+              "prompt": "Table ka minimum width.",
+              "template": "table { ___: 600px; }",
+              "answers": [
+                "min-width"
+              ],
+              "distractors": [
+                "min",
+                "width-min"
+              ],
+              "explain": "min-width."
+            }
+          ]
+        },
+        {
+          "id": "cs-3",
+          "title": "Hover overlay effect",
+          "concept": "image par hover par overlay.",
+          "example": "div:hover .overlay { opacity: 1; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Overlay dikhane ke liye?",
+              "options": [
+                "opacity: 1",
+                "display",
+                "visible",
+                "hide"
+              ],
+              "answer": 0,
+              "explain": "opacity: 1."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hover par parent selector.",
+              "template": "div:___ .overlay { opacity: 1; }",
+              "answers": [
+                "hover"
+              ],
+              "distractors": [
+                "focus",
+                "active"
+              ],
+              "explain": "hover."
+            }
+          ]
+        },
+        {
+          "id": "cs-4",
+          "title": "Tooltip arrows: ::after aur border triangle",
+          "concept": "tooltip ka arrow.",
+          "example": "span::after { border: 5px solid transparent; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Arrow banane ka tareeka?",
+              "options": [
+                "border triangle",
+                "img",
+                "svg",
+                "gif"
+              ],
+              "answer": 0,
+              "explain": "border triangle."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pseudo element arrow.",
+              "template": "span::___ { content: ''; }",
+              "answers": [
+                "after"
+              ],
+              "distractors": [
+                "arrow",
+                "next"
+              ],
+              "explain": "::after."
+            }
+          ]
+        },
+        {
+          "id": "cs-5",
+          "title": "Image filters: grayscale, blur, brightness",
+          "concept": "image par effects.",
+          "example": "img { filter: grayscale(100%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Black-white effect?",
+              "options": [
+                "grayscale",
+                "gray",
+                "black",
+                "bw"
+              ],
+              "answer": 0,
+              "explain": "grayscale."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blur effect.",
+              "template": "img { filter: ___(4px); }",
+              "answers": [
+                "blur"
+              ],
+              "distractors": [
+                "fog",
+                "soft"
+              ],
+              "explain": "blur."
+            }
+          ]
+        },
+        {
+          "id": "cs-6",
+          "title": "Object-fit aur object-position",
+          "concept": "image box mein fit kaise ho.",
+          "example": "img { object-fit: cover; object-position: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image crop karke box bhare?",
+              "options": [
+                "cover",
+                "contain",
+                "fill",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "cover.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Image ko box mein position.",
+              "template": "img { object-position: ___; }",
+              "answers": [
+                "top"
+              ],
+              "distractors": [
+                "up",
+                "above"
+              ],
+              "explain": "top.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "cs-7",
+          "title": "Masking: mask-image aur gradient",
+          "concept": "image ko transparent mask.",
+          "example": "div { mask-image: linear-gradient(black, transparent); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mask property?",
+              "options": [
+                "mask-image",
+                "mask",
+                "clip-mask",
+                "alpha"
+              ],
+              "answer": 0,
+              "explain": "mask-image."
+            },
+            {
+              "type": "fill",
+              "prompt": "Gradient function.",
+              "template": "mask-image: ___-gradient(...)",
+              "answers": [
+                "linear"
+              ],
+              "distractors": [
+                "line",
+                "flat"
+              ],
+              "explain": "linear-gradient."
+            }
+          ]
+        },
+        {
+          "id": "cs-8",
+          "title": "3D cube aur carousel: transform-style aur rotateY",
+          "concept": "3D cube ke sides.",
+          "example": "div { transform-style: preserve-3d; transform: rotateY(90deg); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Child 3D mein rakhne wali value?",
+              "options": [
+                "preserve-3d",
+                "flat",
+                "3d2",
+                "keep"
+              ],
+              "answer": 0,
+              "explain": "preserve-3d."
+            },
+            {
+              "type": "fill",
+              "prompt": "Y axis rotation.",
+              "template": "div { transform: ___(90deg); }",
+              "answers": [
+                "rotateY"
+              ],
+              "distractors": [
+                "spinY",
+                "turnY"
+              ],
+              "explain": "rotateY."
+            }
+          ]
+        },
+        {
+          "id": "cs-9",
+          "title": "CSS variables aur JavaScript",
+          "concept": "JS se variable badalna.",
+          "example": "document.documentElement.style.setProperty('--main', 'red');",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "JS se CSS variable set karne ka method?",
+              "options": [
+                "setProperty",
+                "setVar",
+                "css",
+                "style"
+              ],
+              "answer": 0,
+              "explain": "setProperty."
+            },
+            {
+              "type": "fill",
+              "prompt": "Variable define karna.",
+              "template": ":root { ___-main: red; }",
+              "answers": [
+                "--"
+              ],
+              "distractors": [
+                "$",
+                "@"
+              ],
+              "explain": "-- prefix."
+            }
+          ]
+        },
+        {
+          "id": "cs-10",
+          "title": "Variables in media queries aur overriding",
+          "concept": "variable ko breakpoint par badalna.",
+          "example": "@media (min-width: 600px) { :root { --gap: 20px; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Variable ko scope ke andar override?",
+              "options": [
+                "local override",
+                "global lock",
+                "error",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "local override."
+            },
+            {
+              "type": "fill",
+              "prompt": "Media query keyword.",
+              "template": "@___ (min-width: 600px) { }",
+              "answers": [
+                "media"
+              ],
+              "distractors": [
+                "screen",
+                "query"
+              ],
+              "explain": "@media."
+            }
+          ]
+        },
+        {
+          "id": "cs-11",
+          "title": "Specificity hierarchy aur !important ka risk",
+          "concept": "inline, id, class, element order.",
+          "example": "#id .class p { }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse zyada specificity?",
+              "options": [
+                "inline style",
+                "id",
+                "class",
+                "element"
+              ],
+              "answer": 0,
+              "explain": "inline style.",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Force override ka keyword.",
+              "template": "color: red ___;",
+              "answers": [
+                "!important"
+              ],
+              "distractors": [
+                "!now2",
+                "!force2"
+              ],
+              "explain": "!important.",
+              "hint": "Zyada specific selector jeetta hai: ID, phir class/attribute, phir element. Baad wala tab jeetta hai jab specificity barabar ho."
+            }
+          ]
+        },
+        {
+          "id": "cs-12",
+          "title": "@supports aur feature detection",
+          "concept": "browser feature ke hisaab se CSS.",
+          "example": "@supports (display: grid) { div { display: grid; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Feature check ka at-rule?",
+              "options": [
+                "@supports",
+                "@feature2",
+                "@check2",
+                "@if2"
+              ],
+              "answer": 0,
+              "explain": "@supports."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid support check.",
+              "template": "@supports (display: ___)",
+              "answers": [
+                "grid"
+              ],
+              "distractors": [
+                "flexgrid",
+                "box"
+              ],
+              "explain": "grid."
+            }
+          ]
+        },
+        {
+          "id": "cs-13",
+          "title": "RWD frameworks: Bootstrap grid class",
+          "concept": "framework ke class names.",
+          "example": "<div class=\"col-md-6\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bootstrap ka 12 column class prefix?",
+              "options": [
+                "col-",
+                "grid-2",
+                "span-2",
+                "c-2"
+              ],
+              "answer": 0,
+              "explain": "col-.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Medium screen class.",
+              "template": "class=\"col-___-6\"",
+              "answers": [
+                "md"
+              ],
+              "distractors": [
+                "m2",
+                "med"
+              ],
+              "explain": "md.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "cs-14",
+          "title": "Accessibility: focus-visible aur reduced motion",
+          "concept": "keyboard focus aur motion kam karna.",
+          "example": "@media (prefers-reduced-motion: reduce) { * { animation: none; } }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Motion kam karne wali query?",
+              "options": [
+                "prefers-reduced-motion",
+                "motion-less",
+                "no-anim",
+                "slow"
+              ],
+              "answer": 0,
+              "explain": "prefers-reduced-motion."
+            },
+            {
+              "type": "fill",
+              "prompt": "Keyboard focus ka selector.",
+              "template": "button:___ { outline: 2px solid; }",
+              "answers": [
+                "focus-visible"
+              ],
+              "distractors": [
+                "focus",
+                "active"
+              ],
+              "explain": "focus-visible."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "units": [
+    {
+      "title": "JavaScript ES Versions: Poori History",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "esv-1",
+          "title": "ES version feature 1",
+          "concept": "ES5 (2009) — strict mode, Array.forEach/map/filter, JSON, Object.keys; ES6 (2015) — let, const, arrow, class, template string, Promise, modules; ES2016 — Array.includes aur exponent operator **; ES2017 — async/await aur Object.entries; ES2018 — rest/spread object mein aur for await; ES2019 — Array.flat/flatMap, Object.fromEntries, optional catch; ES2020 — optional chaining ?. aur nullish ??; ES2021 — logical assignment ||= &&= ??=, replaceAll",
+          "example": "'use strict';",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'strict mode, Array.forEach/map/filter, JSON, Object.keys' kaun sa ES feature hai?",
+              "options": [
+                "ES5 (2009)",
+                "ES6 (2015)",
+                "ES2016",
+                "ES2017"
+              ],
+              "answer": 0,
+              "explain": "ES5 (2009): strict mode, Array.forEach/map/filter, JSON, Object.keys."
+            },
+            {
+              "type": "fill",
+              "prompt": "Strict mode directive.",
+              "template": "'___';",
+              "answers": [
+                "use strict"
+              ],
+              "distractors": [
+                "use safe",
+                "strict2"
+              ],
+              "explain": "ES5 strict mode aur ES6 arrow syntax."
+            }
+          ]
+        },
+        {
+          "id": "esv-2",
+          "title": "ES version feature 2",
+          "concept": "ES2022 — class fields, top-level await, .at(); ES2023 — findLast, toSorted, toReversed, with; ES2024 — Object.groupBy, Promise.withResolvers; ES2025 — Set methods (union, intersection), Iterator helpers",
+          "example": "arr.at(-1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'class fields, top-level await, .at()' kaun sa ES feature hai?",
+              "options": [
+                "ES2022",
+                "ES5 (2009)",
+                "ES6 (2015)",
+                "ES2016"
+              ],
+              "answer": 0,
+              "explain": "ES2022: class fields, top-level await, .at()."
+            },
+            {
+              "type": "fill",
+              "prompt": "ES6 ka arrow function ka keyword-less syntax.",
+              "template": "const f = (x) ___ x * 2;",
+              "answers": [
+                "=>"
+              ],
+              "distractors": [
+                "->2",
+                "=2"
+              ],
+              "explain": "ES5 strict mode aur ES6 arrow syntax."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

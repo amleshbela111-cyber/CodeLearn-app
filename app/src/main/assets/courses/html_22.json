@@ -1,0 +1,472 @@
+{
+  "units": [
+    {
+      "title": "HTML Detail: Forms, Media, Tables, Lists, Links, Images",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "d1",
+          "title": "Input type: date, time, datetime-local",
+          "concept": "date date picker deta hai, time time, datetime-local dono.",
+          "example": "<input type=\"date\">\n<input type=\"time\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Date picker ka type?",
+              "options": [
+                "date",
+                "day",
+                "calendar",
+                "dt"
+              ],
+              "answer": 0,
+              "explain": "date."
+            },
+            {
+              "type": "fill",
+              "prompt": "Time picker ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "time"
+              ],
+              "distractors": [
+                "clock",
+                "hour"
+              ],
+              "explain": "time."
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "title": "Input type: range aur color",
+          "concept": "range slider deta hai, color color picker deta hai.",
+          "example": "<input type=\"range\" min=\"0\" max=\"10\">\n<input type=\"color\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Slider ka type?",
+              "options": [
+                "range",
+                "slider",
+                "bar",
+                "scale"
+              ],
+              "answer": 0,
+              "explain": "range."
+            },
+            {
+              "type": "fill",
+              "prompt": "Color picker ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "paint"
+              ],
+              "explain": "color."
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "title": "Input type: file, tel, url aur search",
+          "concept": "file upload, tel phone, url link, search search box.",
+          "example": "<input type=\"file\">\n<input type=\"tel\">\n<input type=\"url\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File upload ka type?",
+              "options": [
+                "file",
+                "upload",
+                "attach",
+                "doc"
+              ],
+              "answer": 0,
+              "explain": "file."
+            },
+            {
+              "type": "fill",
+              "prompt": "Phone number ka type.",
+              "template": "<input type=\"___\">",
+              "answers": [
+                "tel"
+              ],
+              "distractors": [
+                "phone",
+                "mobile"
+              ],
+              "explain": "tel."
+            }
+          ]
+        },
+        {
+          "id": "v1",
+          "title": "Video attributes: controls, autoplay, loop, muted",
+          "concept": "controls buttons dikhata hai, autoplay apne aap chalta hai, muted awaaz band karta hai.",
+          "example": "<video controls muted loop>\n  <source src=\"a.mp4\" type=\"video/mp4\">\n</video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Play buttons dikhane ka attribute?",
+              "options": [
+                "controls",
+                "buttons",
+                "ui",
+                "show"
+              ],
+              "answer": 0,
+              "explain": "controls."
+            },
+            {
+              "type": "fill",
+              "prompt": "Apne aap chalne ka attribute.",
+              "template": "<video ___>",
+              "answers": [
+                "autoplay"
+              ],
+              "distractors": [
+                "auto",
+                "start"
+              ],
+              "explain": "autoplay."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "title": "Video: poster aur preload",
+          "concept": "poster video se pehle dikhne wali image, preload data kab load ho.",
+          "example": "<video poster=\"cover.jpg\" preload=\"metadata\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehle dikhne wali image?",
+              "options": [
+                "poster",
+                "cover",
+                "thumb",
+                "preview"
+              ],
+              "answer": 0,
+              "explain": "poster."
+            },
+            {
+              "type": "fill",
+              "prompt": "Sirf metadata load karne ke liye.",
+              "template": "preload=\"___\"",
+              "answers": [
+                "metadata"
+              ],
+              "distractors": [
+                "auto",
+                "load"
+              ],
+              "explain": "metadata."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "title": "Audio: controls aur source",
+          "concept": "audio element awaaz chalata hai.",
+          "example": "<audio controls>\n  <source src=\"a.mp3\" type=\"audio/mpeg\">\n</audio>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Audio ke play controls?",
+              "options": [
+                "controls",
+                "buttons",
+                "play",
+                "ui"
+              ],
+              "answer": 0,
+              "explain": "controls."
+            },
+            {
+              "type": "fill",
+              "prompt": "Audio source tag.",
+              "template": "<___ src=\"a.mp3\">",
+              "answers": [
+                "source"
+              ],
+              "distractors": [
+                "src",
+                "file"
+              ],
+              "explain": "source."
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "title": "Table: thead, tbody, tfoot",
+          "concept": "thead header, tbody body, tfoot footer rows ke group banate hain.",
+          "example": "<table>\n<thead><tr><th>A</th></tr></thead>\n<tbody><tr><td>1</td></tr></tbody>\n<tfoot><tr><td>Total</td></tr></tfoot>\n</table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table ka footer group?",
+              "options": [
+                "tfoot",
+                "footer",
+                "end",
+                "bottom"
+              ],
+              "answer": 0,
+              "explain": "tfoot."
+            },
+            {
+              "type": "fill",
+              "prompt": "Table body group.",
+              "template": "<___>...</tbody>",
+              "answers": [
+                "tbody"
+              ],
+              "distractors": [
+                "body",
+                "tb"
+              ],
+              "explain": "tbody."
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "title": "Table: col, colgroup aur scope",
+          "concept": "col column ko style karta hai, scope header ka matlab batata hai.",
+          "example": "<table>\n<colgroup><col span=\"2\"></colgroup>\n<tr><th scope=\"col\">A</th></tr>\n</table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Column group banane ka tag?",
+              "options": [
+                "colgroup",
+                "colset",
+                "cols",
+                "group"
+              ],
+              "answer": 0,
+              "explain": "colgroup."
+            },
+            {
+              "type": "fill",
+              "prompt": "Header ka scope value.",
+              "template": "<th scope=\"___\">",
+              "answers": [
+                "col"
+              ],
+              "distractors": [
+                "column",
+                "top"
+              ],
+              "explain": "col."
+            }
+          ]
+        },
+        {
+          "id": "l1",
+          "title": "Lists: ol type aur start",
+          "concept": "ol type numbers ka style badalta hai, start pehla number deta hai.",
+          "example": "<ol type=\"A\" start=\"3\">\n  <li>C</li>\n</ol>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Letters wali list ke liye type?",
+              "options": [
+                "A",
+                "letters",
+                "alpha",
+                "abc"
+              ],
+              "answer": 0,
+              "explain": "type=\"A\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Start number attribute.",
+              "template": "<ol ___=\"3\">",
+              "answers": [
+                "start"
+              ],
+              "distractors": [
+                "from",
+                "begin"
+              ],
+              "explain": "start."
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "title": "Lists: dl, dt aur dd",
+          "concept": "dl description list hai, dt term, dd uski description.",
+          "example": "<dl>\n  <dt>HTML</dt>\n  <dd>Markup language</dd>\n</dl>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Term ke liye tag?",
+              "options": [
+                "dt",
+                "term",
+                "dd",
+                "li"
+              ],
+              "answer": 0,
+              "explain": "dt."
+            },
+            {
+              "type": "fill",
+              "prompt": "Description ka tag.",
+              "template": "<___>Markup</dd>",
+              "answers": [
+                "dd"
+              ],
+              "distractors": [
+                "desc",
+                "dt"
+              ],
+              "explain": "dd."
+            }
+          ]
+        },
+        {
+          "id": "ln1",
+          "title": "Links: target aur rel",
+          "concept": "target _blank naye tab mein kholta hai, rel noopener security ke liye.",
+          "example": "<a href=\"x.html\" target=\"_blank\" rel=\"noopener\">Open</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naye tab mein kholne ke liye?",
+              "options": [
+                "_blank",
+                "newtab",
+                "new",
+                "open"
+              ],
+              "answer": 0,
+              "explain": "_blank."
+            },
+            {
+              "type": "fill",
+              "prompt": "Security ke liye rel value.",
+              "template": "rel=\"___\"",
+              "answers": [
+                "noopener"
+              ],
+              "distractors": [
+                "safe",
+                "secure"
+              ],
+              "explain": "noopener."
+            }
+          ]
+        },
+        {
+          "id": "ln2",
+          "title": "Links: download aur hreflang",
+          "concept": "download file ko download karata hai, hreflang doosri language ka link batata hai.",
+          "example": "<a href=\"a.pdf\" download>Get</a>\n<a href=\"hi.html\" hreflang=\"hi\">हिन्दी</a>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "File download karne ka attribute?",
+              "options": [
+                "download",
+                "save",
+                "get",
+                "file"
+              ],
+              "answer": 0,
+              "explain": "download."
+            },
+            {
+              "type": "fill",
+              "prompt": "Doosri language batane ka attribute.",
+              "template": "<a ___=\"hi\">",
+              "answers": [
+                "hreflang"
+              ],
+              "distractors": [
+                "lang",
+                "language"
+              ],
+              "explain": "hreflang."
+            }
+          ]
+        },
+        {
+          "id": "im1",
+          "title": "Images: srcset aur sizes",
+          "concept": "srcset screen density ke hisaab se, sizes image ki width batata hai.",
+          "example": "<img src=\"a.jpg\" srcset=\"a-2x.jpg 2x\" sizes=\"50vw\" alt=\"\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image ki width batane ka attribute?",
+              "options": [
+                "sizes",
+                "width",
+                "size",
+                "dim"
+              ],
+              "answer": 0,
+              "explain": "sizes."
+            },
+            {
+              "type": "fill",
+              "prompt": "Density descriptor.",
+              "template": "srcset=\"a-2x.jpg ___\"",
+              "answers": [
+                "2x"
+              ],
+              "distractors": [
+                "2px2",
+                "hi"
+              ],
+              "explain": "2x."
+            }
+          ]
+        },
+        {
+          "id": "im2",
+          "title": "Images: width, height aur decoding",
+          "concept": "width/height layout shift rokte hain, decoding=\"async\" image load ko hatakar chalata hai.",
+          "example": "<img src=\"a.jpg\" width=\"300\" height=\"200\" decoding=\"async\" alt=\"\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Layout shift rokne ke liye?",
+              "options": [
+                "width/height",
+                "size",
+                "box",
+                "fix"
+              ],
+              "answer": 0,
+              "explain": "width/height."
+            },
+            {
+              "type": "fill",
+              "prompt": "Async decoding value.",
+              "template": "decoding=\"___\"",
+              "answers": [
+                "async"
+              ],
+              "distractors": [
+                "fast",
+                "later"
+              ],
+              "explain": "async."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

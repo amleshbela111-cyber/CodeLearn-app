@@ -1,0 +1,115 @@
+{
+  "units": [
+    {
+      "title": "Scroll aur Text Alignment",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "css-a12",
+          "title": "overflow aur scroll",
+          "concept": "overflow: scroll ya auto scrollbar dikhata hai, hidden content chhupata hai.",
+          "example": ".box {\n  height: 120px;\n  overflow: auto;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf zaroorat par scrollbar kaunsi value?",
+              "options": [
+                "hidden",
+                "auto",
+                "scroll",
+                "visible"
+              ],
+              "answer": 1,
+              "explain": "auto zaroorat padne par scrollbar deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Content ko box ke bahar na jaane do.",
+              "template": "overflow: ___;",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none",
+                "cut"
+              ],
+              "explain": "hidden extra content chhupa deta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Scrollable box ka order.",
+              "lines": [
+                ".box {",
+                "  height: 100px;",
+                "  overflow: auto;",
+                "}"
+              ],
+              "explain": "Selector, size, overflow."
+            },
+            {
+              "type": "type",
+              "prompt": "Text ko center mein laane wali property likho.",
+              "expected": "text-align: center;",
+              "accepted": [
+                "text-align: center;"
+              ],
+              "explain": "text-align text ko horizontal align karta hai."
+            }
+          ]
+        },
+        {
+          "id": "css-a13",
+          "title": "text-align aur text-indent",
+          "concept": "text-align text ko left, right, center ya justify karta hai, text-indent pehli line ko shift karta hai.",
+          "example": "p {\n  text-align: justify;\n  text-indent: 2em;\n}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ko dono sides se barabar karne ki value?",
+              "options": [
+                "center",
+                "justify",
+                "both",
+                "full"
+              ],
+              "answer": 1,
+              "explain": "justify dono taraf align karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pehli line mein indent.",
+              "template": "text-___: 2em;",
+              "answers": [
+                "indent"
+              ],
+              "distractors": [
+                "align",
+                "space"
+              ],
+              "explain": "text-indent pehli line shift karta hai."
+            },
+            {
+              "type": "order",
+              "prompt": "Paragraph ka style order.",
+              "lines": [
+                "p {",
+                "  text-align: center;",
+                "}"
+              ],
+              "explain": "Selector, property, close."
+            },
+            {
+              "type": "type",
+              "prompt": "text-indent ko 20px karne ka code likho.",
+              "expected": "text-indent: 20px;",
+              "accepted": [
+                "text-indent: 20px;"
+              ],
+              "explain": "Value ke saath colon aur semicolon."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

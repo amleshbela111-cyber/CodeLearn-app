@@ -1,0 +1,276 @@
+{
+  "units": [
+    {
+      "title": "CSS Values: Color Functions aur Gradients",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "cf-1",
+          "title": "hsl() aur hwb() functions",
+          "concept": "hue, saturation, lightness; hwb ke saath.",
+          "example": "p { color: hwb(120 0% 0%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hue degrees mein?",
+              "options": [
+                "0-360deg",
+                "0-100%2",
+                "0-1 only2",
+                "none"
+              ],
+              "answer": 0,
+              "explain": "0 se 360 degree."
+            },
+            {
+              "type": "fill",
+              "prompt": "HWB color function.",
+              "template": "p { color: ___(0 0% 0%); }",
+              "answers": [
+                "hwb"
+              ],
+              "distractors": [
+                "hsv",
+                "lab"
+              ],
+              "explain": "hwb()."
+            }
+          ]
+        },
+        {
+          "id": "cf-2",
+          "title": "lab() aur lch() functions",
+          "concept": "perceptual color space.",
+          "example": "p { color: lab(50% 40 60); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Perceptual color function?",
+              "options": [
+                "lab()",
+                "rgbp",
+                "xyz",
+                "cmyk"
+              ],
+              "answer": 0,
+              "explain": "lab()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Cylindrical version of lab.",
+              "template": "p { color: ___(50% 40 60); }",
+              "answers": [
+                "lch"
+              ],
+              "distractors": [
+                "lab",
+                "hcl"
+              ],
+              "explain": "lch()."
+            }
+          ]
+        },
+        {
+          "id": "cf-3",
+          "title": "color-mix() function",
+          "concept": "do colors mila kar naya.",
+          "example": "p { color: color-mix(in srgb, red 50%, blue); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do colors mix karne wala function?",
+              "options": [
+                "color-mix()",
+                "mix()2",
+                "blend()2",
+                "merge()2"
+              ],
+              "answer": 0,
+              "explain": "color-mix()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Colorspace in srgb.",
+              "template": "color-mix(in ___, red, blue)",
+              "answers": [
+                "srgb"
+              ],
+              "distractors": [
+                "rgb",
+                "hsl"
+              ],
+              "explain": "srgb."
+            }
+          ]
+        },
+        {
+          "id": "cf-4",
+          "title": "light-dark() aur color-scheme",
+          "concept": "light aur dark mode ka color.",
+          "example": "body { color-scheme: light dark; color: light-dark(#000, #fff); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mode ke hisaab se color?",
+              "options": [
+                "light-dark()",
+                "theme()2",
+                "dark()2",
+                "mode()2"
+              ],
+              "answer": 0,
+              "explain": "light-dark()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Browser ko dono modes batana.",
+              "template": "body { ___: light dark; }",
+              "answers": [
+                "color-scheme"
+              ],
+              "distractors": [
+                "scheme",
+                "theme"
+              ],
+              "explain": "color-scheme."
+            }
+          ]
+        },
+        {
+          "id": "cf-5",
+          "title": "linear-gradient direction aur angle",
+          "concept": "gradient ki direction.",
+          "example": "div { background: linear-gradient(to right, red, blue); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Left se right gradient?",
+              "options": [
+                "to right",
+                "right",
+                "90deg2 (bhi sahi) — to right2",
+                "left"
+              ],
+              "answer": 0,
+              "explain": "to right."
+            },
+            {
+              "type": "fill",
+              "prompt": "Top se neeche 180deg.",
+              "template": "div { background: linear-gradient(___, red, blue); }",
+              "answers": [
+                "180deg"
+              ],
+              "distractors": [
+                "0deg2",
+                "down"
+              ],
+              "explain": "180deg."
+            }
+          ]
+        },
+        {
+          "id": "cf-6",
+          "title": "repeating-linear-gradient aur repeating-radial-gradient",
+          "concept": "pattern wale gradients.",
+          "example": "div { background: repeating-linear-gradient(45deg, red 0 10px, blue 10px 20px); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Repeat wale gradient?",
+              "options": [
+                "repeating-linear-gradient",
+                "repeat-gradient",
+                "loop-gradient",
+                "tile-gradient"
+              ],
+              "answer": 0,
+              "explain": "repeating-linear-gradient."
+            },
+            {
+              "type": "fill",
+              "prompt": "Radial repeat.",
+              "template": "div { background: ___-radial-gradient(...); }",
+              "answers": [
+                "repeating"
+              ],
+              "distractors": [
+                "repeat",
+                "loop"
+              ],
+              "explain": "repeating-radial-gradient."
+            }
+          ]
+        },
+        {
+          "id": "cf-7",
+          "title": "radial-gradient shape aur size",
+          "concept": "circle ya ellipse, closest-side etc.",
+          "example": "div { background: radial-gradient(circle at center, red, blue); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Circle shape?",
+              "options": [
+                "circle",
+                "round",
+                "ball",
+                "disc"
+              ],
+              "answer": 0,
+              "explain": "circle."
+            },
+            {
+              "type": "fill",
+              "prompt": "Size keyword.",
+              "template": "div { background: radial-gradient(___-side, red, blue); }",
+              "answers": [
+                "closest"
+              ],
+              "distractors": [
+                "near",
+                "small"
+              ],
+              "explain": "closest-side."
+            }
+          ]
+        },
+        {
+          "id": "cf-8",
+          "title": "conic-gradient from angle aur position",
+          "concept": "pie chart ka start angle.",
+          "example": "div { background: conic-gradient(from 90deg, red, blue); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Start angle property?",
+              "options": [
+                "from",
+                "start",
+                "begin",
+                "at"
+              ],
+              "answer": 0,
+              "explain": "from.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Color stop position.",
+              "template": "div { background: conic-gradient(red 0 ___, blue 50%); }",
+              "answers": [
+                "25%"
+              ],
+              "distractors": [
+                "half",
+                "up"
+              ],
+              "explain": "25%.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

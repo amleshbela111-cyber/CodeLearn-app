@@ -1,0 +1,408 @@
+{
+  "units": [
+    {
+      "title": "Python Advanced Algorithms aur Practice",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ml-3-python_35",
+          "title": "ML: KNN aur decision tree",
+          "concept": "classification algorithms.",
+          "example": "from sklearn.neighbors import KNeighborsClassifier\nfrom sklearn.tree import DecisionTreeClassifier",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Nearest neighbors wala model?",
+              "options": [
+                "KNeighborsClassifier",
+                "TreeNode2",
+                "Kmeans2",
+                "SVM2"
+              ],
+              "answer": 0,
+              "explain": "KNeighborsClassifier."
+            },
+            {
+              "type": "fill",
+              "prompt": "Decision tree model.",
+              "template": "model = ___()",
+              "answers": [
+                "DecisionTreeClassifier"
+              ],
+              "distractors": [
+                "TreeModel2",
+                "Tree2"
+              ],
+              "explain": "DecisionTreeClassifier()."
+            }
+          ]
+        },
+        {
+          "id": "ml-4",
+          "title": "ML: confusion matrix aur classification report",
+          "concept": "model ki galtiyan.",
+          "example": "from sklearn.metrics import confusion_matrix, classification_report",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Right/wrong predictions ka table?",
+              "options": [
+                "confusion_matrix",
+                "error_table2",
+                "matrix2",
+                "report2"
+              ],
+              "answer": 0,
+              "explain": "confusion_matrix."
+            },
+            {
+              "type": "fill",
+              "prompt": "Precision/recall summary.",
+              "template": "___(y_test, pred)",
+              "answers": [
+                "classification_report"
+              ],
+              "distractors": [
+                "report2",
+                "summary2"
+              ],
+              "explain": "classification_report."
+            }
+          ]
+        },
+        {
+          "id": "ml-5",
+          "title": "ML: fit aur score",
+          "concept": "model train aur check.",
+          "example": "model.fit(X_train, y_train); model.score(X_test, y_test)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Model train karne ka method?",
+              "options": [
+                "fit()",
+                "train2()",
+                "learn2()",
+                "run2()"
+              ],
+              "answer": 0,
+              "explain": "fit()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Model ka score.",
+              "template": "model.___(X_test, y_test)",
+              "answers": [
+                "score"
+              ],
+              "distractors": [
+                "accuracy2",
+                "check2"
+              ],
+              "explain": "score()."
+            }
+          ]
+        },
+        {
+          "id": "ml-6",
+          "title": "ML: K-means clustering",
+          "concept": "bina label ke groups.",
+          "example": "from sklearn.cluster import KMeans",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Unsupervised clustering model?",
+              "options": [
+                "KMeans",
+                "LinearRegression2",
+                "KNeighbors2",
+                "SVC2"
+              ],
+              "answer": 0,
+              "explain": "KMeans."
+            },
+            {
+              "type": "fill",
+              "prompt": "Clusters ki sankhya.",
+              "template": "KMeans(n_clusters=___)",
+              "answers": [
+                "3"
+              ],
+              "distractors": [
+                "0 2",
+                "ab2"
+              ],
+              "explain": "n_clusters (number)."
+            }
+          ]
+        },
+        {
+          "id": "ds-6",
+          "title": "DSA: Merge sort aur quick sort",
+          "concept": "divide and conquer.",
+          "example": "def merge_sort(a): ...",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Divide and conquer sort?",
+              "options": [
+                "merge sort",
+                "bubble sort2",
+                "insertion sort2",
+                "selection sort2"
+              ],
+              "answer": 0,
+              "explain": "merge sort."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pivot se partition wala sort.",
+              "template": "___ sort",
+              "answers": [
+                "quick"
+              ],
+              "distractors": [
+                "fast2",
+                "pivot2"
+              ],
+              "explain": "quick sort."
+            }
+          ]
+        },
+        {
+          "id": "ds-7",
+          "title": "DSA: Linear search aur hash table (dict)",
+          "concept": "seedha search aur fast lookup.",
+          "example": "for x in a: if x == t: return True",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sabse seedha search?",
+              "options": [
+                "linear search",
+                "binary search2",
+                "hash2",
+                "tree2"
+              ],
+              "answer": 0,
+              "explain": "linear search."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dict hash table jaisa lookup.",
+              "template": "d = {}; d['k'] = ___",
+              "answers": [
+                "1"
+              ],
+              "distractors": [
+                "x2",
+                "k2"
+              ],
+              "explain": "koi value."
+            }
+          ]
+        },
+        {
+          "id": "ds-8",
+          "title": "DSA: Binary tree aur BST",
+          "concept": "left chhota, right bada.",
+          "example": "class Tree: left=None; right=None",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "BST mein left child?",
+              "options": [
+                "chhota value",
+                "bada value2",
+                "same2",
+                "random2"
+              ],
+              "answer": 0,
+              "explain": "chhota value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tree ka node ka children.",
+              "template": "node.___ = None",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "child2",
+                "next2"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "ds-9",
+          "title": "DSA: Graph aur BFS/DFS",
+          "concept": "nodes aur edges.",
+          "example": "graph = {'a': ['b'], 'b': []}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Level-by-level traversal?",
+              "options": [
+                "BFS",
+                "DFS2",
+                "Binary search2",
+                "Sort2"
+              ],
+              "answer": 0,
+              "explain": "BFS (breadth first)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Depth-first traversal.",
+              "template": "___ traversal",
+              "answers": [
+                "DFS"
+              ],
+              "distractors": [
+                "BFS2",
+                "LIFO2"
+              ],
+              "explain": "DFS."
+            }
+          ]
+        },
+        {
+          "id": "ds-10",
+          "title": "DSA: Recursion (factorial)",
+          "concept": "function apne aap ko call.",
+          "example": "def f(n): return 1 if n==0 else n*f(n-1)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Base case ka kaam?",
+              "options": [
+                "recursion rokna",
+                "loop shuru2",
+                "error dena2",
+                "sort2"
+              ],
+              "answer": 0,
+              "explain": "recursion rokna.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Factorial ka base case.",
+              "template": "if n == ___: return 1",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "1 2",
+                "n2"
+              ],
+              "explain": "0.",
+              "hint": "Function apne aap ko chhote input par call karta hai, aur ek base case par ruk jata hai."
+            }
+          ]
+        },
+        {
+          "id": "ex-1",
+          "title": "Python Exercises: class banana aur use",
+          "concept": "OOP practice.",
+          "example": "class Dog:\n    def bark(self): return 'woof'",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Object banane ka tarika?",
+              "options": [
+                "Dog()",
+                "new Dog2",
+                "Dog.new2",
+                "make Dog2"
+              ],
+              "answer": 0,
+              "explain": "Dog()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Method call.",
+              "template": "d = Dog(); d.___()",
+              "answers": [
+                "bark"
+              ],
+              "distractors": [
+                "barks2",
+                "sound2"
+              ],
+              "explain": "bark()."
+            }
+          ]
+        },
+        {
+          "id": "ex-2",
+          "title": "Python Exercises: list aur dict ke saath",
+          "concept": "data practice.",
+          "example": "scores = {'a': 1}",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dict ki key se value?",
+              "options": [
+                "d['key']",
+                "d.key2",
+                "d(key)2",
+                "d.get2"
+              ],
+              "answer": 0,
+              "explain": "d['key'] ya d.get('key')."
+            },
+            {
+              "type": "fill",
+              "prompt": "Dict mein naya key-value.",
+              "template": "scores['b'] ___ 2",
+              "answers": [
+                "= "
+              ],
+              "distractors": [
+                "==2",
+                "=>2"
+              ],
+              "explain": "assignment =."
+            }
+          ]
+        },
+        {
+          "id": "ex-3",
+          "title": "Python Exercises: loops se pattern",
+          "concept": "pattern banana.",
+          "example": "for i in range(3): print('*' * (i+1))",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pattern ka star repeat?",
+              "options": [
+                "'*' * n",
+                "'*' + n2",
+                "repeat('*')2",
+                "'*'[n]2"
+              ],
+              "answer": 0,
+              "explain": "'*' * n."
+            },
+            {
+              "type": "fill",
+              "prompt": "Range ke saath loop.",
+              "template": "for i in ___(3):",
+              "answers": [
+                "range"
+              ],
+              "distractors": [
+                "loop2",
+                "count2"
+              ],
+              "explain": "range()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -60,7 +60,7 @@ class MainActivity : ComponentActivity() {
 }
 
 private val HOME_TIPS = listOf(
-    "Main Pixo hoon! Aaj ka lesson shuru karo aur streak banao 🔥",
+    "Main Fox hoon! Aaj ka lesson shuru karo aur streak banao 🔥",
     "Galat jawab se darna mat, wahi sabse zyada sikhata hai.",
     "Review button se purane sawal dobara karo, yaad pakka hota hai."
 )
@@ -93,6 +93,7 @@ private class RunState(val title: String, val lessonId: String?, val items: List
 private fun App() {
     val ctx = LocalContext.current
     val store = remember { Store(ctx) }
+    remember(store) { applyTheme(store.theme); Unit }
     val langs = remember { Content.languages(ctx) }
     var langId by remember { mutableStateOf(langs.firstOrNull { it.available }?.id ?: "python") }
     // Course JSON background thread par load hota hai, taaki UI hang na ho.
@@ -142,7 +143,7 @@ private fun App() {
     fun onAnswer(ex: Exercise, correct: Boolean, peeked: Boolean) {
         val r = run ?: return
         // Dekh lene par ya galat hone par exercise kal dobara aayega.
-        speaker.speak(if (correct && !peeked) "Sahi jawab!" else "Galat. Sahi code dekho aur dobara socho.")
+        speaker.speak((if (correct && !peeked) "Sahi jawab! " else "Galat. Sahi jawab suno. ") + ex.explain)
         store.recordAnswer(ex.id, correct && !peeked)
         if (correct) {
             r.correct++
@@ -193,7 +194,7 @@ private fun App() {
             is Screen.Concept -> course.lessons.getOrNull(s.lessonIdx)?.let {
                 speaker.speak(it.title + ". " + it.concept + ". Example: " + it.example)
             }
-            is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { speaker.speak(it.prompt) } }
+            is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { ex -> val opts = (ex as? Exercise.Choice)?.options?.joinToString(". ") { "Option: $it" } ?: ""; speaker.speak(ex.prompt + ". " + opts) } }
             is Screen.Done -> speaker.speak("Shabash! " + s.xp + " XP mile.")
             else -> {}
         }
@@ -281,18 +282,18 @@ private fun App() {
         }
     }
 
-    TutorOverlay(
+    FoxTutorOverlay(
         mood = mood,
         tip = tipText,
         onTap = { tipIdx++ },
-        modifier = Modifier.align(Alignment.TopEnd).padding(top = 10.dp, end = 10.dp)
+        modifier = Modifier.align(Alignment.BottomStart).padding(start = 12.dp, bottom = 84.dp)
     )
         if (screen == Screen.Home && tab == 2) {
             Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { RanksScreen(xp = stats.xp, streak = stats.streak) }
         }
         if (screen == Screen.Home && tab == 3) {
             Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) {
-                ProfileScreen(xp = stats.xp, streak = stats.streak, lessonsDone = stats.done.size)
+                ProfileScreen(xp = stats.xp, streak = stats.streak, lessonsDone = stats.done.size, store = store)
             }
         }
         if (screen == Screen.Home && tab == 1) {

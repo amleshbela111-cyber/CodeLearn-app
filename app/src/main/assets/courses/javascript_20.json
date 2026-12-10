@@ -1,0 +1,146 @@
+{
+  "units": [
+    {
+      "title": "Proxy Traps Complete",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pt1",
+          "title": "Proxy: getPrototypeOf aur setPrototypeOf",
+          "concept": "prototype ko read aur set karne ke traps.",
+          "example": "const p = new Proxy({}, {\n  getPrototypeOf(t){ return Array.prototype; }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Prototype read karne ka trap?",
+              "options": [
+                "getPrototypeOf",
+                "getProto",
+                "readProto",
+                "protoGet"
+              ],
+              "answer": 0,
+              "explain": "getPrototypeOf.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Prototype set karne ka trap.",
+              "template": "{ ___(t, p) { return true; } }",
+              "answers": [
+                "setPrototypeOf"
+              ],
+              "distractors": [
+                "setProto",
+                "changeProto"
+              ],
+              "explain": "setPrototypeOf.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            }
+          ]
+        },
+        {
+          "id": "pt2",
+          "title": "Proxy: isExtensible aur preventExtensions",
+          "concept": "object mein naye property add ho sakte hain ya nahi, ye traps control karte hain.",
+          "example": "const p = new Proxy({}, {\n  preventExtensions(t){ return false; }\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Naye property rokne wala trap?",
+              "options": [
+                "preventExtensions",
+                "freeze",
+                "seal",
+                "lock"
+              ],
+              "answer": 0,
+              "explain": "preventExtensions."
+            },
+            {
+              "type": "fill",
+              "prompt": "Extensible check ka trap.",
+              "template": "{ ___(t) { return true; } }",
+              "answers": [
+                "isExtensible"
+              ],
+              "distractors": [
+                "extensible",
+                "canAdd"
+              ],
+              "explain": "isExtensible."
+            }
+          ]
+        },
+        {
+          "id": "pt3",
+          "title": "Proxy: getOwnPropertyDescriptor aur ownKeys",
+          "concept": "Object.keys aur descriptor check ke liye traps.",
+          "example": "const p = new Proxy({a:1}, {\n  ownKeys: t => ['a']\n});",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Keys ki list ka trap?",
+              "options": [
+                "ownKeys",
+                "keys",
+                "list",
+                "props"
+              ],
+              "answer": 0,
+              "explain": "ownKeys."
+            },
+            {
+              "type": "fill",
+              "prompt": "Descriptor ka trap.",
+              "template": "{ ___(t, k) { return {value: 1}; } }",
+              "answers": [
+                "getOwnPropertyDescriptor"
+              ],
+              "distractors": [
+                "descriptor",
+                "getDesc"
+              ],
+              "explain": "getOwnPropertyDescriptor."
+            }
+          ]
+        },
+        {
+          "id": "pt4",
+          "title": "Reflect: ownKeys aur getPrototypeOf",
+          "concept": "Reflect ke saare methods Proxy ke default behavior ke liye.",
+          "example": "console.log(Reflect.ownKeys({a:1,b:2}));",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Reflect ka keys method?",
+              "options": [
+                "Reflect.ownKeys",
+                "Reflect.keys2",
+                "Reflect.list2",
+                "Reflect.props2"
+              ],
+              "answer": 0,
+              "explain": "Reflect.ownKeys.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Prototype padhne ka Reflect method.",
+              "template": "Reflect.___(o)",
+              "answers": [
+                "getPrototypeOf"
+              ],
+              "distractors": [
+                "proto",
+                "getProto"
+              ],
+              "explain": "getPrototypeOf.",
+              "hint": "Object ko prototype se method milta hai. Naya object banane ke liye constructor ya class use hoti hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

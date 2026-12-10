@@ -1,0 +1,346 @@
+{
+  "units": [
+    {
+      "title": "CSS Property Reference: Category Wise",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "pr-1",
+          "title": "Property reference: Box model (margin, padding, border, width, height)",
+          "concept": "box ki sab properties ek jagah.",
+          "example": "div { margin: 0; padding: 8px; border: 1px solid; width: 100px; height: 50px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Andar ki jagah?",
+              "options": [
+                "padding",
+                "margin",
+                "border",
+                "gap"
+              ],
+              "answer": 0,
+              "explain": "padding."
+            },
+            {
+              "type": "fill",
+              "prompt": "Bahar ki jagah.",
+              "template": "div { ___: 8px; }",
+              "answers": [
+                "margin"
+              ],
+              "distractors": [
+                "outer",
+                "space"
+              ],
+              "explain": "margin."
+            }
+          ]
+        },
+        {
+          "id": "pr-2",
+          "title": "Property reference: Text aur font",
+          "concept": "color, font-size, line-height, letter-spacing, text-align.",
+          "example": "p { font-size: 16px; line-height: 1.5; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Text ka size?",
+              "options": [
+                "font-size",
+                "text-size",
+                "size",
+                "fs"
+              ],
+              "answer": 0,
+              "explain": "font-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Line ki height.",
+              "template": "p { ___: 1.5; }",
+              "answers": [
+                "line-height"
+              ],
+              "distractors": [
+                "line",
+                "leading"
+              ],
+              "explain": "line-height."
+            }
+          ]
+        },
+        {
+          "id": "pr-3",
+          "title": "Property reference: Background aur color",
+          "concept": "background-color, background-image, background-size.",
+          "example": "div { background-color: #fff; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Background ka color?",
+              "options": [
+                "background-color",
+                "bg",
+                "color-bg",
+                "fill"
+              ],
+              "answer": 0,
+              "explain": "background-color."
+            },
+            {
+              "type": "fill",
+              "prompt": "Background image.",
+              "template": "div { ___: url(a.png); }",
+              "answers": [
+                "background-image"
+              ],
+              "distractors": [
+                "bg-img",
+                "image"
+              ],
+              "explain": "background-image."
+            }
+          ]
+        },
+        {
+          "id": "pr-4",
+          "title": "Property reference: Display aur positioning",
+          "concept": "display, position, top/left, z-index.",
+          "example": "div { position: absolute; top: 0; left: 0; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Position ke offset?",
+              "options": [
+                "top, left",
+                "x, y2",
+                "pos",
+                "offset"
+              ],
+              "answer": 0,
+              "explain": "top, left.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Stacking order.",
+              "template": "div { ___: 10; }",
+              "answers": [
+                "z-index"
+              ],
+              "distractors": [
+                "layer",
+                "order"
+              ],
+              "explain": "z-index.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        },
+        {
+          "id": "pr-5",
+          "title": "Property reference: Flexbox",
+          "concept": "flex container aur item properties.",
+          "example": "div { display: flex; justify-content: center; align-items: center; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Main axis par center?",
+              "options": [
+                "justify-content",
+                "align-main",
+                "center-x",
+                "place"
+              ],
+              "answer": 0,
+              "explain": "justify-content.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Cross axis par center.",
+              "template": "div { ___: center; }",
+              "answers": [
+                "align-items"
+              ],
+              "distractors": [
+                "align-main",
+                "middle"
+              ],
+              "explain": "align-items.",
+              "hint": "Flex items ek line mein lagte hain. justify-content main axis par aur align-items cross axis par kaam karta hai."
+            }
+          ]
+        },
+        {
+          "id": "pr-6",
+          "title": "Property reference: Grid",
+          "concept": "grid container aur items.",
+          "example": "div { display: grid; grid-template-columns: 1fr 1fr; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Columns define karne wali property?",
+              "options": [
+                "grid-template-columns",
+                "grid-cols",
+                "columns",
+                "grid-col"
+              ],
+              "answer": 0,
+              "explain": "grid-template-columns.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Rows define karne wali property.",
+              "template": "div { grid-template-___: 100px 200px; }",
+              "answers": [
+                "rows"
+              ],
+              "distractors": [
+                "row",
+                "cols"
+              ],
+              "explain": "grid-template-rows.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "pr-7",
+          "title": "Property reference: Transform, transition, animation",
+          "concept": "transform, transition, animation ki properties.",
+          "example": "div { transition: all 0.3s; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab properties ek saath transition?",
+              "options": [
+                "all",
+                "any",
+                "every",
+                "full"
+              ],
+              "answer": 0,
+              "explain": "all."
+            },
+            {
+              "type": "fill",
+              "prompt": "Animation name property.",
+              "template": "div { ___: spin 1s; }",
+              "answers": [
+                "animation"
+              ],
+              "distractors": [
+                "motion",
+                "anim"
+              ],
+              "explain": "animation."
+            }
+          ]
+        },
+        {
+          "id": "pr-8",
+          "title": "Property reference: Overflow, visibility aur cursor",
+          "concept": "content bahar, dikhna, mouse cursor.",
+          "example": "div { overflow: hidden; cursor: pointer; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Mouse pointer hand?",
+              "options": [
+                "cursor: pointer",
+                "cursor: hand2",
+                "pointer: yes2",
+                "click: pointer2"
+              ],
+              "answer": 0,
+              "explain": "cursor: pointer."
+            },
+            {
+              "type": "fill",
+              "prompt": "Content bahar chhupana.",
+              "template": "div { overflow: ___; }",
+              "answers": [
+                "hidden"
+              ],
+              "distractors": [
+                "none",
+                "cut"
+              ],
+              "explain": "hidden."
+            }
+          ]
+        },
+        {
+          "id": "pr-9",
+          "title": "Property reference: List aur table",
+          "concept": "list-style, border-collapse, table-layout.",
+          "example": "table { border-collapse: collapse; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table borders ek line mein?",
+              "options": [
+                "border-collapse: collapse",
+                "border: merge2",
+                "table-border",
+                "join"
+              ],
+              "answer": 0,
+              "explain": "border-collapse: collapse."
+            },
+            {
+              "type": "fill",
+              "prompt": "List bullet style.",
+              "template": "ul { ___: none; }",
+              "answers": [
+                "list-style"
+              ],
+              "distractors": [
+                "bullet",
+                "marker"
+              ],
+              "explain": "list-style."
+            }
+          ]
+        },
+        {
+          "id": "pr-10",
+          "title": "Property reference: Filter, mask, clip-path",
+          "concept": "image effects aur shape.",
+          "example": "img { clip-path: circle(50%); }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Circle shape?",
+              "options": [
+                "clip-path",
+                "shape",
+                "mask-circle",
+                "round"
+              ],
+              "answer": 0,
+              "explain": "clip-path."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blur filter.",
+              "template": "img { ___: blur(2px); }",
+              "answers": [
+                "filter"
+              ],
+              "distractors": [
+                "effect",
+                "blur"
+              ],
+              "explain": "filter."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

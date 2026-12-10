@@ -1,0 +1,406 @@
+{
+  "units": [
+    {
+      "title": "HTML Missing Tags aur Form Parts",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "hm-1",
+          "title": "q aur blockquote cite",
+          "concept": "inline quote (q) aur block quote; cite source batata hai.",
+          "example": "<q cite=\"https://example.com\">Hi</q>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline quotation tag?",
+              "options": [
+                "q",
+                "quote",
+                "qt",
+                "iq"
+              ],
+              "answer": 0,
+              "explain": "q tag inline quote ke liye hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Block quote ka source attribute.",
+              "template": "<blockquote ___=\"https://x.com\">",
+              "answers": [
+                "cite"
+              ],
+              "distractors": [
+                "source",
+                "from"
+              ],
+              "explain": "cite."
+            }
+          ]
+        },
+        {
+          "id": "hm-2",
+          "title": "dfn aur abbr title",
+          "concept": "term ki definition; abbr ka full form title mein.",
+          "example": "<abbr title=\"HyperText Markup Language\">HTML</abbr>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehli baar term define karne wala tag?",
+              "options": [
+                "dfn",
+                "define",
+                "term",
+                "def"
+              ],
+              "answer": 0,
+              "explain": "dfn."
+            },
+            {
+              "type": "fill",
+              "prompt": "Abbreviation ka full form attribute.",
+              "template": "<abbr ___=\"Cascading Style Sheets\">CSS</abbr>",
+              "answers": [
+                "title"
+              ],
+              "distractors": [
+                "full",
+                "name"
+              ],
+              "explain": "title."
+            }
+          ]
+        },
+        {
+          "id": "hm-3",
+          "title": "hgroup: heading group",
+          "concept": "ek section ke main heading aur subtitle ko group karna.",
+          "example": "<hgroup><h1>Title</h1><p>Sub</p></hgroup>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Heading aur subtitle group karne wala tag?",
+              "options": [
+                "hgroup",
+                "group",
+                "hdiv",
+                "heads"
+              ],
+              "answer": 0,
+              "explain": "hgroup."
+            },
+            {
+              "type": "fill",
+              "prompt": "Subtitle ke liye heading ke saath.",
+              "template": "<hgroup><h1>T</h1><___>Sub</p></hgroup>",
+              "answers": [
+                "p"
+              ],
+              "distractors": [
+                "h7",
+                "sub"
+              ],
+              "explain": "p."
+            }
+          ]
+        },
+        {
+          "id": "hm-4",
+          "title": "menu tag",
+          "concept": "toolbar ya command list ke liye (ul jaisa).",
+          "example": "<menu><li><button>Save</button></li></menu>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Commands ki list ke liye tag?",
+              "options": [
+                "menu",
+                "commands",
+                "bar",
+                "tools"
+              ],
+              "answer": 0,
+              "explain": "menu."
+            },
+            {
+              "type": "fill",
+              "prompt": "Menu ke andar list item.",
+              "template": "<menu><___>x</li></menu>",
+              "answers": [
+                "li"
+              ],
+              "distractors": [
+                "item",
+                "li"
+              ],
+              "explain": "li."
+            }
+          ]
+        },
+        {
+          "id": "hm-5",
+          "title": "select, option, optgroup",
+          "concept": "dropdown list, options aur group.",
+          "example": "<select><optgroup label=\"Fruit\"><option>Apple</option></optgroup></select>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Dropdown ka tag?",
+              "options": [
+                "select",
+                "dropdown",
+                "list",
+                "menu3"
+              ],
+              "answer": 0,
+              "explain": "select."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group ka tag.",
+              "template": "<select><___ label=\"A\"></select>",
+              "answers": [
+                "optgroup"
+              ],
+              "distractors": [
+                "group",
+                "opt"
+              ],
+              "explain": "optgroup."
+            }
+          ]
+        },
+        {
+          "id": "hm-6",
+          "title": "option ke attributes: value, selected, disabled",
+          "concept": "option ki value, pehle se chuna hua, band option.",
+          "example": "<option value=\"in\" selected>India</option>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pehle se chuna hua option?",
+              "options": [
+                "selected",
+                "checked",
+                "default",
+                "active"
+              ],
+              "answer": 0,
+              "explain": "selected."
+            },
+            {
+              "type": "fill",
+              "prompt": "Option band karne ka attribute.",
+              "template": "<option ___>x</option>",
+              "answers": [
+                "disabled"
+              ],
+              "distractors": [
+                "off",
+                "blocked"
+              ],
+              "explain": "disabled."
+            }
+          ]
+        },
+        {
+          "id": "hm-7",
+          "title": "textarea: rows, cols, maxlength, placeholder",
+          "concept": "multi-line input ka size aur limit.",
+          "example": "<textarea rows=\"4\" maxlength=\"200\"></textarea>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lines ki sankhya set karne wala attribute?",
+              "options": [
+                "rows",
+                "lines",
+                "height",
+                "size"
+              ],
+              "answer": 0,
+              "explain": "rows."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text ki length limit.",
+              "template": "<textarea ___=\"100\"></textarea>",
+              "answers": [
+                "maxlength"
+              ],
+              "distractors": [
+                "max",
+                "limit"
+              ],
+              "explain": "maxlength."
+            }
+          ]
+        },
+        {
+          "id": "hm-8",
+          "title": "label aur for attribute",
+          "concept": "input ko label se jodna.",
+          "example": "<label for=\"name\">Naam</label><input id=\"name\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Label ko input se jodne wala attribute?",
+              "options": [
+                "for",
+                "id",
+                "link",
+                "target"
+              ],
+              "answer": 0,
+              "explain": "for ko input ki id se match karte hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input ki id ke saath label ka for.",
+              "template": "<label ___=\"email\">Email</label>",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "to",
+                "name"
+              ],
+              "explain": "for."
+            }
+          ]
+        },
+        {
+          "id": "hm-9",
+          "title": "fieldset aur legend",
+          "concept": "related fields ka group aur title.",
+          "example": "<fieldset><legend>Address</legend></fieldset>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Group ka title tag?",
+              "options": [
+                "legend",
+                "title",
+                "caption",
+                "head"
+              ],
+              "answer": 0,
+              "explain": "legend."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group wrapper tag.",
+              "template": "<___><legend>G</legend></fieldset>",
+              "answers": [
+                "fieldset"
+              ],
+              "distractors": [
+                "group",
+                "div"
+              ],
+              "explain": "fieldset."
+            }
+          ]
+        },
+        {
+          "id": "hm-10",
+          "title": "caption, colgroup aur col",
+          "concept": "table ka title, column group aur column style.",
+          "example": "<table><caption>Marks</caption><colgroup><col span=\"2\"></colgroup></table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table ka title?",
+              "options": [
+                "caption",
+                "title",
+                "header",
+                "name"
+              ],
+              "answer": 0,
+              "explain": "caption."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column group ke andar column attribute span.",
+              "template": "<col ___=\"2\">",
+              "answers": [
+                "span"
+              ],
+              "distractors": [
+                "cols",
+                "width"
+              ],
+              "explain": "span."
+            }
+          ]
+        },
+        {
+          "id": "hm-11",
+          "title": "output tag aur for attribute",
+          "concept": "calculation ka result dikhana.",
+          "example": "<output for=\"a b\">3</output>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Calculation result ka tag?",
+              "options": [
+                "output",
+                "result",
+                "calc",
+                "answer"
+              ],
+              "answer": 0,
+              "explain": "output."
+            },
+            {
+              "type": "fill",
+              "prompt": "Output ko inputs se jodne wala attribute.",
+              "template": "<output ___=\"a b\"></output>",
+              "answers": [
+                "for"
+              ],
+              "distractors": [
+                "from",
+                "id"
+              ],
+              "explain": "for."
+            }
+          ]
+        },
+        {
+          "id": "hm-12",
+          "title": "nav, main, footer, aside: page structure",
+          "concept": "page ke sections ka role.",
+          "example": "<main><nav></nav></main><footer></footer>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Page ka main content tag?",
+              "options": [
+                "main",
+                "body",
+                "content",
+                "section"
+              ],
+              "answer": 0,
+              "explain": "main."
+            },
+            {
+              "type": "fill",
+              "prompt": "Navigation links ka tag.",
+              "template": "<___>links</nav>",
+              "answers": [
+                "nav"
+              ],
+              "distractors": [
+                "menu",
+                "links"
+              ],
+              "explain": "nav."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

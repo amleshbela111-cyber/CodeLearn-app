@@ -1,0 +1,175 @@
+{
+  "units": [
+    {
+      "title": "ARIA Keyboard Interactions: Basics",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ak-1",
+          "title": "Tab aur Shift+Tab focus order",
+          "concept": "tabindex ke bina natural order.",
+          "example": "<button>A</button><button>B</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Focus next ke liye key?",
+              "options": [
+                "Tab",
+                "Enter",
+                "Space",
+                "Esc"
+              ],
+              "answer": 0,
+              "explain": "Tab."
+            },
+            {
+              "type": "fill",
+              "prompt": "Focus pichhle par.",
+              "template": "Shift + ___",
+              "answers": [
+                "Tab"
+              ],
+              "distractors": [
+                "Back",
+                "Prev"
+              ],
+              "explain": "Shift+Tab."
+            }
+          ]
+        },
+        {
+          "id": "ak-2",
+          "title": "Enter aur Space buttons par",
+          "concept": "button activate karne ke keys.",
+          "example": "<div role=\"button\" tabindex=\"0\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Button activate key?",
+              "options": [
+                "Enter aur Space",
+                "Esc",
+                "Alt",
+                "Ctrl"
+              ],
+              "answer": 0,
+              "explain": "Enter aur Space."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom button ke liye focus attribute.",
+              "template": "<div ___=\"0\">",
+              "answers": [
+                "tabindex"
+              ],
+              "distractors": [
+                "focus",
+                "key"
+              ],
+              "explain": "tabindex."
+            }
+          ]
+        },
+        {
+          "id": "ak-3",
+          "title": "Arrow keys: tabs, menus, radio",
+          "concept": "arrow keys se navigation.",
+          "example": "<div role=\"tablist\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tabs mein navigation?",
+              "options": [
+                "Arrow keys",
+                "Tab only",
+                "Shift",
+                "Ctrl"
+              ],
+              "answer": 0,
+              "explain": "Arrow keys."
+            },
+            {
+              "type": "fill",
+              "prompt": "Escape se band karna.",
+              "template": "___ closes the menu",
+              "answers": [
+                "Esc"
+              ],
+              "distractors": [
+                "Q2",
+                "X2"
+              ],
+              "explain": "Esc."
+            }
+          ]
+        },
+        {
+          "id": "ak-4",
+          "title": "Home aur End keys",
+          "concept": "list ke start/end par jaana.",
+          "example": "<ul role=\"listbox\"></ul>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "List ke start par?",
+              "options": [
+                "Home",
+                "Start",
+                "Top",
+                "Begin"
+              ],
+              "answer": 0,
+              "explain": "Home."
+            },
+            {
+              "type": "fill",
+              "prompt": "List ke end par.",
+              "template": "___ key",
+              "answers": [
+                "End"
+              ],
+              "distractors": [
+                "Last",
+                "Finish"
+              ],
+              "explain": "End."
+            }
+          ]
+        },
+        {
+          "id": "ak-5",
+          "title": "tabindex: 0, -1, positive values se bachna",
+          "concept": "0 natural, -1 programmatic focus, positive se bachna.",
+          "example": "<div tabindex=\"-1\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sirf JS se focus, Tab order mein nahi?",
+              "options": [
+                "-1",
+                "0",
+                "1",
+                "99"
+              ],
+              "answer": 0,
+              "explain": "tabindex=\"-1\"."
+            },
+            {
+              "type": "fill",
+              "prompt": "Positive tabindex se bachna; value 0 use karo.",
+              "template": "<div tabindex=\"___\">",
+              "answers": [
+                "0"
+              ],
+              "distractors": [
+                "1",
+                "5"
+              ],
+              "explain": "0 natural order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

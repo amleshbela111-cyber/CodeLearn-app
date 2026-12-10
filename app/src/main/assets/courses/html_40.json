@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "HTML Event Attributes: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "ev-1",
+          "title": "Mouse events: click, dblclick, mousedown, mouseup",
+          "concept": "click poora click, dblclick do baar, mousedown/up alag.",
+          "example": "<button onclick=\"a()\" ondblclick=\"b()\">Go</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do baar click ka event?",
+              "options": [
+                "dblclick",
+                "double",
+                "twice",
+                "click"
+              ],
+              "answer": 0,
+              "explain": "dblclick."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mouse button dabane par.",
+              "template": "<div on___=\"x()\">",
+              "answers": [
+                "mousedown"
+              ],
+              "distractors": [
+                "press",
+                "down"
+              ],
+              "explain": "mousedown."
+            }
+          ]
+        },
+        {
+          "id": "ev-2",
+          "title": "Mouse events: mousemove, mouseenter, mouseleave, contextmenu",
+          "concept": "move, enter/leave element, right-click menu.",
+          "example": "<div onmouseenter=\"a()\" oncontextmenu=\"b()\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Right-click ka event?",
+              "options": [
+                "contextmenu",
+                "rightclick",
+                "menu",
+                "ctx"
+              ],
+              "answer": 0,
+              "explain": "contextmenu."
+            },
+            {
+              "type": "fill",
+              "prompt": "Element mein aane par.",
+              "template": "<div on___=\"a()\">",
+              "answers": [
+                "mouseenter"
+              ],
+              "distractors": [
+                "mousein",
+                "enter"
+              ],
+              "explain": "mouseenter."
+            }
+          ]
+        },
+        {
+          "id": "ev-3",
+          "title": "Keyboard events: keydown, keyup, keypress (deprecated)",
+          "concept": "key dabna, uthna; keypress purana.",
+          "example": "<input onkeydown=\"k(event)\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Key dabne par recommended event?",
+              "options": [
+                "keydown",
+                "keypress",
+                "press",
+                "key"
+              ],
+              "answer": 0,
+              "explain": "keydown (keypress deprecated)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Key uthne ka event.",
+              "template": "<input on___=\"k()\">",
+              "answers": [
+                "keyup"
+              ],
+              "distractors": [
+                "keyoff",
+                "release"
+              ],
+              "explain": "keyup."
+            }
+          ]
+        },
+        {
+          "id": "ev-4",
+          "title": "Form events: input, change, submit, reset",
+          "concept": "input har badlav par, change commit par.",
+          "example": "<form onsubmit=\"f()\" onreset=\"r()\"></form>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form reset ka event?",
+              "options": [
+                "reset",
+                "clear",
+                "empty",
+                "cancel"
+              ],
+              "answer": 0,
+              "explain": "reset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Har badlav par event.",
+              "template": "<input on___=\"x()\">",
+              "answers": [
+                "input"
+              ],
+              "distractors": [
+                "change",
+                "keyup"
+              ],
+              "explain": "input."
+            }
+          ]
+        },
+        {
+          "id": "ev-5",
+          "title": "Focus events: focus, blur, focusin, focusout",
+          "concept": "focus/blur element; focusin/focusout bubble karte hain.",
+          "example": "<input onfocus=\"a()\" onblur=\"b()\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bubble karne wala focus event?",
+              "options": [
+                "focusin",
+                "focus",
+                "blur",
+                "enter"
+              ],
+              "answer": 0,
+              "explain": "focusin bubble karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Focus hatne par.",
+              "template": "<input on___=\"b()\">",
+              "answers": [
+                "blur"
+              ],
+              "distractors": [
+                "unfocus",
+                "leave"
+              ],
+              "explain": "blur."
+            }
+          ]
+        },
+        {
+          "id": "ev-6",
+          "title": "Load events: load, error, DOMContentLoaded, beforeunload",
+          "concept": "page/resource load, error, DOM ready, page leave warning.",
+          "example": "<img onload=\"a()\" onerror=\"b()\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Image load fail par?",
+              "options": [
+                "onerror",
+                "onfail",
+                "onbroken",
+                "onnone"
+              ],
+              "answer": 0,
+              "explain": "onerror."
+            },
+            {
+              "type": "fill",
+              "prompt": "Page leave warning.",
+              "template": "<body on___=\"w()\">",
+              "answers": [
+                "beforeunload"
+              ],
+              "distractors": [
+                "leave",
+                "close"
+              ],
+              "explain": "beforeunload."
+            }
+          ]
+        },
+        {
+          "id": "ev-7",
+          "title": "Drag events: dragstart, dragover, drop, dragend",
+          "concept": "drag ke events.",
+          "example": "<div ondragover=\"e.preventDefault()\" ondrop=\"d(event)\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Drop karne ke liye dragover mein kya?",
+              "options": [
+                "preventDefault()",
+                "stop",
+                "pause",
+                "return"
+              ],
+              "answer": 0,
+              "explain": "preventDefault()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Drop event.",
+              "template": "<div on___=\"d()\">",
+              "answers": [
+                "drop"
+              ],
+              "distractors": [
+                "dropped",
+                "release"
+              ],
+              "explain": "drop."
+            }
+          ]
+        },
+        {
+          "id": "ev-8",
+          "title": "Touch aur pointer events",
+          "concept": "touchstart/touchend mobile; pointerdown universal.",
+          "example": "<div onpointerdown=\"p()\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Universal (mouse+touch) event?",
+              "options": [
+                "pointerdown",
+                "touchdown",
+                "anydown",
+                "mousetouch"
+              ],
+              "answer": 0,
+              "explain": "pointerdown.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            },
+            {
+              "type": "fill",
+              "prompt": "Touch start.",
+              "template": "<div on___=\"t()\">",
+              "answers": [
+                "touchstart"
+              ],
+              "distractors": [
+                "touchbegin",
+                "tapstart"
+              ],
+              "explain": "touchstart.",
+              "hint": "Pointers memory ka address rakhte hain. Ye C/C++ ka sabse mushkil hissa hai, dhyan se padho."
+            }
+          ]
+        },
+        {
+          "id": "ev-9",
+          "title": "Media events: play, pause, ended, timeupdate",
+          "concept": "video/audio ke events.",
+          "example": "<video onplay=\"a()\" ontimeupdate=\"b()\"></video>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Har ek time badalne par?",
+              "options": [
+                "timeupdate",
+                "tick",
+                "progress",
+                "time"
+              ],
+              "answer": 0,
+              "explain": "timeupdate."
+            },
+            {
+              "type": "fill",
+              "prompt": "Video khatam.",
+              "template": "<video on___=\"c()\">",
+              "answers": [
+                "ended"
+              ],
+              "distractors": [
+                "finish",
+                "end"
+              ],
+              "explain": "ended."
+            }
+          ]
+        },
+        {
+          "id": "ev-10",
+          "title": "Scroll aur resize events",
+          "concept": "scroll position badalne par, resize window size badalne par.",
+          "example": "<div onscroll=\"s()\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Scroll event?",
+              "options": [
+                "scroll",
+                "move",
+                "pan",
+                "wheel"
+              ],
+              "answer": 0,
+              "explain": "scroll."
+            },
+            {
+              "type": "fill",
+              "prompt": "Window size badalne par (window object).",
+              "template": "window.on___ = f;",
+              "answers": [
+                "resize"
+              ],
+              "distractors": [
+                "size",
+                "zoom"
+              ],
+              "explain": "resize."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "units": [
+    {
+      "title": "Python Turtle, Tkinter, DSA aur Databases",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "tt-1",
+          "title": "Turtle: screen aur pen",
+          "concept": "turtle se drawing; screen setup.",
+          "example": "import turtle\nt = turtle.Turtle()\nt.forward(100)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Turtle ko aage chalane ka method?",
+              "options": [
+                "forward()",
+                "go()2",
+                "move2()",
+                "step2()"
+              ],
+              "answer": 0,
+              "explain": "forward()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pen ka rang set karna.",
+              "template": "t.___('red')",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "pen2",
+                "fill2"
+              ],
+              "explain": "color()."
+            }
+          ]
+        },
+        {
+          "id": "tt-2",
+          "title": "Turtle: left, right, penup, pendown",
+          "concept": "turn aur pen uthana.",
+          "example": "t.left(90); t.penup()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pen uthane par draw nahi?",
+              "options": [
+                "penup()",
+                "pendown()2",
+                "stop()2",
+                "hide()2"
+              ],
+              "answer": 0,
+              "explain": "penup()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Right turn.",
+              "template": "t.___(90)",
+              "answers": [
+                "right"
+              ],
+              "distractors": [
+                "turn2",
+                "rotate2"
+              ],
+              "explain": "right()."
+            }
+          ]
+        },
+        {
+          "id": "tt-3",
+          "title": "Turtle: circle aur color fill",
+          "concept": "circle aur fill.",
+          "example": "t.circle(50)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Circle draw karne ka method?",
+              "options": [
+                "circle()",
+                "round()2",
+                "arc2()",
+                "ring2()"
+              ],
+              "answer": 0,
+              "explain": "circle()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Fill start karna.",
+              "template": "t.begin___()",
+              "answers": [
+                "fill"
+              ],
+              "distractors": [
+                "color2",
+                "paint2"
+              ],
+              "explain": "begin_fill()."
+            }
+          ]
+        },
+        {
+          "id": "tkn-1",
+          "title": "Tkinter: window aur label",
+          "concept": "GUI window banana.",
+          "example": "import tkinter as tk\nroot = tk.Tk()\nroot.mainloop()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Main window banane ka class?",
+              "options": [
+                "Tk()",
+                "Window()2",
+                "App()2",
+                "Frame2()"
+              ],
+              "answer": 0,
+              "explain": "Tk()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Event loop chalane ka method.",
+              "template": "root.___()",
+              "answers": [
+                "mainloop"
+              ],
+              "distractors": [
+                "run2",
+                "start2"
+              ],
+              "explain": "mainloop()."
+            }
+          ]
+        },
+        {
+          "id": "tkn-2",
+          "title": "Tkinter: button aur command",
+          "concept": "button click par function.",
+          "example": "tk.Button(root, text='Go', command=f)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Button click par chalane wala option?",
+              "options": [
+                "command",
+                "onclick2",
+                "action2",
+                "click2"
+              ],
+              "answer": 0,
+              "explain": "command=."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text dikhane ka option.",
+              "template": "tk.Button(root, ___='Go')",
+              "answers": [
+                "text"
+              ],
+              "distractors": [
+                "label2",
+                "title2"
+              ],
+              "explain": "text=."
+            }
+          ]
+        },
+        {
+          "id": "tkn-3",
+          "title": "Tkinter: entry aur layout (pack, grid)",
+          "concept": "input field aur layout manager.",
+          "example": "e = tk.Entry(root); e.pack()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Input field widget?",
+              "options": [
+                "Entry",
+                "Input2",
+                "TextBox2",
+                "Field2"
+              ],
+              "answer": 0,
+              "explain": "Entry.",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Grid layout method.",
+              "template": "widget.___(row=0, column=0)",
+              "answers": [
+                "grid"
+              ],
+              "distractors": [
+                "place2",
+                "table2"
+              ],
+              "explain": "grid().",
+              "hint": "Grid mein rows aur columns banate hain. fr ka matlab bacha hua space ka hissa hai."
+            }
+          ]
+        },
+        {
+          "id": "ds-1",
+          "title": "DSA: Stack (LIFO)",
+          "concept": "aakhri daala pehle nikalta.",
+          "example": "stack = []; stack.append(1); stack.pop()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Stack ka rule?",
+              "options": [
+                "LIFO",
+                "FIFO2",
+                "Random2",
+                "Sorted2"
+              ],
+              "answer": 0,
+              "explain": "LIFO (last in first out)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Stack se remove.",
+              "template": "stack.___()",
+              "answers": [
+                "pop"
+              ],
+              "distractors": [
+                "remove2",
+                "shift2"
+              ],
+              "explain": "pop()."
+            }
+          ]
+        },
+        {
+          "id": "ds-2",
+          "title": "DSA: Queue (FIFO)",
+          "concept": "pehla daala pehle nikalta.",
+          "example": "from collections import deque; q = deque(); q.append(1); q.popleft()",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Queue ka rule?",
+              "options": [
+                "FIFO",
+                "LIFO2",
+                "Stack2",
+                "Tree2"
+              ],
+              "answer": 0,
+              "explain": "FIFO."
+            },
+            {
+              "type": "fill",
+              "prompt": "Queue se pehla nikalna.",
+              "template": "q.___()",
+              "answers": [
+                "popleft"
+              ],
+              "distractors": [
+                "pop2",
+                "shift2"
+              ],
+              "explain": "popleft()."
+            }
+          ]
+        },
+        {
+          "id": "ds-3",
+          "title": "DSA: Linked list basics",
+          "concept": "nodes jo next se judi.",
+          "example": "class Node:\n    def __init__(self, v): self.v = v; self.next = None",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Node ka next kya store karta?",
+              "options": [
+                "agla node",
+                "value2",
+                "index2",
+                "size2"
+              ],
+              "answer": 0,
+              "explain": "agla node ka reference."
+            },
+            {
+              "type": "fill",
+              "prompt": "Naya node ka next.",
+              "template": "node.___ = None",
+              "answers": [
+                "next"
+              ],
+              "distractors": [
+                "link2",
+                "after2"
+              ],
+              "explain": "next."
+            }
+          ]
+        },
+        {
+          "id": "ds-4",
+          "title": "DSA: Bubble sort",
+          "concept": "paas-paas wale swap.",
+          "example": "for i in range(n):\n    for j in range(n-i-1):\n        if a[j] > a[j+1]: a[j], a[j+1] = a[j+1], a[j]",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bubble sort ka time complexity (worst)?",
+              "options": [
+                "O(n^2)",
+                "O(n)2",
+                "O(log n)2",
+                "O(1)2"
+              ],
+              "answer": 0,
+              "explain": "O(n^2)."
+            },
+            {
+              "type": "fill",
+              "prompt": "Swap ka Python syntax.",
+              "template": "a[i], a[j] = a[j], ___",
+              "answers": [
+                "a[i]"
+              ],
+              "distractors": [
+                "a[j]2",
+                "temp2"
+              ],
+              "explain": "a[i]."
+            }
+          ]
+        },
+        {
+          "id": "ds-5",
+          "title": "DSA: Binary search",
+          "concept": "sorted list mein half-half dhoondna.",
+          "example": "lo, hi = 0, len(a)-1",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Binary search ke liye list kaisi honi chahiye?",
+              "options": [
+                "sorted",
+                "random2",
+                "reversed2",
+                "empty2"
+              ],
+              "answer": 0,
+              "explain": "sorted."
+            },
+            {
+              "type": "fill",
+              "prompt": "Mid index.",
+              "template": "mid = (lo + hi) ___ 2",
+              "answers": [
+                "//"
+              ],
+              "distractors": [
+                "/2",
+                "%2"
+              ],
+              "explain": "integer division //."
+            }
+          ]
+        },
+        {
+          "id": "sq-1",
+          "title": "SQLite: connection aur table",
+          "concept": "file-based database.",
+          "example": "import sqlite3\nconn = sqlite3.connect('a.db')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "SQLite connect function?",
+              "options": [
+                "sqlite3.connect()",
+                "sqlite.open2()",
+                "db.start2()",
+                "sql.make2()"
+              ],
+              "answer": 0,
+              "explain": "sqlite3.connect()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Changes save karna.",
+              "template": "conn.___()",
+              "answers": [
+                "commit"
+              ],
+              "distractors": [
+                "save2",
+                "store2"
+              ],
+              "explain": "commit()."
+            }
+          ]
+        },
+        {
+          "id": "sq-2",
+          "title": "SQLite: cursor aur query",
+          "concept": "SQL run karna.",
+          "example": "cur = conn.cursor(); cur.execute('SELECT * FROM t')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "SQL run karne wala method?",
+              "options": [
+                "execute()",
+                "run2()",
+                "query2()",
+                "sql2()"
+              ],
+              "answer": 0,
+              "explain": "execute()."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek row lena.",
+              "template": "cur.___()",
+              "answers": [
+                "fetchone"
+              ],
+              "distractors": [
+                "getone2",
+                "first2"
+              ],
+              "explain": "fetchone()."
+            }
+          ]
+        },
+        {
+          "id": "my-1",
+          "title": "MySQL: connector aur connection",
+          "concept": "MySQL server se connect.",
+          "example": "import mysql.connector\nconn = mysql.connector.connect(host='localhost')",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "MySQL connector module?",
+              "options": [
+                "mysql.connector",
+                "mysql2",
+                "sql.mysql2",
+                "mysqldb2"
+              ],
+              "answer": 0,
+              "explain": "mysql.connector."
+            },
+            {
+              "type": "fill",
+              "prompt": "Host parameter.",
+              "template": "connect(___='localhost')",
+              "answers": [
+                "host"
+              ],
+              "distractors": [
+                "server2",
+                "url2"
+              ],
+              "explain": "host."
+            }
+          ]
+        },
+        {
+          "id": "mg-1",
+          "title": "MongoDB: pymongo aur collection",
+          "concept": "document database.",
+          "example": "from pymongo import MongoClient\ndb = MongoClient().test",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "MongoDB ka Python driver?",
+              "options": [
+                "pymongo",
+                "mongo2",
+                "mongodb2",
+                "bson2"
+              ],
+              "answer": 0,
+              "explain": "pymongo."
+            },
+            {
+              "type": "fill",
+              "prompt": "Documents insert karna.",
+              "template": "collection.___({'a':1})",
+              "answers": [
+                "insert_one"
+              ],
+              "distractors": [
+                "add2",
+                "insert2"
+              ],
+              "explain": "insert_one()."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

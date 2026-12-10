@@ -1,0 +1,408 @@
+{
+  "units": [
+    {
+      "title": "HTML Table, List, Script aur Misc Attributes",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "tl1",
+          "title": "td/th: colspan, rowspan, headers, abbr",
+          "concept": "colspan kai columns, rowspan kai rows, headers cell ko header se jodta.",
+          "example": "<table><tr><th id=\"n\" abbr=\"Nm\">Name</th></tr><tr><td headers=\"n\">Ravi</td></tr></table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Do columns mein cell ke liye?",
+              "options": [
+                "colspan=\"2\"",
+                "rowspan=\"2\"",
+                "span",
+                "cols"
+              ],
+              "answer": 0,
+              "explain": "colspan."
+            },
+            {
+              "type": "fill",
+              "prompt": "Headers ka link attribute.",
+              "template": "<td ___=\"n\">",
+              "answers": [
+                "headers"
+              ],
+              "distractors": [
+                "header",
+                "for"
+              ],
+              "explain": "headers."
+            }
+          ]
+        },
+        {
+          "id": "tl2",
+          "title": "th: scope aur abbr",
+          "concept": "scope row/col/rowgroup/colgroup batata hai; abbr lambe header ka short form.",
+          "example": "<th scope=\"row\" abbr=\"Qty\">Quantity</th>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Row header ke liye scope?",
+              "options": [
+                "row",
+                "line",
+                "x2",
+                "side"
+              ],
+              "answer": 0,
+              "explain": "row."
+            },
+            {
+              "type": "fill",
+              "prompt": "Column header scope.",
+              "template": "<th scope=\"___\">",
+              "answers": [
+                "col"
+              ],
+              "distractors": [
+                "column",
+                "top"
+              ],
+              "explain": "col."
+            }
+          ]
+        },
+        {
+          "id": "tl3",
+          "title": "table: caption, colgroup, col span",
+          "concept": "caption table ka title, col span columns ka group.",
+          "example": "<table><caption>Sales</caption><colgroup><col span=\"2\"></colgroup></table>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Table ka title tag?",
+              "options": [
+                "caption",
+                "title",
+                "head",
+                "name"
+              ],
+              "answer": 0,
+              "explain": "caption."
+            },
+            {
+              "type": "fill",
+              "prompt": "Columns ki ginti.",
+              "template": "<col ___=\"2\">",
+              "answers": [
+                "span"
+              ],
+              "distractors": [
+                "count",
+                "cols"
+              ],
+              "explain": "span."
+            }
+          ]
+        },
+        {
+          "id": "li1",
+          "title": "ol: reversed, start aur type",
+          "concept": "reversed ulta number, start pehla number, type numbering style.",
+          "example": "<ol reversed start=\"5\" type=\"I\"><li>X</li></ol>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ulta number ke liye?",
+              "options": [
+                "reversed",
+                "backward",
+                "desc",
+                "rev"
+              ],
+              "answer": 0,
+              "explain": "reversed."
+            },
+            {
+              "type": "fill",
+              "prompt": "Roman numbering type.",
+              "template": "<ol type=\"___\">",
+              "answers": [
+                "I"
+              ],
+              "distractors": [
+                "R2",
+                "X2"
+              ],
+              "explain": "type=I roman."
+            }
+          ]
+        },
+        {
+          "id": "li2",
+          "title": "li: value aur ol item number",
+          "concept": "li value us item ka number set karta hai.",
+          "example": "<ol><li value=\"10\">Ten</li></ol>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek item ka number set karne ka attribute?",
+              "options": [
+                "value",
+                "num",
+                "index",
+                "id"
+              ],
+              "answer": 0,
+              "explain": "value."
+            },
+            {
+              "type": "fill",
+              "prompt": "Item ka value number.",
+              "template": "<li ___=\"10\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "start",
+                "no"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "tm1",
+          "title": "time: datetime",
+          "concept": "datetime machine-readable date/time deta hai.",
+          "example": "<time datetime=\"2026-12-10\">Today</time>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Machine-readable date ka attribute?",
+              "options": [
+                "datetime",
+                "date",
+                "iso",
+                "stamp"
+              ],
+              "answer": 0,
+              "explain": "datetime."
+            },
+            {
+              "type": "fill",
+              "prompt": "Time tag.",
+              "template": "<___ datetime=\"10:30\">",
+              "answers": [
+                "time"
+              ],
+              "distractors": [
+                "clock",
+                "hour"
+              ],
+              "explain": "time."
+            }
+          ]
+        },
+        {
+          "id": "tm2",
+          "title": "data: value aur data-* attributes",
+          "concept": "data value machine data deta hai, data-* custom data.",
+          "example": "<data value=\"42\">Answer</data>\n<div data-id=\"5\"></div>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Machine value ka tag?",
+              "options": [
+                "data",
+                "value",
+                "meta",
+                "num"
+              ],
+              "answer": 0,
+              "explain": "data."
+            },
+            {
+              "type": "fill",
+              "prompt": "Custom data attribute ka prefix.",
+              "template": "<div ___id=\"5\">",
+              "answers": [
+                "data-"
+              ],
+              "distractors": [
+                "custom-",
+                "x-"
+              ],
+              "explain": "data-."
+            }
+          ]
+        },
+        {
+          "id": "tm3",
+          "title": "blockquote/q: cite aur del/ins: cite, datetime",
+          "concept": "cite source URL, datetime change ka time.",
+          "example": "<blockquote cite=\"https://x\">Quote</blockquote>\n<del datetime=\"2026-01-01\">Old</del>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Quote ka source URL?",
+              "options": [
+                "cite",
+                "source",
+                "href",
+                "link"
+              ],
+              "answer": 0,
+              "explain": "cite."
+            },
+            {
+              "type": "fill",
+              "prompt": "Change ka date attribute.",
+              "template": "<ins ___=\"2026-01-01\">",
+              "answers": [
+                "datetime"
+              ],
+              "distractors": [
+                "date",
+                "time"
+              ],
+              "explain": "datetime."
+            }
+          ]
+        },
+        {
+          "id": "sc1-html_28",
+          "title": "script: src, type, async, defer, module, nomodule",
+          "concept": "script load behavior: async parallel, defer parse ke baad, module ES module.",
+          "example": "<script src=\"a.js\" defer></script>\n<script type=\"module\" src=\"m.js\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Parse ke baad chalne wala?",
+              "options": [
+                "defer",
+                "async",
+                "later",
+                "last"
+              ],
+              "answer": 0,
+              "explain": "defer.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Old browser fallback.",
+              "template": "<script ___ src=\"old.js\"></script>",
+              "answers": [
+                "nomodule"
+              ],
+              "distractors": [
+                "legacy",
+                "old"
+              ],
+              "explain": "nomodule.",
+              "hint": "await tabhi use hota hai jab function async ho. Ye promise ke poore hone ka wait karta hai."
+            }
+          ]
+        },
+        {
+          "id": "sc2-html_28",
+          "title": "script: integrity, crossorigin, nonce",
+          "concept": "external script ki integrity hash check, nonce CSP ke liye.",
+          "example": "<script src=\"a.js\" integrity=\"sha384-x\" crossorigin=\"anonymous\"></script>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Script hash check?",
+              "options": [
+                "integrity",
+                "hash",
+                "check",
+                "sri"
+              ],
+              "answer": 0,
+              "explain": "integrity."
+            },
+            {
+              "type": "fill",
+              "prompt": "CORS ke liye attribute.",
+              "template": "<script ___=\"anonymous\">",
+              "answers": [
+                "crossorigin"
+              ],
+              "distractors": [
+                "cors",
+                "origin"
+              ],
+              "explain": "crossorigin."
+            }
+          ]
+        },
+        {
+          "id": "bs1",
+          "title": "base, style aur link media",
+          "concept": "base default URL/target set karta hai, style media query ke saath.",
+          "example": "<base href=\"/app/\" target=\"_blank\">\n<style media=\"print\">p {color:black}</style>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Sab relative URL ka default?",
+              "options": [
+                "base href",
+                "root",
+                "home",
+                "path"
+              ],
+              "answer": 0,
+              "explain": "base href."
+            },
+            {
+              "type": "fill",
+              "prompt": "Print ke liye style media.",
+              "template": "<style ___=\"print\">",
+              "answers": [
+                "media"
+              ],
+              "distractors": [
+                "screen",
+                "view"
+              ],
+              "explain": "media."
+            }
+          ]
+        },
+        {
+          "id": "bs2",
+          "title": "area: shape, coords, href, alt",
+          "concept": "image map ke region shape/coords/link define karte hain.",
+          "example": "<area shape=\"circle\" coords=\"50,50,20\" href=\"x\" alt=\"Circle\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Circle shape ke coords?",
+              "options": [
+                "x,y,radius",
+                "x,y,w,h",
+                "x1,y1,x2,y2",
+                "lat,long"
+              ],
+              "answer": 0,
+              "explain": "Circle ke coords center aur radius hain."
+            },
+            {
+              "type": "fill",
+              "prompt": "Area ka shape.",
+              "template": "shape=\"___\"",
+              "answers": [
+                "rect"
+              ],
+              "distractors": [
+                "box",
+                "square"
+              ],
+              "explain": "rect."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

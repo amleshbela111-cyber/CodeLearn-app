@@ -11,9 +11,40 @@
           "concept": "String ke methods: includes() check karta hai text hai ya nahi, slice(start, end) hissa nikalta hai, trim() spaces hataata hai, toUpperCase() capital karta hai. Number string se parseInt() ya parseFloat() se banta hai. toFixed(2) number ko 2 decimal tak dikhata hai, par string deta hai.",
           "example": "const s = \"  Hello World  \";\nconsole.log(s.trim().includes(\"World\"));\nconsole.log(parseInt(\"42px\"));\nconsole.log((3.14159).toFixed(2));",
           "exercises": [
-            {"type": "choice", "prompt": "String mein text hai ya nahi, check karne ka method?", "options": ["find()", "includes()", "has()", "exists()"], "answer": 1, "explain": "includes() true ya false deta hai."},
-            {"type": "fill", "prompt": "String ke start aur end ke spaces hatao.", "template": "s.___()", "answers": ["trim"], "distractors": ["cut", "clean"], "explain": "trim() dono taraf ke spaces hataata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: number x ko 2 decimal tak string mein badalna.", "expected": "x.toFixed(2)", "accepted": ["x.toFixed(2)"], "explain": "toFixed(2) 2 decimal tak deta hai."}
+            {
+              "type": "choice",
+              "prompt": "String mein text hai ya nahi, check karne ka method?",
+              "options": [
+                "find()",
+                "includes()",
+                "has()",
+                "exists()"
+              ],
+              "answer": 1,
+              "explain": "includes() true ya false deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "String ke start aur end ke spaces hatao.",
+              "template": "s.___()",
+              "answers": [
+                "trim"
+              ],
+              "distractors": [
+                "cut",
+                "clean"
+              ],
+              "explain": "trim() dono taraf ke spaces hataata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: number x ko 2 decimal tak string mein badalna.",
+              "expected": "x.toFixed(2)",
+              "accepted": [
+                "x.toFixed(2)"
+              ],
+              "explain": "toFixed(2) 2 decimal tak deta hai."
+            }
           ]
         },
         {
@@ -22,9 +53,41 @@
           "concept": "switch ek value ko kai cases se match karta hai, aur break se ruk jaata hai. Ternary condition ? yes : no ek line mein if-else hai. ?? (nullish) sirf null ya undefined par default deta hai. ?. (optional chaining) null object par error ki jagah undefined deta hai.",
           "example": "const name = null;\nconsole.log(name ?? \"Guest\");\nconst user = {};\nconsole.log(user?.address?.city);\nconsole.log(5 > 3 ? \"haan\" : \"nahi\");",
           "exercises": [
-            {"type": "choice", "prompt": "null ya undefined par hi default dene wala operator?", "options": ["||", "??", "&&", "=="], "answer": 1, "explain": "?? sirf null/undefined par default deta hai."},
-            {"type": "fill", "prompt": "Object ke andar safe property access.", "template": "user___.name", "answers": ["?."], "distractors": ["!.", "?:"], "explain": "?. null hone par error nahi deta."},
-            {"type": "type", "prompt": "Bina dekhe likho: x 10 se bada ho to \"bada\", warna \"chhota\" (ternary).", "expected": "x > 10 ? \"bada\" : \"chhota\"", "accepted": ["x > 10 ? \"bada\" : \"chhota\"", "x > 10 ? 'bada' : 'chhota'"], "explain": "condition ? yes : no"}
+            {
+              "type": "choice",
+              "prompt": "null ya undefined par hi default dene wala operator?",
+              "options": [
+                "||",
+                "??",
+                "&&",
+                "=="
+              ],
+              "answer": 1,
+              "explain": "?? sirf null/undefined par default deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Object ke andar safe property access.",
+              "template": "user___.name",
+              "answers": [
+                "?."
+              ],
+              "distractors": [
+                "!.",
+                "?:"
+              ],
+              "explain": "?. null hone par error nahi deta."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: x 10 se bada ho to \"bada\", warna \"chhota\" (ternary).",
+              "expected": "x > 10 ? \"bada\" : \"chhota\"",
+              "accepted": [
+                "x > 10 ? \"bada\" : \"chhota\"",
+                "x > 10 ? 'bada' : 'chhota'"
+              ],
+              "explain": "condition ? yes : no"
+            }
           ]
         }
       ]
@@ -39,9 +102,41 @@
           "concept": "forEach har item par function chalata hai, naya array nahi deta. every() sab items true hon to true. some() koi ek item true ho to true. Array.from() kisi iterable (jaise string ya NodeList) se array banata hai.",
           "example": "const n = [2, 4, 6];\nn.forEach(x => console.log(x));\nconsole.log(n.every(x => x % 2 === 0));\nconsole.log(n.some(x => x > 5));\nconsole.log(Array.from(\"abc\"));",
           "exercises": [
-            {"type": "choice", "prompt": "forEach kya return karta hai?", "options": ["naya array", "undefined", "number", "true"], "answer": 1, "explain": "forEach kuch return nahi karta, sirf loop chalata hai."},
-            {"type": "fill", "prompt": "Koi ek item condition match kare to true.", "template": "arr.___(x => x > 10)", "answers": ["some"], "distractors": ["every2", "check"], "explain": "some() ek bhi match par true deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: string \"hi\" ko array mein badalne ka code.", "expected": "Array.from(\"hi\")", "accepted": ["Array.from(\"hi\")", "Array.from('hi')"], "explain": "Array.from(string) characters ka array deta hai."}
+            {
+              "type": "choice",
+              "prompt": "forEach kya return karta hai?",
+              "options": [
+                "naya array",
+                "undefined",
+                "number",
+                "true"
+              ],
+              "answer": 1,
+              "explain": "forEach kuch return nahi karta, sirf loop chalata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Koi ek item condition match kare to true.",
+              "template": "arr.___(x => x > 10)",
+              "answers": [
+                "some"
+              ],
+              "distractors": [
+                "every",
+                "check"
+              ],
+              "explain": "some() ek bhi match par true deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: string \"hi\" ko array mein badalne ka code.",
+              "expected": "Array.from(\"hi\")",
+              "accepted": [
+                "Array.from(\"hi\")",
+                "Array.from('hi')"
+              ],
+              "explain": "Array.from(string) characters ka array deta hai."
+            }
           ]
         },
         {
@@ -50,9 +145,41 @@
           "concept": "Set sirf unique values rakhta hai, duplicate apne aap hat jaate hain. Map key-value pair rakhta hai, aur keys kisi bhi type ki ho sakti hain. set.add(), map.set(key, val), map.get(key), set.has() aur map.has() kaam aate hain.",
           "example": "const s = new Set([1, 1, 2]);\nconsole.log(s.size);\nconst m = new Map();\nm.set(\"naam\", \"Ravi\");\nconsole.log(m.get(\"naam\"));",
           "exercises": [
-            {"type": "choice", "prompt": "Set ke baare mein sahi kya hai?", "options": ["duplicate allow", "sirf unique values", "keys hoti hain", "index hota hai"], "answer": 1, "explain": "Set mein duplicate values nahi aati."},
-            {"type": "fill", "prompt": "Map mein key ki value lene ke liye.", "template": "m.___(\"naam\")", "answers": ["get"], "distractors": ["fetch", "read"], "explain": "get(key) value deta hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: naya Set jo array [1,2,2] se bane.", "expected": "new Set([1, 2, 2])", "accepted": ["new Set([1, 2, 2])", "new Set([1,2,2])"], "explain": "new Set(array)"}
+            {
+              "type": "choice",
+              "prompt": "Set ke baare mein sahi kya hai?",
+              "options": [
+                "duplicate allow",
+                "sirf unique values",
+                "keys hoti hain",
+                "index hota hai"
+              ],
+              "answer": 1,
+              "explain": "Set mein duplicate values nahi aati."
+            },
+            {
+              "type": "fill",
+              "prompt": "Map mein key ki value lene ke liye.",
+              "template": "m.___(\"naam\")",
+              "answers": [
+                "get"
+              ],
+              "distractors": [
+                "fetch",
+                "read"
+              ],
+              "explain": "get(key) value deta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: naya Set jo array [1,2,2] se bane.",
+              "expected": "new Set([1, 2, 2])",
+              "accepted": [
+                "new Set([1, 2, 2])",
+                "new Set([1,2,2])"
+              ],
+              "explain": "new Set(array)"
+            }
           ]
         }
       ]
@@ -67,9 +194,40 @@
           "concept": "JSON.stringify(object) object ko string banata hai, jo save ya bhejne ke liye kaam aata hai. JSON.parse(string) string ko wapas object banata hai. Dono ka use API se data lene aur bhejne mein hota hai.",
           "example": "const obj = { name: \"Ravi\" };\nconst txt = JSON.stringify(obj);\nconsole.log(txt);\nconsole.log(JSON.parse(txt).name);",
           "exercises": [
-            {"type": "choice", "prompt": "Object ko JSON string mein badalne ke liye?", "options": ["JSON.parse", "JSON.stringify", "toString", "JSON.make"], "answer": 1, "explain": "JSON.stringify object ko string banata hai."},
-            {"type": "fill", "prompt": "JSON string ko object mein badalne ke liye.", "template": "JSON.___(txt)", "answers": ["parse"], "distractors": ["stringify", "load"], "explain": "JSON.parse string ko object banata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: object o ko JSON string mein badalna.", "expected": "JSON.stringify(o)", "accepted": ["JSON.stringify(o)"], "explain": "JSON.stringify(object)"}
+            {
+              "type": "choice",
+              "prompt": "Object ko JSON string mein badalne ke liye?",
+              "options": [
+                "JSON.parse",
+                "JSON.stringify",
+                "toString",
+                "JSON.make"
+              ],
+              "answer": 1,
+              "explain": "JSON.stringify object ko string banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "JSON string ko object mein badalne ke liye.",
+              "template": "JSON.___(txt)",
+              "answers": [
+                "parse"
+              ],
+              "distractors": [
+                "stringify",
+                "load"
+              ],
+              "explain": "JSON.parse string ko object banata hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: object o ko JSON string mein badalna.",
+              "expected": "JSON.stringify(o)",
+              "accepted": [
+                "JSON.stringify(o)"
+              ],
+              "explain": "JSON.stringify(object)"
+            }
           ]
         },
         {
@@ -78,9 +236,43 @@
           "concept": "setTimeout(fn, ms) ek baar delay ke baad chalata hai. setInterval(fn, ms) har ms par baar baar chalata hai. clearInterval(id) use roakta hai. this function ke caller par depend karta hai. arrow function apna this nahi banata, parent wala leta hai.",
           "example": "setTimeout(() => console.log(\"1 sec baad\"), 1000);\nconst id = setInterval(() => console.log(\"tick\"), 500);\nsetTimeout(() => clearInterval(id), 2000);",
           "exercises": [
-            {"type": "choice", "prompt": "setInterval ko rokne ke liye?", "options": ["stopInterval", "clearInterval", "endTimer", "cancel"], "answer": 1, "explain": "clearInterval(id) interval band karta hai."},
-            {"type": "fill", "prompt": "Ek baar 2 second baad chalane ke liye.", "template": "___(() => {}, 2000);", "answers": ["setTimeout"], "distractors": ["setDelay", "wait"], "explain": "setTimeout delay ke baad ek baar chalata hai."},
-            {"type": "type", "prompt": "Bina dekhe likho: setInterval jo id mein store ho aur har 1 second chale.", "expected": "const id = setInterval(fn, 1000);", "accepted": ["const id = setInterval(fn, 1000);"], "explain": "setInterval(fn, ms) id deta hai."}
+            {
+              "type": "choice",
+              "prompt": "setInterval ko rokne ke liye?",
+              "options": [
+                "stopInterval",
+                "clearInterval",
+                "endTimer",
+                "cancel"
+              ],
+              "answer": 1,
+              "explain": "clearInterval(id) interval band karta hai.",
+              "hint": "this ka matlab us object se hai jisne function ko call kiya, arrow function mein ye bahar wala this leta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Ek baar 2 second baad chalane ke liye.",
+              "template": "___(() => {}, 2000);",
+              "answers": [
+                "setTimeout"
+              ],
+              "distractors": [
+                "setDelay",
+                "wait"
+              ],
+              "explain": "setTimeout delay ke baad ek baar chalata hai.",
+              "hint": "this ka matlab us object se hai jisne function ko call kiya, arrow function mein ye bahar wala this leta hai."
+            },
+            {
+              "type": "type",
+              "prompt": "Bina dekhe likho: setInterval jo id mein store ho aur har 1 second chale.",
+              "expected": "const id = setInterval(fn, 1000);",
+              "accepted": [
+                "const id = setInterval(fn, 1000);"
+              ],
+              "explain": "setInterval(fn, ms) id deta hai.",
+              "hint": "this ka matlab us object se hai jisne function ko call kiya, arrow function mein ye bahar wala this leta hai."
+            }
           ]
         }
       ]

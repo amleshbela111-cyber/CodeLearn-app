@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Language aur Country Codes: Poore Basics",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "lc-1",
+          "title": "lang attribute: primary language subtag",
+          "concept": "sirf language code (hi, en, ur, bn, ta).",
+          "example": "<html lang=\"bn\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Bengali code?",
+              "options": [
+                "bn",
+                "be",
+                "ben",
+                "bg"
+              ],
+              "answer": 0,
+              "explain": "bn."
+            },
+            {
+              "type": "fill",
+              "prompt": "Tamil code.",
+              "template": "<html lang=\"___\">",
+              "answers": [
+                "ta"
+              ],
+              "distractors": [
+                "tm",
+                "tam"
+              ],
+              "explain": "ta."
+            }
+          ]
+        },
+        {
+          "id": "lc-2",
+          "title": "lang attribute: region subtag",
+          "concept": "en-IN, en-US, hi-IN jaise region ke saath.",
+          "example": "<p lang=\"hi-IN\">नमस्ते</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "India ka English region code?",
+              "options": [
+                "en-IN",
+                "in-EN",
+                "en-ID",
+                "IN-en"
+              ],
+              "answer": 0,
+              "explain": "en-IN."
+            },
+            {
+              "type": "fill",
+              "prompt": "Hindi India ke liye.",
+              "template": "<p lang=\"___\">",
+              "answers": [
+                "hi-IN"
+              ],
+              "distractors": [
+                "in-HI",
+                "hi-ID"
+              ],
+              "explain": "hi-IN."
+            }
+          ]
+        },
+        {
+          "id": "lc-3",
+          "title": "lang attribute: script aur extended tags",
+          "concept": "zh-Hans, sr-Latn jaise script; zh-Hant traditional.",
+          "example": "<p lang=\"zh-Hans\">你好</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Simplified Chinese script tag?",
+              "options": [
+                "zh-Hans",
+                "zh-Simple",
+                "zh-CN",
+                "zh-S"
+              ],
+              "answer": 0,
+              "explain": "zh-Hans."
+            },
+            {
+              "type": "fill",
+              "prompt": "Traditional Chinese.",
+              "template": "<p lang=\"zh-___\">",
+              "answers": [
+                "Hant"
+              ],
+              "distractors": [
+                "Trad",
+                "Old"
+              ],
+              "explain": "zh-Hant."
+            }
+          ]
+        },
+        {
+          "id": "lc-4",
+          "title": "Country codes ISO 3166-1 alpha-2",
+          "concept": "2 letter country codes: IN, US, GB, PK, JP, DE.",
+          "example": "<span>JP</span>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Japan?",
+              "options": [
+                "JP",
+                "JA",
+                "JN",
+                "JPN"
+              ],
+              "answer": 0,
+              "explain": "JP."
+            },
+            {
+              "type": "fill",
+              "prompt": "Germany.",
+              "template": "DE: ___",
+              "answers": [
+                "Germany"
+              ],
+              "distractors": [
+                "DEU",
+                "GE"
+              ],
+              "explain": "DE = Germany (country name)."
+            }
+          ]
+        },
+        {
+          "id": "lc-5",
+          "title": "Language codes ISO 639-1",
+          "concept": "2 letter language codes.",
+          "example": "fr, de, es, ja, zh, ar",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Arabic?",
+              "options": [
+                "ar",
+                "ab",
+                "ara",
+                "as"
+              ],
+              "answer": 0,
+              "explain": "ar."
+            },
+            {
+              "type": "fill",
+              "prompt": "Japanese language code.",
+              "template": "ja: ___",
+              "answers": [
+                "Japanese"
+              ],
+              "distractors": [
+                "Japan",
+                "Jap"
+              ],
+              "explain": "ja = Japanese."
+            }
+          ]
+        },
+        {
+          "id": "lc-6",
+          "title": "Country code vs language code ka fark",
+          "concept": "country (IN) aur language (hi) alag hote hain.",
+          "example": "hi = Hindi, IN = India",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Language code kaunsa?",
+              "options": [
+                "hi",
+                "IN",
+                "US",
+                "GB"
+              ],
+              "answer": 0,
+              "explain": "hi, Hindi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Country code kaunsa.",
+              "template": "Country code: ___",
+              "answers": [
+                "IN"
+              ],
+              "distractors": [
+                "hi",
+                "en"
+              ],
+              "explain": "IN."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

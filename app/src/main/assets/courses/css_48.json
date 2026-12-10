@@ -1,0 +1,342 @@
+{
+  "units": [
+    {
+      "title": "CSS Margin, Padding aur Size Properties (Baaki)",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "bq-1",
+          "title": "margin-block, margin-bottom, margin-left, margin-right",
+          "concept": "block aur sides ke margin.",
+          "example": "div { margin-block: 10px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Block direction margin?",
+              "options": [
+                "margin-block",
+                "margin-y",
+                "margin-vertical",
+                "margin-top"
+              ],
+              "answer": 0,
+              "explain": "margin-block."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { margin-___: 5px; }",
+              "answers": [
+                "left"
+              ],
+              "distractors": [
+                "start",
+                "x2"
+              ],
+              "explain": "left."
+            }
+          ]
+        },
+        {
+          "id": "bq-2",
+          "title": "margin-inline aur margin-block-start, end",
+          "concept": "inline aur block ke margin.",
+          "example": "div { margin-inline-end: 8px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline end margin?",
+              "options": [
+                "margin-inline-end",
+                "margin-right",
+                "end-margin",
+                "margin-x"
+              ],
+              "answer": 0,
+              "explain": "margin-inline-end."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { margin-block-___: 4px; }",
+              "answers": [
+                "start"
+              ],
+              "distractors": [
+                "top",
+                "head"
+              ],
+              "explain": "start."
+            }
+          ]
+        },
+        {
+          "id": "bq-3",
+          "title": "padding-bottom, padding-left, padding-right",
+          "concept": "sides ka padding.",
+          "example": "div { padding-right: 12px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Right padding property?",
+              "options": [
+                "padding-right",
+                "padding-end",
+                "right-pad",
+                "padding-r"
+              ],
+              "answer": 0,
+              "explain": "padding-right."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { padding-___: 8px; }",
+              "answers": [
+                "bottom"
+              ],
+              "distractors": [
+                "base",
+                "foot"
+              ],
+              "explain": "bottom."
+            }
+          ]
+        },
+        {
+          "id": "bq-4",
+          "title": "max-block-size, min-block-size",
+          "concept": "block ka max/min.",
+          "example": "div { max-block-size: 300px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Block ka max size?",
+              "options": [
+                "max-block-size",
+                "max-height",
+                "max-y",
+                "block-max"
+              ],
+              "answer": 0,
+              "explain": "max-block-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { min-___-size: 100px; }",
+              "answers": [
+                "block"
+              ],
+              "distractors": [
+                "height",
+                "vertical"
+              ],
+              "explain": "block."
+            }
+          ]
+        },
+        {
+          "id": "bq-5",
+          "title": "max-inline-size, min-inline-size",
+          "concept": "inline ka max/min.",
+          "example": "div { max-inline-size: 600px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Inline max size?",
+              "options": [
+                "max-inline-size",
+                "max-width",
+                "max-x",
+                "inline-max"
+              ],
+              "answer": 0,
+              "explain": "max-inline-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { min-___-size: 200px; }",
+              "answers": [
+                "inline"
+              ],
+              "distractors": [
+                "width",
+                "horizontal"
+              ],
+              "explain": "inline."
+            }
+          ]
+        },
+        {
+          "id": "bq-6",
+          "title": "outline-width aur overflow-anchor",
+          "concept": "outline ki width aur scroll anchoring.",
+          "example": "button { outline-width: 2px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Outline ki width?",
+              "options": [
+                "outline-width",
+                "outline-thick",
+                "outline-size",
+                "border-outline"
+              ],
+              "answer": 0,
+              "explain": "outline-width."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { overflow-___: none; }",
+              "answers": [
+                "anchor"
+              ],
+              "distractors": [
+                "fix",
+                "lock"
+              ],
+              "explain": "anchor."
+            }
+          ]
+        },
+        {
+          "id": "bq-7",
+          "title": "tab-size aur word-wrap",
+          "concept": "tab character ki width aur word-wrap (overflow-wrap ka purana naam).",
+          "example": "pre { tab-size: 4; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Tab ki width property?",
+              "options": [
+                "tab-size",
+                "tab-width",
+                "indent-size",
+                "tabs"
+              ],
+              "answer": 0,
+              "explain": "tab-size."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { word-___: break-word; }",
+              "answers": [
+                "wrap"
+              ],
+              "distractors": [
+                "break",
+                "split"
+              ],
+              "explain": "wrap."
+            }
+          ]
+        },
+        {
+          "id": "bq-8",
+          "title": "paint-order aur scroll-snap-stop",
+          "concept": "stroke aur fill ka order aur snap stop.",
+          "example": "text { paint-order: stroke fill; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Stroke fill se pehle?",
+              "options": [
+                "paint-order",
+                "order-paint",
+                "stroke-order",
+                "layer"
+              ],
+              "answer": 0,
+              "explain": "paint-order."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "div { scroll-snap-___: always; }",
+              "answers": [
+                "stop"
+              ],
+              "distractors": [
+                "end",
+                "break"
+              ],
+              "explain": "stop."
+            }
+          ]
+        },
+        {
+          "id": "bq-9",
+          "title": "text-decoration-thickness aur text-underline-offset",
+          "concept": "underline ki motai aur niche ki jagah.",
+          "example": "a { text-decoration-thickness: 2px; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Underline ki motai?",
+              "options": [
+                "text-decoration-thickness",
+                "underline-width",
+                "line-width",
+                "text-thick"
+              ],
+              "answer": 0,
+              "explain": "text-decoration-thickness."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "a { text-underline-___: 4px; }",
+              "answers": [
+                "offset"
+              ],
+              "distractors": [
+                "gap",
+                "space"
+              ],
+              "explain": "offset."
+            }
+          ]
+        },
+        {
+          "id": "bq-10",
+          "title": "text-underline-position aur text-emphasis-color, text-emphasis-style",
+          "concept": "underline ki jagah aur emphasis marks.",
+          "example": "a { text-underline-position: under; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Underline niche?",
+              "options": [
+                "under",
+                "below",
+                "bottom",
+                "down"
+              ],
+              "answer": 0,
+              "explain": "under.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo.",
+              "template": "p { text-emphasis-___: red; }",
+              "answers": [
+                "color"
+              ],
+              "distractors": [
+                "colour",
+                "paint"
+              ],
+              "explain": "color.",
+              "hint": "static ke alawa sab positions top, left, right, bottom se kaam karte hain. absolute parent ke relative hota hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

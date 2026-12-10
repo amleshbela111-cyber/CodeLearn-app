@@ -1,0 +1,274 @@
+{
+  "units": [
+    {
+      "title": "Named Colors aur Common Language Codes",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "id": "nc-1",
+          "title": "Basic named colors: red, green, blue",
+          "concept": "sabse common color names.",
+          "example": "p { color: red; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Lal rang ka naam?",
+              "options": [
+                "red",
+                "rose",
+                "crimson",
+                "pink"
+              ],
+              "answer": 0,
+              "explain": "red."
+            },
+            {
+              "type": "fill",
+              "prompt": "Neela rang.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "blue"
+              ],
+              "distractors": [
+                "navy",
+                "sky"
+              ],
+              "explain": "blue."
+            }
+          ]
+        },
+        {
+          "id": "nc-2",
+          "title": "Named colors: black, white, gray",
+          "concept": "neutral colors.",
+          "example": "body { background: white; color: black; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Halka gray?",
+              "options": [
+                "lightgray",
+                "light",
+                "pale",
+                "ash"
+              ],
+              "answer": 0,
+              "explain": "lightgray."
+            },
+            {
+              "type": "fill",
+              "prompt": "Safed rang.",
+              "template": "body { background: ___; }",
+              "answers": [
+                "white"
+              ],
+              "distractors": [
+                "snow",
+                "cream"
+              ],
+              "explain": "white."
+            }
+          ]
+        },
+        {
+          "id": "nc-3",
+          "title": "Named colors: orange, yellow, purple",
+          "concept": "warm aur purple shades.",
+          "example": "p { color: orange; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Narangi rang?",
+              "options": [
+                "orange",
+                "amber",
+                "peach",
+                "gold"
+              ],
+              "answer": 0,
+              "explain": "orange."
+            },
+            {
+              "type": "fill",
+              "prompt": "Baingani rang.",
+              "template": "p { color: ___; }",
+              "answers": [
+                "purple"
+              ],
+              "distractors": [
+                "violet",
+                "magenta"
+              ],
+              "explain": "purple."
+            }
+          ]
+        },
+        {
+          "id": "nc-4",
+          "title": "Named colors: transparent aur inherit",
+          "concept": "transparent background aur parent se inherit.",
+          "example": "div { background: transparent; }",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Pura transparent?",
+              "options": [
+                "transparent",
+                "none",
+                "clear",
+                "empty"
+              ],
+              "answer": 0,
+              "explain": "transparent."
+            },
+            {
+              "type": "fill",
+              "prompt": "Parent ki value lene ke liye.",
+              "template": "div { color: ___; }",
+              "answers": [
+                "inherit"
+              ],
+              "distractors": [
+                "parent",
+                "copy"
+              ],
+              "explain": "inherit."
+            }
+          ]
+        },
+        {
+          "id": "nc-5",
+          "title": "Language codes: en, hi, ur",
+          "concept": "lang attribute ke liye codes.",
+          "example": "<html lang=\"hi\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Hindi language code?",
+              "options": [
+                "hi",
+                "hn",
+                "in",
+                "hin"
+              ],
+              "answer": 0,
+              "explain": "hi."
+            },
+            {
+              "type": "fill",
+              "prompt": "Urdu language code.",
+              "template": "<html lang=\"___\">",
+              "answers": [
+                "ur"
+              ],
+              "distractors": [
+                "urd",
+                "pk"
+              ],
+              "explain": "ur."
+            }
+          ]
+        },
+        {
+          "id": "nc-6",
+          "title": "Language codes: en-US, en-GB, fr, es",
+          "concept": "language aur region.",
+          "example": "<p lang=\"en-GB\">Colour</p>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "British English code?",
+              "options": [
+                "en-GB",
+                "en-UK",
+                "gb-en",
+                "uk"
+              ],
+              "answer": 0,
+              "explain": "en-GB."
+            },
+            {
+              "type": "fill",
+              "prompt": "Spanish code.",
+              "template": "<p lang=\"___\">",
+              "answers": [
+                "es"
+              ],
+              "distractors": [
+                "sp",
+                "spa"
+              ],
+              "explain": "es."
+            }
+          ]
+        },
+        {
+          "id": "nc-7",
+          "title": "Country codes: IN, US, GB",
+          "concept": "country codes (ISO 3166) mein do letter.",
+          "example": "<span>IN</span>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "India ka country code?",
+              "options": [
+                "IN",
+                "IND",
+                "ID",
+                "INA"
+              ],
+              "answer": 0,
+              "explain": "IN."
+            },
+            {
+              "type": "fill",
+              "prompt": "United States ka code.",
+              "template": "US: ___",
+              "answers": [
+                "US"
+              ],
+              "distractors": [
+                "USA",
+                "UN"
+              ],
+              "explain": "US."
+            }
+          ]
+        },
+        {
+          "id": "nc-8",
+          "title": "Keyboard aur encoding basics: UTF-8",
+          "concept": "charset aur keyboard ki basics.",
+          "example": "<meta charset=\"UTF-8\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Recommended charset?",
+              "options": [
+                "UTF-8",
+                "ASCII",
+                "ANSI",
+                "Latin"
+              ],
+              "answer": 0,
+              "explain": "UTF-8."
+            },
+            {
+              "type": "fill",
+              "prompt": "Charset meta attribute.",
+              "template": "<meta ___=\"UTF-8\">",
+              "answers": [
+                "charset"
+              ],
+              "distractors": [
+                "encoding",
+                "set"
+              ],
+              "explain": "charset."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

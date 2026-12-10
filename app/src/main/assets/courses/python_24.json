@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "title": "Python Built-in Functions: Poora Reference",
+      "level": "Intermediate",
+      "lessons": [
+        {
+          "id": "pyr-1",
+          "title": "Python Built-ins 1",
+          "concept": "len — length deta hai; print — screen par dikhata hai; input — user se text leta hai; int — integer banata hai; float — decimal banata hai; str — string banata hai; bool — True/False banata hai; list — list banata hai",
+          "example": "len(items)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'length deta hai' kaun sa built-in function hai?",
+              "options": [
+                "len",
+                "print",
+                "input",
+                "int"
+              ],
+              "answer": 0,
+              "explain": "len: length deta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (screen par dikhata hai).",
+              "template": "___(\"hi\")",
+              "answers": [
+                "print"
+              ],
+              "distractors": [
+                "vars",
+                "getattr"
+              ],
+              "explain": "print: screen par dikhata hai."
+            }
+          ]
+        },
+        {
+          "id": "pyr-2",
+          "title": "Python Built-ins 2",
+          "concept": "tuple — tuple banata hai; dict — dictionary banata hai; set — set banata hai; range — numbers ka sequence; enumerate — index aur value deta hai; zip — do lists ko jodta hai; sorted — sorted naya list deta hai; reversed — ulta iterator deta hai",
+          "example": "tuple([1, 2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'tuple banata hai' kaun sa built-in function hai?",
+              "options": [
+                "tuple",
+                "len",
+                "print",
+                "input"
+              ],
+              "answer": 0,
+              "explain": "tuple: tuple banata hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (dictionary banata hai).",
+              "template": "___(a=1)",
+              "answers": [
+                "dict"
+              ],
+              "distractors": [
+                "vars",
+                "getattr"
+              ],
+              "explain": "dict: dictionary banata hai."
+            }
+          ]
+        },
+        {
+          "id": "pyr-3",
+          "title": "Python Built-ins 3",
+          "concept": "sum — numbers ka total; min — sabse chhota; max — sabse bada; abs — absolute value; round — round karta hai; pow — power nikalta hai; divmod — quotient aur remainder; type — type batata hai",
+          "example": "sum([1, 2])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'numbers ka total' kaun sa built-in function hai?",
+              "options": [
+                "sum",
+                "len",
+                "print",
+                "input"
+              ],
+              "answer": 0,
+              "explain": "sum: numbers ka total."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (sabse chhota).",
+              "template": "___([3, 1])",
+              "answers": [
+                "min"
+              ],
+              "distractors": [
+                "vars",
+                "getattr"
+              ],
+              "explain": "min: sabse chhota."
+            }
+          ]
+        },
+        {
+          "id": "pyr-4",
+          "title": "Python Built-ins 4",
+          "concept": "isinstance — type check karta hai; id — object ki identity; hex — hexadecimal string; bin — binary string; chr — code se character; ord — character se code; open — file kholta hai; map — function har item par lagata hai",
+          "example": "isinstance(5, int)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'type check karta hai' kaun sa built-in function hai?",
+              "options": [
+                "isinstance",
+                "len",
+                "print",
+                "input"
+              ],
+              "answer": 0,
+              "explain": "isinstance: type check karta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (object ki identity).",
+              "template": "___(x)",
+              "answers": [
+                "id"
+              ],
+              "distractors": [
+                "vars",
+                "getattr"
+              ],
+              "explain": "id: object ki identity."
+            }
+          ]
+        },
+        {
+          "id": "pyr-5",
+          "title": "Python Built-ins 5",
+          "concept": "filter — condition se items chhanta hai; any — kuch True?; all — sab True?; callable — call ho sakta hai?; dir — attributes ki list; help — documentation; format — value ko format karta hai; vars — object ke variables",
+          "example": "filter(None, [0, 1])",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'condition se items chhanta hai' kaun sa built-in function hai?",
+              "options": [
+                "filter",
+                "len",
+                "print",
+                "input"
+              ],
+              "answer": 0,
+              "explain": "filter: condition se items chhanta hai."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (kuch True?).",
+              "template": "___([0, 1])",
+              "answers": [
+                "any"
+              ],
+              "distractors": [
+                "vars",
+                "getattr"
+              ],
+              "explain": "any: kuch True?."
+            }
+          ]
+        },
+        {
+          "id": "pyr-6",
+          "title": "Python Built-ins 6",
+          "concept": "vars — object ke variables; getattr — attribute value leta hai",
+          "example": "vars(obj)",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "'object ke variables' kaun sa built-in function hai?",
+              "options": [
+                "vars",
+                "len",
+                "print",
+                "input"
+              ],
+              "answer": 0,
+              "explain": "vars: object ke variables."
+            },
+            {
+              "type": "fill",
+              "prompt": "Blank bharo (attribute value leta hai).",
+              "template": "___(obj, \"x\")",
+              "answers": [
+                "getattr"
+              ],
+              "distractors": [
+                "format",
+                "vars"
+              ],
+              "explain": "getattr: attribute value leta hai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

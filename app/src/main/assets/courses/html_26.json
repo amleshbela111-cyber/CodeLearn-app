@@ -1,0 +1,373 @@
+{
+  "units": [
+    {
+      "title": "HTML Form Attributes: Full",
+      "level": "Advanced",
+      "lessons": [
+        {
+          "id": "fo1",
+          "title": "input: checked, disabled, readonly, required",
+          "concept": "checked default select, disabled interaction band, readonly value dikhata par badalne nahi deta, required khali nahi.",
+          "example": "<input type=\"checkbox\" checked>\n<input required>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Default checked rakhne ka attribute?",
+              "options": [
+                "checked",
+                "selected",
+                "on",
+                "default"
+              ],
+              "answer": 0,
+              "explain": "checked."
+            },
+            {
+              "type": "fill",
+              "prompt": "Khali na chhodne ka attribute.",
+              "template": "<input ___>",
+              "answers": [
+                "required"
+              ],
+              "distractors": [
+                "notempty",
+                "must"
+              ],
+              "explain": "required."
+            }
+          ]
+        },
+        {
+          "id": "fo2",
+          "title": "input: min, max, step aur value",
+          "concept": "number/date ki range, value default.",
+          "example": "<input type=\"number\" min=\"1\" max=\"10\" step=\"1\" value=\"5\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Range ka minimum?",
+              "options": [
+                "min",
+                "low",
+                "from",
+                "start"
+              ],
+              "answer": 0,
+              "explain": "min."
+            },
+            {
+              "type": "fill",
+              "prompt": "Default value attribute.",
+              "template": "<input ___=\"5\">",
+              "answers": [
+                "value"
+              ],
+              "distractors": [
+                "default",
+                "init"
+              ],
+              "explain": "value."
+            }
+          ]
+        },
+        {
+          "id": "fo3",
+          "title": "input: name aur form",
+          "concept": "name form submit par data ka key, form form ka id jisse input jud jaaye.",
+          "example": "<input name=\"email\" form=\"f\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Submit par key kaun sa?",
+              "options": [
+                "name",
+                "id",
+                "key",
+                "label"
+              ],
+              "answer": 0,
+              "explain": "name."
+            },
+            {
+              "type": "fill",
+              "prompt": "Form id attribute.",
+              "template": "<input ___=\"f\">",
+              "answers": [
+                "form"
+              ],
+              "distractors": [
+                "owner",
+                "for"
+              ],
+              "explain": "form."
+            }
+          ]
+        },
+        {
+          "id": "fo4",
+          "title": "input: formaction, formmethod, formtarget, formnovalidate",
+          "concept": "button/input ke apne form attributes, form ke settings override karte hain.",
+          "example": "<button formaction=\"/del\" formmethod=\"post\">Del</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Is button ke liye alag action?",
+              "options": [
+                "formaction",
+                "action",
+                "url",
+                "target"
+              ],
+              "answer": 0,
+              "explain": "formaction."
+            },
+            {
+              "type": "fill",
+              "prompt": "Is button ka method.",
+              "template": "<button ___=\"post\">",
+              "answers": [
+                "formmethod"
+              ],
+              "distractors": [
+                "method",
+                "send"
+              ],
+              "explain": "formmethod."
+            }
+          ]
+        },
+        {
+          "id": "fo5",
+          "title": "input: capture aur dirname",
+          "concept": "capture mobile camera/mic ka source, dirname RTL text ki direction bhejta hai.",
+          "example": "<input type=\"file\" accept=\"image/*\" capture=\"environment\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Camera se capture?",
+              "options": [
+                "capture",
+                "camera",
+                "cam",
+                "source"
+              ],
+              "answer": 0,
+              "explain": "capture."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text direction submit ka attribute.",
+              "template": "<input ___=\"name.dir\">",
+              "answers": [
+                "dirname"
+              ],
+              "distractors": [
+                "direction",
+                "dir"
+              ],
+              "explain": "dirname."
+            }
+          ]
+        },
+        {
+          "id": "fo6",
+          "title": "button: type, value aur name",
+          "concept": "type submit/reset/button, value submit data.",
+          "example": "<button type=\"reset\">Clear</button>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Form ko reset karne wala type?",
+              "options": [
+                "reset",
+                "clear",
+                "none",
+                "undo"
+              ],
+              "answer": 0,
+              "explain": "reset."
+            },
+            {
+              "type": "fill",
+              "prompt": "Button type default.",
+              "template": "<button type=\"___\">",
+              "answers": [
+                "submit"
+              ],
+              "distractors": [
+                "send",
+                "go"
+              ],
+              "explain": "default submit."
+            }
+          ]
+        },
+        {
+          "id": "fo7",
+          "title": "select: multiple, size, required aur option selected/disabled",
+          "concept": "multiple ek se zyada, size visible rows, option selected default.",
+          "example": "<select multiple size=\"3\">\n<option selected>A</option>\n<option disabled>B</option>\n</select>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Ek se zyada choose karne ka attribute?",
+              "options": [
+                "multiple",
+                "many",
+                "more",
+                "all"
+              ],
+              "answer": 0,
+              "explain": "multiple."
+            },
+            {
+              "type": "fill",
+              "prompt": "Pre-selected option.",
+              "template": "<option ___>A</option>",
+              "answers": [
+                "selected"
+              ],
+              "distractors": [
+                "checked",
+                "default"
+              ],
+              "explain": "selected."
+            }
+          ]
+        },
+        {
+          "id": "fo8",
+          "title": "optgroup aur label",
+          "concept": "optgroup options ko group karta hai, label group ka naam.",
+          "example": "<select><optgroup label=\"Fruits\"><option>Apple</option></optgroup></select>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Options group karne ka tag?",
+              "options": [
+                "optgroup",
+                "group",
+                "section",
+                "set"
+              ],
+              "answer": 0,
+              "explain": "optgroup."
+            },
+            {
+              "type": "fill",
+              "prompt": "Group ka naam attribute.",
+              "template": "<optgroup ___=\"Fruits\">",
+              "answers": [
+                "label"
+              ],
+              "distractors": [
+                "name",
+                "title"
+              ],
+              "explain": "label."
+            }
+          ]
+        },
+        {
+          "id": "fo9",
+          "title": "textarea: rows, cols, wrap, maxlength",
+          "concept": "rows lines, cols chaude, wrap text wrap control.",
+          "example": "<textarea rows=\"4\" cols=\"30\" wrap=\"soft\"></textarea>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Visible lines ka attribute?",
+              "options": [
+                "rows",
+                "lines",
+                "height",
+                "size"
+              ],
+              "answer": 0,
+              "explain": "rows."
+            },
+            {
+              "type": "fill",
+              "prompt": "Text wrap ka value.",
+              "template": "wrap=\"___\"",
+              "answers": [
+                "soft"
+              ],
+              "distractors": [
+                "on",
+                "auto"
+              ],
+              "explain": "soft."
+            }
+          ]
+        },
+        {
+          "id": "fo10",
+          "title": "label: for aur associate",
+          "concept": "label for input ki id se jodta hai, click par focus.",
+          "example": "<label for=\"n\">Name</label>\n<input id=\"n\">",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Label ko input se jodne ka attribute?",
+              "options": [
+                "for",
+                "id",
+                "target",
+                "link"
+              ],
+              "answer": 0,
+              "explain": "for."
+            },
+            {
+              "type": "fill",
+              "prompt": "Input id.",
+              "template": "<input ___=\"n\">",
+              "answers": [
+                "id"
+              ],
+              "distractors": [
+                "name",
+                "key"
+              ],
+              "explain": "id."
+            }
+          ]
+        },
+        {
+          "id": "fo11",
+          "title": "output, progress aur meter attributes",
+          "concept": "output calculation result, progress value/max, meter low/high/optimum.",
+          "example": "<progress value=\"30\" max=\"100\"></progress>\n<meter value=\"6\" min=\"0\" max=\"10\" low=\"3\" high=\"8\"></meter>",
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Progress ka total?",
+              "options": [
+                "max",
+                "total",
+                "end",
+                "limit"
+              ],
+              "answer": 0,
+              "explain": "max."
+            },
+            {
+              "type": "fill",
+              "prompt": "Meter ke acche range ka attribute.",
+              "template": "<meter ___=\"8\">",
+              "answers": [
+                "high"
+              ],
+              "distractors": [
+                "good",
+                "top"
+              ],
+              "explain": "high."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
