@@ -6,7 +6,8 @@ import java.util.Locale
 
 // Sab kuch bolkar padhane ke liye. Hindi voice na ho to English par chalega.
 class Speaker(ctx: Context) {
-    private var ready = false
+    @Volatile private var ready = false
+    private var pending: String? = null
     private var tts: TextToSpeech? = null
 
     init {
@@ -19,13 +20,16 @@ class Speaker(ctx: Context) {
                 }
                 engine.setSpeechRate(0.95f)
                 ready = true
+                pending?.let { engine.speak(it, TextToSpeech.QUEUE_FLUSH, null, "codelearn") }
+                pending = null
             }
         }
     }
 
     fun speak(text: String) {
         val engine = tts ?: return
-        if (ready && text.isNotBlank()) engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "codelearn")
+        if (text.isBlank()) return
+        if (ready) engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "codelearn") else pending = text
     }
 
     fun shutdown() {
