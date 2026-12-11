@@ -75,7 +75,7 @@ fun FoxTutorOverlay(mood: Mood, tip: String, onTap: () -> Unit, modifier: Modifi
                         VideoView(ctx).apply {
                             setVideoURI(Uri.parse("android.resource://" + ctx.packageName + "/" + clip))
                             setOnPreparedListener { mp ->
-                                mp.isLooping = true
+                                mp.isLooping = false
                                 mp.setVolume(0f, 0f)
                                 start()
                             }

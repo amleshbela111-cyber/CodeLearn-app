@@ -6,6 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.unit.dp
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -31,7 +33,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -188,14 +189,23 @@ private fun App() {
     }
 
     Box(Modifier.fillMaxSize()) {
-    LaunchedEffect(tipText) { speaker.speak(tipText) }
+    LaunchedEffect(tipText) { if (screen is Screen.Home) speaker.speak(tipText) }
     LaunchedEffect(screen, run?.idx) {
         when (val s = screen) {
             is Screen.Concept -> course.lessons.getOrNull(s.lessonIdx)?.let {
-                speaker.speak(it.title + ". " + it.concept + ". Example: " + it.example)
+                speaker.speakNow(it.title + ". " + it.concept + ". Example: " + it.example)
             }
-            is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { ex -> val opts = (ex as? Exercise.Choice)?.options?.joinToString(". ") { "Option: $it" } ?: ""; speaker.speak(ex.prompt + ". " + opts) } }
-            is Screen.Done -> speaker.speak("Shabash! " + s.xp + " XP mile.")
+            is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { ex ->
+                val body = when (ex) {
+                    is Exercise.Choice -> ex.options.mapIndexed { i, o -> "Option ${i + 1}: $o" }.joinToString(". ")
+                    is Exercise.Fill -> "Khaali jagah bharo: " + ex.parts.joinToString(" khaali jagah ")
+                    is Exercise.Order -> "Lines ko sahi order mein lagao: " + ex.lines.joinToString(". ")
+                    else -> ""
+                }
+                val hint = if (ex.hint.isNotBlank()) ". Hint: " + ex.hint else ""
+                speaker.speakNow(ex.prompt + ". " + body + hint)
+            } }
+            is Screen.Done -> speaker.speakNow("Shabash! " + s.xp + " XP mile.")
             else -> {}
         }
     }
@@ -282,11 +292,18 @@ private fun App() {
         }
     }
 
+    // Padhte waqt Fox side mein khisak jaata hai, taaki lesson ka text na dhake.
+    val readingNow = screen is Screen.Concept || screen is Screen.Exercises
+    val foxX by androidx.compose.animation.core.animateDpAsState(
+        targetValue = if (readingNow) (-150).dp else 12.dp,
+        animationSpec = androidx.compose.animation.core.tween(450),
+        label = "foxSlide"
+    )
     FoxTutorOverlay(
         mood = mood,
         tip = tipText,
         onTap = { tipIdx++ },
-        modifier = Modifier.align(Alignment.BottomStart).padding(start = 12.dp, bottom = 84.dp)
+        modifier = Modifier.align(Alignment.BottomStart).padding(bottom = 84.dp).offset(x = foxX)
     )
         if (screen == Screen.Home && tab == 2) {
             Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { RanksScreen(xp = stats.xp, streak = stats.streak) }

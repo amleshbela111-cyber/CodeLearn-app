@@ -17,6 +17,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
@@ -71,8 +72,9 @@ data class Stats(
 fun GlassCard(modifier: Modifier = Modifier, edge: Color = CARD_EDGE, content: @Composable ColumnScope.() -> Unit) {
     Column(
         modifier
+            .shadow(8.dp, RoundedCornerShape(20.dp), clip = false)
             .clip(RoundedCornerShape(20.dp))
-            .background(Color.White)
+            .background(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.98f), Color.White.copy(alpha = 0.78f))))
             .border(1.dp, edge, RoundedCornerShape(20.dp))
             .padding(16.dp),
         content = content
@@ -193,13 +195,23 @@ fun HomeScreen(
                                 Brush.linearGradient(listOf(if (isDone) GREEN else lc, VIOLET))
                             else Brush.linearGradient(listOf(LOCK, LOCK))
                             Box(
-                                Modifier.size(70.dp).clip(CircleShape).background(nodeBrush)
+                                Modifier.size(70.dp)
+                                    .shadow(12.dp, CircleShape, clip = false)
+                                    .clip(CircleShape)
+                                    .background(nodeBrush)
+                                    .border(2.dp, Color.White.copy(alpha = 0.65f), CircleShape)
                                     .tappable(enabled = unlocked) { onOpenLesson(gi) },
                                 contentAlignment = Alignment.Center
                             ) {
+                                Box(
+                                    Modifier.fillMaxSize(0.62f).align(Alignment.TopCenter).offset(y = 6.dp)
+                                        .clip(CircleShape)
+                                        .background(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.6f), Color.White.copy(alpha = 0.05f))))
+                                )
                                 Text(
                                     if (isDone) "✓" else if (unlocked) "${gi + 1}" else "🔒",
-                                    color = Color.White, fontWeight = FontWeight.Bold, fontSize = 22.sp
+                                    color = Color.White, fontWeight = FontWeight.Bold, fontSize = 22.sp,
+                                    modifier = Modifier.align(Alignment.Center)
                                 )
                             }
                             Spacer(Modifier.height(4.dp))

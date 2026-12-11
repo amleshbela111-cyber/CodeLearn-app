@@ -26,10 +26,16 @@ class Speaker(ctx: Context) {
         }
     }
 
-    fun speak(text: String) {
+    /** Naya content: pehle wala bolna rok kar ye bolega. */
+    fun speakNow(text: String) = say(text, TextToSpeech.QUEUE_FLUSH)
+
+    /** Lamba content: pura queue mein jaata hai, beech mein nahi katata. */
+    fun speak(text: String) = say(text, TextToSpeech.QUEUE_ADD)
+
+    private fun say(text: String, mode: Int) {
         val engine = tts ?: return
         if (text.isBlank()) return
-        if (ready) engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, "codelearn") else pending = text
+        if (ready) engine.speak(text, mode, null, "codelearn") else pending = text
     }
 
     fun shutdown() {
