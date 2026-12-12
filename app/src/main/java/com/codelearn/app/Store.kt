@@ -24,6 +24,16 @@ class Store(ctx: Context) {
         get() = try { prefs.getString("name", "Coder") ?: "Coder" } catch (e: Exception) { "Coder" }
         set(v) { try { prefs.edit().putString("name", v.take(20)).apply() } catch (e: Exception) { } }
 
+    fun projDone(key: String): Boolean =
+        try { prefs.getStringSet("proj", emptySet())?.contains(key) == true } catch (e: Exception) { false }
+    fun markProj(key: String) {
+        try {
+            val set = HashSet(prefs.getStringSet("proj", emptySet()) ?: emptySet())
+            set.add(key)
+            prefs.edit().putStringSet("proj", set).apply()
+        } catch (e: Exception) { }
+    }
+
     var xp: Int
         get() = prefs.getInt("xp", 0)
         set(v) = prefs.edit().putInt("xp", v).apply()

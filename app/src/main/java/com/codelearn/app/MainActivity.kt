@@ -299,7 +299,8 @@ private fun App() {
         animationSpec = androidx.compose.animation.core.tween(450),
         label = "foxSlide"
     )
-    FoxTutorOverlay(
+    // Sawal aur lesson padhte waqt Fox poori tarah chhup jaata hai, jaise Duolingo mein.
+    if (!readingNow) FoxTutorOverlay(
         mood = mood,
         tip = tipText,
         onTap = { tipIdx++ },
@@ -314,7 +315,7 @@ private fun App() {
             }
         }
         if (screen == Screen.Home && tab == 1) {
-            Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { PracticeScreen() }
+            Box(Modifier.fillMaxSize().padding(bottom = 72.dp)) { PracticeArea(store, speaker) }
         }
         if (screen == Screen.Home) {
             Box(Modifier.align(Alignment.BottomCenter)) {
