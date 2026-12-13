@@ -95,7 +95,6 @@ private fun App() {
     val ctx = LocalContext.current
     val store = remember { Store(ctx) }
     remember(store) { applyTheme(store.theme); Unit }
-    CONCEPT_SPEAK = { speaker.speakNow(it) }
     val langs = remember { Content.languages(ctx) }
     var langId by remember { mutableStateOf(langs.firstOrNull { it.available }?.id ?: "python") }
     CONCEPT_LANG = langId
@@ -105,6 +104,7 @@ private fun App() {
     }
     val course: Course = loaded ?: Course(langId, emptyList())
     val speaker = remember { Speaker(ctx) }
+    CONCEPT_SPEAK = { speaker.speakNow(it) }
     DisposableEffect(Unit) { onDispose { speaker.shutdown() } }
 
     var tick by remember { mutableStateOf(0) }
