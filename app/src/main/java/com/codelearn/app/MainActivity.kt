@@ -96,9 +96,9 @@ private fun App() {
     val store = remember { Store(ctx) }
     remember(store) { applyTheme(store.theme); Unit }
     CONCEPT_SPEAK = { speaker.speakNow(it) }
-    CONCEPT_LANG = langId
     val langs = remember { Content.languages(ctx) }
     var langId by remember { mutableStateOf(langs.firstOrNull { it.available }?.id ?: "python") }
+    CONCEPT_LANG = langId
     // Course JSON background thread par load hota hai, taaki UI hang na ho.
     val loaded by produceState<Course?>(initialValue = null, langId) {
         value = withContext(Dispatchers.IO) { Content.course(ctx, langId) }
