@@ -1,5 +1,7 @@
 package com.codelearn.app
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
@@ -11,6 +13,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -247,8 +251,34 @@ private fun StatPill(icon: String, value: String, sub: String, color: Color, mod
     }
 }
 
+/** Lesson ka bolne wala hissa: MainActivity se set hota hai. */
+var CONCEPT_SPEAK: (String) -> Unit = {}
+
+/** Abhi chal rahi bhasha (output dikhane ke liye). */
+var CONCEPT_LANG: String = ""
+
+/** HTML code ka browser jaisa text output: tags hatakar sirf dikhne wala text. */
+fun htmlOutput(src: String): String {
+    val noBlocks = src.replace(Regex("(?is)<(script|style)[^>]*>.*?</\\1>"), "")
+    val text = noBlocks.replace(Regex("<[^>]+>"), "")
+        .replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+    return text.lines().map { it.trim() }.filter { it.isNotEmpty() }.joinToString("\n")
+}
+
+/** Lesson chhote kadamon mein: ek baar mein ek chhota vakya, phir example. */
 @Composable
 fun ConceptScreen(lesson: Lesson, onStart: () -> Unit, onBack: () -> Unit) {
+    val chunks = remember(lesson.id) {
+        lesson.concept.split(Regex("(?<=[.!?])\\s+")).map { it.trim() }.filter { it.isNotEmpty() }
+    }
+    var step by remember(lesson.id) { mutableStateOf(0) }
+    var code by remember(lesson.id) { mutableStateOf(lesson.example) }
+    val total = chunks.size + 1
+    val isExample = step >= chunks.size
+    LaunchedEffect(step, lesson.id) {
+        if (isExample) CONCEPT_SPEAK("Ab example dekho. Ek ek line dhyan se padho.")
+        else CONCEPT_SPEAK(chunks[step])
+    }
     Column(
         Modifier.fillMaxSize().background(Color(0xFFFFF8F6)).padding(16.dp).verticalScroll(rememberScrollState())
     ) {
@@ -257,31 +287,53 @@ fun ConceptScreen(lesson: Lesson, onStart: () -> Unit, onBack: () -> Unit) {
                 .background(Color(0xFFFCE9E5)).tappable { onBack() }
                 .padding(horizontal = 12.dp, vertical = 6.dp)
         ) { Text("← Wapas", color = Color(0xFF58423D), fontWeight = FontWeight.SemiBold, fontSize = 14.sp) }
-        Text(lesson.title, fontWeight = FontWeight.Bold, fontSize = 30.sp, lineHeight = 36.sp, color = Color(0xFF241916))
+        Text(lesson.title, fontWeight = FontWeight.Bold, fontSize = 26.sp, lineHeight = 32.sp, color = Color(0xFF241916))
+        Spacer(Modifier.height(6.dp))
+        Text("Step ${step + 1} / $total", color = Color(0xFF58423D), fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(14.dp))
-        GlassCard(edge = Color(0xFFDFC0B9)) {
-            Text("1 · SAMJHO", color = Color(0xFF006A63), fontSize = 12.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(6.dp))
-            Text(lesson.concept, fontSize = 16.sp, lineHeight = 24.sp, color = Color(0xFF241916))
-        }
-        Spacer(Modifier.height(14.dp))
-        GlassCard(edge = Color(0xFFDFC0B9)) {
-            Text("2 · DEKHO (dhyan se padho)", color = Color(0xFFB45309), fontSize = 12.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(8.dp))
-            CodeBlock(lesson.example)
-        }
-        Spacer(Modifier.height(14.dp))
-        GlassCard(edge = Color(0xFFFFDAD6)) {
-            Text("3 · YAAD SE LIKHO", color = Color(0xFF932C17), fontSize = 12.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(6.dp))
-            Text(
-                "Aage ke exercises mein last wala sawal bina example ke hoga. " +
-                    "Wahan khud se code likhna hi asli learning hai.",
-                color = Color(0xFF58423D), fontSize = 14.sp, lineHeight = 20.sp
+        Text("Input (code likho)", color = Color(0xFF58423D), fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+        Spacer(Modifier.height(4.dp))
+        Surface(shape = RoundedCornerShape(14.dp), color = Color(0xFF1E1B18), modifier = Modifier.fillMaxWidth()) {
+            BasicTextField(
+                value = code,
+                onValueChange = { code = it },
+                textStyle = TextStyle(fontFamily = FontFamily.Monospace, fontSize = 13.sp, color = Color(0xFFF5F0EE)),
+                modifier = Modifier.fillMaxWidth().padding(12.dp)
             )
         }
+        Spacer(Modifier.height(10.dp))
+        Text("Output", color = Color(0xFF58423D), fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+        Spacer(Modifier.height(4.dp))
+        Surface(shape = RoundedCornerShape(14.dp), color = Color.White,
+            border = BorderStroke(1.dp, Color(0xFFDFC0B9)), modifier = Modifier.fillMaxWidth()) {
+            val out = if (CONCEPT_LANG == "html") htmlOutput(code)
+                else "Is bhasha ka output engine abhi chalu nahi hai."
+            Text(if (out.isBlank()) "(khaali)" else out, fontSize = 16.sp, color = Color(0xFF241916),
+                modifier = Modifier.padding(12.dp))
+        }
+        Spacer(Modifier.height(14.dp))
+        GlassCard(edge = Color(0xFFDFC0B9)) {
+            if (!isExample) {
+                Text("SAMJHO", color = Color(0xFF006A63), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(8.dp))
+                Text(chunks[step], fontSize = 20.sp, lineHeight = 28.sp, color = Color(0xFF241916))
+            } else {
+                Text("DEKHO (ek ek line)", color = Color(0xFFB45309), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(8.dp))
+                Text("Upar wala editor dekho, code badal kar output dekho.", color = Color(0xFF58423D), fontSize = 14.sp)
+            }
+        }
         Spacer(Modifier.height(22.dp))
-        BounceButton("Shuru karo ▶", Color(0xFF932C17), Modifier.fillMaxWidth().height(54.dp), onClick = onStart)
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            if (step > 0) {
+                OutlinedButton(onClick = { step-- }, modifier = Modifier.height(54.dp)) { Text("◀ Pichhe") }
+            }
+            if (!isExample) {
+                BounceButton("Aage ▶", Color(0xFF932C17), Modifier.weight(1f).height(54.dp), onClick = { step++ })
+            } else {
+                BounceButton("Shuru karo ▶", Color(0xFF932C17), Modifier.weight(1f).height(54.dp), onClick = onStart)
+            }
+        }
     }
 }
 

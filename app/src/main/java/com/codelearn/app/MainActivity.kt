@@ -95,6 +95,8 @@ private fun App() {
     val ctx = LocalContext.current
     val store = remember { Store(ctx) }
     remember(store) { applyTheme(store.theme); Unit }
+    CONCEPT_SPEAK = { speaker.speakNow(it) }
+    CONCEPT_LANG = langId
     val langs = remember { Content.languages(ctx) }
     var langId by remember { mutableStateOf(langs.firstOrNull { it.available }?.id ?: "python") }
     // Course JSON background thread par load hota hai, taaki UI hang na ho.
@@ -193,7 +195,7 @@ private fun App() {
     LaunchedEffect(screen, run?.idx) {
         when (val s = screen) {
             is Screen.Concept -> course.lessons.getOrNull(s.lessonIdx)?.let {
-                speaker.speakNow(it.title + ". " + it.concept + ". Example: " + it.example)
+                speaker.speakNow(it.title)
             }
             is Screen.Exercises -> run?.let { r -> r.items.getOrNull(r.idx)?.let { ex ->
                 val body = when (ex) {
